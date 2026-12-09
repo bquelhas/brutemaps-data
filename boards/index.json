@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "networks": [
   {
    "id": "cim-cavado-1",
@@ -109,6 +109,17 @@
     -8.714,
     41.2559,
     -8.4573
+   ]
+  },
+  {
+   "id": "metrobus-porto",
+   "name": "Metrobus do Porto",
+   "licence": "ODbL (OpenStreetMap) + horário Metro do Porto",
+   "bbox": [
+    41.155502,
+    -8.671894,
+    41.161893,
+    -8.630631
    ]
   }
  ]
