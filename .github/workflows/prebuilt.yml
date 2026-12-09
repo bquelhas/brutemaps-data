@@ -2,7 +2,7 @@ name: Boards pré-construídos (Metrobus M1, Teleférico de Gaia)
 on:
   schedule: [{ cron: "0 4 1 * *" }]  # mensal (dia 1, 04:00 UTC): o fim da janela avança um mês
   workflow_dispatch: {}
-permissions: { contents: write }
+permissions: { contents: write, pages: write, id-token: write }
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -27,3 +27,11 @@ jobs:
             echo "push recusado (tentativa $i); a repetir em 20 s"; sleep 20
           done
           echo "não foi possível publicar"; exit 1
+
+      # O push feito com o GITHUB_TOKEN NÃO dispara o build do GitHub Pages: sem isto o
+      # index.json publicado fica na versão anterior (aconteceu a 9 dez: o Metrobus M1
+      # desapareceu do índice às 20:07 porque o Pages não reconstruiu).
+      - name: Reconstruir o GitHub Pages
+        if: success()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true

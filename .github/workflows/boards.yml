@@ -2,7 +2,7 @@ name: Painéis de paragens (GTFS fora do Transitous)
 on:
   schedule: [{ cron: "0 2 * * *" }]  # diário: a janela de dias ativos anda e os feeds mudam sem aviso
   workflow_dispatch: {}
-permissions: { contents: write }
+permissions: { contents: write, pages: write, id-token: write }
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -20,3 +20,11 @@ jobs:
           git add boards
           git commit -m "Painéis atualizados $(date -u +%F)" || echo "nada novo"
           git push
+
+      # O push feito com o GITHUB_TOKEN NÃO dispara o build do GitHub Pages: sem isto o
+      # index.json publicado fica na versão anterior (aconteceu a 9 dez: o Metrobus M1
+      # desapareceu do índice às 20:07 porque o Pages não reconstruiu).
+      - name: Reconstruir o GitHub Pages
+        if: success()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true
