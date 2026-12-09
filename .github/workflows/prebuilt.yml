@@ -1,0 +1,29 @@
+name: Boards pré-construídos (Metrobus M1, Teleférico de Gaia)
+on:
+  schedule: [{ cron: "0 4 1 * *" }]  # mensal (dia 1, 04:00 UTC): o fim da janela avança um mês
+  workflow_dispatch: {}
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      # sem `pip install`: os geradores e o validador só usam a biblioteca padrão
+      # (as fontes OSM do M1 estão versionadas em generators/fontes/)
+      - run: ./regenerate_prebuilt.sh
+      - run: |
+          git config user.name "brutemaps-data"
+          git config user.email "neo.quelhas@gmail.com"
+          git add boards
+          git commit -m "Boards pré-construídos: janela até 31 dez $(date -u +%Y)" || echo "nada novo"
+          for i in 1 2 3; do
+            # o job diário das 02:00 também escreve o index.json: rebase antes do push
+            if git pull --rebase --autostash --quiet && git push --quiet; then
+              echo "publicado (tentativa $i)"; exit 0
+            fi
+            echo "push recusado (tentativa $i); a repetir em 20 s"; sleep 20
+          done
+          echo "não foi possível publicar"; exit 1
