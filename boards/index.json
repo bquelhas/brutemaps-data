@@ -110,17 +110,6 @@
     41.2559,
     -8.4573
    ]
-  },
-  {
-   "id": "metrobus-porto",
-   "name": "Metrobus do Porto",
-   "licence": "ODbL (OpenStreetMap) + horário Metro do Porto",
-   "bbox": [
-    41.155502,
-    -8.671894,
-    41.161893,
-    -8.630631
-   ]
   }
  ]
 }
