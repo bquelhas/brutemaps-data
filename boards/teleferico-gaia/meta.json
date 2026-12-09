@@ -1,0 +1,120 @@
+{
+ "id": "teleferico-gaia",
+ "name": "Teleférico de Gaia",
+ "agencies": [
+  "Telef - Transportes por Cabo e Concessões, S.A."
+ ],
+ "tile": 0.02,
+ "vehicleMode": "GONDOLA",
+ "lines": [
+  [
+   "TEL",
+   "A4442F",
+   "Jardim do Morro ↔ Cais de Gaia"
+  ]
+ ],
+ "heads": [
+  "Cais de Gaia",
+  "Jardim do Morro"
+ ],
+ "sets": [
+  [
+   0
+  ]
+ ],
+ "days": {
+  "20261208": [
+   0
+  ],
+  "20261209": [
+   0
+  ],
+  "20261210": [
+   0
+  ],
+  "20261211": [
+   0
+  ],
+  "20261212": [
+   0
+  ],
+  "20261213": [
+   0
+  ],
+  "20261214": [
+   0
+  ],
+  "20261215": [
+   0
+  ],
+  "20261216": [
+   0
+  ],
+  "20261217": [
+   0
+  ],
+  "20261218": [
+   0
+  ],
+  "20261219": [
+   0
+  ],
+  "20261220": [
+   0
+  ],
+  "20261221": [
+   0
+  ],
+  "20261222": [
+   0
+  ],
+  "20261223": [
+   0
+  ],
+  "20261224": [
+   0
+  ],
+  "20261226": [
+   0
+  ],
+  "20261227": [
+   0
+  ],
+  "20261228": [
+   0
+  ],
+  "20261229": [
+   0
+  ]
+ },
+ "approx": [],
+ "bbox": [
+  41.1372,
+  -8.6163,
+  41.138,
+  -8.6094
+ ],
+ "service_status": "open",
+ "run_time_s": 300,
+ "headway_s": 60,
+ "headway_source": "derivado: capacidade oficial 850 pph / 8 por cabina = ~106 cabinas/h (~34 s no máximo); adotam-se 60 s como intervalo de planeamento conservador",
+ "headway_confidence": "derived",
+ "opening_hours": "25 out-31 dez 2026: todos os dias 10:00-18:00; fechado 25 dez. Verão (26 abr-24 set) 10:00-20:00; intermédio 10:00-19:00; inverno 10:00-18:00.",
+ "length_m": 533.7,
+ "official_length_m": 600.0,
+ "rise_m": 58.5,
+ "length_3d_m": 536.8,
+ "capacity_pph": 850,
+ "capacity_per_cabin": 8,
+ "cabins": 12,
+ "osm_way": 107436948,
+ "osm_station_ways": [
+  332760565,
+  332760531
+ ],
+ "sources": [
+  "https://gaiacablecar.com/en/experience/",
+  "https://gaiacablecar.com/en/prices-and-timetable/",
+  "https://www.openstreetmap.org/way/107436948"
+ ]
+}

@@ -110,6 +110,18 @@
     41.2559,
     -8.4573
    ]
+  },
+  {
+   "id": "teleferico-gaia",
+   "name": "Teleférico de Gaia",
+   "licence": "ODbL (OpenStreetMap); horário Teleférico de Gaia",
+   "bbox": [
+    41.1372,
+    -8.6163,
+    41.138,
+    -8.6094
+   ],
+   "vehicleMode": "GONDOLA"
   }
  ]
 }

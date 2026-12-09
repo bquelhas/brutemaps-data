@@ -1,0 +1,47 @@
+{
+ "type": "LineString",
+ "coordinates": [
+  [
+   -8.6097456,
+   41.1378871
+  ],
+  [
+   -8.6098497,
+   41.1378777
+  ],
+  [
+   -8.614531,
+   41.1374786
+  ],
+  [
+   -8.6159887,
+   41.1373513
+  ],
+  [
+   -8.6160771,
+   41.1373443
+  ]
+ ],
+ "stops": [
+  {
+   "id": "TEL_JDM",
+   "name": "Jardim do Morro (Teleférico)",
+   "lat": 41.1379249,
+   "lon": -8.6095756,
+   "osm": "way/332760565",
+   "kind": "aerialway=station, top"
+  },
+  {
+   "id": "TEL_CAIS",
+   "name": "Cais de Gaia (Teleférico)",
+   "lat": 41.1373339,
+   "lon": -8.6161949,
+   "osm": "way/332760531",
+   "kind": "aerialway=station, bottom"
+  }
+ ],
+ "length_horizontal_m": 533.7,
+ "official_length_m": 600.0,
+ "rise_m": 58.5,
+ "length_3d_m": 536.8
+}
