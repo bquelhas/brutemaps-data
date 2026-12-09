@@ -112,6 +112,18 @@
    ]
   },
   {
+   "id": "metrobus-porto",
+   "name": "Metrobus do Porto",
+   "licence": "ODbL (OpenStreetMap) + horário Metro do Porto",
+   "bbox": [
+    41.1555,
+    -8.6719,
+    41.1619,
+    -8.6306
+   ],
+   "vehicleMode": "BUS"
+  },
+  {
    "id": "teleferico-gaia",
    "name": "Teleférico de Gaia",
    "licence": "ODbL (OpenStreetMap); horário Teleférico de Gaia",

@@ -46,6 +46,12 @@ NETWORKS = [
     # semana com serviço nos dias sem horário; a app mostra essas partidas como aproximadas ("~")
     dict(id="stcp", name="STCP", licence="CC-BY 4.0 (Câmara do Porto, dados abertos)", roll=True, trips=True, shelters=True,
          dataset="https://dadosabertos.cm-porto.pt/api/3/action/package_show?id=horarios-paragens-e-rotas-stcp"),
+    # boards com gerador próprio (não vêm de GTFS): o board é mantido no repo e este script só o
+    # mantém no índex. Sem isto a atualização diária apagava-os do índex (aconteceu ao M1).
+    dict(id="metrobus-porto", name="Metrobus do Porto", licence="ODbL (OpenStreetMap) + horário Metro do Porto",
+         prebuilt=True, vehicleMode="BUS", bbox=[41.1555, -8.6719, 41.1619, -8.6306]),
+    dict(id="teleferico-gaia", name="Teleférico de Gaia", licence="ODbL (OpenStreetMap); horário Teleférico de Gaia",
+         prebuilt=True, vehicleMode="GONDOLA", bbox=[41.1372, -8.6163, 41.138, -8.6094]),
 ]
 
 
@@ -359,6 +365,16 @@ def main():
     old = {n["id"]: n for n in json.load(open(index_path))["networks"]} if os.path.exists(index_path) else {}
     out = {}
     for net in NETWORKS:
+        if net.get("prebuilt"):
+            # board próprio: não se gera nada, mas tem de continuar no índex
+            if os.path.isdir(os.path.join(OUT, net["id"])):
+                e = dict(id=net["id"], name=net["name"], licence=net["licence"], bbox=net["bbox"])
+                if net.get("vehicleMode"):
+                    e["vehicleMode"] = net["vehicleMode"]
+                out[net["id"]] = e
+            else:
+                print(f"  {net['id']}: board pré-construído em falta", file=sys.stderr)
+            continue
         if only and net["id"] not in only:
             if net["id"] in old:
                 out[net["id"]] = old[net["id"]]
