@@ -51,7 +51,7 @@ NETWORKS = [
     # estiverem registados; o resto é 100% dos planos oficiais (CC BY 4.0).
     dict(id="unir", name="UNIR", licence="CC-BY 4.0 (TMP via TML GO Hub)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip",
-         exclude_agencies=("ut6",)),
+         trips=True, exclude_agencies=("ut6",)),
     # boards com gerador próprio (não vêm de GTFS): o board é mantido no repo e este script só o
     # mantém no índex. Sem isto a atualização diária apagava-os do índex (aconteceu ao M1).
     dict(id="metrobus-porto", name="Metrobus do Porto", licence="ODbL (OpenStreetMap) + horário Metro do Porto",
