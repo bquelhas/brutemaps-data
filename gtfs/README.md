@@ -4,12 +4,21 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 
 | Feed | Ficheiro | Validade |
 |---|---|---|
+| UNIR (rede de autocarros da AMP: UT1–UT5 ativos) | https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip | 11 nov 2026 – 31 dez 2026 |
 | Metrobus do Metro Mondego (Coimbra – Lousã – Serpins) | https://bquelhas.github.io/brutemaps-data/gtfs/metro-mondego/metro-mondego.zip | 10 set 2026 – 31 mar 2027 |
 | metroBus do Porto (M1 Casa da Música – Império) | https://bquelhas.github.io/brutemaps-data/gtfs/metrobus-porto/metrobus-porto.zip | 20 abr 2026 – 31 mar 2027 |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
 
 ## Fontes
+- **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
+  `https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/plans`) — dados do GO com licença CC BY 4.0
+  (a TMP não declara licença própria; atribuição no `attributions.txt`). `build.py` descarrega os
+  planos ativos, junta-os num só GTFS standard (sem colunas do GO/TML), prefixa os IDs por
+  operador e gera `feed_info.txt`/`attributions.txt`. **UT6** (2 linhas fluviais no feed do Tiago
+  Oliveira) ainda não tem plano ativo no GO; **UT3** está incluído (o zip unificado do GO
+  publicado a 1 dez não o trazia). Validação independente com `validar.py` e comparação com a
+  API do Tiago em `unir/VALIDACAO_TIAGO.md`.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.
@@ -32,3 +41,6 @@ Os feeds expiram a 31 mar 2027 de propósito (melhor nada do que horários errad
 - Metro Mondego: o site bloqueia pedidos fora de um browser; extrair o texto dos PDFs (com a posição de cada
   célula) para `metro-mondego/fonte/horarios-<data>.json`, mudar `SRC`/`START`/`END` em `build.py` e correr.
 - `python build.py --fresh` volta a ler o OSM.
+- **UNIR:** `cd gtfs/unir && python3 build.py && python3 validar.py` (descarrega os planos ativos
+  do TML GO Hub para `~/.cache/brutemaps/unir/`; `--fonte-dir` usa zips já guardados). O zip é
+  determinístico quando os planos não mudam.

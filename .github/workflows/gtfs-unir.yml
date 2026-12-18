@@ -1,0 +1,29 @@
+name: GTFS UNIR (AMP)
+on:
+  schedule: [{ cron: "15 4 * * 1" }]  # semanal (segunda): planos TML GO Hub mudam ao mês
+  workflow_dispatch: {}
+permissions: { contents: write, pages: write, id-token: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: cd gtfs/unir && python3 build.py && python3 validar.py
+      - run: |
+          git config user.name "brutemaps-data"
+          git config user.email "neo.quelhas@gmail.com"
+          git add gtfs/unir/unir.zip
+          git diff --cached --quiet || git commit -m "GTFS UNIR atualizado $(date -u +%F)"
+      - run: |
+          for i in 1 2 3; do
+            if git pull --rebase --autostash --quiet && git push --quiet; then exit 0; fi
+            sleep 20
+          done
+          exit 1
+      - name: Reconstruir o GitHub Pages
+        if: success()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true
