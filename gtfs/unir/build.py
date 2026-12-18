@@ -201,8 +201,7 @@ def build(planos, cache: Path, fonte_dir: Path | None = None, com_tiago: bool = 
                     "drop_off_type": st.get("drop_off_type", "").strip(),
                     "continuous_pickup": st.get("continuous_pickup", "").strip(),
                     "continuous_drop_off": st.get("continuous_drop_off", "").strip(),
-                    "shape_dist_traveled": st.get("shape_dist_traveled", "").strip(),
-                    "timepoint": st.get("timepoint", "").strip(),
+                    "timepoint": st.get("timepoint", "").strip() or "1",
                 })
             # stops: union by stop_id; os planos partilham a mesma lista
             for s in zip_rows(z, "stops.txt"):
@@ -299,6 +298,16 @@ def build(planos, cache: Path, fonte_dir: Path | None = None, com_tiago: bool = 
     if extra_log.get("tiago_viagens_adicionadas"):
         versao += "+tiago"
 
+    # o validador MobilityData exige chaves (service_id,date) únicas e não quer distâncias
+    # de shape arredondadas acima do último ponto; removemos shape_dist_traveled (opcional)
+    # e ficamos só com shapes usados por viagens.
+    uniq_cd = {}
+    for c in cal_dates:
+        uniq_cd[(c["service_id"], c["date"])] = c
+    cal_dates = sorted(uniq_cd.values(), key=lambda c: (c["service_id"], c["date"]))
+    used_shapes = {t.get("shape_id", "") for t in trips if t.get("shape_id")}
+    shapes = [x for x in shapes if x["shape_id"] in used_shapes]
+
     def write(name, header, rows):
         with open(OUT / name, "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=header, extrasaction="ignore")
@@ -311,10 +320,10 @@ def build(planos, cache: Path, fonte_dir: Path | None = None, com_tiago: bool = 
     write("trips.txt", ["route_id", "service_id", "trip_id", "trip_headsign", "trip_short_name", "direction_id", "block_id", "shape_id", "wheelchair_accessible", "bikes_allowed"], trips)
     write("stops.txt", ["stop_id", "stop_name", "stop_lat", "stop_lon", "stop_code", "location_type", "parent_station", "platform_code", "zone_id", "wheelchair_boarding"],
           [stops[k] for k in sorted(stops)])
-    write("stop_times.txt", ["trip_id", "arrival_time", "departure_time", "stop_id", "stop_sequence", "stop_headsign", "pickup_type", "drop_off_type", "continuous_pickup", "continuous_drop_off", "shape_dist_traveled", "timepoint"], stoptimes)
+    write("stop_times.txt", ["trip_id", "arrival_time", "departure_time", "stop_id", "stop_sequence", "stop_headsign", "pickup_type", "drop_off_type", "continuous_pickup", "continuous_drop_off", "timepoint"], stoptimes)
     write("calendar.txt", ["service_id", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "start_date", "end_date"], calendar)
     write("calendar_dates.txt", ["service_id", "date", "exception_type"], cal_dates)
-    write("shapes.txt", ["shape_id", "shape_pt_lat", "shape_pt_lon", "shape_pt_sequence", "shape_dist_traveled"], shapes)
+    write("shapes.txt", ["shape_id", "shape_pt_lat", "shape_pt_lon", "shape_pt_sequence"], shapes)
     write("feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "feed_start_date", "feed_end_date", "feed_version", "feed_contact_url"],
           [{
               "feed_publisher_name": "brute maps (dados oficiais TMP via TML GO Hub; não oficial)",
