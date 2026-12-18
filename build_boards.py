@@ -46,6 +46,12 @@ NETWORKS = [
     # semana com serviço nos dias sem horário; a app mostra essas partidas como aproximadas ("~")
     dict(id="stcp", name="STCP", licence="CC-BY 4.0 (Câmara do Porto, dados abertos)", roll=True, trips=True, shelters=True,
          dataset="https://dadosabertos.cm-porto.pt/api/3/action/package_show?id=horarios-paragens-e-rotas-stcp"),
+    # UNIR (AMP): GTFS próprio a partir dos planos oficiais TML GO Hub. A UT6 (2 linhas fluviais)
+    # vem da API do Tiago Oliveira e fica de fora enquanto a autorização escrita/termos não
+    # estiverem registados; o resto é 100% dos planos oficiais (CC BY 4.0).
+    dict(id="unir", name="UNIR", licence="CC-BY 4.0 (TMP via TML GO Hub)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip",
+         exclude_agencies=("ut6",)),
     # boards com gerador próprio (não vêm de GTFS): o board é mantido no repo e este script só o
     # mantém no índex. Sem isto a atualização diária apagava-os do índex (aconteceu ao M1).
     dict(id="metrobus-porto", name="Metrobus do Porto", licence="ODbL (OpenStreetMap) + horário Metro do Porto",
@@ -216,7 +222,8 @@ def build(net, today):
         print(f"  {net['id']}: sem serviço nos próximos {DAYS} dias — ignorada", file=sys.stderr)
         return None
 
-    routes = {r["route_id"]: r for r in rows(z, "routes.txt")}
+    exclude_agencies = set(net.get("exclude_agencies") or ())
+    routes = {r["route_id"]: r for r in rows(z, "routes.txt") if r.get("agency_id") not in exclude_agencies}
     trips = {t["trip_id"]: t for t in rows(z, "trips.txt") if t["service_id"] in live and t["route_id"] in routes}
 
     lines, line_ix = [], {}
