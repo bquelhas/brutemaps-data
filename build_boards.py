@@ -46,12 +46,11 @@ NETWORKS = [
     # semana com serviço nos dias sem horário; a app mostra essas partidas como aproximadas ("~")
     dict(id="stcp", name="STCP", licence="CC-BY 4.0 (Câmara do Porto, dados abertos)", roll=True, trips=True, shelters=True,
          dataset="https://dadosabertos.cm-porto.pt/api/3/action/package_show?id=horarios-paragens-e-rotas-stcp"),
-    # UNIR (AMP): GTFS próprio a partir dos planos oficiais TML GO Hub. A UT6 (2 linhas fluviais)
-    # vem da API do Tiago Oliveira e fica de fora enquanto a autorização escrita/termos não
-    # estiverem registados; o resto é 100% dos planos oficiais (CC BY 4.0).
-    dict(id="unir", name="UNIR", licence="CC-BY 4.0 (TMP via TML GO Hub)",
+    # UNIR (AMP): GTFS próprio a partir dos planos oficiais TML GO Hub + UT6 (2 linhas
+    # fluviais, 9901/9902) da API do Tiago Oliveira. Inclui UT6 nos boards.
+    dict(id="unir", name="UNIR", licence="CC-BY 4.0 (TMP via TML GO Hub) + UT6 (Tiago Oliveira)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip",
-         trips=True, exclude_agencies=("ut6",)),
+         trips=True),
     # boards com gerador próprio (não vêm de GTFS): o board é mantido no repo e este script só o
     # mantém no índex. Sem isto a atualização diária apagava-os do índex (aconteceu ao M1).
     dict(id="metrobus-porto", name="Metrobus do Porto", licence="ODbL (OpenStreetMap) + horário Metro do Porto",

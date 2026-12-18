@@ -20,8 +20,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
   copiada da API do Tiago Oliveira (`fonte_AMP.py`), com autorização dele, incluindo as rotas
   UT4/UT5 que o Tiago lista mas não têm viagens. Validação independente com `validar.py` e
   comparação com a API do Tiago em `unir/VALIDACAO_TIAGO.md`. Os boards da app
-  (`boards/unir`, gerados por `build_boards.py unir`) excluem a UT6 (`exclude_agencies`) até a
-  autorização escrita/termos do Tiago Oliveira ficarem registados; o resto é só TML GO Hub.
+  (`boards/unir`, gerados por `build_boards.py unir`) incluem também a UT6 (linhas 9901/9902).
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.
