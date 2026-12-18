@@ -17,7 +17,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
   planos ativos, junta-os num só GTFS standard (sem colunas do GO/TML), prefixa os IDs por
   operador e gera `feed_info.txt`/`attributions.txt`. **UT3** está incluído (o zip unificado do GO
   publicado a 1 dez não o trazia). **UT6** (2 linhas fluviais) não tem plano ativo no GO: é
-  copiada da API do Tiago Oliveira (`fonte_tiago.py`), com autorização dele, incluindo as rotas
+  copiada da API do Tiago Oliveira (`fonte_AMP.py`), com autorização dele, incluindo as rotas
   UT4/UT5 que o Tiago lista mas não têm viagens. Validação independente com `validar.py` e
   comparação com a API do Tiago em `unir/VALIDACAO_TIAGO.md`.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro

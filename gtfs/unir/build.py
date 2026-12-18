@@ -8,7 +8,7 @@ Fonte (oficial, CC BY 4.0 — dados do TML GO Hub; TMP não declara licença pr�
 O GO já normaliza os planos operador a operador; aqui juntam-se os planos ativos num só
 GTFS standard (sem colunas/ficheiros proprietários do GO/TML), com IDs prefixados por
 operador para não colidirem, feed_info e attributions. Em falta nos planos oficiais (UT6 e
-entradas vazias UT4/UT5), `fonte_tiago.py` completa com a API do Tiago Oliveira (autorizada).
+entradas vazias UT4/UT5), `fonte_AMP.py` completa com a API do Tiago Oliveira (autorizada).
 O zip final fica em `unir.zip`; os CSV em `out/`.
 
 Uso:
@@ -28,7 +28,7 @@ import zipfile
 from collections import Counter
 from datetime import date, datetime
 from pathlib import Path
-import fonte_tiago
+import fonte_AMP
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
@@ -291,7 +291,7 @@ def build(planos, cache: Path, fonte_dir: Path | None = None, com_tiago: bool = 
 
     extra_log = {}
     if com_tiago:
-        fonte_tiago.add_missing(
+        fonte_AMP.add_missing(
             routes, trips, stoptimes, stops, shapes, cal_dates, seen, agencies,
             cache, feed_start, feed_end, extra_log,
         )
