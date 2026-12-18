@@ -26,4 +26,5 @@ jobs:
       - name: Reconstruir o GitHub Pages
         if: success()
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true
