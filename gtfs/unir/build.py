@@ -7,8 +7,9 @@ Fonte (oficial, CC BY 4.0 — dados do TML GO Hub; TMP não declara licença pr�
 
 O GO já normaliza os planos operador a operador; aqui juntam-se os planos ativos num só
 GTFS standard (sem colunas/ficheiros proprietários do GO/TML), com IDs prefixados por
-operador para não colidirem, feed_info e attributions. O zip final fica em
-`unir.zip`; os CSV em `out/`.
+operador para não colidirem, feed_info e attributions. Em falta nos planos oficiais (UT6 e
+entradas vazias UT4/UT5), `fonte_tiago.py` completa com a API do Tiago Oliveira (autorizada).
+O zip final fica em `unir.zip`; os CSV em `out/`.
 
 Uso:
   python3 build.py                 # descarrega os planos ativos (cache em ~/.cache/brutemaps/unir)
@@ -27,6 +28,7 @@ import zipfile
 from collections import Counter
 from datetime import date, datetime
 from pathlib import Path
+import fonte_tiago
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
@@ -117,7 +119,7 @@ def fmt_date(d: date) -> str:
     return d.strftime("%Y%m%d")
 
 
-def build(planos, cache: Path, fonte_dir: Path | None = None):
+def build(planos, cache: Path, fonte_dir: Path | None = None, com_tiago: bool = True):
     OUT.mkdir(parents=True, exist_ok=True)
     agencies = {}
     routes, trips, stoptimes, stops, shapes, calendar, cal_dates = [], [], [], {}, [], [], []
@@ -286,7 +288,16 @@ def build(planos, cache: Path, fonte_dir: Path | None = None):
     feed_start = min(starts) if starts else date.today().strftime("%Y%m%d")
     feed_end = max(ends) if ends else date.today().strftime("%Y%m%d")
     today = date.today()
+
+    extra_log = {}
+    if com_tiago:
+        fonte_tiago.add_missing(
+            routes, trips, stoptimes, stops, shapes, cal_dates, seen, agencies,
+            cache, feed_start, feed_end, extra_log,
+        )
     versao = "unir-tml-" + "+".join(f"{p['agency_code']}:{p['_id']}" for p in planos)
+    if extra_log.get("tiago_viagens_adicionadas"):
+        versao += "+tiago"
 
     def write(name, header, rows):
         with open(OUT / name, "w", newline="", encoding="utf-8") as fh:
@@ -335,8 +346,9 @@ def build(planos, cache: Path, fonte_dir: Path | None = None):
                     "feed_version": p.get("hash")} for p in planos],
         "agencias_em_falta": [c for c in AGENCY_CODES if c not in {p["agency_code"] for p in planos}],
         "conflitos": conflicts,
+        "tiago": extra_log,
         "contagens": {"agencies": len(agencies), "routes": len(routes), "trips": len(trips), "stops": len(stops),
-                      "stop_times": len(stoptimes), "shapes": len(seen_shape_ids), "calendar": len(calendar), "calendar_dates": len(cal_dates)},
+                      "stop_times": len(stoptimes), "shapes": len({x["shape_id"] for x in shapes}), "calendar": len(calendar), "calendar_dates": len(cal_dates)},
     }
     (OUT / "relatorio.json").write_text(json.dumps(meta_out, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -347,7 +359,10 @@ def build(planos, cache: Path, fonte_dir: Path | None = None):
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
             z.writestr(info, f.read_bytes())
-    print(f"UNIR GTFS: {len(routes)} rotas, {len(trips)} viagens, {len(stops)} paragens, {len(stoptimes)} stop_times, {len(seen_shape_ids)} shapes")
+    print(f"UNIR GTFS: {len(routes)} rotas, {len(trips)} viagens, {len(stops)} paragens, {len(stoptimes)} stop_times, {len({x['shape_id'] for x in shapes})} shapes")
+    if extra_log:
+        print(f"Tiago: +{extra_log.get('tiago_rotas_adicionadas', 0)} rotas, +{extra_log.get('tiago_viagens_adicionadas', 0)} viagens, "
+              f"vazias={len(extra_log.get('tiago_rotas_vazias', []))}")
     if meta_out["agencias_em_falta"]:
         print("Aviso: agências sem plano ativo publicado pelo GO:", ", ".join(meta_out["agencias_em_falta"]))
     if conflicts:
@@ -359,6 +374,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", default=str(Path.home() / ".cache" / "brutemaps" / "unir"))
     ap.add_argument("--fonte-dir", default=None)
+    ap.add_argument("--sem-tiago", action="store_true", help="só planos oficiais do TML GO Hub")
     args = ap.parse_args()
     cache = Path(args.cache)
     if args.fonte_dir:
@@ -368,13 +384,13 @@ def main():
         for fn in sorted(fonte.glob("*.zip")):
             plans.append({"agency_code": fn.name.split("_")[0], "_id": fn.stem, "operation_gtfs_normalized_url": str(fn),
                           "is_active": True})
-        build(plans, cache, fonte_dir=fonte)
+        build(plans, cache, fonte_dir=fonte, com_tiago=not args.sem_tiago)
     else:
         plans = pick_active(fetch_plans(cache))
         if not plans:
             raise SystemExit("nenhum plano ativo na API")
         print("Planos ativos:", ", ".join(f"{p['agency_code']}:{p['_id']} ({p['active_from']}..{p['active_until']})" for p in plans))
-        build(plans, cache)
+        build(plans, cache, com_tiago=not args.sem_tiago)
 
 
 if __name__ == "__main__":
