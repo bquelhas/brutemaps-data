@@ -123,6 +123,28 @@
    ]
   },
   {
+   "id": "flaviamobil",
+   "name": "Flaviamobil",
+   "licence": "CC-BY 4.0 (TML GO Hub)",
+   "bbox": [
+    41.1584,
+    -8.0838,
+    41.9053,
+    -7.1619
+   ]
+  },
+  {
+   "id": "rmtejo-ii",
+   "name": "RMTejo II",
+   "licence": "CC-BY 4.0 (TML GO Hub)",
+   "bbox": [
+    39.2359,
+    -8.8218,
+    40.0066,
+    -7.8336
+   ]
+  },
+  {
    "id": "metrobus-porto",
    "name": "Metrobus do Porto",
    "licence": "ODbL (OpenStreetMap) + horário Metro do Porto",
