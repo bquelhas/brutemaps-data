@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 
 gtfs/unir/out/
+gtfs/gohub/__pycache__/
+
+gtfs/flaviamobil/out/
+gtfs/rmtejo-ii/out/

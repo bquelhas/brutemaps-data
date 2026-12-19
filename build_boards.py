@@ -51,6 +51,14 @@ NETWORKS = [
     dict(id="unir", name="UNIR", licence="CC-BY 4.0 (TMP via TML GO Hub) + UT6 (Tiago Oliveira)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip",
          trips=True),
+    # Flaviamobil (Alto Tâmega e Barroso) e RMTejo II (Médio Tejo): GTFS próprio a partir
+    # dos planos normalizados do TML GO Hub (gtfs/gohub/build.py).
+    dict(id="flaviamobil", name="Flaviamobil", licence="CC-BY 4.0 (TML GO Hub)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/flaviamobil/flaviamobil.zip",
+         trips=True),
+    dict(id="rmtejo-ii", name="RMTejo II", licence="CC-BY 4.0 (TML GO Hub)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/rmtejo-ii/rmtejo-ii.zip",
+         trips=True),
     # boards com gerador próprio (não vêm de GTFS): o board é mantido no repo e este script só o
     # mantém no índex. Sem isto a atualização diária apagava-os do índex (aconteceu ao M1).
     dict(id="metrobus-porto", name="Metrobus do Porto", licence="ODbL (OpenStreetMap) + horário Metro do Porto",

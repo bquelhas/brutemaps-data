@@ -5,6 +5,8 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | Feed | Ficheiro | Validade |
 |---|---|---|
 | UNIR (rede de autocarros da AMP: UT1–UT5 ativos) | https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip | 11 nov 2026 – 31 dez 2026 |
+| Flaviamobil (CIM Alto Tâmega e Barroso: Chaves, Boticas, Valpaços, Montalegre…) | https://bquelhas.github.io/brutemaps-data/gtfs/flaviamobil/flaviamobil.zip | 2 jan 2026 – 31 dez 2026* |
+| RMTejo II (CIM Médio Tejo: Abrantes, Tomar, Torres Novas, Mação…) | https://bquelhas.github.io/brutemaps-data/gtfs/rmtejo-ii/rmtejo-ii.zip | 1 out 2026 – 31 dez 2027 |
 | Metrobus do Metro Mondego (Coimbra – Lousã – Serpins) | https://bquelhas.github.io/brutemaps-data/gtfs/metro-mondego/metro-mondego.zip | 10 set 2026 – 31 mar 2027 |
 | metroBus do Porto (M1 Casa da Música – Império) | https://bquelhas.github.io/brutemaps-data/gtfs/metrobus-porto/metrobus-porto.zip | 20 abr 2026 – 31 mar 2027 |
 
@@ -21,6 +23,14 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
   UT4/UT5 que o Tiago lista mas não têm viagens. Validação independente com `validar.py` e
   comparação com a API do Tiago em `unir/VALIDACAO_TIAGO.md`. Os boards da app
   (`boards/unir`, gerados por `build_boards.py unir`) incluem também a UT6 (linhas 9901/9902).
+- **Flaviamobil e RMTejo II:** planos normalizados ativos do **TML GO Hub** (organização `Y4FLB`;
+  planos `1XTTM` e `DHDVR`, dados do GO sob CC BY 4.0), gerados por `gtfs/gohub/build.py`
+  (`python3 build.py` e `python3 validar.py`). O build limpa colunas proprietárias do GO, remove
+  `shape_dist_traveled`, ordena os pontos dos shapes (o plano do RMTejo II traz linhas de um
+  shape fora de ordem), junta `calendar_dates` duplicados e publica a janela de serviço real
+  limitada à vigência do plano no GO. Validação MobilityData 9.0.1: 0 erros em ambos.
+  *O plano `1XTTM` da Flaviamobil está vigente até 28 fev 2027, mas o calendário publicado pelo
+  GO só tem serviços até 31 dez 2026; o workflow semanal actualiza quando o GO publicar o resto.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.
