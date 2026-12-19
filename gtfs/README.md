@@ -49,11 +49,11 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
   `8HNF1` Expressdiagram, `QZJVP` Etapas Remotas, `KP59K` Rota da Razão; exclui os 3 131 comboios
   CP do OpenGTFS, que já estão no feed nacional da CP), com IDs prefixados por operador e
   paragens partilhadas. Dados do GO sob CC BY 4.0; `gtfs/gohub/build.py` normaliza e valida.
-- **CIRA Busway:** GTFS oficial da Busway (`https://gtfs.itbusway.eu/GTFS_CIRA.zip`, recusa
+- **CIRA Busway:** GTFS oficial da Busway (CC-BY 4.0) (`https://gtfs.itbusway.eu/GTFS_CIRA.zip`, recusa
   User-Agent de browser). O plano `ABV6S` do GO perde os serviços de dias especiais (ex.: 25 dez
   2026), por isso usa-se o da Busway (1 899 viagens vs 881 no GO). O build remove tarifários com
   `destination_id` inexistente.
-- **SMTUC:** recurso zip mais recente do dataset dados.gov.pt (GTFS estático, sem `calendar.txt`).
+- **SMTUC:** recurso zip mais recente do dataset dados.gov.pt (GTFS estático, sem `calendar.txt`; licença não especificada — no Transitous usa-se `mdb-2851`).
 - **Minho (5 feeds):** recursos das versões mais recentes no **Minho Access Point** (CC-BY 4.0);
   o build limpa parent_stations inexistentes (Guimabus `GUI466`), inteiros em float e tarifários.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro

@@ -93,7 +93,7 @@ NETWORKS = {
         name="CIRA Busway",
         mode="existing",
         url="https://gtfs.itbusway.eu/GTFS_CIRA.zip",
-        licence="dados abertos (Busway)",
+        licence="CC-BY 4.0 (Busway)",
         attribution={
             "organization_name": "Busway-CirAveiro S.A — CIRA",
             "attribution_url": "https://www.busway-cira.pt",
@@ -106,7 +106,7 @@ NETWORKS = {
         name="SMTUC",
         mode="existing",
         dataset="https://dados.gov.pt/api/1/datasets/gtfs-estaticos-servicos-municipalizados-de-transportes-urbanos-de-coimbra/",
-        licence="dados.gov.pt",
+        licence="dados.gov.pt (licença não especificada)",
         attribution={
             "organization_name": "Serviços Municipalizados de Transportes Urbanos de Coimbra (SMTUC)",
             "attribution_url": "http://www.smtuc.pt",
