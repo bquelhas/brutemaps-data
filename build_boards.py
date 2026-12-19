@@ -24,23 +24,23 @@ UA = {"User-Agent": "curl/8 (brutemaps-data)"}  # o servidor da Busway recusa Us
 MINHO = "https://minhoaccesspoint.eu/dataset"
 NETWORKS = [
     # o CIM do Ave (gtfs_ave.zip) acabou a 31 dez 2025 e não há versão nova: fica de fora até haver
-    dict(id="cim-cavado-1", name="CIM do Cávado", licence="CC-BY 4.0 (Minho Access Point)",
+    dict(id="cim-cavado-1", name="CIM do Cávado", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
          url=f"{MINHO}/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/b42515d8-f6c6-44dd-bba4-1756d675340a/download/gtfs_cav_9.4.2_20251120_l1.zip"),
-    dict(id="cim-cavado-2", name="CIM do Cávado", licence="CC-BY 4.0 (Minho Access Point)",
+    dict(id="cim-cavado-2", name="CIM do Cávado", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
          url=f"{MINHO}/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/655b4bec-3a0b-45ee-9805-89c0d9cacaab/download/gtfs_cav_v9.4.1_20251120_l2.zip"),
-    dict(id="guimabus", name="Guimabus", licence="CC-BY 4.0 (Minho Access Point)",
+    dict(id="guimabus", name="Guimabus", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
          url=f"{MINHO}/ee6d46e4-9f19-4f4a-ab93-1a3cd69df349/resource/08f1ee6c-2d3f-4fb3-a861-5d6fb347a6d4/download/gtfs_gui.zip"),
-    dict(id="barcelos", name="Barcelos", licence="CC-BY 4.0 (Minho Access Point)",
+    dict(id="barcelos", name="Barcelos", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
          url=f"{MINHO}/1842a15c-1aec-4f65-8e29-e57c8b4cbd74/resource/6221b66c-f160-45be-810d-0fb16aa7ab6f/download/11_gtfs_bcl_v4.4.1_20251120-tuba.zip"),
-    dict(id="famalicao", name="V. N. de Famalicão", licence="CC-BY 4.0 (Minho Access Point)",
+    dict(id="famalicao", name="V. N. de Famalicão", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
          url=f"{MINHO}/fe6015e4-86c7-437a-8d31-10759fe21a1d/resource/f4c4f4c2-0397-41dc-98d3-6afd52bae32e/download/opengtfs_famalicao.zip"),
-    dict(id="sit-coimbra", name="SIT Região de Coimbra", licence="dados abertos (Busway)",
+    dict(id="sit-coimbra", name="SIT Região de Coimbra", licence="dados abertos (Busway)", trips=True,
          url="https://gtfs.itbusway.eu/GTFS_SIT_Metropolitano.zip"),
-    dict(id="cira", name="Região de Aveiro (Busway)", licence="dados abertos (Busway)",
+    dict(id="cira", name="Região de Aveiro (Busway)", licence="dados abertos (Busway)", trips=True,
          url="https://gtfs.itbusway.eu/GTFS_CIRA.zip"),
-    dict(id="tamega-sousa", name="Tâmega e Sousa", licence="dados abertos (CIM Tâmega e Sousa)",
+    dict(id="tamega-sousa", name="Tâmega e Sousa", licence="dados abertos (CIM Tâmega e Sousa)", trips=True,
          url="https://transportes.cimtamegaesousa.pt/Servico/services/consultas.svc/Feed/OpenGTFS"),
-    dict(id="smtuc", name="SMTUC", licence="dados.gov.pt",
+    dict(id="smtuc", name="SMTUC", licence="dados.gov.pt", trips=True,
          dataset="https://dados.gov.pt/api/1/datasets/gtfs-estaticos-servicos-municipalizados-de-transportes-urbanos-de-coimbra/"),
     # a STCP publica o horário mensal tarde (às vezes semanas depois de caducar): roll=True repete a última
     # semana com serviço nos dias sem horário; a app mostra essas partidas como aproximadas ("~")

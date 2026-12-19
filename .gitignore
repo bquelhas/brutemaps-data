@@ -6,3 +6,5 @@ gtfs/gohub/__pycache__/
 
 gtfs/flaviamobil/out/
 gtfs/rmtejo-ii/out/
+
+gtfs/*/out/

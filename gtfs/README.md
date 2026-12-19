@@ -7,6 +7,15 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | UNIR (rede de autocarros da AMP: UT1–UT5 ativos) | https://bquelhas.github.io/brutemaps-data/gtfs/unir/unir.zip | 11 nov 2026 – 31 dez 2026 |
 | Flaviamobil (CIM Alto Tâmega e Barroso: Chaves, Boticas, Valpaços, Montalegre…) | https://bquelhas.github.io/brutemaps-data/gtfs/flaviamobil/flaviamobil.zip | 2 jan 2026 – 31 dez 2026* |
 | RMTejo II (CIM Médio Tejo: Abrantes, Tomar, Torres Novas, Mação…) | https://bquelhas.github.io/brutemaps-data/gtfs/rmtejo-ii/rmtejo-ii.zip | 1 out 2026 – 31 dez 2027 |
+| SIT Metropolitano da Região de Coimbra | https://bquelhas.github.io/brutemaps-data/gtfs/sit-coimbra/sit-coimbra.zip | 14 dez 2026 – 31 jul 2027 |
+| Tâmega e Sousa (4 operadores rodoviários: Transdev, Expressdiagram, Etapas Remotas, Rota da Razão) | https://bquelhas.github.io/brutemaps-data/gtfs/tamega-sousa/tamega-sousa.zip | 1 dez 2026 – 31 dez 2027 |
+| CIRA Busway (Região de Aveiro) | https://bquelhas.github.io/brutemaps-data/gtfs/cira/cira.zip | 5 jan 2026 – 30 set 2027 |
+| SMTUC (Coimbra urbano) | https://bquelhas.github.io/brutemaps-data/gtfs/smtuc/smtuc.zip | 16 nov 2026 – 30 dez 2026* |
+| CIM do Cávado L1 (Mov Cávado) | https://bquelhas.github.io/brutemaps-data/gtfs/cim-cavado-1/cim-cavado-1.zip | 2023 – 31 dez 2026* |
+| CIM do Cávado L2 (Transdev & Avic Cávado) | https://bquelhas.github.io/brutemaps-data/gtfs/cim-cavado-2/cim-cavado-2.zip | 2023 – 31 dez 2026* |
+| Guimabus (Guimarães) | https://bquelhas.github.io/brutemaps-data/gtfs/guimabus/guimabus.zip | 9 out 2025 – 31 dez 2026* |
+| Barcelos (TUBA) | https://bquelhas.github.io/brutemaps-data/gtfs/barcelos/barcelos.zip | 2023 – 31 dez 2026* |
+| V. N. de Famalicão (MobiAve) | https://bquelhas.github.io/brutemaps-data/gtfs/famalicao/famalicao.zip | 20 abr 2026 – 31 dez 2026* |
 | Metrobus do Metro Mondego (Coimbra – Lousã – Serpins) | https://bquelhas.github.io/brutemaps-data/gtfs/metro-mondego/metro-mondego.zip | 10 set 2026 – 31 mar 2027 |
 | metroBus do Porto (M1 Casa da Música – Império) | https://bquelhas.github.io/brutemaps-data/gtfs/metrobus-porto/metrobus-porto.zip | 20 abr 2026 – 31 mar 2027 |
 
@@ -30,7 +39,23 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
   shape fora de ordem), junta `calendar_dates` duplicados e publica a janela de serviço real
   limitada à vigência do plano no GO. Validação MobilityData 9.0.1: 0 erros em ambos.
   *O plano `1XTTM` da Flaviamobil está vigente até 28 fev 2027, mas o calendário publicado pelo
-  GO só tem serviços até 31 dez 2026; o workflow semanal actualiza quando o GO publicar o resto.
+  GO só tem serviços até 31 dez 2026; o workflow diário actualiza quando o GO publicar o resto.
+  Os feeds SMTUC e Minho também acabam a 30/31 dez 2026 — são recursos oficiais que os operadores
+  costumam actualizar no início de cada período; o workflow diário (`gtfs-gohub.yml`) apanha a
+  versão nova logo que publicada.
+- **Validação MobilityData 9.0.1:** todos os feeds acima com **0 erros** (avisos vêm da fonte).
+- **SIT Coimbra e Tâmega e Sousa:** planos normalizados activos do **TML GO Hub** (org `Y4FLB`):
+  SIT `EF4SZ`; Tâmega e Sousa junta os 4 planos dos operadores rodoviários (`1SGLH` Transdev,
+  `8HNF1` Expressdiagram, `QZJVP` Etapas Remotas, `KP59K` Rota da Razão; exclui os 3 131 comboios
+  CP do OpenGTFS, que já estão no feed nacional da CP), com IDs prefixados por operador e
+  paragens partilhadas. Dados do GO sob CC BY 4.0; `gtfs/gohub/build.py` normaliza e valida.
+- **CIRA Busway:** GTFS oficial da Busway (`https://gtfs.itbusway.eu/GTFS_CIRA.zip`, recusa
+  User-Agent de browser). O plano `ABV6S` do GO perde os serviços de dias especiais (ex.: 25 dez
+  2026), por isso usa-se o da Busway (1 899 viagens vs 881 no GO). O build remove tarifários com
+  `destination_id` inexistente.
+- **SMTUC:** recurso zip mais recente do dataset dados.gov.pt (GTFS estático, sem `calendar.txt`).
+- **Minho (5 feeds):** recursos das versões mais recentes no **Minho Access Point** (CC-BY 4.0);
+  o build limpa parent_stations inexistentes (Guimabus `GUI466`), inteiros em float e tarifários.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.

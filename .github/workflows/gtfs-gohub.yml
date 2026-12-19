@@ -1,6 +1,6 @@
-name: GTFS TML GO Hub (Flaviamobil, RMTejo II)
+name: GTFS regionais (GO Hub + feeds existentes)
 on:
-  schedule: [{ cron: "45 4 * * 1" }]  # semanal (segunda): planos TML GO Hub mudam ao mês
+  schedule: [{ cron: "45 4 * * *" }]  # diário: planos GO mudam ao mês e há feeds que caducam a 30/31 dez
   workflow_dispatch: {}
 permissions: { contents: write, pages: write, id-token: write }
 jobs:
@@ -15,8 +15,8 @@ jobs:
       - run: |
           git config user.name "brutemaps-data"
           git config user.email "neo.quelhas@gmail.com"
-          git add gtfs/flaviamobil/flaviamobil.zip gtfs/rmtejo-ii/rmtejo-ii.zip
-          git diff --cached --quiet || git commit -m "GTFS Flaviamobil e RMTejo II atualizados $(date -u +%F)"
+          git add gtfs/*/*.zip
+          git diff --cached --quiet || git commit -m "GTFS regionais atualizados $(date -u +%F)"
       - run: |
           for i in 1 2 3; do
             if git pull --rebase --autostash --quiet && git push --quiet; then exit 0; fi

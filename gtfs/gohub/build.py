@@ -1,12 +1,18 @@
 #!/usr/bin/env python3
-"""GTFS de redes regionais a partir dos planos normalizados do TML GO Hub.
+"""GTFS limpos de redes regionais: planos do TML GO Hub e feeds oficiais existentes.
 
-Cada rede é um plano `operation_gtfs_normalized` activo publicado pelo TML GO Hub
-(`https://go.tmlmobilidade.pt/hub/api/v1/<org>/plans`), com dados do GO sob CC BY 4.0.
-O plano já vem normalizado; aqui limpam-se apenas colunas proprietárias do GO, removem-se
-`shape_dist_traveled` (opcional, com arredondamentos que o validador assinala), juntam-se
-serviços/calendário sem chaves duplicadas, filtram-se shapes não usados e geram-se
-`feed_info.txt`/`attributions.txt` próprios. O zip é determinístico.
+Para o **TML GO Hub** (`https://go.tmlmobilidade.pt/hub/api/v1/<org>/plans`), cada rede é
+o plano `operation_gtfs_normalized` activo do operador (ou vários planos, quando `merge=True`,
+como os 4 operadores rodoviários do Tâmega e Sousa). Os dados do GO são CC BY 4.0.
+
+Para **feeds existentes** (`mode="existing"`), descarrega o zip oficial (URL directa ou
+recurso mais recente de um dataset dados.gov.pt) e aplica a mesma normalização.
+
+Em ambos os casos: mantêm-se apenas ficheiros GTFS standard (sem colunas proprietárias,
+sem `shape_dist_traveled` nem tarifários com chaves inválidas), ordenam-se os pontos dos
+shapes, limpam-se inteiros escritos como float (`0.0`), juntam-se calendários/datas sem
+chaves duplicadas e descartam-se serviços não usados por viagens. Geram-se `feed_info.txt`
+e `attributions.txt` próprios; o zip é determinístico.
 
 Uso:
   python3 build.py                 # todas as redes
@@ -25,9 +31,18 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 GTFS = HERE.parent  # brutemaps-data/gtfs
 UA = {"User-Agent": "brutemaps-data/gohub-gtfs (+https://github.com/bquelhas/brutemaps-data)"}
+UA_BROWSER = {"User-Agent": "curl/8 (brutemaps-data)"}  # a Busway recusa UA de browser
 API = "https://go.tmlmobilidade.pt/hub/api/v1/{org}/plans"
+MINHO = "https://minhoaccesspoint.eu/dataset"
 
-# Redes: plano do GO Hub (id do plano e organizações onde o procurar) e metadados do feed.
+TML_ATTR = {
+    "organization_name": "TML GO Hub — Transportes Metropolitanos de Lisboa",
+    "attribution_url": "https://go.tmlmobilidade.pt",
+    "attribution_email": "go@tmlmobilidade.pt",
+    "attribution_phone": "",
+}
+
+# Redes: `mode` é "gohub" (omissão) ou "existing".
 NETWORKS = {
     "flaviamobil": dict(
         id="flaviamobil",
@@ -42,6 +57,127 @@ NETWORKS = {
         agency_codes=["24"],  # plano activo: DHDVR (2026-10-01..2027-12-31)
         orgs=["Y4FLB"],
         licence="CC-BY 4.0 (TML GO Hub)",
+    ),
+    "sit-coimbra": dict(
+        id="sit-coimbra",
+        name="SIT Metropolitano da Região de Coimbra",
+        agency_codes=["sit"],  # plano activo: EF4SZ (2026-12-14..2027-07-31)
+        orgs=["Y4FLB"],
+        licence="CC-BY 4.0 (TML GO Hub)",
+        agency_overrides={"sit": {
+            "agency_url": "https://www.sit-regiaodecoimbra.pt/",
+            "agency_phone": "",
+            "agency_fare_url": "",
+        }},
+    ),
+    "tamega-sousa": dict(
+        id="tamega-sousa",
+        name="Tâmega e Sousa",
+        merge=True,
+        agency_codes=["1", "2", "3", "4"],  # planos activos: 1SGLH, 8HNF1, QZJVP, KP59K (2026-12-01..2027-12-31)
+        # os códigos 1..4 repetem-se noutras redes na mesma org (Madeira, Lisboa):
+        # o nome da agência desambigua (e mantém-se quando o plano roda)
+        agency_names=["Transdev", "Expressdiagram", "Etapas Remotas", "Rota da Razão"],
+        orgs=["Y4FLB"],
+        licence="CC-BY 4.0 (TML GO Hub)",
+        agency_overrides={c: {
+            "agency_url": "https://linhasdourotamegaesousa.pt/",
+            "agency_phone": "",
+            "agency_fare_url": "",
+        } for c in ("1", "2", "3", "4")},
+    ),
+    # CIRA: o plano ABV6S do GO perde os serviços de dias especiais (ex.: 25 dez 2026);
+    # usa-se o GTFS oficial da Busway (mesmas 107 rotas/2 424 paragens + serviços especiais).
+    "cira": dict(
+        id="cira",
+        name="CIRA Busway",
+        mode="existing",
+        url="https://gtfs.itbusway.eu/GTFS_CIRA.zip",
+        licence="dados abertos (Busway)",
+        attribution={
+            "organization_name": "Busway-CirAveiro S.A — CIRA",
+            "attribution_url": "https://www.busway-cira.pt",
+            "attribution_email": "",
+            "attribution_phone": "",
+        },
+    ),
+    "smtuc": dict(
+        id="smtuc",
+        name="SMTUC",
+        mode="existing",
+        dataset="https://dados.gov.pt/api/1/datasets/gtfs-estaticos-servicos-municipalizados-de-transportes-urbanos-de-coimbra/",
+        licence="dados.gov.pt",
+        attribution={
+            "organization_name": "Serviços Municipalizados de Transportes Urbanos de Coimbra (SMTUC)",
+            "attribution_url": "http://www.smtuc.pt",
+            "attribution_email": "",
+            "attribution_phone": "+351 239 801 100",
+        },
+    ),
+    "cim-cavado-1": dict(
+        id="cim-cavado-1",
+        name="CIM do Cávado (L1)",
+        mode="existing",
+        url=f"{MINHO}/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/b42515d8-f6c6-44dd-bba4-1756d675340a/download/gtfs_cav_9.4.2_20251120_l1.zip",
+        licence="CC-BY 4.0 (Minho Access Point)",
+        attribution={
+            "organization_name": "Mov Cávado — dados via Minho Access Point",
+            "attribution_url": "https://minhoaccesspoint.eu",
+            "attribution_email": "",
+            "attribution_phone": "",
+        },
+    ),
+    "cim-cavado-2": dict(
+        id="cim-cavado-2",
+        name="CIM do Cávado (L2)",
+        mode="existing",
+        url=f"{MINHO}/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/655b4bec-3a0b-45ee-9805-89c0d9cacaab/download/gtfs_cav_v9.4.1_20251120_l2.zip",
+        licence="CC-BY 4.0 (Minho Access Point)",
+        attribution={
+            "organization_name": "Transdev & Avic Cávado — dados via Minho Access Point",
+            "attribution_url": "https://minhoaccesspoint.eu",
+            "attribution_email": "",
+            "attribution_phone": "",
+        },
+    ),
+    "guimabus": dict(
+        id="guimabus",
+        name="Guimabus",
+        mode="existing",
+        url=f"{MINHO}/ee6d46e4-9f19-4f4a-ab93-1a3cd69df349/resource/08f1ee6c-2d3f-4fb3-a861-5d6fb347a6d4/download/gtfs_gui.zip",
+        licence="CC-BY 4.0 (Minho Access Point)",
+        attribution={
+            "organization_name": "Guimabus — dados via Minho Access Point",
+            "attribution_url": "https://minhoaccesspoint.eu",
+            "attribution_email": "",
+            "attribution_phone": "",
+        },
+    ),
+    "barcelos": dict(
+        id="barcelos",
+        name="Barcelos (TUBA)",
+        mode="existing",
+        url=f"{MINHO}/1842a15c-1aec-4f65-8e29-e57c8b4cbd74/resource/6221b66c-f160-45be-810d-0fb16aa7ab6f/download/11_gtfs_bcl_v4.4.1_20251120-tuba.zip",
+        licence="CC-BY 4.0 (Minho Access Point)",
+        attribution={
+            "organization_name": "TUBA Barcelos — dados via Minho Access Point",
+            "attribution_url": "https://minhoaccesspoint.eu",
+            "attribution_email": "",
+            "attribution_phone": "",
+        },
+    ),
+    "famalicao": dict(
+        id="famalicao",
+        name="V. N. de Famalicão (MobiAve)",
+        mode="existing",
+        url=f"{MINHO}/fe6015e4-86c7-437a-8d31-10759fe21a1d/resource/f4c4f4c2-0397-41dc-98d3-6afd52bae32e/download/opengtfs_famalicao.zip",
+        licence="CC-BY 4.0 (Minho Access Point)",
+        attribution={
+            "organization_name": "MobiAve (Famalicão) — dados via Minho Access Point",
+            "attribution_url": "https://minhoaccesspoint.eu",
+            "attribution_email": "",
+            "attribution_phone": "",
+        },
     ),
 }
 
@@ -58,6 +194,20 @@ def zip_rows(z, name):
         return []
 
 
+def intval(v):
+    """Normaliza inteiros escritos como float ('0.0' → '0'); vazio fica vazio."""
+    s = (v or "").strip()
+    if not s:
+        return ""
+    try:
+        f = float(s)
+        if f.is_integer():
+            return str(int(f))
+    except ValueError:
+        pass
+    return s
+
+
 def fetch_plans(org, cache: Path):
     cache.mkdir(parents=True, exist_ok=True)
     fn = cache / f"plans_{org}.json"
@@ -70,37 +220,39 @@ def fetch_plans(org, cache: Path):
     return data.get("data", [])
 
 
-def find_plan(net, cache: Path):
-    """Escolhe o plano activo do operador no GO Hub (o id do plano muda quando o
-    operador publica um plano novo; o código de agência mantém-se, ex. Flaviamobil 59)."""
-    codes = set(net["agency_codes"])
-    candidatos, vistos = [], {}
+def find_plans(net, cache: Path):
+    """Escolhe o(s) plano(s) activo(s) do(s) operador(es) no GO Hub. O id do plano muda
+    quando o operador publica um plano novo; o código de agência mantém-se."""
+    codes = list(net["agency_codes"])
+    names = set(net.get("agency_names") or ())
+    por_code, vistos = {}, {}
     for org in net["orgs"]:
         for p in fetch_plans(org, cache):
-            if str(p.get("agency_code") or "") not in codes:
+            code = str(p.get("agency_code") or "")
+            if code not in codes:
+                continue
+            if names and (p.get("agency_name") or "") not in names:
                 continue
             vistos[p.get("_id")] = p
-            if p.get("is_active") and p.get("operation_gtfs_normalized_url"):
-                key = p.get("_id")
-                if key not in {c[1].get("_id") for c in candidatos}:
-                    candidatos.append((org, p))
-    if not candidatos:
+            if not (p.get("is_active") and p.get("operation_gtfs_normalized_url")):
+                continue
+            old = por_code.get(code)
+            hoje = date.today().strftime("%Y%m%d")
+
+            def rank(item):
+                pp = item[1]
+                a, b = str(pp.get("active_from") or ""), str(pp.get("active_until") or "")
+                return (a <= hoje <= b, a, b)
+
+            if old is None or old[1].get("_id") != p.get("_id") and rank((org, p)) > rank(old):
+                por_code[code] = (org, p)
+    falta = [c for c in codes if c not in por_code]
+    if falta:
         ids = ", ".join(f"{k} (active={v.get('is_active')}, {v.get('active_from')}..{v.get('active_until')})"
                         for k, v in sorted(vistos.items()))
-        raise SystemExit(f"{net['id']}: nenhum plano activo com código de agência {sorted(codes)} "
-                         f"nas orgs {net['orgs']}; encontrados: {ids or 'nenhum'}")
-    # se houver mais de um activo, escolhe o de vigência mais recente que cubra hoje
-    hoje = date.today().strftime("%Y%m%d")
-    def rank(item):
-        p = item[1]
-        a, b = str(p.get("active_from") or ""), str(p.get("active_until") or "")
-        dentro = a <= hoje <= b
-        return (dentro, a, b)
-    candidatos.sort(key=rank, reverse=True)
-    if len(candidatos) > 1:
-        print(f"  Aviso: {len(candidatos)} planos activos para {net['name']}: "
-              f"{[p.get('_id') for _, p in candidatos]} — usado {candidatos[0][1].get('_id')}")
-    return candidatos[0]
+        raise SystemExit(f"{net['id']}: sem plano activo para código(s) {falta} nas orgs {net['orgs']}; "
+                         f"encontrados: {ids or 'nenhum'}")
+    return [por_code[c] for c in codes]
 
 
 def download_plan(plan, cache: Path):
@@ -119,6 +271,42 @@ def download_plan(plan, cache: Path):
     return fn
 
 
+def download_existing(net, cache: Path):
+    cache.mkdir(parents=True, exist_ok=True)
+    if net.get("url"):
+        url, headers = net["url"], UA_BROWSER
+    else:
+        d = json.load(urllib.request.urlopen(urllib.request.Request(net["dataset"], headers=UA), timeout=60))
+        res = [r for r in d.get("resources", []) if (r.get("url") or "").lower().endswith(".zip")]
+        if not res:
+            raise SystemExit(f"{net['id']}: dataset sem recursos zip: {net['dataset']}")
+        r = max(res, key=lambda r: r.get("last_modified") or r.get("created_at") or r.get("created") or "")
+        url = r["url"]
+        headers = UA
+    fn = cache / f"{net['id']}.zip"
+    data = urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=300).read()
+    if not data.startswith(b"PK"):
+        raise SystemExit(f"{net['id']}: resposta não é zip ({len(data)} B)")
+    fn.write_bytes(data)
+    return fn, url
+
+
+def load_rows(src: Path):
+    with zipfile.ZipFile(src) as z:
+        return {
+            "agency": zip_rows(z, "agency.txt"),
+            "routes": zip_rows(z, "routes.txt"),
+            "trips": zip_rows(z, "trips.txt"),
+            "stop_times": zip_rows(z, "stop_times.txt"),
+            "stops": zip_rows(z, "stops.txt"),
+            "calendar": zip_rows(z, "calendar.txt"),
+            "calendar_dates": zip_rows(z, "calendar_dates.txt"),
+            "shapes": zip_rows(z, "shapes.txt"),
+            "transfers": zip_rows(z, "transfers.txt"),
+            "feed_info": zip_rows(z, "feed_info.txt"),
+        }
+
+
 def write(dir_: Path, name, header, rows):
     with open(dir_ / name, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=header, extrasaction="ignore")
@@ -127,222 +315,254 @@ def write(dir_: Path, name, header, rows):
 
 
 def build_network(net, cache: Path):
-    org, plan = find_plan(net, cache)
-    src = download_plan(plan, cache)
     conflicts = []
-    with zipfile.ZipFile(src) as z:
-        names = set(z.namelist())
-        agency_in = zip_rows(z, "agency.txt")
-        routes_in = zip_rows(z, "routes.txt")
-        trips_in = zip_rows(z, "trips.txt")
-        st_in = zip_rows(z, "stop_times.txt")
-        stops_in = zip_rows(z, "stops.txt")
-        cal_in = zip_rows(z, "calendar.txt")
-        cd_in = zip_rows(z, "calendar_dates.txt")
-        shapes_in = zip_rows(z, "shapes.txt")
-        transfers_in = zip_rows(z, "transfers.txt")
+    units = []  # (label, prefix, rows, plan/org info)
+    if net.get("mode") == "existing":
+        src, src_url = download_existing(net, cache)
+        units.append(("", "", load_rows(src), {"url": src_url}))
+        planos_info, org_info = [], ""
+    else:
+        plans = find_plans(net, cache)
+        merge = len(plans) > 1 or net.get("merge")
+        planos_info = []
+        for org, plan in plans:
+            code = str(plan.get("agency_code") or "")
+            src = download_plan(plan, cache)
+            pfx = f"{code}:" if merge else ""
+            units.append((code, pfx, load_rows(src), {"org": org, "plan": plan}))
+            planos_info.append({
+                "organizacao": org, "plan_id": plan["_id"], "agency_code": plan.get("agency_code"),
+                "agency_name": plan.get("agency_name"), "hash": plan.get("hash"),
+                "active_from": plan.get("active_from"), "active_until": plan.get("active_until"),
+            })
+        org_info = units[0][3]["org"]
 
-    # agency: mantém a informação do plano, sem emails de exemplo/placeholder
+    # agency
     agencies = []
     seen_ag = set()
-    for a in agency_in:
-        aid = (a.get("agency_id") or "").strip()
-        if not aid or aid in seen_ag:
-            continue
-        seen_ag.add(aid)
-        email = (a.get("agency_email") or "").strip()
-        if "@example." in email:
-            email = ""
-        agencies.append({
-            "agency_id": aid,
-            "agency_name": (a.get("agency_name") or net["name"]).strip(),
-            "agency_url": (a.get("agency_url") or "").strip(),
-            "agency_timezone": (a.get("agency_timezone") or "Europe/Lisbon").strip() or "Europe/Lisbon",
-            "agency_lang": (a.get("agency_lang") or "pt").strip() or "pt",
-            "agency_phone": (a.get("agency_phone") or "").strip(),
-            "agency_fare_url": (a.get("agency_fare_url") or "").strip(),
-            "agency_email": email,
-        })
+    for code, pfx, rows, meta in units:
+        override = (net.get("agency_overrides") or {}).get(code, {})
+        for a in rows["agency"]:
+            aid = (a.get("agency_id") or "").strip()
+            if not aid or aid in seen_ag:
+                continue
+            seen_ag.add(aid)
+            email = (a.get("agency_email") or "").strip()
+            if "@example." in email:
+                email = ""
+            row = {
+                "agency_id": aid,
+                "agency_name": (a.get("agency_name") or net["name"]).strip(),
+                "agency_url": (a.get("agency_url") or "").strip(),
+                "agency_timezone": (a.get("agency_timezone") or "Europe/Lisbon").strip() or "Europe/Lisbon",
+                "agency_lang": (a.get("agency_lang") or "pt").strip() or "pt",
+                "agency_phone": (a.get("agency_phone") or "").strip(),
+                "agency_fare_url": (a.get("agency_fare_url") or "").strip(),
+                "agency_email": email,
+            }
+            if "example." in row["agency_url"] or row["agency_phone"] == "123456789":
+                row["agency_url"] = override.get("agency_url", row["agency_url"] if "example." not in row["agency_url"] else "")
+                if row["agency_phone"] == "123456789":
+                    row["agency_phone"] = override.get("agency_phone", "")
+            row.update({k: v for k, v in override.items() if k in row})
+            agencies.append(row)
     if not agencies:
-        conflicts.append("agency.txt vazio no plano de origem")
+        conflicts.append("agency.txt vazio na origem")
 
-    # routes
-    routes = []
-    seen_r = set()
-    for r in routes_in:
-        rid = (r.get("route_id") or "").strip()
-        if rid in seen_r:
-            conflicts.append(f"route_id duplicado {rid}")
-        seen_r.add(rid)
-        routes.append({
-            "route_id": rid,
-            "agency_id": (r.get("agency_id") or "").strip(),
-            "route_short_name": (r.get("route_short_name") or "").strip(),
-            "route_long_name": (r.get("route_long_name") or "").strip(),
-            "route_desc": (r.get("route_desc") or "").strip(),
-            "route_type": (r.get("route_type") or "3").strip() or "3",
-            "route_url": (r.get("route_url") or "").strip(),
-            "route_color": (r.get("route_color") or "").strip(),
-            "route_text_color": (r.get("route_text_color") or "").strip(),
-        })
-
-    # trips
-    trips = []
-    seen_t = set()
-    used_services = set()
-    for t in trips_in:
-        tid = (t.get("trip_id") or "").strip()
-        sid = (t.get("service_id") or "").strip()
-        if tid in seen_t:
-            conflicts.append(f"trip_id duplicado {tid}")
-        seen_t.add(tid)
-        used_services.add(sid)
-        trips.append({
-            "route_id": (t.get("route_id") or "").strip(),
-            "service_id": sid,
-            "trip_id": tid,
-            "trip_headsign": (t.get("trip_headsign") or "").strip(),
-            "trip_short_name": (t.get("trip_short_name") or "").strip(),
-            "direction_id": (t.get("direction_id") or "").strip(),
-            "block_id": (t.get("block_id") or "").strip(),
-            "shape_id": (t.get("shape_id") or "").strip(),
-            "wheelchair_accessible": (t.get("wheelchair_accessible") or "").strip(),
-            "bikes_allowed": (t.get("bikes_allowed") or "").strip(),
-        })
-
-    # stop_times (sem shape_dist_traveled)
-    stoptimes = []
-    for st in st_in:
-        stoptimes.append({
-            "trip_id": (st.get("trip_id") or "").strip(),
-            "arrival_time": (st.get("arrival_time") or "").strip(),
-            "departure_time": (st.get("departure_time") or "").strip(),
-            "stop_id": (st.get("stop_id") or "").strip(),
-            "stop_sequence": (st.get("stop_sequence") or "").strip(),
-            "stop_headsign": (st.get("stop_headsign") or "").strip(),
-            "pickup_type": (st.get("pickup_type") or "").strip(),
-            "drop_off_type": (st.get("drop_off_type") or "").strip(),
-            "continuous_pickup": (st.get("continuous_pickup") or "").strip(),
-            "continuous_drop_off": (st.get("continuous_drop_off") or "").strip(),
-            "timepoint": (st.get("timepoint") or "").strip() or "1",
-        })
-
-    # stops
+    routes, trips, stoptimes = [], [], []
     stops = {}
-    for s in stops_in:
-        sid = (s.get("stop_id") or "").strip()
-        if not sid:
-            continue
-        try:
-            lat = f"{float(s.get('stop_lat', '')):.6f}"
-            lon = f"{float(s.get('stop_lon', '')):.6f}"
-        except ValueError:
-            lat, lon = (s.get("stop_lat") or "").strip(), (s.get("stop_lon") or "").strip()
-        row = {
-            "stop_id": sid,
-            "stop_name": (s.get("stop_name") or "").strip(),
-            "stop_lat": lat,
-            "stop_lon": lon,
-            "stop_code": (s.get("stop_code") or "").strip(),
-            "location_type": (s.get("location_type") or "").strip() or "0",
-            "parent_station": (s.get("parent_station") or "").strip(),
-            "platform_code": (s.get("platform_code") or "").strip(),
-            "zone_id": (s.get("zone_id") or "").strip(),
-            "wheelchair_boarding": (s.get("wheelchair_boarding") or "").strip(),
-        }
-        old = stops.get(sid)
-        if old is None:
-            stops[sid] = row
-        elif (old["stop_lat"], old["stop_lon"], old["stop_name"]) != (row["stop_lat"], row["stop_lon"], row["stop_name"]):
-            conflicts.append(f"stop_id {sid} com valores diferentes")
+    calendar_raw, cal_dates_raw, transfers = [], [], []
+    shape_units = []
+    seen_r, seen_t = set(), set()
+    used_services = set()
 
-    # calendar
-    calendar = []
+    for code, pfx, rows, meta in units:
+        def P(v):
+            v = (v or "").strip()
+            return f"{pfx}{v}" if (pfx and v and not v.startswith(pfx)) else v
+
+        for r in rows["routes"]:
+            rid = P(r.get("route_id"))
+            if rid in seen_r:
+                conflicts.append(f"route_id duplicado {rid}")
+            seen_r.add(rid)
+            routes.append({
+                "route_id": rid,
+                "agency_id": (r.get("agency_id") or "").strip(),
+                "route_short_name": (r.get("route_short_name") or "").strip(),
+                "route_long_name": (r.get("route_long_name") or "").strip(),
+                "route_desc": (r.get("route_desc") or "").strip(),
+                "route_type": intval(r.get("route_type")) or "3",
+                "route_url": (r.get("route_url") or "").strip(),
+                "route_color": (r.get("route_color") or "").strip(),
+                "route_text_color": (r.get("route_text_color") or "").strip(),
+            })
+        for t in rows["trips"]:
+            tid = P(t.get("trip_id"))
+            sid = P(t.get("service_id"))
+            if tid in seen_t:
+                conflicts.append(f"trip_id duplicado {tid}")
+            seen_t.add(tid)
+            used_services.add(sid)
+            trips.append({
+                "route_id": P(t.get("route_id")),
+                "service_id": sid,
+                "trip_id": tid,
+                "trip_headsign": (t.get("trip_headsign") or "").strip(),
+                "trip_short_name": (t.get("trip_short_name") or "").strip(),
+                "direction_id": intval(t.get("direction_id")),
+                "block_id": (t.get("block_id") or "").strip(),
+                "shape_id": P(t.get("shape_id")),
+                "wheelchair_accessible": intval(t.get("wheelchair_accessible")),
+                "bikes_allowed": intval(t.get("bikes_allowed")),
+            })
+        for st in rows["stop_times"]:
+            stoptimes.append({
+                "trip_id": P(st.get("trip_id")),
+                "arrival_time": (st.get("arrival_time") or "").strip(),
+                "departure_time": (st.get("departure_time") or "").strip(),
+                "stop_id": (st.get("stop_id") or "").strip(),
+                "stop_sequence": intval(st.get("stop_sequence")),
+                "stop_headsign": (st.get("stop_headsign") or "").strip(),
+                "pickup_type": intval(st.get("pickup_type")),
+                "drop_off_type": intval(st.get("drop_off_type")),
+                "continuous_pickup": intval(st.get("continuous_pickup")),
+                "continuous_drop_off": intval(st.get("continuous_drop_off")),
+                "timepoint": intval(st.get("timepoint")) or "1",
+            })
+        for s in rows["stops"]:
+            sid = (s.get("stop_id") or "").strip()
+            if not sid:
+                continue
+            try:
+                lat = f"{float(s.get('stop_lat', '')):.6f}"
+                lon = f"{float(s.get('stop_lon', '')):.6f}"
+            except ValueError:
+                lat, lon = (s.get("stop_lat") or "").strip(), (s.get("stop_lon") or "").strip()
+            row = {
+                "stop_id": sid,
+                "stop_name": (s.get("stop_name") or "").strip(),
+                "stop_lat": lat,
+                "stop_lon": lon,
+                "stop_code": (s.get("stop_code") or "").strip(),
+                "location_type": intval(s.get("location_type")) or "0",
+                "parent_station": (s.get("parent_station") or "").strip(),
+                "platform_code": (s.get("platform_code") or "").strip(),
+                "zone_id": (s.get("zone_id") or "").strip(),
+                "wheelchair_boarding": intval(s.get("wheelchair_boarding")),
+            }
+            old = stops.get(sid)
+            if old is None:
+                stops[sid] = row
+            elif (old["stop_lat"], old["stop_lon"], old["stop_name"]) != (row["stop_lat"], row["stop_lon"], row["stop_name"]):
+                conflicts.append(f"stop_id {sid} com valores diferentes")
+        for c in rows["calendar"]:
+            calendar_raw.append({
+                "service_id": P(c.get("service_id")),
+                "monday": intval(c.get("monday")) or "0",
+                "tuesday": intval(c.get("tuesday")) or "0",
+                "wednesday": intval(c.get("wednesday")) or "0",
+                "thursday": intval(c.get("thursday")) or "0",
+                "friday": intval(c.get("friday")) or "0",
+                "saturday": intval(c.get("saturday")) or "0",
+                "sunday": intval(c.get("sunday")) or "0",
+                "start_date": (c.get("start_date") or "").strip(),
+                "end_date": (c.get("end_date") or "").strip(),
+            })
+        for c in rows["calendar_dates"]:
+            cal_dates_raw.append({
+                "service_id": P(c.get("service_id")),
+                "date": (c.get("date") or "").strip(),
+                "exception_type": intval(c.get("exception_type")),
+            })
+        shape_units.append((pfx, rows["shapes"]))
+        for tr in rows["transfers"]:
+            transfers.append({
+                k: (P(tr.get(k)) if k in ("from_route_id", "to_route_id", "from_trip_id", "to_trip_id") else (tr.get(k) or "").strip())
+                for k in ("from_stop_id", "to_stop_id", "from_route_id", "to_route_id",
+                          "from_trip_id", "to_trip_id", "transfer_type", "min_transfer_time")
+            })
+
+    # parent_station que aponta para uma paragem inexistente (ex.: Guimabus GUI466):
+    # limpa-se a referência para o feed continuar válido (a paragem mantém-se)
+    for s in stops.values():
+        ps = s["parent_station"]
+        if ps and ps not in stops:
+            conflicts.append(f"stop {s['stop_id']}: parent_station inexistente {ps} (limpo)")
+            s["parent_station"] = ""
+
+    # calendário: só serviços usados por viagens + datas únicas
     seen_svc = set()
+    calendar = []
     cal_start, cal_end = None, None
-    for c in cal_in:
-        sid = (c.get("service_id") or "").strip()
-        if sid in seen_svc:
+    for c in calendar_raw:
+        sid = c["service_id"]
+        if sid not in used_services or sid in seen_svc:
             continue
         seen_svc.add(sid)
-        start = (c.get("start_date") or "").strip()
-        end = (c.get("end_date") or "").strip()
-        cal_start = start if cal_start is None else min(cal_start, start)
-        cal_end = end if cal_end is None else max(cal_end, end)
-        calendar.append({
-            "service_id": sid,
-            "monday": (c.get("monday") or "0").strip() or "0",
-            "tuesday": (c.get("tuesday") or "0").strip() or "0",
-            "wednesday": (c.get("wednesday") or "0").strip() or "0",
-            "thursday": (c.get("thursday") or "0").strip() or "0",
-            "friday": (c.get("friday") or "0").strip() or "0",
-            "saturday": (c.get("saturday") or "0").strip() or "0",
-            "sunday": (c.get("sunday") or "0").strip() or "0",
-            "start_date": start,
-            "end_date": end,
-        })
+        if len(c["start_date"]) == 8:
+            cal_start = c["start_date"] if cal_start is None else min(cal_start, c["start_date"])
+        if len(c["end_date"]) == 8:
+            cal_end = c["end_date"] if cal_end is None else max(cal_end, c["end_date"])
+        calendar.append(c)
     uniq_cd = {}
-    for c in cd_in:
-        sid = (c.get("service_id") or "").strip()
-        d = (c.get("date") or "").strip()
-        exc = (c.get("exception_type") or "").strip()
-        if sid not in used_services:
+    for c in cal_dates_raw:
+        if c["service_id"] not in used_services:
             continue
-        uniq_cd[(sid, d)] = {"service_id": sid, "date": d, "exception_type": exc}
-        d_start = d_end = d
-        cal_start = d_start if cal_start is None else min(cal_start, d_start)
-        cal_end = d_end if cal_end is None else max(cal_end, d_end)
+        uniq_cd[(c["service_id"], c["date"])] = c
+        if len(c["date"]) == 8:
+            cal_start = c["date"] if cal_start is None else min(cal_start, c["date"])
+            cal_end = c["date"] if cal_end is None else max(cal_end, c["date"])
     cal_dates = sorted(uniq_cd.values(), key=lambda c: (c["service_id"], c["date"]))
+    calendar.sort(key=lambda c: c["service_id"])
 
-    # shapes usados: ordenar por sequência (alguns planos do GO trazem as linhas
-    # de um shape fora de ordem) e confirmar que as sequências são únicas
+    # shapes: ordenar por sequência; só shapes usados
     used_shapes = {t["shape_id"] for t in trips if t["shape_id"]}
     by_shape = {}
-    for sh in shapes_in:
-        shp = (sh.get("shape_id") or "").strip()
-        if shp not in used_shapes:
-            continue
-        try:
-            seq = int(float((sh.get("shape_pt_sequence") or "").strip()))
-        except ValueError:
-            conflicts.append(f"shape {shp}: sequência inválida {(sh.get('shape_pt_sequence') or '').strip()!r}")
-            continue
-        by_shape.setdefault(shp, []).append((seq, {
-            "shape_id": shp,
-            "shape_pt_lat": (sh.get("shape_pt_lat") or "").strip(),
-            "shape_pt_lon": (sh.get("shape_pt_lon") or "").strip(),
-            "shape_pt_sequence": str(seq),
-        }))
+    for pfx, rows in shape_units:
+        for sh in rows:
+            shp_raw = (sh.get("shape_id") or "").strip()
+            shp = f"{pfx}{shp_raw}" if pfx and shp_raw else shp_raw
+            if shp not in used_shapes:
+                continue
+            try:
+                seq = int(float((sh.get("shape_pt_sequence") or "").strip()))
+            except ValueError:
+                conflicts.append(f"shape {shp}: sequência inválida")
+                continue
+            by_shape.setdefault(shp, []).append((seq, {
+                "shape_id": shp,
+                "shape_pt_lat": (sh.get("shape_pt_lat") or "").strip(),
+                "shape_pt_lon": (sh.get("shape_pt_lon") or "").strip(),
+                "shape_pt_sequence": str(seq),
+            }))
     shapes = []
     for shp in sorted(by_shape):
         pts = sorted(by_shape[shp], key=lambda p: p[0])
         seqs = [p[0] for p in pts]
         if len(set(seqs)) != len(seqs):
             conflicts.append(f"shape {shp}: sequências de pontos repetidas")
-            # mantém a primeira ocorrência de cada sequência para não gerar shape inválido
             seen_seq = set()
             pts = [(q, r) for q, r in pts if not (q in seen_seq or seen_seq.add(q))]
         shapes.extend(r for _, r in pts)
 
-    # transfers (opcional)
-    transfers = []
-    for tr in transfers_in:
-        transfers.append({k: (tr.get(k) or "").strip() for k in (
-            "from_stop_id", "to_stop_id", "from_route_id", "to_route_id",
-            "from_trip_id", "to_trip_id", "transfer_type", "min_transfer_time",
-        )})
+    # janela do feed
+    if net.get("mode") == "existing":
+        feed_start = cal_start or date.today().strftime("%Y%m%d")
+        feed_end = cal_end or date.today().strftime("%Y%m%d")
+        orig_fi = units[0][2]["feed_info"]
+        src_version = (orig_fi[0].get("feed_version") if orig_fi else "") or ""
+        versao = f"{net['id']}-{src_version}" if src_version else f"{net['id']}-clean"
+    else:
+        starts = [str(p.get("active_from")) for _, p in [(u[3]["org"], u[3]["plan"]) for u in units] if p.get("active_from")]
+        ends = [str(p.get("active_until")) for _, p in [(u[3]["org"], u[3]["plan"]) for u in units] if p.get("active_until")]
+        inicio = [d for d in [cal_start] + starts if d and len(d) == 8]
+        fim = [d for d in [cal_end] + ends if d and len(d) == 8]
+        feed_start = max(inicio) if inicio else date.today().strftime("%Y%m%d")
+        feed_end = min(fim) if fim else date.today().strftime("%Y%m%d")
+        versao = f"{net['id']}-tml-" + "+".join(f"{p['agency_code']}:{p['plan_id']}" for p in planos_info)
 
-    # janela do feed: datas de serviço reais, limitadas à vigência do plano no GO.
-    # (há planos com calendar_dates antigos fora da vigência e planos cujo calendário
-    #  acaba antes do fim da vigência; a janela publicada é a intersecção das duas)
-    plan_start = str(plan.get("active_from") or "")
-    plan_end = str(plan.get("active_until") or "")
-    inicio = [d for d in (cal_start, plan_start) if d and len(d) == 8]
-    fim = [d for d in (cal_end, plan_end) if d and len(d) == 8]
-    feed_start = max(inicio) if inicio else date.today().strftime("%Y%m%d")
-    feed_end = min(fim) if fim else date.today().strftime("%Y%m%d")
-    versao = f"{net['id']}-tml-{plan['agency_code']}:{plan['_id']}" if plan.get("agency_code") else f"{net['id']}-tml-{plan['_id']}"
-
+    attr = net.get("attribution") or TML_ATTR
     net_dir = GTFS / net["id"]
     out = net_dir / "out"
     out.mkdir(parents=True, exist_ok=True)
@@ -359,7 +579,7 @@ def build_network(net, cache: Path):
         write(out, "transfers.txt", ["from_stop_id", "to_stop_id", "from_route_id", "to_route_id", "from_trip_id", "to_trip_id", "transfer_type", "min_transfer_time"], transfers)
     write(out, "feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "feed_start_date", "feed_end_date", "feed_version", "feed_contact_url"],
           [{
-              "feed_publisher_name": "brute maps (dados oficiais TML GO Hub; não oficial)",
+              "feed_publisher_name": f"brute maps (dados oficiais {net['name']}; não oficial)",
               "feed_publisher_url": "https://github.com/bquelhas/brutemaps-data",
               "feed_lang": "pt",
               "feed_start_date": feed_start,
@@ -369,25 +589,22 @@ def build_network(net, cache: Path):
           }])
     write(out, "attributions.txt", ["attribution_id", "agency_id", "organization_name", "is_producer", "is_operator", "is_authority", "attribution_url", "attribution_email", "attribution_phone"],
           [{
-              "attribution_id": "tml-go-hub",
+              "attribution_id": net["id"] + "-source",
               "agency_id": "",
-              "organization_name": "TML GO Hub — Transportes Metropolitanos de Lisboa",
+              "organization_name": attr["organization_name"],
               "is_producer": "1", "is_operator": "1", "is_authority": "1",
-              "attribution_url": "https://go.tmlmobilidade.pt",
-              "attribution_email": "go@tmlmobilidade.pt",
-              "attribution_phone": "",
+              "attribution_url": attr["attribution_url"],
+              "attribution_email": attr.get("attribution_email", ""),
+              "attribution_phone": attr.get("attribution_phone", ""),
           }])
 
     meta = {
         "gerado_em": datetime.now().isoformat(timespec="seconds"),
         "rede": net["name"],
-        "fonte": API.format(org=org),
-        "organizacao": org,
-        "plano": {
-            "plan_id": plan["_id"], "agency_code": plan.get("agency_code"),
-            "agency_name": plan.get("agency_name"), "hash": plan.get("hash"),
-            "active_from": plan.get("active_from"), "active_until": plan.get("active_until"),
-        },
+        "modo": net.get("mode", "gohub"),
+        "fonte": (units[0][3].get("url") if net.get("mode") == "existing" else API.format(org=org_info)),
+        "organizacao": org_info,
+        "planos": planos_info,
         "licenca": net["licence"],
         "feed_info": {"feed_start_date": feed_start, "feed_end_date": feed_end, "feed_version": versao},
         "conflitos": conflicts,
@@ -403,8 +620,7 @@ def build_network(net, cache: Path):
 
     zip_out = net_dir / f"{net['id']}.zip"
     with zipfile.ZipFile(zip_out, "w", zipfile.ZIP_DEFLATED) as z:
-        files = sorted(p for p in out.glob("*.txt"))
-        for f in files:
+        for f in sorted(p for p in out.glob("*.txt")):
             info = zipfile.ZipInfo(f.name, date_time=(2026, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
