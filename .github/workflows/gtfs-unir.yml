@@ -15,7 +15,7 @@ jobs:
       - run: |
           git config user.name "brutemaps-data"
           git config user.email "neo.quelhas@gmail.com"
-          git add gtfs/unir/unir.zip
+          git add gtfs/unir/unir.zip gtfs/unir/unir-tml.zip
           git diff --cached --quiet || git commit -m "GTFS UNIR atualizado $(date -u +%F)"
       - run: |
           for i in 1 2 3; do

@@ -9,7 +9,9 @@ O GO já normaliza os planos operador a operador; aqui juntam-se os planos ativo
 GTFS standard (sem colunas/ficheiros proprietários do GO/TML), com IDs prefixados por
 operador para não colidirem, feed_info e attributions. Em falta nos planos oficiais (UT6 e
 entradas vazias UT4/UT5), `fonte_AMP.py` completa com a API do Tiago Oliveira (autorizada).
-O zip final fica em `unir.zip`; os CSV em `out/`.
+O zip final fica em `unir.zip`; os CSV em `out/`. Gera também `unir-tml.zip`, a mesma rede
+com os `trip_id`/`route_id`/`shape_id` no formato do GTFS-RT do GO Hub (`[plano][agência]…` e
+`[agência]…`) para o Transitous cruzar o RT oficial sem reescrever os IDs.
 
 Uso:
   python3 build.py                 # descarrega os planos ativos (cache em ~/.cache/brutemaps/unir)
@@ -33,6 +35,7 @@ import fonte_AMP
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
 ZIP_OUT = HERE / "unir.zip"
+ZIP_TML_OUT = HERE / "unir-tml.zip"
 API_PLANS = "https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/plans"
 ORG_ID = "53JAZ"
 AGENCY_CODES = ["UT1", "UT2", "UT3", "UT4", "UT5", "UT6"]
@@ -368,6 +371,7 @@ def build(planos, cache: Path, fonte_dir: Path | None = None, com_tiago: bool = 
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
             z.writestr(info, f.read_bytes())
+    write_tml_rt_zip(planos)
     print(f"UNIR GTFS: {len(routes)} rotas, {len(trips)} viagens, {len(stops)} paragens, {len(stoptimes)} stop_times, {len({x['shape_id'] for x in shapes})} shapes")
     if extra_log:
         print(f"Tiago: +{extra_log.get('tiago_rotas_adicionadas', 0)} rotas, +{extra_log.get('tiago_viagens_adicionadas', 0)} viagens, "
@@ -377,6 +381,54 @@ def build(planos, cache: Path, fonte_dir: Path | None = None, com_tiago: bool = 
     if conflicts:
         print(f"Aviso: {len(conflicts)} conflitos (ver out/relatorio.json)")
     return meta_out
+
+
+
+
+def write_tml_rt_zip(planos):
+    """Copia `out/` para `unir-tml.zip` com os IDs das viagens/rotas/shapes iguais aos do
+    GTFS-RT do GO Hub (`[plano][agência]` à frente, `[agência]` nas rotas), mantendo os
+    `stop_id` `prg:...` que o RT também usa. A UT6 (suplemento Tiago) fica com os IDs `ut6:`."""
+    trip_prefix, route_prefix = {}, {}
+    for p in planos:
+        code = p["agency_code"].lower()
+        plan_id = p["_id"]
+        agency_id = p.get("agency_id") or ""
+        if agency_id:
+            trip_prefix[code] = f"[{plan_id}][{agency_id}]"
+            route_prefix[code] = f"[{agency_id}]"
+
+    def remap(mapping, value):
+        if not value or ":" not in value:
+            return value
+        pref, rest = value.split(":", 1)
+        return mapping[pref] + rest if pref in mapping else value
+
+    rules = {
+        "routes.txt": {"route_id": route_prefix},
+        "trips.txt": {"route_id": route_prefix, "trip_id": trip_prefix, "shape_id": trip_prefix},
+        "stop_times.txt": {"trip_id": trip_prefix},
+        "shapes.txt": {"shape_id": trip_prefix},
+    }
+    with zipfile.ZipFile(ZIP_TML_OUT, "w", zipfile.ZIP_DEFLATED) as z:
+        for f in sorted(OUT.glob("*.txt")):
+            with open(f, encoding="utf-8", newline="") as fh:
+                reader = csv.DictReader(fh)
+                header = list(reader.fieldnames or [])
+                rows = list(reader)
+            for r in rows:
+                for col, mapping in rules.get(f.name, {}).items():
+                    r[col] = remap(mapping, r.get(col, ""))
+                if f.name == "feed_info.txt":
+                    r["feed_version"] = (r.get("feed_version", "") + "+rtids").strip("+")
+            buf = io.StringIO()
+            w = csv.DictWriter(buf, fieldnames=header, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(rows)
+            info = zipfile.ZipInfo(f.name, date_time=(2026, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            z.writestr(info, buf.getvalue().encode("utf-8"))
 
 
 def main():

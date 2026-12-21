@@ -81,4 +81,7 @@ Os feeds expiram a 31 mar 2027 de propósito (melhor nada do que horários errad
 - **UNIR:** `cd gtfs/unir && python3 build.py && python3 validar.py` (descarrega os planos ativos
   do TML GO Hub e o suplemento UT6 da API autorizada do Tiago para `~/.cache/brutemaps/unir/`;
   `--fonte-dir` usa zips já guardados; `--sem-tiago` gera só com os planos oficiais). O zip é
-  determinístico quando os planos e o suplemento não mudam.
+  determinístico quando os planos e o suplemento não mudam. O build gera também `unir-tml.zip`
+  (mesma rede, mas com `trip_id`/`route_id`/`shape_id` no formato do GTFS-RT do GO Hub,
+  `[plano][agência]…` e `[agência]…`, e os `stop_id` `prg:…` que o RT usa) para o Transitous
+  cruzar o feed RT de `53JAZ/vehicles/positions/gtfs.pb`.
