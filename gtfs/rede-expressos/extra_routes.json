@@ -1,0 +1,40 @@
+[
+  {
+    "direction_key": "lis_coi",
+    "route": "RE_LIS_COI",
+    "short": "Lisboa–CBR",
+    "long": "Lisboa (Sete Rios) – Coimbra",
+    "headsign": "Coimbra",
+    "frm": "Lisboa (Sete Rios)",
+    "to": "Coimbra",
+    "raw": "raw_lis_coi_2026-12-22_2026-12-28.json",
+    "osrm": "osrm_lis_coi.json",
+    "direction": "0",
+    "endpoints": {
+      "Coimbra": [
+        "RE_COIMBRA",
+        40.2165033,
+        -8.4376456
+      ]
+    }
+  },
+  {
+    "direction_key": "coi_lis",
+    "route": "RE_COI_LIS",
+    "short": "CBR–Lisboa",
+    "long": "Coimbra – Lisboa (Sete Rios)",
+    "headsign": "Lisboa (Sete Rios)",
+    "frm": "Coimbra",
+    "to": "Lisboa (Sete Rios)",
+    "raw": "raw_coi_lis_2026-12-22_2026-12-28.json",
+    "osrm": "osrm_coi_lis.json",
+    "direction": "1",
+    "endpoints": {
+      "Coimbra": [
+        "RE_COIMBRA",
+        40.2165033,
+        -8.4376456
+      ]
+    }
+  }
+]

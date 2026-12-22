@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""Recolhe horários Rede Expressos via Chrome com sessão (Cloudflare) e actualiza o GTFS.
+
+Uso:
+  python3 scrape.py                 # actualiza a janela definida em build_gtfs.py
+  python3 scrape.py --no-geo        # só scrape + build (geocodificação já em cache)
+Requer google-chrome e sessão gráfica (DISPLAY). O perfil fica em ~/.cache/rede-expressos-chrome
+para reaproveitar o cookie do Cloudflare entre execuções.
+"""
+import argparse, datetime, json, re, subprocess, sys, time, urllib.request, websocket
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+PROFILE = Path.home() / '.cache' / 'rede-expressos-chrome'
+PORT = 9223
+UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+CX = {
+    'lis_por': ('Rel3', 'Rel4', HERE / 'raw_lis_por_2026-12-22_2027-01-22.json'),
+    'por_lis': ('Rel4', 'Rel3', HERE / 'raw_por_lis_2026-12-22_2027-01-22.json'),
+}
+START, END = datetime.date(2026, 12, 22), datetime.date(2027, 1, 22)
+DELAY = 3.6
+
+SEARCH_JS = '''(async (from,to,date)=>{
+ const ft=await (await fetch("/api/form-token",{credentials:"include"})).json();
+ const r=await fetch("/api/rne/one-way-for-selected-date",{method:"POST",headers:{"Content-Type":"application/json","X-CSRF-Token":ft.token,"X-Client-Lang":"pt"},credentials:"include",body:JSON.stringify({from,to,date,campaign:"",isCampaignFirstSearch:false,returnNextMinPrice:false,passengers:[{id:"1",fareTypeId:"1",fareTypesLabel:"1x Adulto (30 a 64)",fareTypeLabel:"Adulto (30 a 64)"}]})});
+ const text=await r.text();
+ if(!r.ok) return JSON.stringify({status:r.status,error:text.slice(0,300)});
+ const d=JSON.parse(text);
+ const pick=s=>({date:s.date,scheduleId:s.scheduleId,departureTripId:s.departureTripId,departureTime:s.departureTime,arrivalTime:s.arrivalTime,departureDate:s.departureDate,arrivalDate:s.arrivalDate,travelTime:s.travelTime,distance:s.distance,transfersCount:s.transfersCount,stopsCount:s.stopsCount,frequency:s.frequency,busNumber:s.busNumber,carrier:s.departureCarrier&&s.departureCarrier.name,isPrime:s.isPrime,isFaster:s.isFaster,from:s.from&&{id:s.from.id,name:s.from.name},to:s.to&&{id:s.to.id,name:s.to.name}});
+ return JSON.stringify({status:r.status,from:d.from,to:d.to,outgoing:(d.outgoingSchedules||[]).map(pick),next:(d.outgoingSchedulesNextDay||[]).map(pick)});
+})'''
+ITIN_JS = '''(async (scheduleId,date)=>{
+ const ft=await (await fetch("/api/form-token",{credentials:"include"})).json();
+ const r=await fetch("/api/rne/one-way-itinerary",{method:"POST",headers:{"Content-Type":"application/json","X-CSRF-Token":ft.token,"X-Client-Lang":"pt"},credentials:"include",body:JSON.stringify({scheduleId,date,passengers:[{id:"1",fareTypeId:"1",fareTypesLabel:"1x Adulto (30 a 64)",fareTypeLabel:"Adulto (30 a 64)"}]})});
+ const text=await r.text();
+ if(!r.ok) return JSON.stringify({status:r.status,error:text.slice(0,300)});
+ const d=JSON.parse(text);
+ return JSON.stringify({status:r.status,outgoing:d.outgoingItinerary||[]});
+})'''
+
+
+def chrome_tab():
+    try:
+        tabs = json.load(urllib.request.urlopen(f'http://127.0.0.1:{PORT}/json', timeout=2))
+        for t in tabs:
+            if t.get('type') == 'page' and t['url'].startswith('https://rede-expressos'):
+                return t
+    except Exception:
+        pass
+    return None
+
+
+def ensure_chrome():
+    if chrome_tab() is None:
+        PROFILE.mkdir(parents=True, exist_ok=True)
+        subprocess.Popen([
+            'google-chrome', '--no-sandbox', '--disable-gpu', '--ignore-certificate-errors',
+            '--disable-blink-features=AutomationControlled', f'--user-data-dir={PROFILE}',
+            f'--remote-debugging-port={PORT}', '--window-size=1280,900',
+            'https://rede-expressos.pt/search',
+        ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+    # espera que o desafio Cloudflare desapareça (a sessão anterior costuma passar logo)
+    deadline = time.time() + 90
+    while time.time() < deadline:
+        t = chrome_tab()
+        if t and 'Just a moment' not in (t.get('title') or '') and 'Cloudflare' not in (t.get('title') or ''):
+            return t
+        time.sleep(2)
+    raise SystemExit('Cloudflare ainda a bloquear a tab; abre o Chrome e passa o desafio, depois corre outra vez')
+
+
+class CDP:
+    def __init__(self, ws_url):
+        self.ws = websocket.create_connection(ws_url, timeout=60, suppress_origin=True)
+        self.i = 0
+    def ev(self, expr, timeout=40):
+        self.i += 1
+        i = self.i
+        self.ws.send(json.dumps({'id': i, 'method': 'Runtime.evaluate',
+                                 'params': {'expression': expr, 'returnByValue': True, 'awaitPromise': True}}))
+        t0 = time.time()
+        while time.time() - t0 < timeout:
+            r = json.loads(self.ws.recv())
+            if r.get('id') == i:
+                if 'exceptionDetails' in r:
+                    raise RuntimeError(str(r['exceptionDetails'])[:400])
+                return r['result']['result'].get('value')
+        raise TimeoutError('cdp eval')
+    def call(self, builder, label):
+        for _ in range(6):
+            try:
+                d = json.loads(self.ev(builder()))
+            except Exception as e:
+                d = {'status': 0, 'error': str(e)}
+            if d.get('status') == 200:
+                return d
+            m = re.search(r'(\d+)\s*segundo', d.get('error', ''))
+            wait = int(m.group(1)) + 2 if m else (15 if d.get('status') == 429 else 5)
+            print('retry', label, d.get('status'), 'wait', wait, flush=True)
+            time.sleep(wait)
+        return d
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--days', type=int, default=0, help='limitar a N dias a partir de START (0 = START..END)')
+    args = ap.parse_args()
+    tab = ensure_chrome()
+    cdp = CDP(tab['webSocketDebuggerUrl'])
+    end = END if not args.days else START + datetime.timedelta(days=args.days - 1)
+    dates = [(START + datetime.timedelta(days=k)).isoformat() for k in range((end - START).days + 1)]
+    for direction, (f, t, path) in CX.items():
+        data = json.load(open(path)) if path.exists() else []
+        seen = {r['date'] for r in data}
+        for d in dates:
+            if d in seen:
+                continue
+            res = cdp.call(lambda f=f, t=t, d=d: f'({SEARCH_JS})({json.dumps(f)},{json.dumps(t)},{json.dumps(d)})', f'search {direction} {d}')
+            if res.get('status') == 200:
+                data.append({'direction': direction, 'date': d, 'response': res})
+                path.write_text(json.dumps(data, ensure_ascii=False, indent=1))
+                print('search', direction, d, len(res.get('outgoing', [])), flush=True)
+            else:
+                print('search FAIL', direction, d, res, flush=True)
+            time.sleep(DELAY)
+    # itineraries for patterns with stopsCount>0
+    itin_path = HERE / 'rede_itineraries.json'
+    cache = json.load(open(itin_path)) if itin_path.exists() else {}
+    for direction, (_, _, path) in CX.items():
+        raw = json.load(open(path)) if path.exists() else []
+        pats = {}
+        for rec in raw:
+            if rec['direction'] != direction:
+                continue
+            r = rec['response']
+            for k in ('outgoing', 'next'):
+                for s in r.get(k, []):
+                    dd = s['departureDate'][:10]
+                    if dd < START.isoformat() or dd > end.isoformat():
+                        continue
+                    prev = pats.get(s['scheduleId'])
+                    if prev is None or dd < prev[1]:
+                        pats[s['scheduleId']] = (s['stopsCount'], dd)
+        for sid, (sc, dd) in sorted(pats.items()):
+            if sc <= 0:
+                continue
+            key = f'{direction}:{sid}:{dd}'
+            if key in cache and cache[key].get('status') == 200:
+                continue
+            res = cdp.call(lambda sid=sid, dd=dd: f'({ITIN_JS})({json.dumps(sid)},{json.dumps(dd)})', f'itin {direction} {sid}')
+            cache[key] = res
+            itin_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
+            print('itin', key, res.get('status'), len(res.get('outgoing', [])), flush=True)
+            time.sleep(DELAY)
+    print('scrape done; a gerar GTFS...', flush=True)
+    subprocess.run([sys.executable, str(HERE / 'build_gtfs.py')], check=True)
+
+if __name__ == '__main__':
+    main()

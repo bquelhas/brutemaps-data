@@ -1,0 +1,6310 @@
+[
+ {
+  "direction": "coi_lis",
+  "date": "2026-12-22",
+  "response": {
+   "status": 200,
+   "from": {
+    "id": "200",
+    "name": "Coimbra",
+    "stops": []
+   },
+   "to": {
+    "id": "L1",
+    "name": "LISBOA",
+    "stops": []
+   },
+   "outgoing": [
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9269147",
+     "departureTripId": "14602",
+     "departureTime": "11:15",
+     "arrivalTime": "13:35",
+     "departureDate": "2026-12-22 11:15",
+     "arrivalDate": "2026-12-22 13:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "24",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9516611",
+     "departureTripId": "02803",
+     "departureTime": "12:15",
+     "arrivalTime": "14:35",
+     "departureDate": "2026-12-22 12:15",
+     "arrivalDate": "2026-12-22 14:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9270609",
+     "departureTripId": "20102",
+     "departureTime": "12:15",
+     "arrivalTime": "14:45",
+     "departureDate": "2026-12-22 12:15",
+     "arrivalDate": "2026-12-22 14:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9510425",
+     "departureTripId": "87202",
+     "departureTime": "13:00",
+     "arrivalTime": "15:30",
+     "departureDate": "2026-12-22 13:00",
+     "arrivalDate": "2026-12-22 15:30",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9274800",
+     "departureTripId": "32102",
+     "departureTime": "13:15",
+     "arrivalTime": "15:45",
+     "departureDate": "2026-12-22 13:15",
+     "arrivalDate": "2026-12-22 15:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "45A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9271424",
+     "departureTripId": "22101",
+     "departureTime": "14:15",
+     "arrivalTime": "16:45",
+     "departureDate": "2026-12-22 14:15",
+     "arrivalDate": "2026-12-22 16:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9270668",
+     "departureTripId": "20206",
+     "departureTime": "15:00",
+     "arrivalTime": "17:20",
+     "departureDate": "2026-12-22 15:00",
+     "arrivalDate": "2026-12-22 17:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9269407",
+     "departureTripId": "15301",
+     "departureTime": "16:00",
+     "arrivalTime": "18:15",
+     "departureDate": "2026-12-22 16:00",
+     "arrivalDate": "2026-12-22 18:15",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9268297",
+     "departureTripId": "12512",
+     "departureTime": "16:00",
+     "arrivalTime": "18:30",
+     "departureDate": "2026-12-22 16:00",
+     "arrivalDate": "2026-12-22 18:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9497981",
+     "departureTripId": "15315",
+     "departureTime": "16:45",
+     "arrivalTime": "19:15",
+     "departureDate": "2026-12-22 16:45",
+     "arrivalDate": "2026-12-22 19:15",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9513267",
+     "departureTripId": "03606",
+     "departureTime": "17:00",
+     "arrivalTime": "19:20",
+     "departureDate": "2026-12-22 17:00",
+     "arrivalDate": "2026-12-22 19:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9271037",
+     "departureTripId": "20901",
+     "departureTime": "17:15",
+     "arrivalTime": "19:55",
+     "departureDate": "2026-12-22 17:15",
+     "arrivalDate": "2026-12-22 19:55",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9270741",
+     "departureTripId": "20220",
+     "departureTime": "17:30",
+     "arrivalTime": "19:45",
+     "departureDate": "2026-12-22 17:30",
+     "arrivalDate": "2026-12-22 19:45",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9276586",
+     "departureTripId": "89105",
+     "departureTime": "17:45",
+     "arrivalTime": "20:15",
+     "departureDate": "2026-12-22 17:45",
+     "arrivalDate": "2026-12-22 20:15",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9269767",
+     "departureTripId": "15603",
+     "departureTime": "18:15",
+     "arrivalTime": "20:35",
+     "departureDate": "2026-12-22 18:15",
+     "arrivalDate": "2026-12-22 20:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "25",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9271498",
+     "departureTripId": "22105",
+     "departureTime": "18:45",
+     "arrivalTime": "21:05",
+     "departureDate": "2026-12-22 18:45",
+     "arrivalDate": "2026-12-22 21:05",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9269636",
+     "departureTripId": "15313",
+     "departureTime": "19:00",
+     "arrivalTime": "21:29",
+     "departureDate": "2026-12-22 19:00",
+     "arrivalDate": "2026-12-22 21:29",
+     "travelTime": "02h 29m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9266784",
+     "departureTripId": "06903",
+     "departureTime": "19:30",
+     "arrivalTime": "21:50",
+     "departureDate": "2026-12-22 19:30",
+     "arrivalDate": "2026-12-22 21:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9521902",
+     "departureTripId": "06804",
+     "departureTime": "19:30",
+     "arrivalTime": "22:00",
+     "departureDate": "2026-12-22 19:30",
+     "arrivalDate": "2026-12-22 22:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9263187",
+     "departureTripId": "01907",
+     "departureTime": "20:00",
+     "arrivalTime": "22:45",
+     "departureDate": "2026-12-22 20:00",
+     "arrivalDate": "2026-12-22 22:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "scheduleId": "9739041",
+     "departureTripId": "06201",
+     "departureTime": "22:00",
+     "arrivalTime": "00:45",
+     "departureDate": "2026-12-22 22:00",
+     "arrivalDate": "2026-12-23 00:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "91",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ],
+   "next": [
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-23 02:15",
+     "arrivalDate": "2026-12-23 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "direction": "coi_lis",
+  "date": "2026-12-23",
+  "response": {
+   "status": 200,
+   "from": {
+    "id": "200",
+    "name": "Coimbra",
+    "stops": []
+   },
+   "to": {
+    "id": "L1",
+    "name": "LISBOA",
+    "stops": []
+   },
+   "outgoing": [
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-23 02:15",
+     "arrivalDate": "2026-12-23 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9267927",
+     "departureTripId": "11101",
+     "departureTime": "06:00",
+     "arrivalTime": "08:20",
+     "departureDate": "2026-12-23 06:00",
+     "arrivalDate": "2026-12-23 08:20",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9370403",
+     "departureTripId": "22602",
+     "departureTime": "07:00",
+     "arrivalTime": "09:35",
+     "departureDate": "2026-12-23 07:00",
+     "arrivalDate": "2026-12-23 09:35",
+     "travelTime": "02h 35m",
+     "distance": 208,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9270641",
+     "departureTripId": "20202",
+     "departureTime": "07:30",
+     "arrivalTime": "09:50",
+     "departureDate": "2026-12-23 07:30",
+     "arrivalDate": "2026-12-23 09:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9269447",
+     "departureTripId": "15305",
+     "departureTime": "08:00",
+     "arrivalTime": "10:20",
+     "departureDate": "2026-12-23 08:00",
+     "arrivalDate": "2026-12-23 10:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9269324",
+     "departureTripId": "15101",
+     "departureTime": "08:15",
+     "arrivalTime": "10:45",
+     "departureDate": "2026-12-23 08:15",
+     "arrivalDate": "2026-12-23 10:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9263124",
+     "departureTripId": "01901",
+     "departureTime": "08:45",
+     "arrivalTime": "11:15",
+     "departureDate": "2026-12-23 08:45",
+     "arrivalDate": "2026-12-23 11:15",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9271473",
+     "departureTripId": "22103",
+     "departureTime": "09:00",
+     "arrivalTime": "11:30",
+     "departureDate": "2026-12-23 09:00",
+     "arrivalDate": "2026-12-23 11:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9515296",
+     "departureTripId": "02801",
+     "departureTime": "09:30",
+     "arrivalTime": "11:50",
+     "departureDate": "2026-12-23 09:30",
+     "arrivalDate": "2026-12-23 11:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9276166",
+     "departureTripId": "88201",
+     "departureTime": "09:30",
+     "arrivalTime": "12:00",
+     "departureDate": "2026-12-23 09:30",
+     "arrivalDate": "2026-12-23 12:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9269576",
+     "departureTripId": "15311",
+     "departureTime": "10:00",
+     "arrivalTime": "12:20",
+     "departureDate": "2026-12-23 10:00",
+     "arrivalDate": "2026-12-23 12:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9266674",
+     "departureTripId": "06901",
+     "departureTime": "10:15",
+     "arrivalTime": "12:45",
+     "departureDate": "2026-12-23 10:15",
+     "arrivalDate": "2026-12-23 12:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9276526",
+     "departureTripId": "89101",
+     "departureTime": "10:30",
+     "arrivalTime": "13:00",
+     "departureDate": "2026-12-23 10:30",
+     "arrivalDate": "2026-12-23 13:00",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9277190",
+     "departureTripId": "89802",
+     "departureTime": "10:45",
+     "arrivalTime": "13:25",
+     "departureDate": "2026-12-23 10:45",
+     "arrivalDate": "2026-12-23 13:25",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "72",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9269147",
+     "departureTripId": "14602",
+     "departureTime": "11:15",
+     "arrivalTime": "13:35",
+     "departureDate": "2026-12-23 11:15",
+     "arrivalDate": "2026-12-23 13:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "24",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9516611",
+     "departureTripId": "02803",
+     "departureTime": "12:15",
+     "arrivalTime": "14:35",
+     "departureDate": "2026-12-23 12:15",
+     "arrivalDate": "2026-12-23 14:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9270609",
+     "departureTripId": "20102",
+     "departureTime": "12:15",
+     "arrivalTime": "14:45",
+     "departureDate": "2026-12-23 12:15",
+     "arrivalDate": "2026-12-23 14:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9510425",
+     "departureTripId": "87202",
+     "departureTime": "13:00",
+     "arrivalTime": "15:30",
+     "departureDate": "2026-12-23 13:00",
+     "arrivalDate": "2026-12-23 15:30",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9274800",
+     "departureTripId": "32102",
+     "departureTime": "13:15",
+     "arrivalTime": "15:45",
+     "departureDate": "2026-12-23 13:15",
+     "arrivalDate": "2026-12-23 15:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "45A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9271424",
+     "departureTripId": "22101",
+     "departureTime": "14:15",
+     "arrivalTime": "16:45",
+     "departureDate": "2026-12-23 14:15",
+     "arrivalDate": "2026-12-23 16:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9270668",
+     "departureTripId": "20206",
+     "departureTime": "15:00",
+     "arrivalTime": "17:20",
+     "departureDate": "2026-12-23 15:00",
+     "arrivalDate": "2026-12-23 17:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9269407",
+     "departureTripId": "15301",
+     "departureTime": "16:00",
+     "arrivalTime": "18:15",
+     "departureDate": "2026-12-23 16:00",
+     "arrivalDate": "2026-12-23 18:15",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9268297",
+     "departureTripId": "12512",
+     "departureTime": "16:00",
+     "arrivalTime": "18:30",
+     "departureDate": "2026-12-23 16:00",
+     "arrivalDate": "2026-12-23 18:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9497981",
+     "departureTripId": "15315",
+     "departureTime": "16:45",
+     "arrivalTime": "19:15",
+     "departureDate": "2026-12-23 16:45",
+     "arrivalDate": "2026-12-23 19:15",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9513267",
+     "departureTripId": "03606",
+     "departureTime": "17:00",
+     "arrivalTime": "19:20",
+     "departureDate": "2026-12-23 17:00",
+     "arrivalDate": "2026-12-23 19:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "20A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9271037",
+     "departureTripId": "20901",
+     "departureTime": "17:15",
+     "arrivalTime": "19:55",
+     "departureDate": "2026-12-23 17:15",
+     "arrivalDate": "2026-12-23 19:55",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9270741",
+     "departureTripId": "20220",
+     "departureTime": "17:30",
+     "arrivalTime": "19:45",
+     "departureDate": "2026-12-23 17:30",
+     "arrivalDate": "2026-12-23 19:45",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9276586",
+     "departureTripId": "89105",
+     "departureTime": "17:45",
+     "arrivalTime": "20:15",
+     "departureDate": "2026-12-23 17:45",
+     "arrivalDate": "2026-12-23 20:15",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9269767",
+     "departureTripId": "15603",
+     "departureTime": "18:15",
+     "arrivalTime": "20:35",
+     "departureDate": "2026-12-23 18:15",
+     "arrivalDate": "2026-12-23 20:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "25",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9271498",
+     "departureTripId": "22105",
+     "departureTime": "18:45",
+     "arrivalTime": "21:05",
+     "departureDate": "2026-12-23 18:45",
+     "arrivalDate": "2026-12-23 21:05",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9269636",
+     "departureTripId": "15313",
+     "departureTime": "19:00",
+     "arrivalTime": "21:29",
+     "departureDate": "2026-12-23 19:00",
+     "arrivalDate": "2026-12-23 21:29",
+     "travelTime": "02h 29m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9266784",
+     "departureTripId": "06903",
+     "departureTime": "19:30",
+     "arrivalTime": "21:50",
+     "departureDate": "2026-12-23 19:30",
+     "arrivalDate": "2026-12-23 21:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9521902",
+     "departureTripId": "06804",
+     "departureTime": "19:30",
+     "arrivalTime": "22:00",
+     "departureDate": "2026-12-23 19:30",
+     "arrivalDate": "2026-12-23 22:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "20A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9263187",
+     "departureTripId": "01907",
+     "departureTime": "20:00",
+     "arrivalTime": "22:45",
+     "departureDate": "2026-12-23 20:00",
+     "arrivalDate": "2026-12-23 22:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9769690",
+     "departureTripId": "11111",
+     "departureTime": "21:15",
+     "arrivalTime": "00:00",
+     "departureDate": "2026-12-23 21:15",
+     "arrivalDate": "2026-12-24 00:00",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9769790",
+     "departureTripId": "15307",
+     "departureTime": "22:00",
+     "arrivalTime": "00:20",
+     "departureDate": "2026-12-23 22:00",
+     "arrivalDate": "2026-12-24 00:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "scheduleId": "9739041",
+     "departureTripId": "06201",
+     "departureTime": "22:00",
+     "arrivalTime": "00:45",
+     "departureDate": "2026-12-23 22:00",
+     "arrivalDate": "2026-12-24 00:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "91",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ],
+   "next": [
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-24 02:15",
+     "arrivalDate": "2026-12-24 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "direction": "coi_lis",
+  "date": "2026-12-24",
+  "response": {
+   "status": 200,
+   "from": {
+    "id": "200",
+    "name": "Coimbra",
+    "stops": []
+   },
+   "to": {
+    "id": "L1",
+    "name": "LISBOA",
+    "stops": []
+   },
+   "outgoing": [
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-24 02:15",
+     "arrivalDate": "2026-12-24 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9267927",
+     "departureTripId": "11101",
+     "departureTime": "06:00",
+     "arrivalTime": "08:20",
+     "departureDate": "2026-12-24 06:00",
+     "arrivalDate": "2026-12-24 08:20",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9370403",
+     "departureTripId": "22602",
+     "departureTime": "07:00",
+     "arrivalTime": "09:35",
+     "departureDate": "2026-12-24 07:00",
+     "arrivalDate": "2026-12-24 09:35",
+     "travelTime": "02h 35m",
+     "distance": 208,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9270641",
+     "departureTripId": "20202",
+     "departureTime": "07:30",
+     "arrivalTime": "09:50",
+     "departureDate": "2026-12-24 07:30",
+     "arrivalDate": "2026-12-24 09:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9269447",
+     "departureTripId": "15305",
+     "departureTime": "08:00",
+     "arrivalTime": "10:20",
+     "departureDate": "2026-12-24 08:00",
+     "arrivalDate": "2026-12-24 10:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9269324",
+     "departureTripId": "15101",
+     "departureTime": "08:15",
+     "arrivalTime": "10:45",
+     "departureDate": "2026-12-24 08:15",
+     "arrivalDate": "2026-12-24 10:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9263124",
+     "departureTripId": "01901",
+     "departureTime": "08:45",
+     "arrivalTime": "11:15",
+     "departureDate": "2026-12-24 08:45",
+     "arrivalDate": "2026-12-24 11:15",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9271473",
+     "departureTripId": "22103",
+     "departureTime": "09:00",
+     "arrivalTime": "11:30",
+     "departureDate": "2026-12-24 09:00",
+     "arrivalDate": "2026-12-24 11:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9515296",
+     "departureTripId": "02801",
+     "departureTime": "09:30",
+     "arrivalTime": "11:50",
+     "departureDate": "2026-12-24 09:30",
+     "arrivalDate": "2026-12-24 11:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9276166",
+     "departureTripId": "88201",
+     "departureTime": "09:30",
+     "arrivalTime": "12:00",
+     "departureDate": "2026-12-24 09:30",
+     "arrivalDate": "2026-12-24 12:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9269576",
+     "departureTripId": "15311",
+     "departureTime": "10:00",
+     "arrivalTime": "12:20",
+     "departureDate": "2026-12-24 10:00",
+     "arrivalDate": "2026-12-24 12:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9266674",
+     "departureTripId": "06901",
+     "departureTime": "10:15",
+     "arrivalTime": "12:45",
+     "departureDate": "2026-12-24 10:15",
+     "arrivalDate": "2026-12-24 12:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9276526",
+     "departureTripId": "89101",
+     "departureTime": "10:30",
+     "arrivalTime": "13:00",
+     "departureDate": "2026-12-24 10:30",
+     "arrivalDate": "2026-12-24 13:00",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9277190",
+     "departureTripId": "89802",
+     "departureTime": "10:45",
+     "arrivalTime": "13:25",
+     "departureDate": "2026-12-24 10:45",
+     "arrivalDate": "2026-12-24 13:25",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "72",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9269147",
+     "departureTripId": "14602",
+     "departureTime": "11:15",
+     "arrivalTime": "13:35",
+     "departureDate": "2026-12-24 11:15",
+     "arrivalDate": "2026-12-24 13:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "24",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9516611",
+     "departureTripId": "02803",
+     "departureTime": "12:15",
+     "arrivalTime": "14:35",
+     "departureDate": "2026-12-24 12:15",
+     "arrivalDate": "2026-12-24 14:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9270609",
+     "departureTripId": "20102",
+     "departureTime": "12:15",
+     "arrivalTime": "14:45",
+     "departureDate": "2026-12-24 12:15",
+     "arrivalDate": "2026-12-24 14:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9510425",
+     "departureTripId": "87202",
+     "departureTime": "13:00",
+     "arrivalTime": "15:30",
+     "departureDate": "2026-12-24 13:00",
+     "arrivalDate": "2026-12-24 15:30",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9274800",
+     "departureTripId": "32102",
+     "departureTime": "13:15",
+     "arrivalTime": "15:45",
+     "departureDate": "2026-12-24 13:15",
+     "arrivalDate": "2026-12-24 15:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "45",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9271424",
+     "departureTripId": "22101",
+     "departureTime": "14:15",
+     "arrivalTime": "16:45",
+     "departureDate": "2026-12-24 14:15",
+     "arrivalDate": "2026-12-24 16:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9268297",
+     "departureTripId": "12512",
+     "departureTime": "16:00",
+     "arrivalTime": "18:30",
+     "departureDate": "2026-12-24 16:00",
+     "arrivalDate": "2026-12-24 18:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9513267",
+     "departureTripId": "03606",
+     "departureTime": "17:00",
+     "arrivalTime": "19:20",
+     "departureDate": "2026-12-24 17:00",
+     "arrivalDate": "2026-12-24 19:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9271037",
+     "departureTripId": "20901",
+     "departureTime": "17:15",
+     "arrivalTime": "19:55",
+     "departureDate": "2026-12-24 17:15",
+     "arrivalDate": "2026-12-24 19:55",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9276586",
+     "departureTripId": "89105",
+     "departureTime": "17:45",
+     "arrivalTime": "20:15",
+     "departureDate": "2026-12-24 17:45",
+     "arrivalDate": "2026-12-24 20:15",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9269767",
+     "departureTripId": "15603",
+     "departureTime": "18:15",
+     "arrivalTime": "20:35",
+     "departureDate": "2026-12-24 18:15",
+     "arrivalDate": "2026-12-24 20:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "25",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9269636",
+     "departureTripId": "15313",
+     "departureTime": "19:00",
+     "arrivalTime": "21:29",
+     "departureDate": "2026-12-24 19:00",
+     "arrivalDate": "2026-12-24 21:29",
+     "travelTime": "02h 29m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9266784",
+     "departureTripId": "06903",
+     "departureTime": "19:30",
+     "arrivalTime": "21:50",
+     "departureDate": "2026-12-24 19:30",
+     "arrivalDate": "2026-12-24 21:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9521902",
+     "departureTripId": "06804",
+     "departureTime": "19:30",
+     "arrivalTime": "22:00",
+     "departureDate": "2026-12-24 19:30",
+     "arrivalDate": "2026-12-24 22:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9263187",
+     "departureTripId": "01907",
+     "departureTime": "20:00",
+     "arrivalTime": "22:45",
+     "departureDate": "2026-12-24 20:00",
+     "arrivalDate": "2026-12-24 22:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "scheduleId": "9269416",
+     "departureTripId": "15303",
+     "departureTime": "20:15",
+     "arrivalTime": "22:35",
+     "departureDate": "2026-12-24 20:15",
+     "arrivalDate": "2026-12-24 22:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "6as ou (5as se vespera de feriado), Domingos ou (2as se feriado)",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ],
+   "next": []
+  }
+ },
+ {
+  "direction": "coi_lis",
+  "date": "2026-12-25",
+  "response": {
+   "status": 200,
+   "from": {
+    "id": "200",
+    "name": "Coimbra",
+    "stops": []
+   },
+   "to": {
+    "id": "L1",
+    "name": "LISBOA",
+    "stops": []
+   },
+   "outgoing": [
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9267927",
+     "departureTripId": "11101",
+     "departureTime": "06:00",
+     "arrivalTime": "08:20",
+     "departureDate": "2026-12-25 06:00",
+     "arrivalDate": "2026-12-25 08:20",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9370403",
+     "departureTripId": "22602",
+     "departureTime": "07:00",
+     "arrivalTime": "09:35",
+     "departureDate": "2026-12-25 07:00",
+     "arrivalDate": "2026-12-25 09:35",
+     "travelTime": "02h 35m",
+     "distance": 208,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9270641",
+     "departureTripId": "20202",
+     "departureTime": "07:30",
+     "arrivalTime": "09:50",
+     "departureDate": "2026-12-25 07:30",
+     "arrivalDate": "2026-12-25 09:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9269447",
+     "departureTripId": "15305",
+     "departureTime": "08:00",
+     "arrivalTime": "10:20",
+     "departureDate": "2026-12-25 08:00",
+     "arrivalDate": "2026-12-25 10:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9269324",
+     "departureTripId": "15101",
+     "departureTime": "08:15",
+     "arrivalTime": "10:45",
+     "departureDate": "2026-12-25 08:15",
+     "arrivalDate": "2026-12-25 10:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9263124",
+     "departureTripId": "01901",
+     "departureTime": "08:45",
+     "arrivalTime": "11:15",
+     "departureDate": "2026-12-25 08:45",
+     "arrivalDate": "2026-12-25 11:15",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9271473",
+     "departureTripId": "22103",
+     "departureTime": "09:00",
+     "arrivalTime": "11:30",
+     "departureDate": "2026-12-25 09:00",
+     "arrivalDate": "2026-12-25 11:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9515296",
+     "departureTripId": "02801",
+     "departureTime": "09:30",
+     "arrivalTime": "11:50",
+     "departureDate": "2026-12-25 09:30",
+     "arrivalDate": "2026-12-25 11:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9276166",
+     "departureTripId": "88201",
+     "departureTime": "09:30",
+     "arrivalTime": "12:00",
+     "departureDate": "2026-12-25 09:30",
+     "arrivalDate": "2026-12-25 12:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9269576",
+     "departureTripId": "15311",
+     "departureTime": "10:00",
+     "arrivalTime": "12:20",
+     "departureDate": "2026-12-25 10:00",
+     "arrivalDate": "2026-12-25 12:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9266674",
+     "departureTripId": "06901",
+     "departureTime": "10:15",
+     "arrivalTime": "12:45",
+     "departureDate": "2026-12-25 10:15",
+     "arrivalDate": "2026-12-25 12:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9276526",
+     "departureTripId": "89101",
+     "departureTime": "10:30",
+     "arrivalTime": "13:00",
+     "departureDate": "2026-12-25 10:30",
+     "arrivalDate": "2026-12-25 13:00",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9277190",
+     "departureTripId": "89802",
+     "departureTime": "10:45",
+     "arrivalTime": "13:25",
+     "departureDate": "2026-12-25 10:45",
+     "arrivalDate": "2026-12-25 13:25",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "72",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9269147",
+     "departureTripId": "14602",
+     "departureTime": "11:15",
+     "arrivalTime": "13:35",
+     "departureDate": "2026-12-25 11:15",
+     "arrivalDate": "2026-12-25 13:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "24",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9516611",
+     "departureTripId": "02803",
+     "departureTime": "12:15",
+     "arrivalTime": "14:35",
+     "departureDate": "2026-12-25 12:15",
+     "arrivalDate": "2026-12-25 14:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9270609",
+     "departureTripId": "20102",
+     "departureTime": "12:15",
+     "arrivalTime": "14:45",
+     "departureDate": "2026-12-25 12:15",
+     "arrivalDate": "2026-12-25 14:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9510425",
+     "departureTripId": "87202",
+     "departureTime": "13:00",
+     "arrivalTime": "15:30",
+     "departureDate": "2026-12-25 13:00",
+     "arrivalDate": "2026-12-25 15:30",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9274800",
+     "departureTripId": "32102",
+     "departureTime": "13:15",
+     "arrivalTime": "15:45",
+     "departureDate": "2026-12-25 13:15",
+     "arrivalDate": "2026-12-25 15:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "45",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9271424",
+     "departureTripId": "22101",
+     "departureTime": "14:15",
+     "arrivalTime": "16:45",
+     "departureDate": "2026-12-25 14:15",
+     "arrivalDate": "2026-12-25 16:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9270668",
+     "departureTripId": "20206",
+     "departureTime": "15:00",
+     "arrivalTime": "17:20",
+     "departureDate": "2026-12-25 15:00",
+     "arrivalDate": "2026-12-25 17:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9269407",
+     "departureTripId": "15301",
+     "departureTime": "16:00",
+     "arrivalTime": "18:15",
+     "departureDate": "2026-12-25 16:00",
+     "arrivalDate": "2026-12-25 18:15",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9268297",
+     "departureTripId": "12512",
+     "departureTime": "16:00",
+     "arrivalTime": "18:30",
+     "departureDate": "2026-12-25 16:00",
+     "arrivalDate": "2026-12-25 18:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9497981",
+     "departureTripId": "15315",
+     "departureTime": "16:45",
+     "arrivalTime": "19:15",
+     "departureDate": "2026-12-25 16:45",
+     "arrivalDate": "2026-12-25 19:15",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9513267",
+     "departureTripId": "03606",
+     "departureTime": "17:00",
+     "arrivalTime": "19:20",
+     "departureDate": "2026-12-25 17:00",
+     "arrivalDate": "2026-12-25 19:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9271037",
+     "departureTripId": "20901",
+     "departureTime": "17:15",
+     "arrivalTime": "19:55",
+     "departureDate": "2026-12-25 17:15",
+     "arrivalDate": "2026-12-25 19:55",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9270741",
+     "departureTripId": "20220",
+     "departureTime": "17:30",
+     "arrivalTime": "19:45",
+     "departureDate": "2026-12-25 17:30",
+     "arrivalDate": "2026-12-25 19:45",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9276586",
+     "departureTripId": "89105",
+     "departureTime": "17:45",
+     "arrivalTime": "20:15",
+     "departureDate": "2026-12-25 17:45",
+     "arrivalDate": "2026-12-25 20:15",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9269767",
+     "departureTripId": "15603",
+     "departureTime": "18:15",
+     "arrivalTime": "20:35",
+     "departureDate": "2026-12-25 18:15",
+     "arrivalDate": "2026-12-25 20:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "25",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9271498",
+     "departureTripId": "22105",
+     "departureTime": "18:45",
+     "arrivalTime": "21:05",
+     "departureDate": "2026-12-25 18:45",
+     "arrivalDate": "2026-12-25 21:05",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9269636",
+     "departureTripId": "15313",
+     "departureTime": "19:00",
+     "arrivalTime": "21:29",
+     "departureDate": "2026-12-25 19:00",
+     "arrivalDate": "2026-12-25 21:29",
+     "travelTime": "02h 29m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9266784",
+     "departureTripId": "06903",
+     "departureTime": "19:30",
+     "arrivalTime": "21:50",
+     "departureDate": "2026-12-25 19:30",
+     "arrivalDate": "2026-12-25 21:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9521902",
+     "departureTripId": "06804",
+     "departureTime": "19:30",
+     "arrivalTime": "22:00",
+     "departureDate": "2026-12-25 19:30",
+     "arrivalDate": "2026-12-25 22:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9263187",
+     "departureTripId": "01907",
+     "departureTime": "20:00",
+     "arrivalTime": "22:45",
+     "departureDate": "2026-12-25 20:00",
+     "arrivalDate": "2026-12-25 22:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-25",
+     "scheduleId": "9739041",
+     "departureTripId": "06201",
+     "departureTime": "22:00",
+     "arrivalTime": "00:45",
+     "departureDate": "2026-12-25 22:00",
+     "arrivalDate": "2026-12-26 00:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "91",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ],
+   "next": [
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-26 02:15",
+     "arrivalDate": "2026-12-26 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "direction": "coi_lis",
+  "date": "2026-12-26",
+  "response": {
+   "status": 200,
+   "from": {
+    "id": "200",
+    "name": "Coimbra",
+    "stops": []
+   },
+   "to": {
+    "id": "L1",
+    "name": "LISBOA",
+    "stops": []
+   },
+   "outgoing": [
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-26 02:15",
+     "arrivalDate": "2026-12-26 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9267927",
+     "departureTripId": "11101",
+     "departureTime": "06:00",
+     "arrivalTime": "08:20",
+     "departureDate": "2026-12-26 06:00",
+     "arrivalDate": "2026-12-26 08:20",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9370403",
+     "departureTripId": "22602",
+     "departureTime": "07:00",
+     "arrivalTime": "09:35",
+     "departureDate": "2026-12-26 07:00",
+     "arrivalDate": "2026-12-26 09:35",
+     "travelTime": "02h 35m",
+     "distance": 208,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9270641",
+     "departureTripId": "20202",
+     "departureTime": "07:30",
+     "arrivalTime": "09:50",
+     "departureDate": "2026-12-26 07:30",
+     "arrivalDate": "2026-12-26 09:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9269447",
+     "departureTripId": "15305",
+     "departureTime": "08:00",
+     "arrivalTime": "10:20",
+     "departureDate": "2026-12-26 08:00",
+     "arrivalDate": "2026-12-26 10:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9269324",
+     "departureTripId": "15101",
+     "departureTime": "08:15",
+     "arrivalTime": "10:45",
+     "departureDate": "2026-12-26 08:15",
+     "arrivalDate": "2026-12-26 10:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9263124",
+     "departureTripId": "01901",
+     "departureTime": "08:45",
+     "arrivalTime": "11:15",
+     "departureDate": "2026-12-26 08:45",
+     "arrivalDate": "2026-12-26 11:15",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9271473",
+     "departureTripId": "22103",
+     "departureTime": "09:00",
+     "arrivalTime": "11:30",
+     "departureDate": "2026-12-26 09:00",
+     "arrivalDate": "2026-12-26 11:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9515296",
+     "departureTripId": "02801",
+     "departureTime": "09:30",
+     "arrivalTime": "11:50",
+     "departureDate": "2026-12-26 09:30",
+     "arrivalDate": "2026-12-26 11:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9276166",
+     "departureTripId": "88201",
+     "departureTime": "09:30",
+     "arrivalTime": "12:00",
+     "departureDate": "2026-12-26 09:30",
+     "arrivalDate": "2026-12-26 12:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9269576",
+     "departureTripId": "15311",
+     "departureTime": "10:00",
+     "arrivalTime": "12:20",
+     "departureDate": "2026-12-26 10:00",
+     "arrivalDate": "2026-12-26 12:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9266674",
+     "departureTripId": "06901",
+     "departureTime": "10:15",
+     "arrivalTime": "12:45",
+     "departureDate": "2026-12-26 10:15",
+     "arrivalDate": "2026-12-26 12:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9276526",
+     "departureTripId": "89101",
+     "departureTime": "10:30",
+     "arrivalTime": "13:00",
+     "departureDate": "2026-12-26 10:30",
+     "arrivalDate": "2026-12-26 13:00",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9277190",
+     "departureTripId": "89802",
+     "departureTime": "10:45",
+     "arrivalTime": "13:25",
+     "departureDate": "2026-12-26 10:45",
+     "arrivalDate": "2026-12-26 13:25",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "72",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9269147",
+     "departureTripId": "14602",
+     "departureTime": "11:15",
+     "arrivalTime": "13:35",
+     "departureDate": "2026-12-26 11:15",
+     "arrivalDate": "2026-12-26 13:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "24",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9516611",
+     "departureTripId": "02803",
+     "departureTime": "12:15",
+     "arrivalTime": "14:35",
+     "departureDate": "2026-12-26 12:15",
+     "arrivalDate": "2026-12-26 14:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9270609",
+     "departureTripId": "20102",
+     "departureTime": "12:15",
+     "arrivalTime": "14:45",
+     "departureDate": "2026-12-26 12:15",
+     "arrivalDate": "2026-12-26 14:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9510425",
+     "departureTripId": "87202",
+     "departureTime": "13:00",
+     "arrivalTime": "15:30",
+     "departureDate": "2026-12-26 13:00",
+     "arrivalDate": "2026-12-26 15:30",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9274800",
+     "departureTripId": "32102",
+     "departureTime": "13:15",
+     "arrivalTime": "15:45",
+     "departureDate": "2026-12-26 13:15",
+     "arrivalDate": "2026-12-26 15:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "45",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9271424",
+     "departureTripId": "22101",
+     "departureTime": "14:15",
+     "arrivalTime": "16:45",
+     "departureDate": "2026-12-26 14:15",
+     "arrivalDate": "2026-12-26 16:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9270668",
+     "departureTripId": "20206",
+     "departureTime": "15:00",
+     "arrivalTime": "17:20",
+     "departureDate": "2026-12-26 15:00",
+     "arrivalDate": "2026-12-26 17:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9269407",
+     "departureTripId": "15301",
+     "departureTime": "16:00",
+     "arrivalTime": "18:15",
+     "departureDate": "2026-12-26 16:00",
+     "arrivalDate": "2026-12-26 18:15",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9268297",
+     "departureTripId": "12512",
+     "departureTime": "16:00",
+     "arrivalTime": "18:30",
+     "departureDate": "2026-12-26 16:00",
+     "arrivalDate": "2026-12-26 18:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9497981",
+     "departureTripId": "15315",
+     "departureTime": "16:45",
+     "arrivalTime": "19:15",
+     "departureDate": "2026-12-26 16:45",
+     "arrivalDate": "2026-12-26 19:15",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9513267",
+     "departureTripId": "03606",
+     "departureTime": "17:00",
+     "arrivalTime": "19:20",
+     "departureDate": "2026-12-26 17:00",
+     "arrivalDate": "2026-12-26 19:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9271037",
+     "departureTripId": "20901",
+     "departureTime": "17:15",
+     "arrivalTime": "19:55",
+     "departureDate": "2026-12-26 17:15",
+     "arrivalDate": "2026-12-26 19:55",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9270741",
+     "departureTripId": "20220",
+     "departureTime": "17:30",
+     "arrivalTime": "19:45",
+     "departureDate": "2026-12-26 17:30",
+     "arrivalDate": "2026-12-26 19:45",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9276586",
+     "departureTripId": "89105",
+     "departureTime": "17:45",
+     "arrivalTime": "20:15",
+     "departureDate": "2026-12-26 17:45",
+     "arrivalDate": "2026-12-26 20:15",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9269767",
+     "departureTripId": "15603",
+     "departureTime": "18:15",
+     "arrivalTime": "20:35",
+     "departureDate": "2026-12-26 18:15",
+     "arrivalDate": "2026-12-26 20:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "25",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9271498",
+     "departureTripId": "22105",
+     "departureTime": "18:45",
+     "arrivalTime": "21:05",
+     "departureDate": "2026-12-26 18:45",
+     "arrivalDate": "2026-12-26 21:05",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9269636",
+     "departureTripId": "15313",
+     "departureTime": "19:00",
+     "arrivalTime": "21:29",
+     "departureDate": "2026-12-26 19:00",
+     "arrivalDate": "2026-12-26 21:29",
+     "travelTime": "02h 29m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9266784",
+     "departureTripId": "06903",
+     "departureTime": "19:30",
+     "arrivalTime": "21:50",
+     "departureDate": "2026-12-26 19:30",
+     "arrivalDate": "2026-12-26 21:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9521902",
+     "departureTripId": "06804",
+     "departureTime": "19:30",
+     "arrivalTime": "22:00",
+     "departureDate": "2026-12-26 19:30",
+     "arrivalDate": "2026-12-26 22:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9263187",
+     "departureTripId": "01907",
+     "departureTime": "20:00",
+     "arrivalTime": "22:45",
+     "departureDate": "2026-12-26 20:00",
+     "arrivalDate": "2026-12-26 22:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-26",
+     "scheduleId": "9739041",
+     "departureTripId": "06201",
+     "departureTime": "22:00",
+     "arrivalTime": "00:45",
+     "departureDate": "2026-12-26 22:00",
+     "arrivalDate": "2026-12-27 00:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "91",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ],
+   "next": [
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-27 02:15",
+     "arrivalDate": "2026-12-27 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "direction": "coi_lis",
+  "date": "2026-12-27",
+  "response": {
+   "status": 200,
+   "from": {
+    "id": "200",
+    "name": "Coimbra",
+    "stops": []
+   },
+   "to": {
+    "id": "L1",
+    "name": "LISBOA",
+    "stops": []
+   },
+   "outgoing": [
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-27 02:15",
+     "arrivalDate": "2026-12-27 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9267927",
+     "departureTripId": "11101",
+     "departureTime": "06:00",
+     "arrivalTime": "08:20",
+     "departureDate": "2026-12-27 06:00",
+     "arrivalDate": "2026-12-27 08:20",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9370403",
+     "departureTripId": "22602",
+     "departureTime": "07:00",
+     "arrivalTime": "09:35",
+     "departureDate": "2026-12-27 07:00",
+     "arrivalDate": "2026-12-27 09:35",
+     "travelTime": "02h 35m",
+     "distance": 208,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9270641",
+     "departureTripId": "20202",
+     "departureTime": "07:30",
+     "arrivalTime": "09:50",
+     "departureDate": "2026-12-27 07:30",
+     "arrivalDate": "2026-12-27 09:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9263124",
+     "departureTripId": "01901",
+     "departureTime": "08:45",
+     "arrivalTime": "11:15",
+     "departureDate": "2026-12-27 08:45",
+     "arrivalDate": "2026-12-27 11:15",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9271473",
+     "departureTripId": "22103",
+     "departureTime": "09:00",
+     "arrivalTime": "11:30",
+     "departureDate": "2026-12-27 09:00",
+     "arrivalDate": "2026-12-27 11:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9515296",
+     "departureTripId": "02801",
+     "departureTime": "09:30",
+     "arrivalTime": "11:50",
+     "departureDate": "2026-12-27 09:30",
+     "arrivalDate": "2026-12-27 11:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9276166",
+     "departureTripId": "88201",
+     "departureTime": "09:30",
+     "arrivalTime": "12:00",
+     "departureDate": "2026-12-27 09:30",
+     "arrivalDate": "2026-12-27 12:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269576",
+     "departureTripId": "15311",
+     "departureTime": "10:00",
+     "arrivalTime": "12:20",
+     "departureDate": "2026-12-27 10:00",
+     "arrivalDate": "2026-12-27 12:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9266674",
+     "departureTripId": "06901",
+     "departureTime": "10:15",
+     "arrivalTime": "12:45",
+     "departureDate": "2026-12-27 10:15",
+     "arrivalDate": "2026-12-27 12:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9276526",
+     "departureTripId": "89101",
+     "departureTime": "10:30",
+     "arrivalTime": "13:00",
+     "departureDate": "2026-12-27 10:30",
+     "arrivalDate": "2026-12-27 13:00",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269385",
+     "departureTripId": "15105",
+     "departureTime": "10:45",
+     "arrivalTime": "13:15",
+     "departureDate": "2026-12-27 10:45",
+     "arrivalDate": "2026-12-27 13:15",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Domingos ou (2as se feriado)",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9277190",
+     "departureTripId": "89802",
+     "departureTime": "10:45",
+     "arrivalTime": "13:25",
+     "departureDate": "2026-12-27 10:45",
+     "arrivalDate": "2026-12-27 13:25",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "72",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269147",
+     "departureTripId": "14602",
+     "departureTime": "11:15",
+     "arrivalTime": "13:35",
+     "departureDate": "2026-12-27 11:15",
+     "arrivalDate": "2026-12-27 13:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "24",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9516611",
+     "departureTripId": "02803",
+     "departureTime": "12:15",
+     "arrivalTime": "14:35",
+     "departureDate": "2026-12-27 12:15",
+     "arrivalDate": "2026-12-27 14:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9270609",
+     "departureTripId": "20102",
+     "departureTime": "12:15",
+     "arrivalTime": "14:45",
+     "departureDate": "2026-12-27 12:15",
+     "arrivalDate": "2026-12-27 14:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9510425",
+     "departureTripId": "87202",
+     "departureTime": "13:00",
+     "arrivalTime": "15:30",
+     "departureDate": "2026-12-27 13:00",
+     "arrivalDate": "2026-12-27 15:30",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9271424",
+     "departureTripId": "22101",
+     "departureTime": "14:15",
+     "arrivalTime": "16:45",
+     "departureDate": "2026-12-27 14:15",
+     "arrivalDate": "2026-12-27 16:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9270668",
+     "departureTripId": "20206",
+     "departureTime": "15:00",
+     "arrivalTime": "17:20",
+     "departureDate": "2026-12-27 15:00",
+     "arrivalDate": "2026-12-27 17:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269407",
+     "departureTripId": "15301",
+     "departureTime": "16:00",
+     "arrivalTime": "18:15",
+     "departureDate": "2026-12-27 16:00",
+     "arrivalDate": "2026-12-27 18:15",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9268297",
+     "departureTripId": "12512",
+     "departureTime": "16:00",
+     "arrivalTime": "18:30",
+     "departureDate": "2026-12-27 16:00",
+     "arrivalDate": "2026-12-27 18:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9497981",
+     "departureTripId": "15315",
+     "departureTime": "16:45",
+     "arrivalTime": "19:15",
+     "departureDate": "2026-12-27 16:45",
+     "arrivalDate": "2026-12-27 19:15",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9271037",
+     "departureTripId": "20901",
+     "departureTime": "17:15",
+     "arrivalTime": "19:55",
+     "departureDate": "2026-12-27 17:15",
+     "arrivalDate": "2026-12-27 19:55",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9270741",
+     "departureTripId": "20220",
+     "departureTime": "17:30",
+     "arrivalTime": "19:45",
+     "departureDate": "2026-12-27 17:30",
+     "arrivalDate": "2026-12-27 19:45",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9276586",
+     "departureTripId": "89105",
+     "departureTime": "17:45",
+     "arrivalTime": "20:15",
+     "departureDate": "2026-12-27 17:45",
+     "arrivalDate": "2026-12-27 20:15",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70A",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9271498",
+     "departureTripId": "22105",
+     "departureTime": "18:45",
+     "arrivalTime": "21:05",
+     "departureDate": "2026-12-27 18:45",
+     "arrivalDate": "2026-12-27 21:05",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269636",
+     "departureTripId": "15313",
+     "departureTime": "19:00",
+     "arrivalTime": "21:29",
+     "departureDate": "2026-12-27 19:00",
+     "arrivalDate": "2026-12-27 21:29",
+     "travelTime": "02h 29m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9266784",
+     "departureTripId": "06903",
+     "departureTime": "19:30",
+     "arrivalTime": "21:50",
+     "departureDate": "2026-12-27 19:30",
+     "arrivalDate": "2026-12-27 21:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269851",
+     "departureTripId": "15801",
+     "departureTime": "19:30",
+     "arrivalTime": "21:50",
+     "departureDate": "2026-12-27 19:30",
+     "arrivalDate": "2026-12-27 21:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Domingos ou (2as se feriado)",
+     "busNumber": "55",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9521902",
+     "departureTripId": "06804",
+     "departureTime": "19:30",
+     "arrivalTime": "22:00",
+     "departureDate": "2026-12-27 19:30",
+     "arrivalDate": "2026-12-27 22:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269354",
+     "departureTripId": "15103",
+     "departureTime": "20:00",
+     "arrivalTime": "22:30",
+     "departureDate": "2026-12-27 20:00",
+     "arrivalDate": "2026-12-27 22:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Domingos ou (2as se feriado)",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9263187",
+     "departureTripId": "01907",
+     "departureTime": "20:00",
+     "arrivalTime": "22:45",
+     "departureDate": "2026-12-27 20:00",
+     "arrivalDate": "2026-12-27 22:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269416",
+     "departureTripId": "15303",
+     "departureTime": "20:15",
+     "arrivalTime": "22:35",
+     "departureDate": "2026-12-27 20:15",
+     "arrivalDate": "2026-12-27 22:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "6as ou (5as se vespera de feriado), Domingos ou (2as se feriado)",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9264100",
+     "departureTripId": "02705",
+     "departureTime": "20:15",
+     "arrivalTime": "23:15",
+     "departureDate": "2026-12-27 20:15",
+     "arrivalDate": "2026-12-27 23:15",
+     "travelTime": "03h",
+     "distance": 220,
+     "transfersCount": 0,
+     "stopsCount": 3,
+     "frequency": "6as ou (5as se vespera de feriado), Domingos ou (2as se feriado)",
+     "busNumber": "5",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269839",
+     "departureTripId": "15605",
+     "departureTime": "21:00",
+     "arrivalTime": "23:20",
+     "departureDate": "2026-12-27 21:00",
+     "arrivalDate": "2026-12-27 23:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Domingos ou (2as se feriado)",
+     "busNumber": "25",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9276620",
+     "departureTripId": "89107",
+     "departureTime": "21:15",
+     "arrivalTime": "23:45",
+     "departureDate": "2026-12-27 21:15",
+     "arrivalDate": "2026-12-27 23:45",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Domingos ou (2as se feriado)",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9267935",
+     "departureTripId": "11111",
+     "departureTime": "21:15",
+     "arrivalTime": "00:00",
+     "departureDate": "2026-12-27 21:15",
+     "arrivalDate": "2026-12-28 00:00",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "6as ou (5as se vespera de feriado), Domingos ou (2as se feriado)",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9269499",
+     "departureTripId": "15307",
+     "departureTime": "22:00",
+     "arrivalTime": "00:20",
+     "departureDate": "2026-12-27 22:00",
+     "arrivalDate": "2026-12-28 00:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "6as ou (5as se vespera de feriado), Domingos ou (2as se feriado)",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "scheduleId": "9739041",
+     "departureTripId": "06201",
+     "departureTime": "22:00",
+     "arrivalTime": "00:45",
+     "departureDate": "2026-12-27 22:00",
+     "arrivalDate": "2026-12-28 00:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "91",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ],
+   "next": [
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-28 02:15",
+     "arrivalDate": "2026-12-28 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "direction": "coi_lis",
+  "date": "2026-12-28",
+  "response": {
+   "status": 200,
+   "from": {
+    "id": "200",
+    "name": "Coimbra",
+    "stops": []
+   },
+   "to": {
+    "id": "L1",
+    "name": "LISBOA",
+    "stops": []
+   },
+   "outgoing": [
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-28 02:15",
+     "arrivalDate": "2026-12-28 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9267927",
+     "departureTripId": "11101",
+     "departureTime": "06:00",
+     "arrivalTime": "08:20",
+     "departureDate": "2026-12-28 06:00",
+     "arrivalDate": "2026-12-28 08:20",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9370403",
+     "departureTripId": "22602",
+     "departureTime": "07:00",
+     "arrivalTime": "09:35",
+     "departureDate": "2026-12-28 07:00",
+     "arrivalDate": "2026-12-28 09:35",
+     "travelTime": "02h 35m",
+     "distance": 208,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9270641",
+     "departureTripId": "20202",
+     "departureTime": "07:30",
+     "arrivalTime": "09:50",
+     "departureDate": "2026-12-28 07:30",
+     "arrivalDate": "2026-12-28 09:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9269447",
+     "departureTripId": "15305",
+     "departureTime": "08:00",
+     "arrivalTime": "10:20",
+     "departureDate": "2026-12-28 08:00",
+     "arrivalDate": "2026-12-28 10:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9269324",
+     "departureTripId": "15101",
+     "departureTime": "08:15",
+     "arrivalTime": "10:45",
+     "departureDate": "2026-12-28 08:15",
+     "arrivalDate": "2026-12-28 10:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9263124",
+     "departureTripId": "01901",
+     "departureTime": "08:45",
+     "arrivalTime": "11:15",
+     "departureDate": "2026-12-28 08:45",
+     "arrivalDate": "2026-12-28 11:15",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9271473",
+     "departureTripId": "22103",
+     "departureTime": "09:00",
+     "arrivalTime": "11:30",
+     "departureDate": "2026-12-28 09:00",
+     "arrivalDate": "2026-12-28 11:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9515296",
+     "departureTripId": "02801",
+     "departureTime": "09:30",
+     "arrivalTime": "11:50",
+     "departureDate": "2026-12-28 09:30",
+     "arrivalDate": "2026-12-28 11:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9276166",
+     "departureTripId": "88201",
+     "departureTime": "09:30",
+     "arrivalTime": "12:00",
+     "departureDate": "2026-12-28 09:30",
+     "arrivalDate": "2026-12-28 12:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9269576",
+     "departureTripId": "15311",
+     "departureTime": "10:00",
+     "arrivalTime": "12:20",
+     "departureDate": "2026-12-28 10:00",
+     "arrivalDate": "2026-12-28 12:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9266674",
+     "departureTripId": "06901",
+     "departureTime": "10:15",
+     "arrivalTime": "12:45",
+     "departureDate": "2026-12-28 10:15",
+     "arrivalDate": "2026-12-28 12:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9276526",
+     "departureTripId": "89101",
+     "departureTime": "10:30",
+     "arrivalTime": "13:00",
+     "departureDate": "2026-12-28 10:30",
+     "arrivalDate": "2026-12-28 13:00",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9277190",
+     "departureTripId": "89802",
+     "departureTime": "10:45",
+     "arrivalTime": "13:25",
+     "departureDate": "2026-12-28 10:45",
+     "arrivalDate": "2026-12-28 13:25",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "72",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9269147",
+     "departureTripId": "14602",
+     "departureTime": "11:15",
+     "arrivalTime": "13:35",
+     "departureDate": "2026-12-28 11:15",
+     "arrivalDate": "2026-12-28 13:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "24",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9516611",
+     "departureTripId": "02803",
+     "departureTime": "12:15",
+     "arrivalTime": "14:35",
+     "departureDate": "2026-12-28 12:15",
+     "arrivalDate": "2026-12-28 14:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9270609",
+     "departureTripId": "20102",
+     "departureTime": "12:15",
+     "arrivalTime": "14:45",
+     "departureDate": "2026-12-28 12:15",
+     "arrivalDate": "2026-12-28 14:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9510425",
+     "departureTripId": "87202",
+     "departureTime": "13:00",
+     "arrivalTime": "15:30",
+     "departureDate": "2026-12-28 13:00",
+     "arrivalDate": "2026-12-28 15:30",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9274800",
+     "departureTripId": "32102",
+     "departureTime": "13:15",
+     "arrivalTime": "15:45",
+     "departureDate": "2026-12-28 13:15",
+     "arrivalDate": "2026-12-28 15:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "45",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9271424",
+     "departureTripId": "22101",
+     "departureTime": "14:15",
+     "arrivalTime": "16:45",
+     "departureDate": "2026-12-28 14:15",
+     "arrivalDate": "2026-12-28 16:45",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9270668",
+     "departureTripId": "20206",
+     "departureTime": "15:00",
+     "arrivalTime": "17:20",
+     "departureDate": "2026-12-28 15:00",
+     "arrivalDate": "2026-12-28 17:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9269407",
+     "departureTripId": "15301",
+     "departureTime": "16:00",
+     "arrivalTime": "18:15",
+     "departureDate": "2026-12-28 16:00",
+     "arrivalDate": "2026-12-28 18:15",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9268297",
+     "departureTripId": "12512",
+     "departureTime": "16:00",
+     "arrivalTime": "18:30",
+     "departureDate": "2026-12-28 16:00",
+     "arrivalDate": "2026-12-28 18:30",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9497981",
+     "departureTripId": "15315",
+     "departureTime": "16:45",
+     "arrivalTime": "19:15",
+     "departureDate": "2026-12-28 16:45",
+     "arrivalDate": "2026-12-28 19:15",
+     "travelTime": "02h 30m",
+     "distance": 212,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9513267",
+     "departureTripId": "03606",
+     "departureTime": "17:00",
+     "arrivalTime": "19:20",
+     "departureDate": "2026-12-28 17:00",
+     "arrivalDate": "2026-12-28 19:20",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9271037",
+     "departureTripId": "20901",
+     "departureTime": "17:15",
+     "arrivalTime": "19:55",
+     "departureDate": "2026-12-28 17:15",
+     "arrivalDate": "2026-12-28 19:55",
+     "travelTime": "02h 40m",
+     "distance": 214,
+     "transfersCount": 0,
+     "stopsCount": 2,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9270741",
+     "departureTripId": "20220",
+     "departureTime": "17:30",
+     "arrivalTime": "19:45",
+     "departureDate": "2026-12-28 17:30",
+     "arrivalDate": "2026-12-28 19:45",
+     "travelTime": "02h 15m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9276586",
+     "departureTripId": "89105",
+     "departureTime": "17:45",
+     "arrivalTime": "20:15",
+     "departureDate": "2026-12-28 17:45",
+     "arrivalDate": "2026-12-28 20:15",
+     "travelTime": "02h 30m",
+     "distance": 207,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "70",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9269767",
+     "departureTripId": "15603",
+     "departureTime": "18:15",
+     "arrivalTime": "20:35",
+     "departureDate": "2026-12-28 18:15",
+     "arrivalDate": "2026-12-28 20:35",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Excepto Domingos ou (2as se feriado)",
+     "busNumber": "25",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9271498",
+     "departureTripId": "22105",
+     "departureTime": "18:45",
+     "arrivalTime": "21:05",
+     "departureDate": "2026-12-28 18:45",
+     "arrivalDate": "2026-12-28 21:05",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "21",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9269636",
+     "departureTripId": "15313",
+     "departureTime": "19:00",
+     "arrivalTime": "21:29",
+     "departureDate": "2026-12-28 19:00",
+     "arrivalDate": "2026-12-28 21:29",
+     "travelTime": "02h 29m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "2",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9266784",
+     "departureTripId": "06903",
+     "departureTime": "19:30",
+     "arrivalTime": "21:50",
+     "departureDate": "2026-12-28 19:30",
+     "arrivalDate": "2026-12-28 21:50",
+     "travelTime": "02h 20m",
+     "distance": 204,
+     "transfersCount": 0,
+     "stopsCount": 0,
+     "frequency": "Diariamente",
+     "busNumber": "23",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": true,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9521902",
+     "departureTripId": "06804",
+     "departureTime": "19:30",
+     "arrivalTime": "22:00",
+     "departureDate": "2026-12-28 19:30",
+     "arrivalDate": "2026-12-28 22:00",
+     "travelTime": "02h 30m",
+     "distance": 210,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "20",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9263187",
+     "departureTripId": "01907",
+     "departureTime": "20:00",
+     "arrivalTime": "22:45",
+     "departureDate": "2026-12-28 20:00",
+     "arrivalDate": "2026-12-28 22:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "scheduleId": "9739041",
+     "departureTripId": "06201",
+     "departureTime": "22:00",
+     "arrivalTime": "00:45",
+     "departureDate": "2026-12-28 22:00",
+     "arrivalDate": "2026-12-29 00:45",
+     "travelTime": "02h 45m",
+     "distance": 218,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "91",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ],
+   "next": [
+    {
+     "date": "2026-12-29",
+     "scheduleId": "9266109",
+     "departureTripId": "06203",
+     "departureTime": "02:15",
+     "arrivalTime": "04:35",
+     "departureDate": "2026-12-29 02:15",
+     "arrivalDate": "2026-12-29 04:35",
+     "travelTime": "02h 20m",
+     "distance": 205,
+     "transfersCount": 0,
+     "stopsCount": 1,
+     "frequency": "Diariamente",
+     "busNumber": "11",
+     "carrier": "Rede Expressos",
+     "isPrime": false,
+     "isFaster": false,
+     "from": {
+      "id": "200",
+      "name": "Coimbra"
+     },
+     "to": {
+      "id": "1",
+      "name": "Lisboa (Sete Rios)"
+     }
+    }
+   ]
+  }
+ }
+]

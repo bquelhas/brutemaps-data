@@ -18,6 +18,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | V. N. de Famalicão (MobiAve) | https://bquelhas.github.io/brutemaps-data/gtfs/famalicao/famalicao.zip | 20 abr 2026 – 31 dez 2026* |
 | Metrobus do Metro Mondego (Coimbra – Lousã – Serpins) | https://bquelhas.github.io/brutemaps-data/gtfs/metro-mondego/metro-mondego.zip | 10 set 2026 – 31 mar 2027 |
 | metroBus do Porto (M1 Casa da Música – Império) | https://bquelhas.github.io/brutemaps-data/gtfs/metrobus-porto/metrobus-porto.zip | 20 abr 2026 – 31 mar 2027 |
+| Rede Expressos (Lisboa Sete Rios ↔ Porto Campanhã; Lisboa ↔ Coimbra; recolha pessoal do site) | https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip | 22 dez 2026 – 22 jan 2027 |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
 
@@ -56,6 +57,11 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 - **SMTUC:** recurso zip mais recente do dataset dados.gov.pt (GTFS estático, sem `calendar.txt`; licença não especificada — no Transitous usa-se `mdb-2851`).
 - **Minho (5 feeds):** recursos das versões mais recentes no **Minho Access Point** (CC-BY 4.0);
   o build limpa parent_stations inexistentes (Guimabus `GUI466`), inteiros em float e tarifários.
+- **Rede Expressos:** recolha pessoal do site `rede-expressos.pt` (API de pesquisa do site, não é
+  feed oficial; sem relação com a empresa). Lisboa (Sete Rios) ↔ Porto (Campanhã) de 22 dez 2026 a
+  22 jan 2027, com paragens intermédias e horários por troço; Lisboa ↔ Coimbra de 22 a 28 dez 2026;
+  agências Rede Expressos, RENEX e Mundial Turismo; `shapes` OSRM. Validação MobilityData 9.0.1:
+  0 erros, 2 avisos (paragens longe do shape OSRM e cobertura de 7 dias). Para actualizar: `gtfs/rede-expressos/scrape.py` (Chrome com perfil persistente para passar o Cloudflare).
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.
@@ -67,7 +73,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 ## Licença
 Os traçados e as paragens vêm do OpenStreetMap: estes feeds são distribuídos sob a
 [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/), © contribuidores do OpenStreetMap.
-Horários: Metro Mondego e Metro do Porto (informação pública ao passageiro). Se algum operador pedir, o feed sai.
+Horários: Metro Mondego e Metro do Porto (informação pública ao passageiro). Rede Expressos: recolha pessoal do site público, não oficial. Se algum operador pedir, o feed sai.
 
 ## Validação
 Validador da MobilityData 8.0.1: Metro Mondego sem avisos; metroBus do Porto com 1 aviso
