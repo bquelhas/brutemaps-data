@@ -145,6 +145,17 @@
    ]
   },
   {
+   "id": "rede-expressos",
+   "name": "Rede Expressos",
+   "licence": "recolha pessoal (site Rede Expressos)",
+   "bbox": [
+    38.7419,
+    -9.1661,
+    41.1517,
+    -8.4376
+   ]
+  },
+  {
    "id": "metrobus-porto",
    "name": "Metrobus do Porto",
    "licence": "ODbL (OpenStreetMap) + horário Metro do Porto",

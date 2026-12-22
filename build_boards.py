@@ -59,6 +59,10 @@ NETWORKS = [
     dict(id="rmtejo-ii", name="RMTejo II", licence="CC-BY 4.0 (TML GO Hub)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rmtejo-ii/rmtejo-ii.zip",
          trips=True),
+    # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (Lisboa-Porto e Lisboa-Coimbra).
+    dict(id="rede-expressos", name="Rede Expressos", licence="recolha pessoal (site Rede Expressos)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip",
+         trips=True),
     # boards com gerador próprio (não vêm de GTFS): o board é mantido no repo e este script só o
     # mantém no índex. Sem isto a atualização diária apagava-os do índex (aconteceu ao M1).
     dict(id="metrobus-porto", name="Metrobus do Porto", licence="ODbL (OpenStreetMap) + horário Metro do Porto",
