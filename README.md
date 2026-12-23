@@ -54,3 +54,12 @@ curl -s https://bquelhas.github.io/brutemaps-data/boards/metrobus-porto/meta.jso
 diferentes** (uma aresta de Voronoi = uma linha, não o contorno de cada polígono, que duplicava as
 linhas partilhadas) e uma etiqueta por zona. **Aproximadas** — a fronteira oficial é entre paragens,
 não uma linha no terreno.
+
+## Horários por cidade (`packs/`)
+`build_packs.py` (às segundas, `.github/workflows/packs.yml`) junta os GTFS de uma cidade num só ficheiro com
+quatro semanas de horários, para calcular viagens no próprio aparelho: `packs/index.json` (datas, tamanho,
+sha256, fontes) e `packs/<cidade>.rpk.gz`. Só entram fontes com licença aberta. Se uma falhar ou encolher
+muito, fica publicado o pacote anterior.
+
+Porto: STCP (**CC0**), Metro do Porto (**CC BY 4.0**), UNIR / Transportes Metropolitanos do Porto (**CC BY 4.0**),
+Metrobus (**ODbL**, traçado © OpenStreetMap contributors). Os dados são dos operadores; aqui só mudam de formato.
