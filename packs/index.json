@@ -1,0 +1,45 @@
+{
+ "porto": {
+  "ficheiro": "porto.rpk.gz",
+  "zona": [
+   40.95,
+   -8.8,
+   41.42,
+   -8.3
+  ],
+  "de": 20261222,
+  "ate": 20270118,
+  "bytes": 2756744,
+  "sha256": "b6f32e307542fa9145c8c48ae8859d611f4ee15c7e0e72e3223d37145a2976cf",
+  "paragens": 12683,
+  "viagens": 29666,
+  "viagens_por_fonte": {
+   "stcp": 12640,
+   "metro-porto": 2941,
+   "metrobus-porto": 274,
+   "unir": 13811
+  },
+  "fontes": [
+   {
+    "id": "stcp",
+    "nome": "STCP",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "metro-porto",
+    "nome": "Metro do Porto",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "metrobus-porto",
+    "nome": "Metro do Porto; traçado © OpenStreetMap contributors",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "unir",
+    "nome": "Transportes Metropolitanos do Porto (UNIR)",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ }
+}
