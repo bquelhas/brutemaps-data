@@ -12,8 +12,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      # se uma fonte falhar, para aqui e fica publicado o pacote anterior
-      - run: python3 build_packs.py
+      # a zona que falhar fica com o pacote anterior; as outras publicam-se na mesma e o fim avisa
+      - id: horarios
+        run: python3 build_packs.py
+        continue-on-error: true
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -28,3 +30,6 @@ jobs:
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
           gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true
+      - name: Avisar se alguma zona ficou por atualizar
+        if: steps.horarios.outcome == 'failure'
+        run: exit 1

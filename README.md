@@ -63,3 +63,8 @@ muito, fica publicado o pacote anterior.
 
 Porto: STCP (**CC0**), Metro do Porto (**CC BY 4.0**), UNIR / Transportes Metropolitanos do Porto (**CC BY 4.0**),
 Metrobus (**ODbL**, traçado © OpenStreetMap contributors). Os dados são dos operadores; aqui só mudam de formato.
+
+Zonas: Porto, Lisboa, Minho, Coimbra, Aveiro, Tâmega e Sousa, Alto Tâmega, Médio Tejo, Trás-os-Montes e Madeira.
+`packs/<cidade>.paragens.json` traz só as paragens (`[nome, lat, lon, 1 se não for só autocarro]`), para o mapa.
+CP, Metro de Lisboa, SMTUC e TUB ficam de fora enquanto não houver autorização escrita. Uma zona que falhe não
+trava as outras.

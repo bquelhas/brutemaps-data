@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Horários de uma cidade num só ficheiro (`packs/<cidade>.rpk.gz`), para calcular viagens de
-transportes no próprio aparelho, sem servidor. Só GTFS com licença aberta. Só Python padrão.
+transportes no próprio aparelho, sem servidor. Só GTFS com licença aberta (CP, Metro de Lisboa,
+SMTUC e TUB só entram com autorização escrita). `<cidade>.paragens.json` = as paragens para o mapa. Só Python padrão.
 
   python3 build_packs.py [--de AAAAMMDD] [--dias N] [--zips PASTA] [--saida PASTA]
 
@@ -20,8 +21,77 @@ CIDADES = {
             ('unir', 'Transportes Metropolitanos do Porto (UNIR)', 'CC-BY-4.0', 'gtfs/unir/unir.zip'),
         ],
     },
+    'lisboa': {
+        'zona': (38.41, -9.5, 39.08, -8.45),
+        'fontes': [
+            ('carris', 'Carris - Companhia Carris de Ferro de Lisboa, S.A.', 'CC-BY-4.0', 'https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS'),
+            ('carris-metropolitana', 'TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.', 'CC-BY-4.0', 'https://api.carrismetropolitana.pt/v2/gtfs'),
+            ('fertagus', 'Fertagus, S.A.', 'CC-BY-4.0', 'https://www.fertagus.pt/GTFSTMLzip/Fertagus_GTFS.zip'),
+            ('mts', 'MTS - Metro, Transportes do Sul, S.A.', 'CC-BY-4.0', 'https://www.mts.pt/imt/MTS-20240129.zip'),
+            ('mobicascais', 'Cascais Próxima, E.M., S.A.', 'CC-BY-4.0', 'https://drive.usercontent.google.com/u/0/uc?id=13ucYiAJRtu-gXsLa02qKJrGOgDjbnUWX&export=download'),
+            ('transtejo-soflusa', 'Transtejo / Soflusa (TTSL)', 'CC-BY-4.0', 'gohub:Y4FLB/YYS70'),
+            ('tcb-barreiro', 'Serviços Municipalizados de Transportes Colectivos do Barreiro', 'CC-BY-4.0', 'https://backend.tcbarreiro.pt/download-gtfs'),
+        ],
+    },
+    'minho': {
+        'zona': (41.17, -8.9, 41.86, -7.73),
+        'fontes': [
+            ('cim-cavado-1', 'CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/b42515d8-f6c6-44dd-bba4-1756d675340a/download/gtfs_cav_9.4.2_20251120_l1.zip'),
+            ('cim-cavado-2', 'CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/655b4bec-3a0b-45ee-9805-89c0d9cacaab/download/gtfs_cav_v9.4.1_20251120_l2.zip'),
+            ('guimabus', 'Município de Guimarães / Guimabus', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/ee6d46e4-9f19-4f4a-ab93-1a3cd69df349/resource/8ccbc875-55ac-4adb-85e2-88294cd7e39e/download/xi_gmr_gtfs_complete.zip'),
+            ('barcelos', 'Município de Barcelos (TUBA)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/1842a15c-1aec-4f65-8e29-e57c8b4cbd74/resource/6221b66c-f160-45be-810d-0fb16aa7ab6f/download/11_gtfs_bcl_v4.4.1_20251120-tuba.zip'),
+            ('famalicao', 'Município de Vila Nova de Famalicão', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/fe6015e4-86c7-437a-8d31-10759fe21a1d/resource/f4c4f4c2-0397-41dc-98d3-6afd52bae32e/download/opengtfs_famalicao.zip'),
+            ('cim-ave', 'CIM do Ave / Associação de Municípios Pentágono Urbano', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/d4d6e951-1fb5-45f7-a36f-5484cc79a95d/resource/6c0214b5-cd48-40dd-b62e-47fcacce2af9/download/gtfs_ave_v9.13_20261103-2.zip'),
+        ],
+    },
+    'coimbra': {
+        'zona': (39.85, -8.91, 40.65, -7.69),
+        'fontes': [
+            ('metro-mondego', 'Metro Mondego, S.A.; AGIT (fonte oficial); feed limpo próprio', 'ODbL-1.0', 'gtfs/metro-mondego/metro-mondego.zip'),
+            ('sit-coimbra', 'Busway Coimbra, S.A. / CIM Região de Coimbra', 'CC-BY-4.0', 'https://gtfs.itbusway.eu/GTFS_SIT_Metropolitano.zip'),
+        ],
+    },
+    'aveiro': {
+        'zona': (40.14, -8.86, 41.05, -8.16),
+        'fontes': [
+            ('cira-aveiro', 'Busway CIRAVEIRO, S.A. / CIM Região de Aveiro', 'CC-BY-4.0', 'https://gtfs.itbusway.eu/GTFS_CIRA.zip'),
+        ],
+    },
+    'tamega-sousa': {
+        'zona': (40.92, -8.62, 41.52, -7.73),
+        'fontes': [
+            ('tamega-sousa', 'CIM Tâmega e Sousa / Município de Lousada (Transdev, Expressdiagram, Etapas Remotas, Rota da Razão)', 'CC-BY-4.0', 'gtfs/tamega-sousa/tamega-sousa.zip'),
+        ],
+    },
+    'alto-tamega': {
+        'vazios': 10,  # sem viagens ao fim de semana e feriados
+        'zona': (41.15, -8.09, 41.91, -7.15),
+        'fontes': [
+            ('flaviamobil', 'Autoridade de Transportes da CIM do Alto Tâmega e Barroso / Flaviamobil', 'CC-BY-4.0', 'gohub:QCY2N/1XTTM'),
+        ],
+    },
+    'medio-tejo': {
+        'zona': (39.23, -9.08, 40.02, -7.82),
+        'fontes': [
+            ('rmtejo-ii', 'CIM Médio Tejo / TML GO Hub', 'CC-BY-4.0', 'gohub:Y4FLB/DHDVR'),
+        ],
+    },
+    'tras-os-montes': {
+        'vazios': 12,  # sem viagens ao fim de semana e feriados
+        'zona': (41.08, -7.76, 41.98, -6.21),
+        'fontes': [
+            ('cim-terras-tras-os-montes', 'CIM Terras de Trás-os-Montes', 'CC-BY-SA-4.0', 'https://transporte-regular.cim-ttm.pt/MobilityHub.Api/api/Gtfs'),
+        ],
+    },
+    'madeira': {
+        'zona': (32.62, -17.26, 33.1, -16.29),
+        'fontes': [
+            ('madeira-siga', 'IMT - Instituto de Mobilidade e Transportes IP-RAM', 'CC-BY-4.0', 'https://gtfs.tiim.pt/rede-siga/rede-siga-gtfs.zip'),
+        ],
+    },
 }
-FUSO = 'Europe/Lisbon'
+FUSOS = 'Europe/Lisbon', 'Atlantic/Madeira'  # a mesma hora
+GOHUB = 'https://go.tmlmobilidade.pt/hub/api/v1/{}/plans'
 DIAS = 27
 MAX_PE, DESVIO, PASSO = 400.0, 1.3, 1.1
 
@@ -161,7 +231,7 @@ def fazer(zips, zona, de, ate):
     for fonte, caminho in zips:
         with zipfile.ZipFile(caminho) as z:
             for l in linhas(z, 'agency.txt'):
-                if l('agency_timezone') != FUSO:
+                if l('agency_timezone') not in FUSOS:
                     raise SystemExit(f'{fonte}: fuso {l("agency_timezone")}')
             sitio = {}
             for l in linhas(z, 'stops.txt'):
@@ -304,7 +374,11 @@ def fazer(zips, zona, de, ate):
     for f in usados:
         i32(len(tracados[f]), *(c for p in tracados[f] for c in p))
     i32(*qual)
-    return o.getvalue(), porfonte, len(pos), total, dias_vazios(svc, exc, {dados[v][0] for v in ordem}, de, ate)
+    # paragens para o mapa: [nome, lat, lon, 1 se não for só de autocarro]
+    ferro = {k for q, l in percursos.items() if rt[dados[l[0]][1]][2] not in (3, 11) and not 700 <= rt[dados[l[0]][1]][2] < 900 for k in q}
+    usadas = {k for q in percursos for k in q}
+    mapa = [[ordem_t[nome[k]] if nome[k] >= 0 else '', round(pos[k][0], 5), round(pos[k][1], 5), int(k in ferro)] for k in sorted(usadas) if dentro(*pos[k])]
+    return o.getvalue(), mapa, porfonte, len(pos), total, dias_vazios(svc, exc, {dados[v][0] for v in ordem}, de, ate)
 
 
 def datas(de, ate):
@@ -327,10 +401,22 @@ def dias_vazios(svc, exc, usados, de, ate):
     return out
 
 
+def morada(url):
+    """`gohub:<organização>/<plano>`: o ficheiro do plano muda de sítio, pergunta-se à TML."""
+    if not url.startswith('gohub:'):
+        return url
+    org, plano = url[6:].split('/')
+    with urllib.request.urlopen(urllib.request.Request(GOHUB.format(org), headers={'User-Agent': 'brutemaps-data'}), timeout=60) as r:
+        for p in json.load(r)['data']:
+            if p['_id'] == plano and p.get('is_active'):
+                return p.get('operation_gtfs_normalized_url') or p['operation_gtfs_original_url']
+    raise ValueError(f'{url}: o plano já não está ativo')
+
+
 def ir_buscar(url, destino):
     for t in range(4):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'brutemaps-data'}), timeout=90) as r, open(destino, 'wb') as f:
+            with urllib.request.urlopen(urllib.request.Request(morada(url), headers={'User-Agent': 'brutemaps-data'}), timeout=90) as r, open(destino, 'wb') as f:
                 f.write(r.read())
             zipfile.ZipFile(destino).close()
             return
@@ -345,6 +431,7 @@ def main():
     ap.add_argument('--de', type=int)
     ap.add_argument('--dias', type=int, default=DIAS)
     ap.add_argument('--zips', help='pasta com <id>.zip já descarregados')
+    ap.add_argument('--so', help='só estas cidades, separadas por vírgulas')
     ap.add_argument('--saida', default=os.path.join(AQUI, 'packs'))
     a = ap.parse_args()
     # desde ontem: de madrugada ainda andam as viagens da véspera
@@ -355,32 +442,53 @@ def main():
     os.makedirs(a.saida, exist_ok=True)
     indice = os.path.join(a.saida, 'index.json')
     velho = json.load(open(indice)) if os.path.exists(indice) else {}
-    novo = {}
+    novo, falhas = dict(velho), []
     for cidade, c in CIDADES.items():
-        zips = []
-        for fonte, _, _, url in c['fontes']:
-            f = os.path.join(a.zips, fonte + '.zip') if a.zips else os.path.join(AQUI, url)
-            if not a.zips and url.startswith('http'):
-                f = os.path.join(cache, fonte + '.zip')
-                ir_buscar(url, f)
-            zips.append((fonte, f))
-        b, porfonte, paragens, viagens, vazios = fazer(zips, c['zona'], de, ate)
-        print(cidade, porfonte, paragens, 'paragens', viagens, 'viagens', len(b), 'bytes; dias vazios:', vazios)
-        antes = velho.get(cidade, {}).get('viagens_por_fonte', {})
-        maus = [f for f, n in porfonte.items() if n == 0 or n < antes.get(f, 0) * 0.4]
-        if maus or len(vazios) > 2:  # Natal e Ano Novo podem parar tudo
-            raise SystemExit(f'{cidade}: fontes a menos {maus}, dias vazios {vazios}; fica o pacote anterior')
-        gz = gzip.compress(b, 9, mtime=0)
-        with open(os.path.join(a.saida, cidade + '.rpk.gz'), 'wb') as f:
-            f.write(gz)
-        novo[cidade] = {
-            'ficheiro': cidade + '.rpk.gz', 'zona': c['zona'], 'de': de, 'ate': ate, 'bytes': len(gz),
-            'sha256': hashlib.sha256(gz).hexdigest(), 'paragens': paragens, 'viagens': viagens, 'viagens_por_fonte': porfonte,
-            'fontes': [{'id': f, 'nome': n, 'licenca': l} for f, n, l, _ in c['fontes']],
-        }
+        if a.so and cidade not in a.so.split(','):
+            continue
+        # uma cidade que falhe fica com o pacote anterior e não estraga as outras
+        try:
+            novo[cidade] = cidade_nova(cidade, c, a, cache, de, ate, velho.get(cidade, {}))
+        except (SystemExit, Exception) as e:
+            print(f'FALHOU {cidade}: {type(e).__name__} {e}', file=sys.stderr)
+            falhas.append(cidade)
     with open(indice, 'w') as f:
         json.dump(novo, f, ensure_ascii=False, indent=1)
         f.write('\n')
+    if falhas:
+        raise SystemExit('ficaram com o pacote anterior: ' + ', '.join(falhas))
+
+
+def cidade_nova(cidade, c, a, cache, de, ate, velho):
+    zips = []
+    for fonte, _, _, url in c['fontes']:
+        fora = url.startswith(('http', 'gohub:'))
+        f = os.path.join(a.zips, fonte + '.zip') if a.zips else os.path.join(cache, fonte + '.zip') if fora else os.path.join(AQUI, url)
+        if fora and not a.zips:
+            ir_buscar(url, f)
+        zips.append((fonte, f))
+    b, mapa, porfonte, paragens, viagens, vazios = fazer(zips, c['zona'], de, ate)
+    # horários que acabam a meio (fim do ano): o pacote vale até ao último dia com viagens
+    dia = lambda n: datetime.datetime.strptime(str(n), '%Y%m%d').date()
+    while vazios and vazios[-1] == ate:
+        vazios.pop()
+        ate = int((dia(ate) - datetime.timedelta(1)).strftime('%Y%m%d'))
+    antes = velho.get('viagens_por_fonte', {})
+    maus = [f for f, n in porfonte.items() if n == 0 or n < antes.get(f, 0) * 0.4]
+    gz = gzip.compress(b, 9, mtime=0)
+    print(cidade, porfonte, paragens, 'paragens', viagens, 'viagens', len(b), 'bytes,', len(gz), 'comprimidos; dias vazios:', vazios, flush=True)
+    curto = (dia(ate) - dia(de)).days < 3
+    if maus or curto or len(vazios) > c.get('vazios', 2):  # Natal e Ano Novo podem parar tudo
+        raise SystemExit(f'fontes a menos {maus}, até {ate}, dias vazios {vazios}')
+    with open(os.path.join(a.saida, cidade + '.rpk.gz'), 'wb') as f:
+        f.write(gz)
+    with open(os.path.join(a.saida, cidade + '.paragens.json'), 'w') as f:
+        json.dump(mapa, f, ensure_ascii=False, separators=(',', ':'))
+    return {
+        'ficheiro': cidade + '.rpk.gz', 'zona': c['zona'], 'de': de, 'ate': ate, 'bytes': len(gz),
+        'sha256': hashlib.sha256(gz).hexdigest(), 'paragens': paragens, 'viagens': viagens, 'viagens_por_fonte': porfonte,
+        'fontes': [{'id': f, 'nome': n, 'licenca': l} for f, n, l, _ in c['fontes']],
+    }
 
 
 if __name__ == '__main__':
