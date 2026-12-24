@@ -13,13 +13,24 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install shapely scipy
       - run: python build_boards.py
-      - run: python build_zones.py
+      # o servidor da Porto Digital falha às vezes: as zonas mudam raramente e ficam as de ontem,
+      # mas os painéis do dia têm de sair (24 dez: um timeout deitou fora os painéis todos)
+      - name: Zonas do Andante
+        continue-on-error: true
+        run: |
+          for i in 1 2 3; do python build_zones.py && exit 0; sleep $((i * 30)); done
+          git checkout -- boards/zones; exit 1
       - run: |
           git config user.name "brutemaps-data"
           git config user.email "neo.quelhas@gmail.com"
           git add boards
-          git commit -m "Painéis atualizados $(date -u +%F)" || echo "nada novo"
-          git push
+          git commit -m "Painéis atualizados $(date -u +%F)" || { echo "nada novo"; exit 0; }
+          # outro workflow pode ter publicado entretanto (23 dez: push recusado, painéis perdidos)
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash --quiet && git push --quiet; then exit 0; fi
+            sleep $((i * 5))
+          done
+          exit 1
 
       # O push feito com o GITHUB_TOKEN NÃO dispara o build do GitHub Pages: sem isto o
       # index.json publicado fica na versão anterior (aconteceu a 9 dez: o Metrobus M1
