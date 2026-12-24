@@ -7,10 +7,10 @@
    41.42,
    -8.3
   ],
-  "de": 20261222,
-  "ate": 20270118,
-  "bytes": 2756744,
-  "sha256": "b6f32e307542fa9145c8c48ae8859d611f4ee15c7e0e72e3223d37145a2976cf",
+  "de": 20261223,
+  "ate": 20270119,
+  "bytes": 2756742,
+  "sha256": "e970133df50ff034014c0dfb20494fa445f00fb97007d44187d2d38067fdaf9e",
   "paragens": 12683,
   "viagens": 29666,
   "viagens_por_fonte": {
@@ -38,6 +38,303 @@
    {
     "id": "unir",
     "nome": "Transportes Metropolitanos do Porto (UNIR)",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "lisboa": {
+  "ficheiro": "lisboa.rpk.gz",
+  "zona": [
+   38.41,
+   -9.5,
+   39.08,
+   -8.45
+  ],
+  "de": 20261223,
+  "ate": 20270119,
+  "bytes": 6491497,
+  "sha256": "d6332c65e855bad93deb09edce7165d972a9f2690978544d7e8c1cabb5b97419",
+  "paragens": 16030,
+  "viagens": 235260,
+  "viagens_por_fonte": {
+   "carris": 59250,
+   "carris-metropolitana": 162490,
+   "fertagus": 260,
+   "mts": 2067,
+   "mobicascais": 8755,
+   "transtejo-soflusa": 938,
+   "tcb-barreiro": 1500
+  },
+  "fontes": [
+   {
+    "id": "carris",
+    "nome": "Carris - Companhia Carris de Ferro de Lisboa, S.A.",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "carris-metropolitana",
+    "nome": "TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "fertagus",
+    "nome": "Fertagus, S.A.",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "mts",
+    "nome": "MTS - Metro, Transportes do Sul, S.A.",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "mobicascais",
+    "nome": "Cascais Próxima, E.M., S.A.",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "transtejo-soflusa",
+    "nome": "Transtejo / Soflusa (TTSL)",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "tcb-barreiro",
+    "nome": "Serviços Municipalizados de Transportes Colectivos do Barreiro",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "minho": {
+  "ficheiro": "minho.rpk.gz",
+  "zona": [
+   41.17,
+   -8.9,
+   41.86,
+   -7.73
+  ],
+  "de": 20261223,
+  "ate": 20261231,
+  "bytes": 1451568,
+  "sha256": "924e7c180d49a56933f0938a7e8951ec403814e225ded66dd693d3565c80b42e",
+  "paragens": 12055,
+  "viagens": 8701,
+  "viagens_por_fonte": {
+   "cim-cavado-1": 559,
+   "cim-cavado-2": 678,
+   "guimabus": 2146,
+   "barcelos": 747,
+   "famalicao": 2572,
+   "cim-ave": 1999
+  },
+  "fontes": [
+   {
+    "id": "cim-cavado-1",
+    "nome": "CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cim-cavado-2",
+    "nome": "CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "guimabus",
+    "nome": "Município de Guimarães / Guimabus",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "barcelos",
+    "nome": "Município de Barcelos (TUBA)",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "famalicao",
+    "nome": "Município de Vila Nova de Famalicão",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cim-ave",
+    "nome": "CIM do Ave / Associação de Municípios Pentágono Urbano",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "coimbra": {
+  "ficheiro": "coimbra.rpk.gz",
+  "zona": [
+   39.85,
+   -8.91,
+   40.65,
+   -7.69
+  ],
+  "de": 20261223,
+  "ate": 20270119,
+  "bytes": 711671,
+  "sha256": "66c338e1c90de57adea6c87b52510545964d5a0bba18a11d88b630b7adc4b19f",
+  "paragens": 5555,
+  "viagens": 3894,
+  "viagens_por_fonte": {
+   "metro-mondego": 2029,
+   "sit-coimbra": 1865
+  },
+  "fontes": [
+   {
+    "id": "metro-mondego",
+    "nome": "Metro Mondego, S.A.; AGIT (fonte oficial); feed limpo próprio",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "sit-coimbra",
+    "nome": "Busway Coimbra, S.A. / CIM Região de Coimbra",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "aveiro": {
+  "ficheiro": "aveiro.rpk.gz",
+  "zona": [
+   40.14,
+   -8.86,
+   41.05,
+   -8.16
+  ],
+  "de": 20261223,
+  "ate": 20270119,
+  "bytes": 210339,
+  "sha256": "33062ebd86cd0061d9ed5e8eb4b3cd14975f366771a752e12c6f5f31c38add7e",
+  "paragens": 1869,
+  "viagens": 574,
+  "viagens_por_fonte": {
+   "cira-aveiro": 574
+  },
+  "fontes": [
+   {
+    "id": "cira-aveiro",
+    "nome": "Busway CIRAVEIRO, S.A. / CIM Região de Aveiro",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "tamega-sousa": {
+  "ficheiro": "tamega-sousa.rpk.gz",
+  "zona": [
+   40.92,
+   -8.62,
+   41.52,
+   -7.73
+  ],
+  "de": 20261223,
+  "ate": 20270119,
+  "bytes": 731128,
+  "sha256": "e9f04ae6d8a6a56180961df5af005a7da9812d8476d1f11f2ce6473b5b3b0a26",
+  "paragens": 6472,
+  "viagens": 1848,
+  "viagens_por_fonte": {
+   "tamega-sousa": 1848
+  },
+  "fontes": [
+   {
+    "id": "tamega-sousa",
+    "nome": "CIM Tâmega e Sousa / Município de Lousada (Transdev, Expressdiagram, Etapas Remotas, Rota da Razão)",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "alto-tamega": {
+  "ficheiro": "alto-tamega.rpk.gz",
+  "zona": [
+   41.15,
+   -8.09,
+   41.91,
+   -7.15
+  ],
+  "de": 20261223,
+  "ate": 20261231,
+  "bytes": 107399,
+  "sha256": "7ee30adc4782ce86ba76f5c20f1f22d7b2a0b6cb0d7fcfbc55255248430fff17",
+  "paragens": 540,
+  "viagens": 276,
+  "viagens_por_fonte": {
+   "flaviamobil": 276
+  },
+  "fontes": [
+   {
+    "id": "flaviamobil",
+    "nome": "Autoridade de Transportes da CIM do Alto Tâmega e Barroso / Flaviamobil",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "medio-tejo": {
+  "ficheiro": "medio-tejo.rpk.gz",
+  "zona": [
+   39.23,
+   -9.08,
+   40.02,
+   -7.82
+  ],
+  "de": 20261223,
+  "ate": 20270119,
+  "bytes": 520119,
+  "sha256": "a3808aa472b58915ac148b7ecbdcfb55eff7e525e2074a30bb60a198abd58d96",
+  "paragens": 4966,
+  "viagens": 1080,
+  "viagens_por_fonte": {
+   "rmtejo-ii": 1080
+  },
+  "fontes": [
+   {
+    "id": "rmtejo-ii",
+    "nome": "CIM Médio Tejo / TML GO Hub",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "tras-os-montes": {
+  "ficheiro": "tras-os-montes.rpk.gz",
+  "zona": [
+   41.08,
+   -7.76,
+   41.98,
+   -6.21
+  ],
+  "de": 20261223,
+  "ate": 20270119,
+  "bytes": 229876,
+  "sha256": "876d38235b70f6b10b86a1e7f69c978d7c4fac45e74e1c8d881486feec9a08c1",
+  "paragens": 663,
+  "viagens": 442,
+  "viagens_por_fonte": {
+   "cim-terras-tras-os-montes": 442
+  },
+  "fontes": [
+   {
+    "id": "cim-terras-tras-os-montes",
+    "nome": "CIM Terras de Trás-os-Montes",
+    "licenca": "CC-BY-SA-4.0"
+   }
+  ]
+ },
+ "madeira": {
+  "ficheiro": "madeira.rpk.gz",
+  "zona": [
+   32.62,
+   -17.26,
+   33.1,
+   -16.29
+  ],
+  "de": 20261223,
+  "ate": 20270119,
+  "bytes": 1331780,
+  "sha256": "5cd7912fc6daee33f620f5f62c6e742ff2abd6c15ebc14d66b2786961e23eff3",
+  "paragens": 5560,
+  "viagens": 11507,
+  "viagens_por_fonte": {
+   "madeira-siga": 11507
+  },
+  "fontes": [
+   {
+    "id": "madeira-siga",
+    "nome": "IMT - Instituto de Mobilidade e Transportes IP-RAM",
     "licenca": "CC-BY-4.0"
    }
   ]
