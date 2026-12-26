@@ -9,6 +9,7 @@ Uma viagem que pare na zona fica inteira, com as paragens de fora. As mudanças 
 x1,3 a 1,1 m/s, até 400 m. Se uma fonte falhar ou encolher muito, não escreve nada: fica o de antes.
 """
 import argparse, csv, datetime, gzip, hashlib, io, json, math, os, struct, sys, time, urllib.request, zipfile
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 CIDADES = {
@@ -90,7 +91,6 @@ CIDADES = {
         ],
     },
 }
-FUSOS = 'Europe/Lisbon', 'Atlantic/Madeira'  # a mesma hora
 GOHUB = 'https://go.tmlmobilidade.pt/hub/api/v1/{}/plans'
 DIAS = 27
 MAX_PE, DESVIO, PASSO = 400.0, 1.3, 1.1
@@ -98,6 +98,52 @@ MAX_PE, DESVIO, PASSO = 400.0, 1.3, 1.1
 
 def f32(x):
     return struct.unpack('<f', struct.pack('<f', x))[0]
+
+
+def data_int(n):
+    return datetime.date(n // 10000, n // 100 % 100, n % 100)
+
+
+def int_data(d):
+    return d.year * 10000 + d.month * 100 + d.day
+
+
+def diferenca_fuso(de_tz, para_tz, dia):
+    """Segundos a somar às horas de `de_tz` para as ler em `para_tz`, nesse dia."""
+    zd, zp = ZoneInfo(de_tz), ZoneInfo(para_tz)
+    d = data_int(dia)
+    local = datetime.datetime(d.year, d.month, d.day, 12, 0, tzinfo=zd)
+    inst = local.astimezone(datetime.timezone.utc)
+    off_de = inst.astimezone(zd).utcoffset().total_seconds()
+    off_para = inst.astimezone(zp).utcoffset().total_seconds()
+    return int(off_para - off_de)
+
+
+def acerto_fuso(feed_tz, fuso, de, ate):
+    """Como CityGtfs.java: um acerto fixo por feed e `ate` antes da mudança de hora."""
+    if not feed_tz or not fuso or feed_tz == fuso:
+        return 0, ate
+    acerto = diferenca_fuso(feed_tz, fuso, de)
+    while ate > de and diferenca_fuso(feed_tz, fuso, ate) != acerto:
+        ate = int_data(data_int(ate) - datetime.timedelta(1))
+    return acerto, ate
+
+
+def fuso_do_zip(caminho, fonte):
+    """O fuso da primeira agência do feed (valida os restantes)."""
+    with zipfile.ZipFile(caminho) as z:
+        tz = None
+        for l in linhas(z, 'agency.txt'):
+            x = l('agency_timezone')
+            if not x:
+                continue
+            try:
+                ZoneInfo(x)
+            except (ZoneInfoNotFoundError, ValueError):
+                raise SystemExit(f'{fonte}: fuso {x}')
+            if tz is None:
+                tz = x
+        return tz
 
 
 def linhas(z, nome):
@@ -188,6 +234,8 @@ def simples(pts):
 
 def a_pe(pos):
     """Para cada paragem, as outras a menos de 400 m e os segundos até lá."""
+    if not pos:
+        return
     m = 111320.0
     g = f32(m * math.cos(math.radians(max(abs(p[0]) for p in pos))))
     chao = lambda v: math.floor(f32(v / MAX_PE))
@@ -228,26 +276,31 @@ def fazer(zips, zona, de, ate):
     dados = []                          # por viagem: serviço, linha, destino, traçado, chaves
     tracados, porfonte = [], {}
     dentro = lambda la, lo: zona[0] <= la <= zona[2] and zona[1] <= lo <= zona[3]
-    for fonte, caminho in zips:
+    fusos = [(fonte, fuso_do_zip(caminho, fonte)) for fonte, caminho in zips]
+    fuso = next((f for _, f in fusos if f), None)
+    if not fuso:
+        raise SystemExit('sem agency_timezone nos feeds')
+    for (fonte, caminho), (_, fuso_feed) in zip(zips, fusos):
+        if not fuso_feed:
+            porfonte[fonte] = 0
+            continue
+        acerto, ate_f = acerto_fuso(fuso_feed, fuso, de, ate)
         with zipfile.ZipFile(caminho) as z:
-            for l in linhas(z, 'agency.txt'):
-                if l('agency_timezone') not in FUSOS:
-                    raise SystemExit(f'{fonte}: fuso {l("agency_timezone")}')
             sitio = {}
             for l in linhas(z, 'stops.txt'):
                 if l('location_type') in ('', '0') and l('stop_lat') and l('stop_lon'):
                     sitio[l('stop_id')] = dentro(float(l('stop_lat')), float(l('stop_lon')))
             for l in linhas(z, 'calendar.txt'):
                 a, b = num(l('start_date')), num(l('end_date'))
-                if b < de or a > ate:
+                if b < de or a > ate_f:
                     continue
                 m = sum(1 << i for i, d in enumerate(('monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday')) if num(l(d)) == 1)
                 servicos[fonte, l('service_id')] = len(svc)
-                svc.append((a, min(b, ate), m))
+                svc.append((a, min(b, ate_f), m))
                 exc.append([])
             for l in linhas(z, 'calendar_dates.txt'):
                 d = num(l('date'))
-                if not de <= d <= ate:
+                if not de <= d <= ate_f:
                     continue
                 k = fonte, l('service_id')
                 if k not in servicos:
@@ -266,6 +319,10 @@ def fazer(zips, zona, de, ate):
                 a, b = hora(l('arrival_time')), hora(l('departure_time'))
                 a = b if a < 0 else a
                 b = a if b < 0 else b
+                if a < 0:
+                    continue
+                a += acerto
+                b += acerto
                 if a < 0:
                     continue
                 k = paragens.setdefault((fonte, p), len(paragens))
@@ -301,7 +358,7 @@ def fazer(zips, zona, de, ate):
             for l in linhas(z, 'frequencies.txt'):
                 v = viagens.get((fonte, l('trip_id')))
                 if v is not None and num(l('headway_secs')) > 0:
-                    periodos.setdefault(v, []).extend(range(hora(l('start_time')), hora(l('end_time')), num(l('headway_secs'))))
+                    periodos.setdefault(v, []).extend(range(hora(l('start_time')) + acerto, hora(l('end_time')) + acerto, num(l('headway_secs'))))
             for v, partidas in periodos.items():
                 molde = passagens[v]
                 zero = min(molde)[3]
@@ -378,7 +435,7 @@ def fazer(zips, zona, de, ate):
     ferro = {k for q, l in percursos.items() if rt[dados[l[0]][1]][2] not in (3, 11) and not 700 <= rt[dados[l[0]][1]][2] < 900 for k in q}
     usadas = {k for q in percursos for k in q}
     mapa = [[ordem_t[nome[k]] if nome[k] >= 0 else '', round(pos[k][0], 5), round(pos[k][1], 5), int(k in ferro)] for k in sorted(usadas) if dentro(*pos[k])]
-    return o.getvalue(), mapa, porfonte, len(pos), total, dias_vazios(svc, exc, {dados[v][0] for v in ordem}, de, ate)
+    return o.getvalue(), mapa, porfonte, len(pos), total, dias_vazios(svc, exc, {dados[v][0] for v in ordem}, de, ate), fuso
 
 
 def datas(de, ate):
@@ -467,7 +524,7 @@ def cidade_nova(cidade, c, a, cache, de, ate, velho):
         if fora and not a.zips:
             ir_buscar(url, f)
         zips.append((fonte, f))
-    b, mapa, porfonte, paragens, viagens, vazios = fazer(zips, c['zona'], de, ate)
+    b, mapa, porfonte, paragens, viagens, vazios, fuso = fazer(zips, c['zona'], de, ate)
     # horários que acabam a meio (fim do ano): o pacote vale até ao último dia com viagens
     dia = lambda n: datetime.datetime.strptime(str(n), '%Y%m%d').date()
     while vazios and vazios[-1] == ate:
@@ -485,7 +542,7 @@ def cidade_nova(cidade, c, a, cache, de, ate, velho):
     with open(os.path.join(a.saida, cidade + '.paragens.json'), 'w') as f:
         json.dump(mapa, f, ensure_ascii=False, separators=(',', ':'))
     return {
-        'ficheiro': cidade + '.rpk.gz', 'zona': c['zona'], 'de': de, 'ate': ate, 'bytes': len(gz),
+        'ficheiro': cidade + '.rpk.gz', 'zona': c['zona'], 'de': de, 'ate': ate, 'fuso': fuso, 'bytes': len(gz),
         'sha256': hashlib.sha256(gz).hexdigest(), 'paragens': paragens, 'viagens': viagens, 'viagens_por_fonte': porfonte,
         'fontes': [{'id': f, 'nome': n, 'licenca': l} for f, n, l, _ in c['fontes']],
     }
