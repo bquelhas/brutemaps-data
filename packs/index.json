@@ -7,10 +7,11 @@
    41.42,
    -8.3
   ],
-  "de": 20261223,
-  "ate": 20270119,
-  "bytes": 2756742,
-  "sha256": "e970133df50ff034014c0dfb20494fa445f00fb97007d44187d2d38067fdaf9e",
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Lisbon",
+  "bytes": 2756651,
+  "sha256": "d08c07149a9744980b80a6912c0fed40883809183846c6673ca499e34728a498",
   "paragens": 12683,
   "viagens": 29666,
   "viagens_por_fonte": {
@@ -50,15 +51,16 @@
    39.08,
    -8.45
   ],
-  "de": 20261223,
-  "ate": 20270119,
-  "bytes": 6491497,
-  "sha256": "d6332c65e855bad93deb09edce7165d972a9f2690978544d7e8c1cabb5b97419",
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Lisbon",
+  "bytes": 6348558,
+  "sha256": "4fef54a276c0a34158f506798b55e2a94d0a8445aaaac904adcb720fcaa7215d",
   "paragens": 16030,
-  "viagens": 235260,
+  "viagens": 220515,
   "viagens_por_fonte": {
-   "carris": 59250,
-   "carris-metropolitana": 162490,
+   "carris": 53262,
+   "carris-metropolitana": 153733,
    "fertagus": 260,
    "mts": 2067,
    "mobicascais": 8755,
@@ -111,10 +113,11 @@
    41.86,
    -7.73
   ],
-  "de": 20261223,
+  "de": 20261225,
   "ate": 20261231,
-  "bytes": 1451568,
-  "sha256": "924e7c180d49a56933f0938a7e8951ec403814e225ded66dd693d3565c80b42e",
+  "fuso": "Europe/Lisbon",
+  "bytes": 1451518,
+  "sha256": "7056d8289943ca26895e8820968a50ae329bbe017ea44cc7c98a5f5882ed065d",
   "paragens": 12055,
   "viagens": 8701,
   "viagens_por_fonte": {
@@ -166,10 +169,11 @@
    40.65,
    -7.69
   ],
-  "de": 20261223,
-  "ate": 20270119,
-  "bytes": 711671,
-  "sha256": "66c338e1c90de57adea6c87b52510545964d5a0bba18a11d88b630b7adc4b19f",
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Lisbon",
+  "bytes": 711650,
+  "sha256": "2a5b4c570331d20c2a5a3977c511363a53d7b18748d38dbff09b511024ae5891",
   "paragens": 5555,
   "viagens": 3894,
   "viagens_por_fonte": {
@@ -197,10 +201,11 @@
    41.05,
    -8.16
   ],
-  "de": 20261223,
-  "ate": 20270119,
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Lisbon",
   "bytes": 210339,
-  "sha256": "33062ebd86cd0061d9ed5e8eb4b3cd14975f366771a752e12c6f5f31c38add7e",
+  "sha256": "7fa2bfdc999fbbbd7b6d44a7884a440a99fc47c50d89bf43757da67e22c1f384",
   "paragens": 1869,
   "viagens": 574,
   "viagens_por_fonte": {
@@ -222,10 +227,11 @@
    41.52,
    -7.73
   ],
-  "de": 20261223,
-  "ate": 20270119,
-  "bytes": 731128,
-  "sha256": "e9f04ae6d8a6a56180961df5af005a7da9812d8476d1f11f2ce6473b5b3b0a26",
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Lisbon",
+  "bytes": 731119,
+  "sha256": "ded2ab0d17dd50003c4ed96640f631cf776b29a5f04504e61e6168a9fbe537fa",
   "paragens": 6472,
   "viagens": 1848,
   "viagens_por_fonte": {
@@ -247,14 +253,15 @@
    41.91,
    -7.15
   ],
-  "de": 20261223,
+  "de": 20261225,
   "ate": 20261231,
-  "bytes": 107399,
-  "sha256": "7ee30adc4782ce86ba76f5c20f1f22d7b2a0b6cb0d7fcfbc55255248430fff17",
-  "paragens": 540,
-  "viagens": 276,
+  "fuso": "Europe/Lisbon",
+  "bytes": 106733,
+  "sha256": "a790491c7ed8ec2bba076a72716cdd6f638663ca44383ae9e58a7564ca065fef",
+  "paragens": 528,
+  "viagens": 274,
   "viagens_por_fonte": {
-   "flaviamobil": 276
+   "flaviamobil": 274
   },
   "fontes": [
    {
@@ -272,10 +279,11 @@
    40.02,
    -7.82
   ],
-  "de": 20261223,
-  "ate": 20270119,
-  "bytes": 520119,
-  "sha256": "a3808aa472b58915ac148b7ecbdcfb55eff7e525e2074a30bb60a198abd58d96",
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Lisbon",
+  "bytes": 520110,
+  "sha256": "fd828961b1093c61b20fb6770a9513e49a989ffe3d5ce42c67d6a18c4923ac25",
   "paragens": 4966,
   "viagens": 1080,
   "viagens_por_fonte": {
@@ -297,10 +305,11 @@
    41.98,
    -6.21
   ],
-  "de": 20261223,
-  "ate": 20270119,
-  "bytes": 229876,
-  "sha256": "876d38235b70f6b10b86a1e7f69c978d7c4fac45e74e1c8d881486feec9a08c1",
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Lisbon",
+  "bytes": 229862,
+  "sha256": "0f6389316a55a8b13da87a047fbc195c07c28b40651cf775520ee574fa28c404",
   "paragens": 663,
   "viagens": 442,
   "viagens_por_fonte": {
@@ -322,10 +331,11 @@
    33.1,
    -16.29
   ],
-  "de": 20261223,
-  "ate": 20270119,
-  "bytes": 1331780,
-  "sha256": "5cd7912fc6daee33f620f5f62c6e742ff2abd6c15ebc14d66b2786961e23eff3",
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Lisbon",
+  "bytes": 1331852,
+  "sha256": "da0e89c007428a4e2953da907f1beedbdb801a3326a5932b0d9b8f5d8e9de1ab",
   "paragens": 5560,
   "viagens": 11507,
   "viagens_por_fonte": {
@@ -335,6 +345,3766 @@
    {
     "id": "madeira-siga",
     "nome": "IMT - Instituto de Mobilidade e Transportes IP-RAM",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "be-flanders": {
+  "ficheiro": "be-flanders.rpk.gz",
+  "zona": [
+   50.940872,
+   2.099884,
+   51.082111,
+   2.601023
+  ],
+  "de": 20261225,
+  "ate": 20261231,
+  "fuso": "Europe/Brussels",
+  "bytes": 137296,
+  "sha256": "bd4b20e34dd16de160982d5a45ae32ae7e698105ae99b75cbb64e14b165a95d3",
+  "paragens": 784,
+  "viagens": 2961,
+  "viagens_por_fonte": {
+   "tdg-82683": 2961
+  },
+  "fontes": [
+   {
+    "id": "tdg-82683",
+    "nome": "Réseau urbain DK'BUS",
+    "licenca": "ODbL-1.0"
+   }
+  ]
+ },
+ "be-wallonia": {
+  "ficheiro": "be-wallonia.rpk.gz",
+  "zona": [
+   50.24471,
+   3.254264,
+   50.513608,
+   3.686519
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 249679,
+  "sha256": "a16628789dee4d899e02f66231217b1412682dc96f7ae129fe12f03d80fc37e6",
+  "paragens": 1350,
+  "viagens": 6466,
+  "viagens_por_fonte": {
+   "tdg-84121": 6466
+  },
+  "fontes": [
+   {
+    "id": "tdg-84121",
+    "nome": "Réseau urbain Transvilles",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "ch-basel-city": {
+  "ficheiro": "ch-basel-city.rpk.gz",
+  "zona": [
+   47.4954102,
+   7.2392626,
+   47.6926845,
+   7.6298654
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 52009,
+  "sha256": "a5df0fcf042d6379fa676b7f0d58d8b6fceea3f495b2ae4d3985cbeefb3db5d6",
+  "paragens": 391,
+  "viagens": 1615,
+  "viagens_por_fonte": {
+   "tdg-80437": 1615
+  },
+  "fontes": [
+   {
+    "id": "tdg-80437",
+    "nome": "Réseau urbain Distribus",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "ch-geneva": {
+  "ficheiro": "ch-geneva.rpk.gz",
+  "zona": [
+   46.116021,
+   6.069999,
+   46.251427,
+   6.333951
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 52923,
+  "sha256": "0a25b8eb757f15c2eb46f708dddd436b354880570ea5eb27ead59568f83a9232",
+  "paragens": 280,
+  "viagens": 1357,
+  "viagens_por_fonte": {
+   "tdg-76779": 1357
+  },
+  "fontes": [
+   {
+    "id": "tdg-76779",
+    "nome": "Réseau urbain TAC Mobilité",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "es-cantabria": {
+  "ficheiro": "es-cantabria.rpk.gz",
+  "zona": [
+   43.4489115,
+   -3.8015269,
+   43.4615195,
+   -3.7464004
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Madrid",
+  "bytes": 1113,
+  "sha256": "2dd44dad56d18ba4b3eff9481616b0a335ab9294716d48f469dcfb1ab254199e",
+  "paragens": 3,
+  "viagens": 46,
+  "viagens_por_fonte": {
+   "mdb-3522": 46
+  },
+  "fontes": [
+   {
+    "id": "mdb-3522",
+    "nome": "Los Reginas. Bahía de Santander Ferry Norte",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "fi-kanta-hame": {
+  "ficheiro": "fi-kanta-hame.rpk.gz",
+  "zona": [
+   60.73300580915057,
+   23.80891,
+   61.2575124059638,
+   25.229184
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Helsinki",
+  "bytes": 224552,
+  "sha256": "e99489a308cc84157307a165a734b34464d9b46105a4fd4ca76fc16d5a63d24a",
+  "paragens": 1413,
+  "viagens": 1688,
+  "viagens_por_fonte": {
+   "mdb-1098": 1688
+  },
+  "fontes": [
+   {
+    "id": "mdb-1098",
+    "nome": "Waltti - Hämeenlinna",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "fi-kymenlaakso": {
+  "ficheiro": "fi-kymenlaakso.rpk.gz",
+  "zona": [
+   60.4300326528421,
+   26.34627025195086,
+   61.253537771284584,
+   27.364290066514044
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Helsinki",
+  "bytes": 273846,
+  "sha256": "b497c61f4479b8855345234ead7578a78b609ba7eba99cd7330a62121c0289af",
+  "paragens": 2175,
+  "viagens": 2231,
+  "viagens_por_fonte": {
+   "mdb-1127": 1479,
+   "mdb-1128": 752
+  },
+  "fontes": [
+   {
+    "id": "mdb-1127",
+    "nome": "Waltti - Kotka",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "mdb-1128",
+    "nome": "Waltti - Kouvola",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "fi-north-karelia": {
+  "ficheiro": "fi-north-karelia.rpk.gz",
+  "zona": [
+   62.095401,
+   28.924184940398234,
+   63.325670884853885,
+   30.936747
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Helsinki",
+  "bytes": 202225,
+  "sha256": "5ec9e11198c19c95e51fc82ba9bd987eb906f3bcad8e65f8f710936ec215bd4a",
+  "paragens": 1606,
+  "viagens": 2322,
+  "viagens_por_fonte": {
+   "mdb-1227": 2322
+  },
+  "fontes": [
+   {
+    "id": "mdb-1227",
+    "nome": "Waltti - Joensuu",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "fi-satakunta": {
+  "ficheiro": "fi-satakunta.rpk.gz",
+  "zona": [
+   61.38940771830204,
+   21.419135959956986,
+   61.68276108059865,
+   22.592131619842803
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Helsinki",
+  "bytes": 124275,
+  "sha256": "42bda9bd44aa9097eb3fed35c8d4f0709067ea0a259b49ba52e9424530d798f7",
+  "paragens": 1079,
+  "viagens": 1558,
+  "viagens_por_fonte": {
+   "mdb-2839": 1558
+  },
+  "fontes": [
+   {
+    "id": "mdb-2839",
+    "nome": "Waltti - Pori",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "fi-western-and-central-finland": {
+  "ficheiro": "fi-western-and-central-finland.rpk.gz",
+  "zona": [
+   61.87459125176806,
+   25.07257364758976,
+   62.87187947729281,
+   26.494467933578893
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Helsinki",
+  "bytes": 373507,
+  "sha256": "76989e1493d6be0c31d0bc6171dc6a0d574dc918130e85865d00b65211a8b86e",
+  "paragens": 2206,
+  "viagens": 4888,
+  "viagens_por_fonte": {
+   "mdb-867": 4888
+  },
+  "fontes": [
+   {
+    "id": "mdb-867",
+    "nome": "Waltti - Jyväskylä",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "fr-andernos-les-bains": {
+  "ficheiro": "fr-andernos-les-bains.rpk.gz",
+  "zona": [
+   44.6417176,
+   -1.2368569,
+   44.7386599,
+   -1.1015619
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 1361,
+  "sha256": "a8a906326c7542febeac9db9af51f0d390f9c47b8d4de0aaa95dff58d7b7b93d",
+  "paragens": 2,
+  "viagens": 258,
+  "viagens_por_fonte": {
+   "tdg-84043": 258
+  },
+  "fontes": [
+   {
+    "id": "tdg-84043",
+    "nome": "Navettes maritimes - UBA",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-auvergne-rhone-alpes-1": {
+  "ficheiro": "fr-auvergne-rhone-alpes-1.rpk.gz",
+  "zona": [
+   43.9228,
+   2.190845,
+   46.8371212,
+   6.946672
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 8885722,
+  "sha256": "a0fc572aa3891a9b1f0edbec45bc34d94122b0c0dd37c6e758741e03f3d03162",
+  "paragens": 43749,
+  "viagens": 80357,
+  "viagens_por_fonte": {
+   "tdg-84136": 1066,
+   "tdg-84114": 222,
+   "tdg-81245": 237,
+   "tdg-84137": 561,
+   "tdg-83465": 8262,
+   "tdg-84309": 8262,
+   "tdg-38889": 928,
+   "tdg-38888": 2042,
+   "tdg-81643": 22,
+   "tdg-83839": 942,
+   "tdg-84032": 58,
+   "tdg-38881": 226,
+   "tdg-79861": 3756,
+   "tdg-81539": 120,
+   "tdg-84281": 88,
+   "tdg-83114": 2054,
+   "tdg-81255": 193,
+   "tdg-83112": 372,
+   "tdg-78904": 49503,
+   "tdg-83042": 587,
+   "tdg-81342": 169,
+   "tdg-83872": 116,
+   "tdg-83716": 145,
+   "tdg-79272": 272,
+   "tdg-79859": 55,
+   "tdg-84226": 99
+  },
+  "fontes": [
+   {
+    "id": "tdg-84136",
+    "nome": "Réseau urbain Trans'Cab",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84114",
+    "nome": "Réseau urbain Maelis",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81245",
+    "nome": "Réseau interurbain - Cantal (15)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84137",
+    "nome": "Réseau urbain Mobivie",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83465",
+    "nome": "Réseau urbain T2C",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84309",
+    "nome": "Réseau urbain T2C",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-38889",
+    "nome": "Réseau interurbain - Allier (03)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-38888",
+    "nome": "Réseau interurbain - Puy-de-Dôme (63)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81643",
+    "nome": "Réseau urbain Cherpa",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83839",
+    "nome": "Réseau urbain Aléo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84032",
+    "nome": "Réseau urbain SMTUT",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-38881",
+    "nome": "Réseau interurbain - Haute-Loire (43)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-79861",
+    "nome": "Réseau urbain Star",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81539",
+    "nome": "Navette de Montbrison et de Saint Just Saint Rambert",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84281",
+    "nome": "Cars Région Loire - lignes 19 et 32",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83114",
+    "nome": "Réseau interurbain - Loire (42)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81255",
+    "nome": "Réseau urbain Tout'enbus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83112",
+    "nome": "Réseau interurbain Cars Région Express",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-78904",
+    "nome": "Agrégat des réseaux urbains et interurbains d'Auvergne-Rhône-Alpes",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83042",
+    "nome": "Réseau urbain UGGO",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81342",
+    "nome": "Réseau urbain et scolaire T'CAP",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83872",
+    "nome": "Réseau scolaire CoqueliGO",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83716",
+    "nome": "Réseau urbain CoqueliGO",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79272",
+    "nome": "Réseau urbain et scolaire T'CAP",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79859",
+    "nome": "Réseau urbain Saônibus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84226",
+    "nome": "Réseau urbain Arche Agglo",
+    "licenca": "ODbL-1.0"
+   }
+  ]
+ },
+ "fr-auvergne-rhone-alpes-2": {
+  "ficheiro": "fr-auvergne-rhone-alpes-2.rpk.gz",
+  "zona": [
+   44.05056,
+   4.593658,
+   46.501919,
+   6.277561
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 4428345,
+  "sha256": "889a74ef376b68d5c2ed29f9343fe8d147d830a3debedd2a0b46dc759e4aad85",
+  "paragens": 21053,
+  "viagens": 92160,
+  "viagens_por_fonte": {
+   "tdg-82545": 1468,
+   "tdg-83725": 84,
+   "tdg-82148": 16557,
+   "tdg-79810": 64,
+   "tdg-52917": 11125,
+   "tdg-79864": 22,
+   "tdg-80147": 1121,
+   "tdg-52937": 1983,
+   "tdg-84267": 1524,
+   "tdg-79865": 86,
+   "tdg-80960": 1473,
+   "tdg-83113": 706,
+   "tdg-40287": 3572,
+   "tdg-82729": 145,
+   "tdg-83462": 822,
+   "tdg-84112": 225,
+   "tdg-81618": 504,
+   "tdg-81617": 16560,
+   "tdg-83459": 18206,
+   "tdg-83633": 1200,
+   "tdg-71223": 2290,
+   "tdg-81244": 80,
+   "tdg-81794": 1218,
+   "tdg-82272": 10723,
+   "tdg-80092": 402
+  },
+  "fontes": [
+   {
+    "id": "tdg-82545",
+    "nome": "Réseau urbain Montelibus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83725",
+    "nome": "Réseau urbain Le 37",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82148",
+    "nome": "Réseau urbain Citéa",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79810",
+    "nome": "Réseau urbain Colibri",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-52917",
+    "nome": "Réseau urbain L'va",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-79864",
+    "nome": "Réseau urbain Ticobus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80147",
+    "nome": "Réseau urbain Rubis",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-52937",
+    "nome": "Réseau urbain Ruban",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84267",
+    "nome": "Réseau urbain Rubis",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79865",
+    "nome": "Réseau urbain Tam",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80960",
+    "nome": "Réseau interurbain et scolaire - Drôme (26)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83113",
+    "nome": "Réseau interurbain - Ain (01)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-40287",
+    "nome": "Réseau interurbain - Isère (38)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82729",
+    "nome": "Navettes saisonnières Transaltitude - Isère",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83462",
+    "nome": "Réseau urbain Transports du Pays Voironnais",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84112",
+    "nome": "Réseau urbain Duobus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81618",
+    "nome": "Téléphérique de la Bastille - Bulles de Grenoble",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81617",
+    "nome": "Lignes de covoiturage M covoit' Lignes+",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83459",
+    "nome": "Réseau urbain TAG",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83633",
+    "nome": "Réseau urbain Mobi'Vals",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-71223",
+    "nome": "Réseau urbain Ondéa",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81244",
+    "nome": "Réseau interurbain - Savoie (73)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81794",
+    "nome": "Réseau urbain Tougo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82272",
+    "nome": "Réseau urbain Synchro Bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80092",
+    "nome": "Réseau urbain Jybus",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-auvergne-rhone-alpes-3": {
+  "ficheiro": "fr-auvergne-rhone-alpes-3.rpk.gz",
+  "zona": [
+   43.09314,
+   4.61792,
+   46.407436,
+   7.49791
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 1765961,
+  "sha256": "bec40f5f66ae12d30535d236c1250e1cd13790db7e24c8423607a192ac1aa5bd",
+  "paragens": 8541,
+  "viagens": 35953,
+  "viagens_por_fonte": {
+   "tdg-84277": 9,
+   "tdg-83994": 2280,
+   "tdg-82137": 3582,
+   "tdg-84276": 12,
+   "tdg-78387": 40,
+   "tdg-83989": 322,
+   "tdg-80100": 8791,
+   "tdg-83258": 195,
+   "tdg-80964": 756,
+   "tdg-84108": 3736,
+   "tdg-82178": 4251,
+   "tdg-84135": 126,
+   "tdg-12616": 190,
+   "tdg-82682": 687,
+   "tdg-84102": 965,
+   "tdg-83578": 369,
+   "tdg-84308": 5110,
+   "tdg-84247": 833,
+   "tdg-83746": 126,
+   "tdg-81549": 936,
+   "tdg-83626": 1017,
+   "tdg-83848": 94,
+   "tdg-82663": 810,
+   "tdg-83627": 301,
+   "tdg-83629": 415
+  },
+  "fontes": [
+   {
+    "id": "tdg-84277",
+    "nome": "Navettes Nav'esapce",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83994",
+    "nome": "Télécabine Eau d'Olle Express (Allemond - Oz)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82137",
+    "nome": "Réseau interurbain bus Proximité ZOU !",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84276",
+    "nome": "Réseau urbain Mont'bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-78387",
+    "nome": "Navettes hivernales de l'Alpe d'Huez",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83989",
+    "nome": "Navettes hivernales des 2 Alpes",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80100",
+    "nome": "Réseau urbain Sibra",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83258",
+    "nome": "Réseau urbain 3CMA",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80964",
+    "nome": "Réseau interurbain - Haute-Savoie (74)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84108",
+    "nome": "Réseaux urbains STAR'T",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82178",
+    "nome": "Réseau scolaire Start",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84135",
+    "nome": "Réseau urbain TRA Mobilité",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-12616",
+    "nome": "Navettes saisonnières Valmobus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82682",
+    "nome": "Navette saisonnière Méribus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84102",
+    "nome": "Navettes hivernales Skibus Courchevel",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83578",
+    "nome": "Réseau urbain ARVI",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84308",
+    "nome": "Transport par câble - Courchevel",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84247",
+    "nome": "Réseau interurbain - Savoie (73)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83746",
+    "nome": "Réseau urbain EVA'D",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81549",
+    "nome": "Navettes du Giffre",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83626",
+    "nome": "Navettes saisonnières Bourg-Saint-Maurice",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83848",
+    "nome": "Funiculaire des Arcs",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82663",
+    "nome": "Réseau urbain Chamonix",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83627",
+    "nome": "Navettes saisonnières Tignes",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83629",
+    "nome": "Navettes saisonnières Val d'Isère",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-bourgogne-franche-comte": {
+  "ficheiro": "fr-bourgogne-franche-comte.rpk.gz",
+  "zona": [
+   46.122394,
+   2.881699,
+   48.353776,
+   7.117168
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 2810218,
+  "sha256": "3b181f68cf8973394740b5a56badd0d37662f06542dc5ceba8812867139b2d4c",
+  "paragens": 11742,
+  "viagens": 49976,
+  "viagens_por_fonte": {
+   "tdg-78934": 551,
+   "tdg-79374": 3289,
+   "tdg-80590": 11098,
+   "tdg-80742": 21036,
+   "tdg-81222": 648,
+   "tdg-81227": 1011,
+   "tdg-81254": 494,
+   "tdg-81898": 171,
+   "tdg-81944": 2332,
+   "tdg-82415": 80,
+   "tdg-82660": 129,
+   "tdg-82664": 657,
+   "tdg-82999": 245,
+   "tdg-83383": 23,
+   "tdg-83859": 18,
+   "tdg-83931": 1911,
+   "tdg-84072": 97,
+   "tdg-84073": 226,
+   "tdg-84074": 258,
+   "tdg-84075": 231,
+   "tdg-84076": 171,
+   "tdg-84077": 200,
+   "tdg-84078": 728,
+   "tdg-84156": 4352,
+   "tdg-84245": 20
+  },
+  "fontes": [
+   {
+    "id": "tdg-78934",
+    "nome": "Réseau urbain Léo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79374",
+    "nome": "Réseau urbain Optymo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80590",
+    "nome": "Réseau urbain Ginko",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80742",
+    "nome": "Réseau urbain DiviaMobilités",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81222",
+    "nome": "Réseau urbain moova",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81227",
+    "nome": "Réseau urbain Tanéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81254",
+    "nome": "Réseau urbain Grandole Mobilités",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81898",
+    "nome": "Réseau urbain Intercom",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81944",
+    "nome": "Réseau urbain évolitY",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82415",
+    "nome": "Réseau urbain ECLA Mobilité",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82660",
+    "nome": "Réseau urbain Côte&Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82664",
+    "nome": "Réseau urbain Zoom",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82999",
+    "nome": "Réseau urbain MonRéZO",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83383",
+    "nome": "Réseau urbain ça roule",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83859",
+    "nome": "Réseau urbain Papillon",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83931",
+    "nome": "Réseau interurbain Mobigo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84072",
+    "nome": "Réseau interurbain Mobigo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84073",
+    "nome": "Réseau interurbain Mobigo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84074",
+    "nome": "Réseau interurbain Mobigo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84075",
+    "nome": "Réseau interurbain Mobigo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84076",
+    "nome": "Réseau interurbain Mobigo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84077",
+    "nome": "Réseau interurbain Mobigo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84078",
+    "nome": "Réseau interurbain Mobigo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84156",
+    "nome": "Réseau urbain TréMA",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84245",
+    "nome": "Réseau urbain PLM",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-bretagne-1": {
+  "ficheiro": "fr-bretagne-1.rpk.gz",
+  "zona": [
+   47.34375,
+   -5.06261,
+   48.836352,
+   -2.876357
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 1455014,
+  "sha256": "87b82b86a5943d7df0e086380420cc7c4805d530fe5d68398972392bc947f5ca",
+  "paragens": 7753,
+  "viagens": 19200,
+  "viagens_por_fonte": {
+   "tdg-81480": 101,
+   "tdg-82872": 12,
+   "tdg-43286": 8686,
+   "tdg-81927": 123,
+   "tdg-81459": 195,
+   "tdg-81462": 2304,
+   "tdg-83408": 1979,
+   "tdg-81476": 529,
+   "tdg-82291": 428,
+   "tdg-80671": 391,
+   "tdg-81770": 173,
+   "tdg-80611": 3471,
+   "tdg-81481": 114,
+   "tdg-72361": 195,
+   "tdg-81479": 20,
+   "tdg-83300": 296,
+   "tdg-81179": 183
+  },
+  "fontes": [
+   {
+    "id": "tdg-81480",
+    "nome": "Réseau interurbain BreizhGo Bateaux",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82872",
+    "nome": "Programme des vols Finist'Air",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-43286",
+    "nome": "Réseau urbain Bibus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81927",
+    "nome": "Réseau urbain Tudbus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81459",
+    "nome": "Réseau urbain Ar bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81462",
+    "nome": "Réseau interurbain BreizhGo Car",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83408",
+    "nome": "Réseau urbain Qub",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81476",
+    "nome": "Réseau urbain Coralie",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82291",
+    "nome": "Réseau urbain Linéotim",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80671",
+    "nome": "Réseau urbain TBK",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81770",
+    "nome": "Réseau urbain Tilt",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80611",
+    "nome": "Réseau urbain Izilo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81481",
+    "nome": "Réseau interurbain BreizhGo Bateaux",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-72361",
+    "nome": "Réseau urbain et scolaire Guingamp-Paimpol Mobilité",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81479",
+    "nome": "Réseau interurbain BreizhGo Bateaux",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83300",
+    "nome": "Réseau urbain Glazgo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81179",
+    "nome": "Réseau urbain PondiBUS",
+    "licenca": "ODbL-1.0"
+   }
+  ]
+ },
+ "fr-bretagne-2": {
+  "ficheiro": "fr-bretagne-2.rpk.gz",
+  "zona": [
+   46.15239845,
+   -3.6066163,
+   48.863939,
+   0.7995406
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 3357402,
+  "sha256": "136836a218e1edc76bd706f19f20376b85bce5fc4c927db1cf1f370b80cc35bc",
+  "paragens": 13904,
+  "viagens": 93902,
+  "viagens_por_fonte": {
+   "tdg-67655": 1765,
+   "tdg-81464": 522,
+   "tdg-81478": 32,
+   "tdg-81461": 209,
+   "tdg-82553": 2579,
+   "tdg-79528": 283,
+   "tdg-81463": 1676,
+   "tdg-81486": 1676,
+   "tdg-84235": 20,
+   "tdg-79545": 485,
+   "tdg-83512": 79,
+   "tdg-82555": 5130,
+   "tdg-83281": 72461,
+   "tdg-84269": 1381,
+   "tdg-84327": 1381,
+   "tdg-64280": 562,
+   "tdg-80721": 3661
+  },
+  "fontes": [
+   {
+    "id": "tdg-67655",
+    "nome": "Réseau urbain TUB",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81464",
+    "nome": "Réseau interurbain BreizhGo Car",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81478",
+    "nome": "Réseau interurbain BreizhGo Bateaux",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81461",
+    "nome": "Réseau interurbain BreizhGo Car",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82553",
+    "nome": "Réseau urbain Kicéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79528",
+    "nome": "Réseau urbain Distribus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81463",
+    "nome": "Réseau interurbain BreizhGo Car",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81486",
+    "nome": "Réseau interurbain BreizhGo Car 35 (expérimentation)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84235",
+    "nome": "Réseau urbain OBC",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79545",
+    "nome": "Réseau urbain Dinamo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83512",
+    "nome": "Réseau urbain RED",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82555",
+    "nome": "Réseau urbain MAT",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83281",
+    "nome": "Réseau urbain STAR",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84269",
+    "nome": "Réseau urbain Vitobus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84327",
+    "nome": "Réseau urbain Vitobus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-64280",
+    "nome": "Réseau urbain SURF",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80721",
+    "nome": "Réseau interurbain Aléop - Pays de la Loire",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-corse": {
+  "ficheiro": "fr-corse.rpk.gz",
+  "zona": [
+   41.389398,
+   8.596104,
+   42.70337,
+   9.54854
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 63739,
+  "sha256": "2673c0390e69177f117c1581a6cbeb82fb7a6bf236f0806bb91b3a35a32f19ec",
+  "paragens": 658,
+  "viagens": 1316,
+  "viagens_por_fonte": {
+   "tdg-81252": 124,
+   "tdg-82995": 28,
+   "tdg-83200": 83,
+   "tdg-83836": 974,
+   "tdg-84323": 107
+  },
+  "fontes": [
+   {
+    "id": "tdg-81252",
+    "nome": "Réseau urbain A Citadina",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82995",
+    "nome": "Réseau urbain A Berlina",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83200",
+    "nome": "Réseau interurbain - Corse",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83836",
+    "nome": "Réseau urbain Muvistrada",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84323",
+    "nome": "Réseau urbain A Balanina",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-grand-est-1": {
+  "ficheiro": "fr-grand-est-1.rpk.gz",
+  "zona": [
+   47.44052,
+   3.302452,
+   50.1384984,
+   8.20103
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 6208818,
+  "sha256": "330718b4582ba11a36837604a9576eac4a642c2556628d727fb18d00888378aa",
+  "paragens": 19877,
+  "viagens": 44196,
+  "viagens_por_fonte": {
+   "tdg-80443": 713,
+   "tdg-80594": 11618,
+   "tdg-80415": 159,
+   "tdg-79847": 5603,
+   "tdg-80457": 2642,
+   "tdg-80421": 130,
+   "tdg-80413": 836,
+   "tdg-80451": 766,
+   "tdg-80477": 198,
+   "tdg-80471": 10,
+   "tdg-80410": 201,
+   "tdg-80441": 493,
+   "tdg-81989": 569,
+   "tdg-80403": 55,
+   "tdg-80772": 420,
+   "tdg-80425": 1167,
+   "tdg-79814": 4,
+   "tdg-83635": 11882,
+   "tdg-84148": 381,
+   "tdg-80445": 178,
+   "tdg-80465": 259,
+   "tdg-82388": 126,
+   "tdg-80459": 4258,
+   "tdg-80429": 1301,
+   "tdg-80475": 227
+  },
+  "fontes": [
+   {
+    "id": "tdg-80443",
+    "nome": "Réseau urbain Mouvéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80594",
+    "nome": "Réseau urbain Grand Reims Mobilités",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80415",
+    "nome": "Réseau interurbain Fluo Grand-Est - Aube (10)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79847",
+    "nome": "Réseau urbain TCAT",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80457",
+    "nome": "Réseau urbain SITAC",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80421",
+    "nome": "Réseau interurbain Fluo Grand-Est - Marne (51)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80413",
+    "nome": "Réseau interurbain Fluo Grand-Est - Ardennes (08)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80451",
+    "nome": "Réseau urbain TAC",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80477",
+    "nome": "Réseau urbain Ticéa",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80471",
+    "nome": "Réseau urbain TUM",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80410",
+    "nome": "Réseau urbain Cmonbus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80441",
+    "nome": "Réseau urbain TUB",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81989",
+    "nome": "Réseau interurbain Fluo Grand-Est - Haute-Marne (52)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80403",
+    "nome": "Réseau urbain Linggo En Ville",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80772",
+    "nome": "Réseau urbain Rezo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80425",
+    "nome": "Réseau interurbain Fluo Grand-Est - Meuse (55)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79814",
+    "nome": "Réseau urbain Neobus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83635",
+    "nome": "Réseau interurbain Fluo Grand-Est",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84148",
+    "nome": "Réseau urbain TGL",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80445",
+    "nome": "Réseau urbain Le Fil",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80465",
+    "nome": "Réseau urbain Le Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82388",
+    "nome": "Réseau urbain T'MM",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80459",
+    "nome": "Réseau urbain TeMo'b",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80429",
+    "nome": "Réseau interurbain Fluo Grand-Est - Vosges (88)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80475",
+    "nome": "Réseau urbain Le SIT",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-grand-est-2": {
+  "ficheiro": "fr-grand-est-2.rpk.gz",
+  "zona": [
+   47.4405199,
+   5.3586011,
+   49.5447723,
+   8.2010298
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 4550459,
+  "sha256": "ba08fdcb4967a7b7b8a3e4905142fc9521e18edde72536797b219843e3cf04ea",
+  "paragens": 16647,
+  "viagens": 122831,
+  "viagens_por_fonte": {
+   "tdg-80725": 31055,
+   "tdg-80423": 988,
+   "tdg-83277": 80,
+   "tdg-83710": 20116,
+   "tdg-80431": 2676,
+   "tdg-80461": 2099,
+   "tdg-82907": 27,
+   "tdg-83509": 70,
+   "tdg-82413": 765,
+   "tdg-80427": 2728,
+   "tdg-80467": 589,
+   "tdg-80453": 564,
+   "tdg-80469": 477,
+   "tdg-80447": 105,
+   "tdg-80492": 10354,
+   "tdg-80787": 10354,
+   "tdg-80479": 1711,
+   "tdg-80401": 126,
+   "tdg-80419": 2281,
+   "tdg-80439": 119,
+   "tdg-80417": 1732,
+   "tdg-79220": 30485,
+   "tdg-80449": 1665,
+   "tdg-79014": 1665
+  },
+  "fontes": [
+   {
+    "id": "tdg-80725",
+    "nome": "Réseau urbain Le Met'",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80423",
+    "nome": "Réseau interurbain Fluo Grand-Est - Meurthe-et-Moselle (54)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83277",
+    "nome": "Réseau urbain Riv'Connect",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83710",
+    "nome": "Réseau urbain Stan",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80431",
+    "nome": "Réseau urbain SUB - Nancy",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80461",
+    "nome": "Réseau urbain Imagine",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82907",
+    "nome": "Navette de la CC Sel et Vermois",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83509",
+    "nome": "Réseau urbain Lunéo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82413",
+    "nome": "Réseau urbain Transavold",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80427",
+    "nome": "Réseau interurbain Fluo Grand-Est - Moselle (57)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80467",
+    "nome": "Réseau urbain Forbus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80453",
+    "nome": "Réseau urbain Sylvia",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80469",
+    "nome": "Réseau urbain CABUS",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80447",
+    "nome": "Réseau urbain Isibus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80492",
+    "nome": "Réseau urbain Soléa",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80787",
+    "nome": "Réseau urbain Solea",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80479",
+    "nome": "Réseau urbain TRACE",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80401",
+    "nome": "Réseau urbain ELSA",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80419",
+    "nome": "Réseau interurbain Fluo Grand-Est - Haut-Rhin (68)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80439",
+    "nome": "Réseau urbain Pass'O",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80417",
+    "nome": "Réseau interurbain Fluo Grand-Est - Bas-Rhin (67)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79220",
+    "nome": "Réseau urbain CTS",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80449",
+    "nome": "Réseau urbain Ritmo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79014",
+    "nome": "Réseau urbain Ritmo",
+    "licenca": "ODbL-1.0"
+   }
+  ]
+ },
+ "fr-ile-de-france": {
+  "ficheiro": "fr-ile-de-france.rpk.gz",
+  "zona": [
+   47.96073575684112,
+   1.1496799693121245,
+   49.42642469147243,
+   3.5134311524937827
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 1268525,
+  "sha256": "e5b431516792440ea5d6561005e0f012e4b850c4cb4176fe187da762e5d05444",
+  "paragens": 1964,
+  "viagens": 23173,
+  "viagens_por_fonte": {
+   "tdg-67595": 23036,
+   "tdg-8201": 137
+  },
+  "fontes": [
+   {
+    "id": "tdg-67595",
+    "nome": "SNCF Transilien",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-8201",
+    "nome": "Réseau urbain Titus",
+    "licenca": "ODbL-1.0"
+   }
+  ]
+ },
+ "fr-normandie": {
+  "ficheiro": "fr-normandie.rpk.gz",
+  "zona": [
+   48.104003,
+   -1.944424,
+   50.788425,
+   1.784709
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 2980223,
+  "sha256": "0b6c1c3c4c6c10b1a9725296415784f7c42e20b7082eb036247deba70e36c9e0",
+  "paragens": 13129,
+  "viagens": 68530,
+  "viagens_por_fonte": {
+   "tdg-64973": 17296,
+   "tdg-79831": 6186,
+   "tdg-80613": 3152,
+   "tdg-80655": 1080,
+   "tdg-80680": 673,
+   "tdg-81338": 5319,
+   "tdg-81975": 113,
+   "tdg-82094": 134,
+   "tdg-82140": 749,
+   "tdg-82308": 1255,
+   "tdg-82309": 50,
+   "tdg-82310": 15,
+   "tdg-82311": 327,
+   "tdg-82312": 52,
+   "tdg-82315": 183,
+   "tdg-82317": 2803,
+   "tdg-82711": 145,
+   "tdg-82721": 482,
+   "tdg-83642": 474,
+   "tdg-83770": 4,
+   "tdg-83775": 14,
+   "tdg-83782": 138,
+   "tdg-83783": 447,
+   "tdg-83846": 17,
+   "tdg-83981": 94,
+   "tdg-84037": 10279,
+   "tdg-84161": 14,
+   "tdg-84182": 17035
+  },
+  "fontes": [
+   {
+    "id": "tdg-64973",
+    "nome": "Réseau urbain Astuce",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79831",
+    "nome": "Réseau urbain Cap Cotentin",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80613",
+    "nome": "Réseau urbain Transurbain",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80655",
+    "nome": "Réseau urbain SNgo!",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80680",
+    "nome": "Réseau urbain DeepMob",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81338",
+    "nome": "Réseau urbain et scolaire SEMO",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81975",
+    "nome": "Réseau urbain Vikibus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82094",
+    "nome": "Réseau scolaire de Flers",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82140",
+    "nome": "Réseau urbain Astrobus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82308",
+    "nome": "Réseau maritime Bacs de Seine",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82309",
+    "nome": "Réseau urbain MOCA",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82310",
+    "nome": "Réseau urbain Le Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82311",
+    "nome": "Réseau urbain Ficibus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82312",
+    "nome": "Réseau urbain Cosibus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82315",
+    "nome": "Réseau urbain Argentan Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82317",
+    "nome": "Réseau interurbain Nomad Car",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82711",
+    "nome": "Réseau urbain Hobus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82721",
+    "nome": "Réseau urbain Néva",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83642",
+    "nome": "Navette Pontorson – Le Mont-Saint-Michel",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83770",
+    "nome": "TAD réseau Tiva",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83775",
+    "nome": "Réseau urbain l'Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83782",
+    "nome": "Réseau urbain Nemus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83783",
+    "nome": "Réseau urbain REZO'BUS",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83846",
+    "nome": "Réseau urbain TIVA",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83981",
+    "nome": "Réseau maritime Transmanche Ferries",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84037",
+    "nome": "Réseau urbain LiA",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84161",
+    "nome": "Réseau urbain l'Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84182",
+    "nome": "Réseau urbain Astuce",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-nouvelle-aquitaine-1": {
+  "ficheiro": "fr-nouvelle-aquitaine-1.rpk.gz",
+  "zona": [
+   43.0704712,
+   -1.79019,
+   47.217964,
+   0.381524
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 4237049,
+  "sha256": "d21951630516372d91f2eee072b8f54c41f6bbbe25fb2c4caa1b6211bce38390",
+  "paragens": 15228,
+  "viagens": 64566,
+  "viagens_por_fonte": {
+   "tdg-8597": 22,
+   "tdg-83416": 356,
+   "tdg-80701": 8820,
+   "tdg-83203": 44,
+   "tdg-82319": 839,
+   "tdg-82350": 3848,
+   "tdg-83418": 534,
+   "tdg-82155": 417,
+   "tdg-82361": 421,
+   "tdg-82367": 236,
+   "tdg-83982": 20,
+   "tdg-82342": 152,
+   "tdg-82382": 34,
+   "tdg-82326": 333,
+   "tdg-81557": 47,
+   "tdg-82375": 1097,
+   "tdg-83024": 39743,
+   "tdg-10230": 54,
+   "tdg-34265": 97,
+   "tdg-12601": 1537,
+   "tdg-82363": 367,
+   "tdg-82334": 484,
+   "tdg-82338": 1897,
+   "tdg-82352": 2696,
+   "tdg-81555": 33,
+   "tdg-82377": 223,
+   "tdg-83631": 215
+  },
+  "fontes": [
+   {
+    "id": "tdg-8597",
+    "nome": "Réseau urbain RespiRé",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83416",
+    "nome": "Réseau urbain Yégo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80701",
+    "nome": "Réseau interurbain TXIK TXAK",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83203",
+    "nome": "Réseau urbain estival Biscabus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82319",
+    "nome": "Réseau urbain Baïa",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82350",
+    "nome": "Réseau urbain Yélo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83418",
+    "nome": "Réseau urbain Couralin",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82155",
+    "nome": "Réseau urbain Alégo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82361",
+    "nome": "Réseau urbain Cara'bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82367",
+    "nome": "Réseau urbain R'Bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83982",
+    "nome": "Réseau urbain - Navette Ariane",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82342",
+    "nome": "Réseau interurbain - Landes (40)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82382",
+    "nome": "Réseau maritime - Gironde (33)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82326",
+    "nome": "Réseau interurbain - Charente-Maritime (17)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81557",
+    "nome": "Réseau urbain de la CC Jalle Eau Bourde",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82375",
+    "nome": "Réseau urbain BUSS",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83024",
+    "nome": "Réseau urbain et scolaire TBM",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-10230",
+    "nome": "Navette Aéroport de Bordeaux",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-34265",
+    "nome": "Réseau urbain La Navette Oloron Sainte-Marie",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-12601",
+    "nome": "Réseau urbain Buss",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82363",
+    "nome": "Réseau urbain Tréma",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82334",
+    "nome": "Réseau interurbain - Deux-Sèvres (79)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82338",
+    "nome": "Réseau interurbain - Gironde (33)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82352",
+    "nome": "Réseau urbain Tanlib",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81555",
+    "nome": "Réseau urbain de la CC Montesquieu",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82377",
+    "nome": "Réseau urbain Movima",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83631",
+    "nome": "Réseau scolaire Scolaris",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-nouvelle-aquitaine-2": {
+  "ficheiro": "fr-nouvelle-aquitaine-2.rpk.gz",
+  "zona": [
+   42.751541,
+   -1.035116,
+   47.165794,
+   3.100622
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 2240686,
+  "sha256": "5cb268591915d3b8ed1f3ec4bcb0360987b6f24bffc62f7a4a391b8b35227b3e",
+  "paragens": 12581,
+  "viagens": 37384,
+  "viagens_por_fonte": {
+   "tdg-83632": 3360,
+   "tdg-82619": 41,
+   "tdg-84279": 15,
+   "tdg-83533": 44,
+   "tdg-82346": 184,
+   "tdg-82365": 420,
+   "tdg-82359": 991,
+   "tdg-83853": 186,
+   "tdg-82324": 227,
+   "tdg-82093": 12172,
+   "tdg-82370": 286,
+   "tdg-82344": 135,
+   "tdg-82332": 283,
+   "tdg-83389": 4503,
+   "tdg-82373": 65,
+   "tdg-82189": 275,
+   "tdg-80245": 1529,
+   "tdg-82357": 1935,
+   "tdg-82336": 436,
+   "tdg-82340": 308,
+   "tdg-79992": 14,
+   "tdg-82348": 8020,
+   "tdg-82355": 1366,
+   "tdg-82379": 125,
+   "tdg-82328": 180,
+   "tdg-79483": 117,
+   "tdg-82330": 167
+  },
+  "fontes": [
+   {
+    "id": "tdg-83632",
+    "nome": "Réseau urbain Idelis",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82619",
+    "nome": "Réseau urbain Pybus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84279",
+    "nome": "Réseau urbain Fil Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83533",
+    "nome": "Réseau urbain T'Bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82346",
+    "nome": "Réseau interurbain - Pyrénées-Atlantiques (64)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82365",
+    "nome": "Réseau urbain Transcom",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82359",
+    "nome": "Réseau urbain Calibus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83853",
+    "nome": "Réseau urbain CC Sud Gironde Mobilités",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82324",
+    "nome": "Réseau interurbain - Charente (16)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82093",
+    "nome": "Réseau urbain Möbius",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82370",
+    "nome": "Réseau urbain Evalys",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82344",
+    "nome": "Réseau interurbain - Lot-et-Garonne (47)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82332",
+    "nome": "Réseau interurbain - Vienne (86)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83389",
+    "nome": "Réseau urbain Vitalis",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82373",
+    "nome": "Réseau urbain TUB",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82189",
+    "nome": "Réseau urbain Elios",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80245",
+    "nome": "Réseau urbain Tempo Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82357",
+    "nome": "Réseau urbain Péribus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82336",
+    "nome": "Réseau interurbain - Dordogne (24)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82340",
+    "nome": "Réseau interurbain - Haute-Vienne (87)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-79992",
+    "nome": "Réseau urbain Sarlat Bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82348",
+    "nome": "Réseau urbain TCL",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82355",
+    "nome": "Réseau urbain Libéo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82379",
+    "nome": "Réseau urbain TuT",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82328",
+    "nome": "Réseau interurbain - Corrèze (19)",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-79483",
+    "nome": "Réseau urbain agglo'Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82330",
+    "nome": "Réseau interurbain - Creuse (23)",
+    "licenca": "ODbL-1.0"
+   }
+  ]
+ },
+ "fr-occitanie-1": {
+  "ficheiro": "fr-occitanie-1.rpk.gz",
+  "zona": [
+   42.909835,
+   -0.078162,
+   44.628341,
+   2.331882914
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 1975231,
+  "sha256": "cde6a5888a0150f483e82795c7009fb18da15b436a88cc7f1e5766539ff46f6d",
+  "paragens": 6807,
+  "viagens": 61938,
+  "viagens_por_fonte": {
+   "tdg-83134": 3771,
+   "tdg-14652": 45,
+   "tdg-84228": 1212,
+   "tdg-84120": 1177,
+   "tdg-81678": 53048,
+   "tdg-84278": 565,
+   "tdg-25381": 160,
+   "tdg-84089": 70,
+   "tdg-81535": 21,
+   "tdg-84087": 88,
+   "tdg-82583": 113,
+   "tdg-82584": 39,
+   "tdg-11725": 185,
+   "tdg-84234": 18,
+   "tdg-79728": 79,
+   "tdg-81522": 212,
+   "tdg-79687": 1124,
+   "tdg-11492": 11
+  },
+  "fontes": [
+   {
+    "id": "tdg-83134",
+    "nome": "Réseau urbain TLP",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-14652",
+    "nome": "Navettes Bagnères-de-Bigorre - La Mongie",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84228",
+    "nome": "Réseau urbain Alliance",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84120",
+    "nome": "Réseau urbain Transports Montalbanais",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81678",
+    "nome": "Réseau urbain Tisséo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84278",
+    "nome": "Réseau urbain Evidence",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-25381",
+    "nome": "Réseau urbain l'agglobus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84089",
+    "nome": "Réseau urbain ST SULPICE LA POINTE",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81535",
+    "nome": "Réseau urbain Lislenbus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84087",
+    "nome": "Réseau urbain LISATIS",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82583",
+    "nome": "Réseau urbain La Navette (Gaillac)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82584",
+    "nome": "Réseau urbain La Navette (Graulhet)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-11725",
+    "nome": "Réseau urbain Figeac - Le Bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84234",
+    "nome": "Réseau urbain Bastibus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79728",
+    "nome": "Réseau urbain du Grand Albigeois",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81522",
+    "nome": "Réseau urbain du Grand Albigeois",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-79687",
+    "nome": "Réseau urbain du Grand Albigeois",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-11492",
+    "nome": "Réseau urbain TUB",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-occitanie-2": {
+  "ficheiro": "fr-occitanie-2.rpk.gz",
+  "zona": [
+   42.6113269,
+   2.145236,
+   44.546867,
+   4.565348
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 2601816,
+  "sha256": "682212a17d7b636ec9c899641416c000019eb1dc4a65edd3efd15677bedac692",
+  "paragens": 10789,
+  "viagens": 79391,
+  "viagens_por_fonte": {
+   "tdg-79508": 491,
+   "tdg-81876": 444,
+   "tdg-81175": 2526,
+   "tdg-83735": 6224,
+   "tdg-82900": 9985,
+   "tdg-83734": 490,
+   "tdg-82661": 7456,
+   "tdg-83978": 189,
+   "tdg-83368": 5612,
+   "tdg-64163": 846,
+   "tdg-8487": 266,
+   "tdg-81575": 3860,
+   "tdg-84199": 30346,
+   "tdg-84275": 80,
+   "tdg-84099": 172,
+   "tdg-75062": 1602,
+   "tdg-83852": 180,
+   "tdg-82911": 8622
+  },
+  "fontes": [
+   {
+    "id": "tdg-79508",
+    "nome": "Réseau urbain Libellus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81876",
+    "nome": "Réseau urbain RTCA",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81175",
+    "nome": "Réseau urbain et scolaire Agglobus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83735",
+    "nome": "Réseau urbain et scolaire Sankéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82900",
+    "nome": "Réseau urbain et scolaire Sankéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83734",
+    "nome": "Réseau urbain et scolaire Sankéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82661",
+    "nome": "Réseau urbain Citibus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83978",
+    "nome": "Réseau urbain Mio",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83368",
+    "nome": "Réseau urbain beeMob",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-64163",
+    "nome": "Réseau urbain Cap’Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-8487",
+    "nome": "Réseau urbain TUM",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81575",
+    "nome": "Réseau urbain Sète Agglopole Mobilité",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84199",
+    "nome": "Réseau urbain TaM",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84275",
+    "nome": "Réseau interurbain TOTOOM",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84099",
+    "nome": "Réseau urbain Transp’Or",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-75062",
+    "nome": "Réseau urbain Alesy",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83852",
+    "nome": "Réseau urbain Olé",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82911",
+    "nome": "Réseau urbain Tango",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-pays-de-la-loire": {
+  "ficheiro": "fr-pays-de-la-loire.rpk.gz",
+  "zona": [
+   46.325135,
+   -2.550118,
+   48.542377,
+   1.904242
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 3209225,
+  "sha256": "587071a4a576cd6e7e1150f07d2c66e383070c38808cf169413c5ed9ada9c64a",
+  "paragens": 11872,
+  "viagens": 143540,
+  "viagens_por_fonte": {
+   "tdg-12608": 20,
+   "tdg-79151": 147,
+   "tdg-79352": 1388,
+   "tdg-79520": 1750,
+   "tdg-79537": 86,
+   "tdg-80036": 8121,
+   "tdg-80586": 196,
+   "tdg-81018": 5355,
+   "tdg-81394": 34707,
+   "tdg-81421": 1191,
+   "tdg-82097": 28,
+   "tdg-82641": 155,
+   "tdg-83126": 349,
+   "tdg-83762": 2014,
+   "tdg-83881": 3781,
+   "tdg-84024": 364,
+   "tdg-84096": 1980,
+   "tdg-84101": 69860,
+   "tdg-84170": 12278,
+   "tdg-84326": 32
+  },
+  "fontes": [
+   {
+    "id": "tdg-12608",
+    "nome": "Réseau urbain May'bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-79151",
+    "nome": "Réseau urbain Brévibus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-79352",
+    "nome": "Réseau urbain Choletbus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79520",
+    "nome": "Réseau urbain Impulsyon",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79537",
+    "nome": "Réseau urbain Réso",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80036",
+    "nome": "Réseau urbain Irigo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80586",
+    "nome": "Réseau urbain Illygo",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81018",
+    "nome": "Réseau urbain TUL",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81394",
+    "nome": "TAD zonal réseau Aléop - Pays de la Loire",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81421",
+    "nome": "Réseau urbain Oléane",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82097",
+    "nome": "Réseau urbain Hilagobus et Gillobus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82641",
+    "nome": "Réseau maritime Yeu-Continent",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83126",
+    "nome": "Réseau scolaire REDON Agglomération",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83762",
+    "nome": "Réseau urbain et scolaire Lila Presqu'ile",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83881",
+    "nome": "Réseau urbain et scolaire Ycéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84024",
+    "nome": "Bacs de Loire en Loire-Atlantique (44)",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84096",
+    "nome": "Ligne de covoiturage Pays Nantais",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84101",
+    "nome": "Réseau urbain Naolib",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84170",
+    "nome": "Réseau urbain SETRAM",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84326",
+    "nome": "Réseau urbain Yolé",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-provence-alpes-cote-d-azur-1": {
+  "ficheiro": "fr-provence-alpes-cote-d-azur-1.rpk.gz",
+  "zona": [
+   43.108902,
+   3.005667,
+   46.302572,
+   7.610233
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 4563089,
+  "sha256": "0f6f28ea593352aa323e1c1443665b1843b846edd8a44cdaafe8059d53371075",
+  "paragens": 12147,
+  "viagens": 121800,
+  "viagens_por_fonte": {
+   "tdg-82662": 1475,
+   "tdg-82715": 251,
+   "tdg-84115": 7541,
+   "tdg-84187": 61,
+   "tdg-84230": 164,
+   "tdg-84186": 83,
+   "tdg-83394": 548,
+   "tdg-84237": 624,
+   "tdg-39591": 10514,
+   "tdg-39592": 2433,
+   "tdg-39596": 4,
+   "tdg-39597": 1673,
+   "tdg-82285": 3000,
+   "tdg-83990": 2412,
+   "tdg-39599": 36,
+   "tdg-39602": 14180,
+   "tdg-39601": 23562,
+   "tdg-39589": 44195,
+   "tdg-39603": 6867,
+   "tdg-39593": 257,
+   "tdg-39595": 478,
+   "tdg-39594": 34,
+   "tdg-39598": 1408
+  },
+  "fontes": [
+   {
+    "id": "tdg-82662",
+    "nome": "Réseau urbain Envia",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82715",
+    "nome": "Réseau urbain TCVO",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84115",
+    "nome": "Réseau urbain Orizo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84187",
+    "nome": "Réseau urbain Sorg'en Bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84230",
+    "nome": "Réseau urbain et scolaire - ToPAz",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84186",
+    "nome": "Réseau urbain Mont'en Bus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83394",
+    "nome": "Réseau urbain Cmonbus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84237",
+    "nome": "Réseau urbain Trans'CoVe",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39591",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39592",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39596",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39597",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82285",
+    "nome": "Réseau interurbain Express ZOU !",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83990",
+    "nome": "Trains régionaux ZOU !",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39599",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39602",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39601",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39589",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39603",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39593",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39595",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39594",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-39598",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-provence-alpes-cote-d-azur-2": {
+  "ficheiro": "fr-provence-alpes-cote-d-azur-2.rpk.gz",
+  "zona": [
+   43.027769,
+   4.61792,
+   45.060241,
+   7.665214
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 3787966,
+  "sha256": "18d3affd55e08ba4989a21fa098c2862a40c23ea2b19cc19f0af403b18ed54b4",
+  "paragens": 16938,
+  "viagens": 69522,
+  "viagens_por_fonte": {
+   "tdg-80736": 426,
+   "tdg-83893": 60,
+   "tdg-83789": 270,
+   "tdg-83291": 199,
+   "tdg-83429": 483,
+   "tdg-79560": 11178,
+   "tdg-82136": 3341,
+   "tdg-81547": 577,
+   "tdg-83915": 108,
+   "tdg-84190": 16,
+   "tdg-83448": 840,
+   "tdg-82874": 41,
+   "tdg-84251": 201,
+   "tdg-84175": 47,
+   "tdg-83467": 165,
+   "tdg-81455": 470,
+   "tdg-82294": 899,
+   "tdg-82604": 121,
+   "tdg-79822": 582,
+   "tdg-79821": 221,
+   "tdg-79420": 16840,
+   "tdg-83178": 29744,
+   "tdg-79559": 2693
+  },
+  "fontes": [
+   {
+    "id": "tdg-80736",
+    "nome": "Réseaux urbains de la Métropole Aix-Marseille-Provence",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83893",
+    "nome": "Réseau urbain Sud Sainte Baume",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83789",
+    "nome": "Réseau urbain et interurbain Trans'Agglo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83291",
+    "nome": "Réseau urbain et interurbain Trans'Agglo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83429",
+    "nome": "Réseau urbain Mouv'enbus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79560",
+    "nome": "Réseau urbain Mistral",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82136",
+    "nome": "Réseau scolaire interurbain ZOU !",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81547",
+    "nome": "Réseau urbain L'Agglo en Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83915",
+    "nome": "Réseau urbain TUD",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84190",
+    "nome": "Réseau urbain OZ'CAR",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83448",
+    "nome": "Trains régionaux ZOU ! - Transdev Rail Sud Intermétropole",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82874",
+    "nome": "Réseau urbain Le TACO",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84251",
+    "nome": "Réseau scolaire TEDbus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84175",
+    "nome": "Réseau urbain Vaï Embrun",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83467",
+    "nome": "Réseau urbain Pays des Ecrins",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81455",
+    "nome": "Réseau urbain et interurbain Altigo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82294",
+    "nome": "Réseau urbain Le Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82604",
+    "nome": "Navettes saisonnières de la CC du Guillestrois et du Queyras",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79822",
+    "nome": "Réseau urbain et scolaire Sillages",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79821",
+    "nome": "Réseau urbain et scolaire Sillages",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79420",
+    "nome": "Réseau urbain Palmbus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83178",
+    "nome": "Réseau urbain Lignes d'Azur",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79559",
+    "nome": "Réseau urbain Zest",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "gb-england": {
+  "ficheiro": "gb-england.rpk.gz",
+  "zona": [
+   49.968981698,
+   -5.709378024,
+   54.400341,
+   1.7295076161481
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/London",
+  "bytes": 6608113,
+  "sha256": "c071390dab6f21142437cf85515afb0c6cf979bf19cbe58f9a40172d17d9478f",
+  "paragens": 37514,
+  "viagens": 110522,
+  "viagens_por_fonte": {
+   "mdb-1928": 9961,
+   "mdb-1930": 2668,
+   "mdb-1932": 477,
+   "mdb-1933": 297,
+   "mdb-1934": 5033,
+   "mdb-1937": 152,
+   "mdb-1939": 43782,
+   "mdb-1940": 1265,
+   "mdb-1943": 6487,
+   "mdb-1947": 8521,
+   "mdb-1948": 4179,
+   "mdb-1950": 2875,
+   "mdb-1951": 2554,
+   "mdb-1952": 3805,
+   "mdb-1954": 4447,
+   "mdb-1955": 6118,
+   "mdb-2907": 6418,
+   "mdb-2909": 333,
+   "mdb-2912": 919,
+   "mdb-2913": 231
+  },
+  "fontes": [
+   {
+    "id": "mdb-1928",
+    "nome": "Brighton & Hove Bus",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1930",
+    "nome": "Blackpool Transport",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1932",
+    "nome": "Carousel Buses",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1933",
+    "nome": "East Yorkshire",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1934",
+    "nome": "Go Cornwall Bus",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1937",
+    "nome": "Green Line 702",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1939",
+    "nome": "Intalink",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1940",
+    "nome": "konectbus",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1943",
+    "nome": "Morebus",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1947",
+    "nome": "Oxford Bus",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1948",
+    "nome": "Plymouth Citybus",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1950",
+    "nome": "Salisbury Reds",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1951",
+    "nome": "Southern Vectis",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1952",
+    "nome": "Swindon's Bus Company",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1954",
+    "nome": "Unibus",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1955",
+    "nome": "Unilink",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-2907",
+    "nome": "Bluestar Bus",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-2909",
+    "nome": "Coach Services",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-2912",
+    "nome": "Sanders Coaches",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-2913",
+    "nome": "Thames Valley Buses",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "gb-scotland": {
+  "ficheiro": "gb-scotland.rpk.gz",
+  "zona": [
+   54.892709,
+   -6.36867,
+   57.163582,
+   -1.581299
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/London",
+  "bytes": 934174,
+  "sha256": "f33e91c11133725a0949b897e662172fd8c21323ccafd6c60c2776bdfd386cd9",
+  "paragens": 6188,
+  "viagens": 14449,
+  "viagens_por_fonte": {
+   "mdb-1929": 2601,
+   "mdb-1957": 4184,
+   "mdb-2906": 3062,
+   "mdb-2911": 4602
+  },
+  "fontes": [
+   {
+    "id": "mdb-1929",
+    "nome": "Borders Buses",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1957",
+    "nome": "West Coast Motors",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-2906",
+    "nome": "Xplore Dundee",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-2911",
+    "nome": "Midland Bluebird",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "gb-wales": {
+  "ficheiro": "gb-wales.rpk.gz",
+  "zona": [
+   51.587983,
+   -2.999018,
+   51.651397,
+   -2.671295
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/London",
+  "bytes": 4780,
+  "sha256": "8a3000b923e779c0c49b346be4fa3e2c8658dffe07055cc9357a92edbcb0c809",
+  "paragens": 83,
+  "viagens": 25,
+  "viagens_por_fonte": {
+   "mdb-1945": 25
+  },
+  "fontes": [
+   {
+    "id": "mdb-1945",
+    "nome": "Newport Bus",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "it-apulia": {
+  "ficheiro": "it-apulia.rpk.gz",
+  "zona": [
+   41.260088,
+   15.858547,
+   41.394241,
+   15.91828435
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Rome",
+  "bytes": 5358,
+  "sha256": "b54dd45718f511e05b38cc8709edb47479cf713e6e723dca552ba62d3b6cfed4",
+  "paragens": 41,
+  "viagens": 114,
+  "viagens_por_fonte": {
+   "mdb-3659": 114
+  },
+  "fontes": [
+   {
+    "id": "mdb-3659",
+    "nome": "Linea 4",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "mc-monaco": {
+  "ficheiro": "mc-monaco.rpk.gz",
+  "zona": [
+   43.726546,
+   7.410849,
+   43.75188,
+   7.438602
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 115568,
+  "sha256": "3d137503d0353461f76f6f8e9afd5d9461d34eb1b2097262cbebc22d9c9b166d",
+  "paragens": 93,
+  "viagens": 9844,
+  "viagens_por_fonte": {
+   "tdg-83756": 9844
+  },
+  "fontes": [
+   {
+    "id": "tdg-83756",
+    "nome": "Réseau urbain Compagnie d'Autobus de Monaco",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "pl-kuyavian-pomeranian-voivodeship": {
+  "ficheiro": "pl-kuyavian-pomeranian-voivodeship.rpk.gz",
+  "zona": [
+   52.9263168359386,
+   18.3299133181572,
+   53.102805,
+   18.9227700233459
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Warsaw",
+  "bytes": 290067,
+  "sha256": "84772dde9e1224ce536caf382213ae84bb512a755f1e90d8113cb15181357aa5",
+  "paragens": 908,
+  "viagens": 11114,
+  "viagens_por_fonte": {
+   "mdb-2089": 11114
+  },
+  "fontes": [
+   {
+    "id": "mdb-2089",
+    "nome": "Urząd Miasta Torunia (MZK Toruń)",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-masovian-voivodeship": {
+  "ficheiro": "pl-masovian-voivodeship.rpk.gz",
+  "zona": [
+   51.31018,
+   20.3833452,
+   52.493519,
+   21.463783
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Warsaw",
+  "bytes": 3710305,
+  "sha256": "d34bf9f58eaac05b7cb65152007879173a75e25397dd442793239d24675457fd",
+  "paragens": 7804,
+  "viagens": 226971,
+  "viagens_por_fonte": {
+   "mdb-2090": 3616,
+   "mdb-2091": 628,
+   "mdb-2092": 222443,
+   "mdb-3651": 286
+  },
+  "fontes": [
+   {
+    "id": "mdb-2090",
+    "nome": "MZDiK Radom",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-2091",
+    "nome": "Warszawska Kolej Dojazdowa (WKD)",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-2092",
+    "nome": "Warszawski Transport Publiczny (ZTM Warszawa)",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3651",
+    "nome": "Żyrardowskie Przewozy Autobusowe",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-pomeranian-voivodeship": {
+  "ficheiro": "pl-pomeranian-voivodeship.rpk.gz",
+  "zona": [
+   54.237850801646,
+   18.097869,
+   54.640766,
+   18.934192031755
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Warsaw",
+  "bytes": 1366798,
+  "sha256": "b77b1b39f1b2cb665811b2ea0cabbdbcb68259599e5cff7d382a1cfa9957ebb3",
+  "paragens": 3152,
+  "viagens": 97703,
+  "viagens_por_fonte": {
+   "mdb-2084": 972,
+   "mdb-2093": 86282,
+   "mdb-2094": 10449
+  },
+  "fontes": [
+   {
+    "id": "mdb-2084",
+    "nome": "Miejski Zakład Komunikacji w Wejherowie (MZK Wejherowo)",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-2093",
+    "nome": "Zarząd Transportu Miejskiego Gdańsk (ZTM Gdańsk)",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-2094",
+    "nome": "Zarząd Dróg i Zieleni Gdynia (ZKM Gdynia)",
+    "licenca": "CC-BY"
+   }
+  ]
+ },
+ "pl-warmian-masurian-voivodeship": {
+  "ficheiro": "pl-warmian-masurian-voivodeship.rpk.gz",
+  "zona": [
+   53.740231,
+   19.34869,
+   54.2459,
+   22.485859
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Warsaw",
+  "bytes": 124961,
+  "sha256": "ac2db9cdf5632dd14e458d3b636f715c2432e8b733f7a6f280a53139e4400b98",
+  "paragens": 674,
+  "viagens": 4751,
+  "viagens_por_fonte": {
+   "mdb-2086": 2232,
+   "mdb-2597": 2519
+  },
+  "fontes": [
+   {
+    "id": "mdb-2086",
+    "nome": "Miejski Zakład Komunikacji w Ełku (MZK Ełk)",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-2597",
+    "nome": "Zarząd Komunikacji Miejskiej w Elblągu (ZKM Elbląg)",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-west-pomeranian-voivodeship": {
+  "ficheiro": "pl-west-pomeranian-voivodeship.rpk.gz",
+  "zona": [
+   53.282483,
+   14.309758,
+   53.594587,
+   14.779141
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Warsaw",
+  "bytes": 596517,
+  "sha256": "6775ff43d637cea577f022d30ada71ffe57de5ad360ef2a615ed1af3a57dc562",
+  "paragens": 1550,
+  "viagens": 22710,
+  "viagens_por_fonte": {
+   "mdb-981": 22710
+  },
+  "fontes": [
+   {
+    "id": "mdb-981",
+    "nome": "Zarząd Dróg i Transportu Miejskiego (ZDiTM)",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "ua-kyiv": {
+  "ficheiro": "ua-kyiv.rpk.gz",
+  "zona": [
+   50.22585678100586,
+   30.281478881835938,
+   50.5668830871582,
+   30.771907806396484
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Kyiv",
+  "bytes": 464199,
+  "sha256": "0e4d5733d08dfa69c9a3605942a32f0ce06a36403432a2d11213e8a66b336a6a",
+  "paragens": 1763,
+  "viagens": 26072,
+  "viagens_por_fonte": {
+   "mdb-3230": 26072
+  },
+  "fontes": [
+   {
+    "id": "mdb-3230",
+    "nome": "Kyiv",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "fr-centre-val-de-loire": {
+  "ficheiro": "fr-centre-val-de-loire.rpk.gz",
+  "zona": [
+   46.373951,
+   -0.083938,
+   48.933815,
+   3.085756
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 5100131,
+  "sha256": "a2ca17304e6b90cfaeb2d1516e69622c249e3e554afa6a28eb57bd38d78122fe",
+  "paragens": 22303,
+  "viagens": 127614,
+  "viagens_por_fonte": {
+   "tdg-79576": 148,
+   "tdg-80587": 10052,
+   "tdg-80694": 14696,
+   "tdg-82150": 64,
+   "tdg-82554": 333,
+   "tdg-82832": 624,
+   "tdg-83326": 1374,
+   "tdg-83519": 3627,
+   "tdg-83521": 62667,
+   "tdg-83526": 2295,
+   "tdg-83528": 20,
+   "tdg-83529": 1137,
+   "tdg-83530": 6214,
+   "tdg-83531": 15,
+   "tdg-83751": 23279,
+   "tdg-84169": 1069
+  },
+  "fontes": [
+   {
+    "id": "tdg-79576",
+    "nome": "Réseau urbain Nosbus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80587",
+    "nome": "Réseau Filibus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80694",
+    "nome": "Réseau urbain et périurbain Fil Bleu",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82150",
+    "nome": "Réseau urbain CVL Mobilité",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82554",
+    "nome": "Réseau urbain Le Vib'",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-82832",
+    "nome": "Réseau urbain Move",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83326",
+    "nome": "Réseau urbain Amelys",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83519",
+    "nome": "Réseau urbain AggloBus",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83521",
+    "nome": "Agrégat des réseaux urbains et interurbains du Centre-Val-de-Loire",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83526",
+    "nome": "Réseau urbain Azalys",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83528",
+    "nome": "Réseau urbain Le Bus de la Ville d’Amboise",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83529",
+    "nome": "Réseau urbain Linead",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83530",
+    "nome": "Réseau interurbain Rémi",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83531",
+    "nome": "Réseau urbain TIG",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83751",
+    "nome": "Réseau urbain TAO",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84169",
+    "nome": "Réseau urbain Horizon",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-hauts-de-france-1": {
+  "ficheiro": "fr-hauts-de-france-1.rpk.gz",
+  "zona": [
+   49.138939,
+   1.57011,
+   50.985678,
+   2.859464
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 974004,
+  "sha256": "16c597f3ed504d280b833a1e0771ba5f2665457cfd9f2608006ef78f456be95c",
+  "paragens": 4692,
+  "viagens": 22391,
+  "viagens_por_fonte": {
+   "tdg-51449": 2036,
+   "tdg-83807": 6239,
+   "tdg-81074": 1572,
+   "tdg-81070": 185,
+   "tdg-81138": 258,
+   "tdg-81068": 133,
+   "tdg-80223": 4473,
+   "tdg-80705": 3982,
+   "tdg-83987": 407,
+   "tdg-83988": 407,
+   "tdg-81056": 342,
+   "tdg-81042": 233,
+   "tdg-81072": 1715,
+   "tdg-83922": 26,
+   "tdg-81034": 204,
+   "tdg-83202": 179
+  },
+  "fontes": [
+   {
+    "id": "tdg-51449",
+    "nome": "Réseau urbain Marinéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83807",
+    "nome": "Réseau urbain SITAC",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81074",
+    "nome": "Réseau urbain Corolis",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81070",
+    "nome": "Réseau urbain Sablons Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81138",
+    "nome": "Réseau interurbain et TAD zonal Corolis",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81068",
+    "nome": "Réseau urbain PassThelle Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80223",
+    "nome": "Réseau urbain Ametis",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80705",
+    "nome": "Réseau urbain Ametis",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83987",
+    "nome": "Réseau urbain Mouvéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83988",
+    "nome": "Réseau urbain Mouvéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81056",
+    "nome": "Réseau urbain Le Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81042",
+    "nome": "Réseau urbain et interurbain Aire’MOB",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81072",
+    "nome": "Réseau urbain AXO",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83922",
+    "nome": "Réseau urbain et TAD zonal Libellule",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-81034",
+    "nome": "Réseau urbain TOHM",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83202",
+    "nome": "Réseau urbain Hop Bus",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "fr-hauts-de-france-2": {
+  "ficheiro": "fr-hauts-de-france-2.rpk.gz",
+  "zona": [
+   49.00593488,
+   2.321316017510821,
+   50.788235,
+   4.181621
+  ],
+  "de": 20261225,
+  "ate": 20270121,
+  "fuso": "Europe/Paris",
+  "bytes": 2712926,
+  "sha256": "73b6013b6bc2c1b74090e53d145c976b9570e84bb45ff70fa390ecd27ebdafc5",
+  "paragens": 11080,
+  "viagens": 60617,
+  "viagens_por_fonte": {
+   "tdg-81519": 30,
+   "tdg-83643": 3133,
+   "tdg-83372": 5457,
+   "tdg-81066": 1111,
+   "tdg-81146": 67,
+   "tdg-81158": 268,
+   "tdg-81058": 568,
+   "tdg-81054": 335,
+   "tdg-81995": 38220,
+   "tdg-84261": 238,
+   "tdg-82689": 49,
+   "tdg-79544": 5639,
+   "tdg-80751": 752,
+   "tdg-82704": 1280,
+   "tdg-80221": 322,
+   "tdg-82154": 237,
+   "tdg-83793": 289,
+   "tdg-83396": 186,
+   "tdg-80707": 417,
+   "tdg-84240": 2019
+  },
+  "fontes": [
+   {
+    "id": "tdg-81519",
+    "nome": "Réseau urbain Hoplà",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83643",
+    "nome": "Réseau urbain TADAO",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-83372",
+    "nome": "Réseau urbain Artis",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81066",
+    "nome": "Réseau urbain TIC",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81146",
+    "nome": "Réseau interurbain TIC",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81158",
+    "nome": "TAD réseau AlloTIC",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81058",
+    "nome": "Réseau urbain Mobi",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81054",
+    "nome": "Réseau urbain Lib'Bus",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-81995",
+    "nome": "Réseau urbain ilévia",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84261",
+    "nome": "Navettes Aéroport de Lille",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82689",
+    "nome": "Réseau urbain Villéo Retzéo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-79544",
+    "nome": "Réseau urbain Eveole",
+    "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-80751",
+    "nome": "Réseau urbain TUC",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82704",
+    "nome": "Réseau urbain Pastel",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80221",
+    "nome": "Réseau urbain Lyneo",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-82154",
+    "nome": "Réseau urbain TUS",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83793",
+    "nome": "Réseau urbain Fablio",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-83396",
+    "nome": "Réseau urbain Arc-en-ciel - Périmètre Caudrésis-Catésis",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-80707",
+    "nome": "Réseau urbain TUL",
+    "licenca": "Etalab-2.0"
+   },
+   {
+    "id": "tdg-84240",
+    "nome": "Réseau urbain STIBUS",
+    "licenca": "Etalab-2.0"
+   }
+  ]
+ },
+ "it-sardinia": {
+  "ficheiro": "it-sardinia.rpk.gz",
+  "zona": [
+   39.1114042,
+   8.2940375,
+   41.2119799,
+   9.4067082
+  ],
+  "de": 20261225,
+  "ate": 20270119,
+  "fuso": "Europe/Rome",
+  "bytes": 57864,
+  "sha256": "25cb005b6acc2916cfb29ce69c965de110d0939e6c16c238a8d8e45b2180b9a9",
+  "paragens": 322,
+  "viagens": 563,
+  "viagens_por_fonte": {
+   "mdb-1047": 186,
+   "mdb-991": 377
+  },
+  "fontes": [
+   {
+    "id": "mdb-1047",
+    "nome": "Collegamenti marittimi isole minori",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "mdb-991",
+    "nome": "Quadri orari ATP Nuoro",
     "licenca": "CC-BY-4.0"
    }
   ]
