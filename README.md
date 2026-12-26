@@ -67,4 +67,37 @@ Metrobus (**ODbL**, traçado © OpenStreetMap contributors). Os dados são dos o
 Zonas: Porto, Lisboa, Minho, Coimbra, Aveiro, Tâmega e Sousa, Alto Tâmega, Médio Tejo, Trás-os-Montes e Madeira.
 `packs/<cidade>.paragens.json` traz só as paragens (`[nome, lat, lon, 1 se não for só autocarro]`), para o mapa.
 CP, Metro de Lisboa, SMTUC e TUB ficam de fora enquanto não houver autorização escrita. Uma zona que falhe não
-trava as outras.
+trava as outras. Cada entrada do `index.json` inclui também `fuso` (`Europe/Lisbon` / `Atlantic/Madeira`).
+
+## Horários por região da Europa (`packs/`, `build_packs_eu.py`)
+`build_packs_eu.py` lê o catálogo da Mobility Database (`feeds_v2.csv`) e gera os mesmos pacotes
+`packs/<id>.rpk.gz` / `packs/<id>.paragens.json`, actualizando `packs/index.json` sem tocar nas entradas
+portuguesas nem noutras já existentes. Só entram feeds GTFS estático, com `status` vazio/`active`, sem
+autenticação, com URL `https` (`direct_download` ou `latest`) e licença claramente aberta (Etalab 2.0,
+ODbL 1.0, OGL 3.0, CC-BY/BY-SA, CC0/PDDL e equivalentes; ficam de fora vazias, NC/ND/desconhecidas e
+restritivas — as contagens são impressas no relatório da execução).
+
+Os feeds são agrupados por país + `location.subdivision_name` (ex.: `fr-auvergne-rhone-alpes`,
+`gb-england`), ou só pelo país quando a subdivisão falta; variantes inglesas/francesas da mesma região
+são unidas. Alimentadores cujo bbox tem mais de 5° numa direção (agregados nacionais, FlixBus/BlaBlaCar,
+marítimos, etc.) são excluídos dos packs locais e listados no relatório; a `zona` de cada pack é a união
+dos bboxes dos seus feeds. Grupos com mais de 30 feeds são divididos em subpacks `-1`, `-2`, … por
+longitude do centro do bbox (actualmente só acontece em algumas regiões francesas).
+
+Cada `agency_timezone` é lido de `agency.txt`; o `fuso` do pack é o do primeiro feed e as horas dos feeds
+noutro fuso são acertadas como em `CityGtfs.java` (com truncagem da janela se a mudança de hora não for
+a mesma). Os downloads ficam em `cache/packs-europa/` com ETag/Last-Modified quando o servidor os dá;
+um grupo que falhe ou cuja fonte encolha (menos de 40 % das viagens, ou zero) mantém o pacote anterior e
+os outros continuam. O gzip é escrito com `mtime=0` (reprodutível).
+
+```sh
+# todas as regiões (rede); ou só alguns grupos / ensaio limitado:
+python3 build_packs_eu.py
+python3 build_packs_eu.py --so gb-england,fr-corsica
+python3 build_packs_eu.py --limite 1 --de 20260112 --dias 27 --saida packs
+# offline, com zips <feed-id>.zip já descarregados:
+python3 build_packs_eu.py --catalogo /tmp/opencode/gtfs/catalog.csv --zips /caminho/zips --saida packs
+```
+
+Testes rápidos, sem rede: `python3 -m py_compile build_packs.py build_packs_eu.py test_build_packs_eu.py`
+e `python3 test_build_packs_eu.py -v`.
