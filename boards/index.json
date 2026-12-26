@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "networks": [
   {
    "id": "cim-cavado-1",
@@ -128,7 +128,7 @@
    "licence": "CC-BY 4.0 (TML GO Hub)",
    "bbox": [
     41.1584,
-    -8.0838,
+    -7.9938,
     41.9053,
     -7.1619
    ]
