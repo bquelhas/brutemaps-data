@@ -222,6 +222,17 @@
    ]
   },
   {
+   "id": "cim-alto-minho",
+   "name": "CIM Alto Minho",
+   "licence": "recolha pessoal (CIM Alto Minho)",
+   "bbox": [
+    41.5511,
+    -8.8625,
+    42.113,
+    -8.2593
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
