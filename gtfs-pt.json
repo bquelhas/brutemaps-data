@@ -40,5 +40,11 @@
 {"id": "trevo-evora", "nome": "Trevo — Évora", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/trevo-evora/trevo-evora.zip", "caixa": [38.5343, -7.9477, 38.6213, -7.877]},
 {"id": "taa", "nome": "TAA — Alto Alentejo", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/taa/taa.zip", "caixa": [38.5257, -9.101, 39.617, -7.0312]},
 {"id": "averomar", "nome": "AVEROMAR — Alentejo Litoral", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/averomar/averomar.zip", "caixa": [37.3887, -9.101, 38.7681, -7.8009]},
-{"id": "trimbal-aba", "nome": "TRIMBAL / ABA — Baixo Alentejo", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/trimbal-aba/trimbal-aba.zip", "caixa": [37.3549, -8.7838, 38.5683, -6.9761]}
+{"id": "trimbal-aba", "nome": "TRIMBAL / ABA — Baixo Alentejo", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/trimbal-aba/trimbal-aba.zip", "caixa": [37.3549, -8.7838, 38.5683, -6.9761]},
+{"id": "terceira", "nome": "Terceira (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/terceira/terceira.zip", "caixa": [38.6448, -27.3678, 38.7961, -27.0494]},
+{"id": "faial", "nome": "Faial (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/faial/faial.zip", "caixa": [38.5221, -28.8225, 38.6364, -28.6105]},
+{"id": "pico", "nome": "Pico (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/pico/pico.zip", "caixa": [38.3916, -28.5287, 38.5536, -28.059]},
+{"id": "graciosa", "nome": "Graciosa (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/graciosa/graciosa.zip", "caixa": [39.0112, -28.0524, 39.0918, -27.9612]},
+{"id": "flores", "nome": "Flores (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/flores/flores.zip", "caixa": [39.3842, -31.2623, 39.5134, -31.1358]},
+{"id": "santa-maria", "nome": "Santa Maria (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/santa-maria/santa-maria.zip", "caixa": [36.9428, -25.1703, 37.006, -25.0275]}
 ]}

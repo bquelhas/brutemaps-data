@@ -31,6 +31,12 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | AveiroBus (Aveiro; 13 linhas de autocarro + Linha 13 fluvial; recolha pessoal de PDFs) | https://bquelhas.github.io/brutemaps-data/gtfs/aveirobus/aveirobus.zip | 29 dez 2026 – 31 dez 2027* |
 | TAA — Alto Alentejo (46 linhas; recolha pessoal da API do site, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/taa/taa.zip | 29 dez 2026 – 31 dez 2027* |
 | AVEROMAR — Alentejo Litoral (58 linhas; recolha pessoal da API do site, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/averomar/averomar.zip | 29 dez 2026 – 31 dez 2027* |
+| Terceira (Açores; 21 linhas; API MobAzores/Ubirider; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/terceira/terceira.zip | 29 dez 2026 – 31 dez 2027* |
+| Faial (Açores; 9 linhas; API Farias/Ubirider; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/faial/faial.zip | 29 dez 2026 – 31 dez 2027* |
+| Pico (Açores; 2 linhas; PDFs UTC/OCR; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/pico/pico.zip | 29 dez 2026 – 31 dez 2027* |
+| Graciosa (Açores; 2 linhas; imagens ECTIG/OCR; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/graciosa/graciosa.zip | 29 dez 2026 – 31 dez 2027* |
+| Flores (Açores; 5 linhas; PDF UTC/2021; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/flores/flores.zip | 29 dez 2026 – 31 dez 2027* |
+| Santa Maria (Açores; 6 linhas; PDFs TSM; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/santa-maria/santa-maria.zip | 29 dez 2026 – 31 dez 2027* |
 | TRIMBAL / ABA — Baixo Alentejo (52 linhas; recolha pessoal da API do site, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/trimbal-aba/trimbal-aba.zip | 29 dez 2026 – 31 dez 2027* |
 | Trevo — Évora (13 circuitos urbanos; recolha pessoal da API do site, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/trevo-evora/trevo-evora.zip | 15 dez 2025 – 31 dez 2027* |
 | AzoresBus — São Miguel (Açores; 56 linhas, recolha pessoal de PDFs; coordenadas aproximadas) | https://bquelhas.github.io/brutemaps-data/gtfs/azoresbus/azoresbus.zip | 29 dez 2026 – 31 dez 2027* |
@@ -92,6 +98,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 - **AveiroBus:** recolha pessoal e não oficial dos 14 PDFs oficiais do site (13 linhas de autocarro + Linha 13 fluvial), com OCR nas tabelas raster e revisão manual; 14 rotas, 170 paragens, 507 viagens, 6 821 stop_times; 0 erros MobilityData (avisos de paragens próximas, ferry sem bicicletas e shapes em falta). Sem shapes; calendário escolar aproximado; validade assumida até 31 dez 2027.
 - **Trevo — Évora:** recolha pessoal e não oficial da API JSON pública do site `trevo.com.pt` (Ubirider), 13 circuitos urbanos, 300 paragens, 358 viagens, 96 shapes; 0 erros MobilityData. Licença aberta não encontrada; confirmar autorização antes de redistribuir oficialmente.
 - **TAA, AVEROMAR e TRIMBAL/ABA (Alentejo):** recolha pessoal e não oficial das APIs públicas dos sites (Opt.MoveMe3) — 46/58/52 linhas, 547/681/567 paragens, 338/597/492 viagens; 0 erros MobilityData; sem shapes e com calendário escolar aproximado em alguns casos. Licença aberta não declarada; confirmar autorização antes de redistribuir oficialmente.
+- **Açores — Terceira, Faial, Pico, Graciosa, Flores e Santa Maria:** recolha pessoal e não oficial: Terceira/Faial por API oficial (MobAzores/Farias, Ubirider BFF; 21/9 linhas, 850/312 paragens, 585/68 viagens, shapes); Pico/Graciosa/Flores/Santa Maria por PDFs/imagens oficiais (OCR e verificação; 2/2/5/6 linhas; horas intermédias interpoladas em Graciosa/Santa Maria; shapes em falta); 0 erros MobilityData em todos. Licença aberta não declarada.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.
