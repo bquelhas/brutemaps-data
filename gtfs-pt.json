@@ -36,5 +36,6 @@
 {"id": "muv-viseu", "nome": "MUV Viseu", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/muv-viseu/muv-viseu.zip", "caixa": [40.551, -8.0215, 40.7549, -7.83]},
 {"id": "azoresbus", "nome": "AzoresBus — São Miguel (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/azoresbus/azoresbus.zip", "caixa": [37.7172, -25.8369, 37.8962, -25.1472]},
 {"id": "cim-alto-minho", "nome": "CIM Alto Minho", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/cim-alto-minho/cim-alto-minho.zip", "caixa": [41.5511, -8.8625, 42.1412, -8.1593]},
-{"id": "aveirobus", "nome": "AveiroBus — Aveiro", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/aveirobus/aveirobus.zip", "caixa": [40.5338, -8.7308, 40.6898, -8.5304]}
+{"id": "aveirobus", "nome": "AveiroBus — Aveiro", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/aveirobus/aveirobus.zip", "caixa": [40.5338, -8.7308, 40.6898, -8.5304]},
+{"id": "trevo-evora", "nome": "Trevo — Évora", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/trevo-evora/trevo-evora.zip", "caixa": [38.5343, -7.9477, 38.6213, -7.877]}
 ]}
