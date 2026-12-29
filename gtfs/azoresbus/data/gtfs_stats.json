@@ -1,0 +1,561 @@
+{
+ "routes": 56,
+ "trips": 985,
+ "stop_times": 42930,
+ "unique_stops": 832,
+ "services": {
+  "A-2345": {
+   "weekdays": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "A-35": {
+   "weekdays": [
+    1,
+    3
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "A-6": {
+   "weekdays": [
+    4
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "A-DF": {
+   "weekdays": [
+    6
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 136
+  },
+  "A-S": {
+   "weekdays": [
+    5
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 217
+  },
+  "A-SDF": {
+   "weekdays": [
+    5,
+    6
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "A-U": {
+   "weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 441
+  },
+  "E-23": {
+   "weekdays": [
+    0,
+    1
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 1
+  },
+  "E-2345": {
+   "weekdays": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 5
+  },
+  "E-2346": {
+   "weekdays": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 1
+  },
+  "E-24": {
+   "weekdays": [
+    0,
+    2
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "E-356": {
+   "weekdays": [
+    1,
+    3,
+    4
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "E-4": {
+   "weekdays": [
+    2
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "E-456": {
+   "weekdays": [
+    2,
+    3,
+    4
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "E-46": {
+   "weekdays": [
+    2,
+    4
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 1
+  },
+  "E-5": {
+   "weekdays": [
+    3
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "E-6": {
+   "weekdays": [
+    4
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 2
+  },
+  "E-U": {
+   "weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 105
+  },
+  "FE-U": {
+   "weekdays": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "start": "2026-12-29",
+   "end": "2027-12-31",
+   "trips": 38
+  },
+  "JS-DF": {
+   "weekdays": [
+    6
+   ],
+   "start": "2027-06-01",
+   "end": "2027-09-30",
+   "trips": 10
+  },
+  "JS-S": {
+   "weekdays": [
+    5
+   ],
+   "start": "2027-06-01",
+   "end": "2027-09-30",
+   "trips": 10
+  }
+ },
+ "coord_source": {
+  "locality_nominatim": 802,
+  "stop_nominatim": 22,
+  "neighbour_average": 8
+ },
+ "unresolved_stops": [
+  "Amâncio Rocha (Estr. Regional)",
+  "Amâncio Rocha (Qta. N. Sra. Lurdes)",
+  "Calços de Maia",
+  "Casa de Galo",
+  "Gaiteira (Redondo de São João)",
+  "Provise/Serviel",
+  "Redondo da Ribeira Quente",
+  "Tecnovia"
+ ],
+ "trip_warnings": [],
+ "trip_warning_count": 0,
+ "by_route": {
+  "101": {
+   "name": "Ponta Delgada - Ribeirinha",
+   "trips": 10,
+   "stops": 52,
+   "sections": 2
+  },
+  "102": {
+   "name": "Ponta Delgada - Ribeira Grande (via Rabo de Peixe)",
+   "trips": 55,
+   "stops": 88,
+   "sections": 4
+  },
+  "103": {
+   "name": "Ponta Delgada - Ribeira Grande (via Pico do Fogo)",
+   "trips": 64,
+   "stops": 68,
+   "sections": 4
+  },
+  "105": {
+   "name": "Ponta Delgada - Nordeste (Lomba da Pedreira)",
+   "trips": 35,
+   "stops": 128,
+   "sections": 2
+  },
+  "108": {
+   "name": "P. Delgada - Lomba S. Pedro (via Porto Formoso e Maia)",
+   "trips": 4,
+   "stops": 77,
+   "sections": 2
+  },
+  "109": {
+   "name": "Ribeira Grande - Ribeirinha",
+   "trips": 32,
+   "stops": 15,
+   "sections": 2
+  },
+  "110": {
+   "name": "Ponta Delgada - Furnas",
+   "trips": 12,
+   "stops": 109,
+   "sections": 2
+  },
+  "111": {
+   "name": "Ribeira Grande - Santa Bárbara",
+   "trips": 33,
+   "stops": 31,
+   "sections": 2
+  },
+  "112": {
+   "name": "Nordeste - Povoação",
+   "trips": 2,
+   "stops": 24,
+   "sections": 2
+  },
+  "200": {
+   "name": "Ponta Delgada - Relva",
+   "trips": 34,
+   "stops": 27,
+   "sections": 2
+  },
+  "202": {
+   "name": "Ponta Delgada - Covoada",
+   "trips": 11,
+   "stops": 31,
+   "sections": 2
+  },
+  "203": {
+   "name": "Ponta Delgada - Candelária",
+   "trips": 4,
+   "stops": 32,
+   "sections": 1
+  },
+  "205": {
+   "name": "Ponta Delgada - Sete Cidades (via Candelária)",
+   "trips": 9,
+   "stops": 66,
+   "sections": 2
+  },
+  "206": {
+   "name": "Ponta Delgada - Sete Cidades (via Candelária e Mosteiros)",
+   "trips": 41,
+   "stops": 82,
+   "sections": 2
+  },
+  "208": {
+   "name": "Ponta Delgada - Sete Cidades (via João Bom)",
+   "trips": 14,
+   "stops": 185,
+   "sections": 2
+  },
+  "210": {
+   "name": "Ponta Delgada - Fenais da Luz (via Aflitos)",
+   "trips": 9,
+   "stops": 52,
+   "sections": 2
+  },
+  "211": {
+   "name": "Ponta Delgada - Fenais da Luz (via S. Vicente)",
+   "trips": 7,
+   "stops": 56,
+   "sections": 2
+  },
+  "212": {
+   "name": "Ponta Delgada - Sto. António (via Canto do Negro)",
+   "trips": 13,
+   "stops": 111,
+   "sections": 2
+  },
+  "216": {
+   "name": "Calhetas - Capelas",
+   "trips": 16,
+   "stops": 17,
+   "sections": 2
+  },
+  "217": {
+   "name": "Ponta Delgada - Sto. António (via Rossio Cidade)",
+   "trips": 26,
+   "stops": 128,
+   "sections": 2
+  },
+  "218": {
+   "name": "Ponta Delgada - Remédios",
+   "trips": 6,
+   "stops": 119,
+   "sections": 2
+  },
+  "219": {
+   "name": "Ponta Delgada - João Bom (via João Bom de Baixo)",
+   "trips": 26,
+   "stops": 202,
+   "sections": 2
+  },
+  "221": {
+   "name": "Ponta Delgada - João Bom (via João Bom de Cima)",
+   "trips": 3,
+   "stops": 119,
+   "sections": 1
+  },
+  "222": {
+   "name": "João Bom - Ponta Delgada (via Canto do Negro)",
+   "trips": 1,
+   "stops": 81,
+   "sections": 1
+  },
+  "223": {
+   "name": "Arrifes (EB1) - Relva",
+   "trips": 4,
+   "stops": 20,
+   "sections": 2
+  },
+  "301": {
+   "name": "Circular Ponta Delgada - Arrifes (Quartel) - Covoada",
+   "trips": 33,
+   "stops": 49,
+   "sections": 2
+  },
+  "302": {
+   "name": "Ponta Delgada - Fajã de Cima (via Pilar)",
+   "trips": 15,
+   "stops": 24,
+   "sections": 2
+  },
+  "303": {
+   "name": "Circular Ponta Delgada - Covoada - Arrifes (Quartel)",
+   "trips": 30,
+   "stops": 49,
+   "sections": 2
+  },
+  "304": {
+   "name": "Ponta Delgada - Fajã de Baixo (via Belém)",
+   "trips": 41,
+   "stops": 37,
+   "sections": 2
+  },
+  "305": {
+   "name": "Circular Ponta Delgada - Milagres (via Grotinha)",
+   "trips": 15,
+   "stops": 34,
+   "sections": 1
+  },
+  "306": {
+   "name": "Circular Ponta Delgada - Milagres (via Paim)",
+   "trips": 16,
+   "stops": 34,
+   "sections": 1
+  },
+  "307": {
+   "name": "Ponta Delgada - Fajã de Cima (via Levada)",
+   "trips": 49,
+   "stops": 29,
+   "sections": 4
+  },
+  "311": {
+   "name": "Ponta Delgada - Lagoa",
+   "trips": 37,
+   "stops": 46,
+   "sections": 2
+  },
+  "312": {
+   "name": "Ponta Delgada - Cabouco",
+   "trips": 13,
+   "stops": 65,
+   "sections": 2
+  },
+  "313": {
+   "name": "Ponta Delgada - Remédios (via Livramento)",
+   "trips": 5,
+   "stops": 46,
+   "sections": 2
+  },
+  "314": {
+   "name": "Ponta Delgada - Ribeira Chã",
+   "trips": 9,
+   "stops": 50,
+   "sections": 2
+  },
+  "315": {
+   "name": "Ponta Delgada - Vila Franca do Campo",
+   "trips": 44,
+   "stops": 76,
+   "sections": 4
+  },
+  "316": {
+   "name": "Vila Franca do Campo - Ponta Garça",
+   "trips": 46,
+   "stops": 46,
+   "sections": 4
+  },
+  "317": {
+   "name": "Furnas - Ribeira Quente",
+   "trips": 18,
+   "stops": 21,
+   "sections": 2
+  },
+  "318": {
+   "name": "Ponta Delgada - Povoação",
+   "trips": 27,
+   "stops": 116,
+   "sections": 2
+  },
+  "319": {
+   "name": "Povoação - Furnas",
+   "trips": 10,
+   "stops": 19,
+   "sections": 2
+  },
+  "321": {
+   "name": "Povoação - Lomba do Alcaide",
+   "trips": 2,
+   "stops": 6,
+   "sections": 2
+  },
+  "322": {
+   "name": "Povoação - Lomba do Loução",
+   "trips": 20,
+   "stops": 15,
+   "sections": 2
+  },
+  "323": {
+   "name": "Circular Povoação - Lomba do Botão - Lomba do Pomar",
+   "trips": 6,
+   "stops": 15,
+   "sections": 1
+  },
+  "324": {
+   "name": "Povoação - Lomba do Carro",
+   "trips": 6,
+   "stops": 8,
+   "sections": 2
+  },
+  "325": {
+   "name": "Povoação - Lomba do Botão",
+   "trips": 2,
+   "stops": 12,
+   "sections": 2
+  },
+  "326": {
+   "name": "Povoação - Água Retorta",
+   "trips": 8,
+   "stops": 20,
+   "sections": 2
+  },
+  "328": {
+   "name": "Circular Ponta Delgada - Fajã de Baixo - Fajã de Cima",
+   "trips": 8,
+   "stops": 51,
+   "sections": 1
+  },
+  "335": {
+   "name": "Ponta Delgada - Cabouco - Remédios",
+   "trips": 12,
+   "stops": 61,
+   "sections": 1
+  },
+  "E01": {
+   "name": "Nordeste - Ponta Delgada (via Ribeira Grande e Lagoa)",
+   "trips": 5,
+   "stops": 15,
+   "sections": 2
+  },
+  "E02": {
+   "name": "Povoação - Ponta Delgada (via Ribeira Grande)",
+   "trips": 5,
+   "stops": 20,
+   "sections": 2
+  },
+  "N01": {
+   "name": "Circular Ponta Delgada - Fajã de Cima - Fajã de Baixo",
+   "trips": 1,
+   "stops": 53,
+   "sections": 1
+  },
+  "N02": {
+   "name": "Ponta Delgada - Sto. António",
+   "trips": 9,
+   "stops": 95,
+   "sections": 2
+  },
+  "N03": {
+   "name": "Circular Ponta Delgada - Arrifes - Relva",
+   "trips": 4,
+   "stops": 46,
+   "sections": 1
+  },
+  "N04": {
+   "name": "Ponta Delgada - Vila Franca do Campo",
+   "trips": 9,
+   "stops": 76,
+   "sections": 2
+  },
+  "N05": {
+   "name": "Ponta Delgada - Ribeira Grande",
+   "trips": 9,
+   "stops": 59,
+   "sections": 2
+  }
+ }
+}

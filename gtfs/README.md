@@ -24,6 +24,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | POMBUS (Pombal urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/pombus/pombus.zip | 7 ago 2026 – 31 jul 2027 |
 | Rede Expressos (Lisboa–Porto–Coimbra, Lisboa–Faro–Braga–Évora–Viseu, Porto–Faro–Braga–Vila Real; 10 pares; recolha pessoal do site) | https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip | 29 dez 2026 – 22 jan 2027 |
 | Gipsyy (serviços próprios que tocam Portugal: Lisboa/Cascais/Setúbal/Évora ↔ Madrid e Porto/Aveiro/Viseu ↔ Madrid; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/gipsyy/gipsyy.zip | 29 dez 2026 – 31 mar 2027 |
+| AzoresBus — São Miguel (Açores; 56 linhas, recolha pessoal de PDFs; coordenadas aproximadas) | https://bquelhas.github.io/brutemaps-data/gtfs/azoresbus/azoresbus.zip | 29 dez 2026 – 31 dez 2027* |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
 
@@ -72,6 +73,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 - **CIM Região de Leiria (RDL), Mobilis e POMBUS:** GTFS publicados pela CIMRL/TRENMO na pasta Google Drive do NAP do IMT (#10230), descarregados por `gtfs/gohub/build.py` (modo `existing`) e normalizados como os restantes. Licença **CC BY 4.0** (NAP #10230, publicador TRENMO Engenharia), confirmada a 29 dez 2026. O TUMG (Marinha Grande) ficou de fora: o feed disponível é de 2025, está caducado em 15 set 2026 e tem erros de validação.
 - **CIM Terras de Trás-os-Montes:** GTFS oficial do MobilityHub da CIM TTM (NAP #10231), CC BY-SA 4.0; o build limpa o `parent_station` que apontava para a própria paragem em todas as 663 paragens e normaliza o resto. Exclui a rede urbana de Bragança.
 - **Gipsyy:** recolha pessoal e não oficial da API pública do site `gipsyy.com/pt` (`api.gipsyy.com/api/trips`), feita a 29 dez 2026; só os serviços operados pela Gipsyy que tocam Portugal (os domésticos vendidos no site são operados pela Rede Expressos e ficam no feed dela). Horas convertidas para `Europe/Lisbon` (paragens em Espanha −1 h); `shapes` OSRM. Validação MobilityData 9.0.1: 0 erros, 0 avisos. Para actualizar: `gtfs/gipsyy/scrape.py` (não precisa de browser; a API responde a `urllib`/`curl`).
+- **AzoresBus (São Miguel):** recolha pessoal e não oficial dos 56 horários PDF de `azoresbus.pt` (índice `azb.elevensystems.pt/api/cms/Schedules/Career`), convertidos por `gtfs/azoresbus/scripts/` (pdftotext bbox-layout). 56 rotas, 985 viagens, 832 paragens, 42 930 stop_times; `Atlantic/Azores`; MobilityData 9.0.1: 0 erros (avisos sobretudo porque as coordenadas são aproximadas por localidade e não há shapes). Calendários escolares (`E-*`/`FE-*`) são aproximados por dias úteis; validade assumida até 2027-12-31. Não está ligado à app.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.

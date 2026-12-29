@@ -1,0 +1,4920 @@
+{
+ "Achada, Açores": [
+  {
+   "place_id": 286683575,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540347,
+   "lat": "37.8506665",
+   "lon": "-25.2662995",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2782362227145218,
+   "addresstype": "village",
+   "name": "Achada",
+   "display_name": "Achada, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.7976658",
+    "37.8628376",
+    "-25.2756467",
+    "-25.2365133"
+   ]
+  },
+  {
+   "place_id": 286225885,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523922,
+   "lat": "37.8539547",
+   "lon": "-25.2671783",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Achada",
+   "display_name": "Achada, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8451645",
+    "37.8628376",
+    "-25.2756467",
+    "-25.2577358"
+   ]
+  }
+ ],
+ "Achadinha, Açores": [
+  {
+   "place_id": 287197860,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540346,
+   "lat": "37.8545421",
+   "lon": "-25.2821906",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2733828520337679,
+   "addresstype": "village",
+   "name": "Achadinha",
+   "display_name": "Achadinha, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.7945112",
+    "37.8603902",
+    "-25.2974461",
+    "-25.2528679"
+   ]
+  },
+  {
+   "place_id": 286427389,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523921,
+   "lat": "37.8521321",
+   "lon": "-25.2845575",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Achadinha",
+   "display_name": "Achadinha, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8451427",
+    "37.8589561",
+    "-25.2914954",
+    "-25.2779810"
+   ]
+  }
+ ],
+ "Aflitos, Açores": [
+  {
+   "place_id": 286132421,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2501891194,
+   "lat": "37.8119552",
+   "lon": "-25.6365476",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.1333933783474479,
+   "addresstype": "hamlet",
+   "name": "Aflitos",
+   "display_name": "Aflitos, Fenais da Luz, Ponta Delgada, Açores, 9545-260, Portugal",
+   "boundingbox": [
+    "37.7919552",
+    "37.8319552",
+    "-25.6565476",
+    "-25.6165476"
+   ]
+  },
+  {
+   "place_id": 286041477,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523852,
+   "lat": "37.8045979",
+   "lon": "-25.6397091",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06672671168078126,
+   "addresstype": "census",
+   "name": "Aflitos",
+   "display_name": "Aflitos, Fenais da Luz, Ponta Delgada, Açores, 9545-234, Portugal",
+   "boundingbox": [
+    "37.7957071",
+    "37.8131659",
+    "-25.6465617",
+    "-25.6305301"
+   ]
+  }
+ ],
+ "Agriloja, Açores": [
+  {
+   "place_id": 286025722,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1341604281,
+   "lat": "37.7582123",
+   "lon": "-25.6884400",
+   "category": "shop",
+   "type": "agrarian",
+   "place_rank": 30,
+   "importance": 6.0045014114549744e-05,
+   "addresstype": "shop",
+   "name": "Agriloja",
+   "display_name": "Agriloja, 162, Rua da Piedade, Arrifes, Ponta Delgada, Açores, 9500-362, Portugal",
+   "boundingbox": [
+    "37.7572500",
+    "37.7589882",
+    "-25.6890178",
+    "-25.6877832"
+   ]
+  },
+  {
+   "place_id": 286016619,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 168275042,
+   "lat": "37.7842663",
+   "lon": "-25.6079407",
+   "category": "shop",
+   "type": "agrarian",
+   "place_rank": 30,
+   "importance": 5.2061493858198173e-05,
+   "addresstype": "shop",
+   "name": "Agriloja",
+   "display_name": "Agriloja, ER 3-1ª, Rabo de Peixe, Ribeira Grande, Açores, 9600-055, Portugal",
+   "boundingbox": [
+    "37.7839432",
+    "37.7845893",
+    "-25.6083290",
+    "-25.6075523"
+   ]
+  }
+ ],
+ "Ajuda, Açores": [
+  {
+   "place_id": 287345096,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523832,
+   "lat": "37.8962038",
+   "lon": "-25.7576864",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06672671168078126,
+   "addresstype": "census",
+   "name": "Ajuda",
+   "display_name": "Ajuda, Ajuda da Bretanha, Ponta Delgada, Açores, 9545-021, Portugal",
+   "boundingbox": [
+    "37.8861886",
+    "37.9061742",
+    "-25.7714999",
+    "-25.7391895"
+   ]
+  },
+  {
+   "place_id": 286057933,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540317,
+   "lat": "37.8876666",
+   "lon": "-25.7610611",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.31461790426364866,
+   "addresstype": "city_district",
+   "name": "Ajuda da Bretanha",
+   "display_name": "Ajuda da Bretanha, Ponta Delgada, Açores, 9545-021, Portugal",
+   "boundingbox": [
+    "37.8691786",
+    "37.9061742",
+    "-25.7767460",
+    "-25.7391895"
+   ]
+  },
+  {
+   "place_id": 286187475,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540307,
+   "lat": "37.8302486",
+   "lon": "-25.3293109",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.29892160108322774,
+   "addresstype": "city_district",
+   "name": "Fenais da Ajuda",
+   "display_name": "Fenais da Ajuda, Ribeira Grande, Açores, 9625-021, Portugal",
+   "boundingbox": [
+    "37.7937183",
+    "37.8667703",
+    "-25.3563280",
+    "-25.3030620"
+   ]
+  }
+ ],
+ "Algarvia, Açores": [
+  {
+   "place_id": 287603010,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540341,
+   "lat": "37.8471977",
+   "lon": "-25.2330750",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2791651820367976,
+   "addresstype": "village",
+   "name": "Algarvia",
+   "display_name": "Algarvia, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8039698",
+    "37.8557924",
+    "-25.2437835",
+    "-25.2172285"
+   ]
+  },
+  {
+   "place_id": 287306497,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523925,
+   "lat": "37.8463778",
+   "lon": "-25.2308013",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Algarvia",
+   "display_name": "Algarvia, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8385887",
+    "37.8541026",
+    "-25.2393875",
+    "-25.2227455"
+   ]
+  }
+ ],
+ "Amoreiras, Açores": [
+  {
+   "place_id": 286903425,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 166029308,
+   "lat": "37.8105017",
+   "lon": "-25.6350104",
+   "category": "highway",
+   "type": "unclassified",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "unclassified",
+   "name": "Canada das Amoreiras",
+   "display_name": "Canada das Amoreiras, Aflitos, Fenais da Luz, Ponta Delgada, Açores, 9545-260, Portugal",
+   "boundingbox": [
+    "37.8096992",
+    "37.8114026",
+    "-25.6353354",
+    "-25.6344469"
+   ]
+  },
+  {
+   "place_id": 435609481,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1595934563,
+   "lat": "37.7181909",
+   "lon": "-25.4064563",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.05338613794155791,
+   "addresstype": "tertiary",
+   "name": "Rua das Amoreiras",
+   "display_name": "Rua das Amoreiras, Ribeira das Taínhas, Vila Franca do Campo, Açores, 9680-451, Portugal",
+   "boundingbox": [
+    "37.7174117",
+    "37.7185710",
+    "-25.4083128",
+    "-25.4047492"
+   ]
+  },
+  {
+   "place_id": 286935799,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 528451183,
+   "lat": "37.8293297",
+   "lon": "-25.1447209",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338489127946895,
+   "addresstype": "residential",
+   "name": "Rua das Amoreiras",
+   "display_name": "Rua das Amoreiras, Vila de Nordeste, Nordeste, Açores, 9630-151, Portugal",
+   "boundingbox": [
+    "37.8291855",
+    "37.8294739",
+    "-25.1451511",
+    "-25.1442908"
+   ]
+  },
+  {
+   "place_id": 287609174,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 528451185,
+   "lat": "37.8283235",
+   "lon": "-25.1449203",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.05338489127946895,
+   "addresstype": "residential",
+   "name": "Beco das Amoreiras",
+   "display_name": "Beco das Amoreiras, Vila de Nordeste, Nordeste, Açores, 9630-151, Portugal",
+   "boundingbox": [
+    "37.8282081",
+    "37.8284388",
+    "-25.1451269",
+    "-25.1447137"
+   ]
+  },
+  {
+   "place_id": 286896727,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5327839220,
+   "lat": "37.8283982",
+   "lon": "-25.1447228",
+   "category": "amenity",
+   "type": "drinking_water",
+   "place_rank": 30,
+   "importance": 5.155794613560719e-05,
+   "addresstype": "amenity",
+   "name": "Fontanário Beco das Amoreiras",
+   "display_name": "Fontanário Beco das Amoreiras, Beco das Amoreiras, Vila de Nordeste, Nordeste, Açores, 9630-151, Portugal",
+   "boundingbox": [
+    "37.8283482",
+    "37.8284482",
+    "-25.1447728",
+    "-25.1446728"
+   ]
+  }
+ ],
+ "Amâncio Rocha, Açores": [],
+ "Amâncio Rocha, São Miguel": [],
+ "Amâncio Rocha": [],
+ "Arribanas, Açores": [
+  {
+   "place_id": 286275269,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 89837046,
+   "lat": "37.8207838",
+   "lon": "-25.7052947",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "tertiary",
+   "name": "Caminho das Arribanas/Bardo",
+   "display_name": "Caminho das Arribanas/Bardo, Arrifes, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7805723",
+    "37.8519881",
+    "-25.7234045",
+    "-25.6951547"
+   ]
+  },
+  {
+   "place_id": 287379956,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1154812392,
+   "lat": "37.7798015",
+   "lon": "-25.6872861",
+   "category": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "secondary",
+   "name": "Caminho das Arribanas",
+   "display_name": "Caminho das Arribanas, Arrifes, Ponta Delgada, Açores, 9500-372, Portugal",
+   "boundingbox": [
+    "37.7778979",
+    "37.7805723",
+    "-25.6953027",
+    "-25.6794448"
+   ]
+  },
+  {
+   "place_id": 286751933,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 473796436,
+   "lat": "37.7778163",
+   "lon": "-25.6792915",
+   "category": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "secondary",
+   "name": "Caminho das Arribanas",
+   "display_name": "Caminho das Arribanas, Fajã de Cima, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7776623",
+    "37.7778979",
+    "-25.6794448",
+    "-25.6792290"
+   ]
+  }
+ ],
+ "Arrifes, Açores": [
+  {
+   "place_id": 286026599,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540338,
+   "lat": "37.7879789",
+   "lon": "-25.6962840",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3212490653681812,
+   "addresstype": "city_district",
+   "name": "Arrifes",
+   "display_name": "Arrifes, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7479205",
+    "37.8279798",
+    "-25.7411652",
+    "-25.6755002"
+   ]
+  },
+  {
+   "place_id": 286120963,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1368545834,
+   "lat": "37.7620638",
+   "lon": "-25.6933089",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Arrifes",
+   "display_name": "Arrifes, Ponta Delgada, Açores, 9500-371, Portugal",
+   "boundingbox": [
+    "37.7420638",
+    "37.7820638",
+    "-25.7133089",
+    "-25.6733089"
+   ]
+  }
+ ],
+ "Assomada, Açores": [
+  {
+   "place_id": 284397329,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5415460682,
+   "lat": "37.8531624",
+   "lon": "-25.1776013",
+   "category": "natural",
+   "type": "peak",
+   "place_rank": 18,
+   "importance": 0.16005155794613563,
+   "addresstype": "peak",
+   "name": "Assomada",
+   "display_name": "Assomada, São Pedro de Nordestinho, Nordeste, Açores, 9630-070, Portugal",
+   "boundingbox": [
+    "37.8531124",
+    "37.8532124",
+    "-25.1776513",
+    "-25.1775513"
+   ]
+  },
+  {
+   "place_id": 284401922,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523928,
+   "lat": "37.8506963",
+   "lon": "-25.1765013",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338489127946895,
+   "addresstype": "hamlet",
+   "name": "Assomada",
+   "display_name": "Assomada, Lomba da Fazenda, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8460046",
+    "37.8582375",
+    "-25.1833483",
+    "-25.1634436"
+   ]
+  },
+  {
+   "place_id": 284397463,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523930,
+   "lat": "37.8514614",
+   "lon": "-25.1708895",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Assomada",
+   "display_name": "Assomada, Lomba da Fazenda, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8460046",
+    "37.8568832",
+    "-25.1773551",
+    "-25.1634436"
+   ]
+  },
+  {
+   "place_id": 286708045,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523929,
+   "lat": "37.8533531",
+   "lon": "-25.1782439",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Assomada",
+   "display_name": "Assomada, São Pedro de Nordestinho, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8484123",
+    "37.8582375",
+    "-25.1833483",
+    "-25.1710840"
+   ]
+  }
+ ],
+ "Atafona, Açores": [
+  {
+   "place_id": 286363342,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 173380859,
+   "lat": "37.8185030",
+   "lon": "-25.6681294",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "residential",
+   "name": "Rua da Atafona",
+   "display_name": "Rua da Atafona, São Vicente Ferreira, Ponta Delgada, Açores, 9545-531, Portugal",
+   "boundingbox": [
+    "37.8184737",
+    "37.8190946",
+    "-25.6702220",
+    "-25.6659486"
+   ]
+  },
+  {
+   "place_id": 286027853,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2364917509,
+   "lat": "37.8191859",
+   "lon": "-25.6700784",
+   "category": "shop",
+   "type": "convenience",
+   "place_rank": 30,
+   "importance": 6.0045014114549744e-05,
+   "addresstype": "shop",
+   "name": "Minimercado Atafona",
+   "display_name": "Minimercado Atafona, Rua da Atafona, São Vicente Ferreira, Ponta Delgada, Açores, 9545-531, Portugal",
+   "boundingbox": [
+    "37.8191359",
+    "37.8192359",
+    "-25.6701284",
+    "-25.6700284"
+   ]
+  }
+ ],
+ "Atalhada, Açores": [
+  {
+   "place_id": 287472241,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1719840646,
+   "lat": "37.7454935",
+   "lon": "-25.5909593",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.1467184458686198,
+   "addresstype": "village",
+   "name": "Atalhada",
+   "display_name": "Atalhada, Lagoa (Nossa Senhora do Rosário), Lagoa, Açores, 9560-418, Portugal",
+   "boundingbox": [
+    "37.7254935",
+    "37.7654935",
+    "-25.6109593",
+    "-25.5709593"
+   ]
+  },
+  {
+   "place_id": 287545024,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523868,
+   "lat": "37.7464257",
+   "lon": "-25.5940399",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671844586861982,
+   "addresstype": "census",
+   "name": "Atalhada",
+   "display_name": "Atalhada, Lagoa (Nossa Senhora do Rosário), Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7408513",
+    "37.7520340",
+    "-25.6063821",
+    "-25.5831297"
+   ]
+  }
+ ],
+ "Burguete, Açores": [
+  {
+   "place_id": 286205284,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825680231,
+   "lat": "37.8209380",
+   "lon": "-25.3623677",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338539482719156,
+   "addresstype": "hamlet",
+   "name": "Burguete",
+   "display_name": "Burguete, Lomba da Maia, Ribeira Grande, Açores, 9625-112, Portugal",
+   "boundingbox": [
+    "37.8009380",
+    "37.8409380",
+    "-25.3823677",
+    "-25.3423677"
+   ]
+  },
+  {
+   "place_id": 286061392,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825673923,
+   "lat": "37.7491789",
+   "lon": "-25.2027547",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Burguete",
+   "display_name": "Burguete, Faial da Terra, Povoação, Açores, 9650-107, Portugal",
+   "boundingbox": [
+    "37.7291789",
+    "37.7691789",
+    "-25.2227547",
+    "-25.1827547"
+   ]
+  },
+  {
+   "place_id": 286045796,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 560073204,
+   "lat": "37.8473842",
+   "lon": "-25.2808098",
+   "category": "landuse",
+   "type": "residential",
+   "place_rank": 24,
+   "importance": 0.08005155794613562,
+   "addresstype": "residential",
+   "name": "Burguete",
+   "display_name": "Burguete, Achadinha, Nordeste, Açores, 9630-042, Portugal",
+   "boundingbox": [
+    "37.8456095",
+    "37.8490464",
+    "-25.2819676",
+    "-25.2791552"
+   ]
+  },
+  {
+   "place_id": 286012310,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523912,
+   "lat": "37.8211628",
+   "lon": "-25.3613337",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667187281605249,
+   "addresstype": "census",
+   "name": "Burguete",
+   "display_name": "Burguete, Lomba da Maia, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.8122209",
+    "37.8302351",
+    "-25.3698033",
+    "-25.3580925"
+   ]
+  },
+  {
+   "place_id": 286300479,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523891,
+   "lat": "37.7493989",
+   "lon": "-25.2030669",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667176935988403,
+   "addresstype": "census",
+   "name": "Burguete",
+   "display_name": "Burguete, Faial da Terra, Povoação, Açores, Portugal",
+   "boundingbox": [
+    "37.7457645",
+    "37.7529672",
+    "-25.2040777",
+    "-25.2010006"
+   ]
+  }
+ ],
+ "Cabouco, Açores": [
+  {
+   "place_id": 286042298,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540353,
+   "lat": "37.7605917",
+   "lon": "-25.5678406",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.25876906166717667,
+   "addresstype": "village",
+   "name": "Cabouco",
+   "display_name": "Cabouco, Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7549423",
+    "37.7794420",
+    "-25.5842368",
+    "-25.5471245"
+   ]
+  },
+  {
+   "place_id": 286051204,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523872,
+   "lat": "37.7672328",
+   "lon": "-25.5697467",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671844586861982,
+   "addresstype": "census",
+   "name": "Cabouco",
+   "display_name": "Cabouco, Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7549423",
+    "37.7794420",
+    "-25.5842368",
+    "-25.5521911"
+   ]
+  }
+ ],
+ "Calhetas, Açores": [
+  {
+   "place_id": 287319578,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540308,
+   "lat": "37.8103298",
+   "lon": "-25.6251116",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.29754280206928735,
+   "addresstype": "city_district",
+   "name": "Calhetas",
+   "display_name": "Calhetas, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7937740",
+    "37.8269952",
+    "-25.6378644",
+    "-25.5970157"
+   ]
+  },
+  {
+   "place_id": 287439818,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1802856106,
+   "lat": "37.8200178",
+   "lon": "-25.6069340",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "Calhetas",
+   "display_name": "Calhetas, Ribeira Grande, Açores, 9600-012, Portugal",
+   "boundingbox": [
+    "37.8000178",
+    "37.8400178",
+    "-25.6269340",
+    "-25.5869340"
+   ]
+  }
+ ],
+ "Calços de Maia, Açores": [],
+ "Calços de Maia, São Miguel": [],
+ "Calços de Maia": [],
+ "Canada da Abelheira, Açores": [
+  {
+   "place_id": 286031717,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 101579303,
+   "lat": "37.8223757",
+   "lon": "-25.6800453",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "residential",
+   "name": "Canada da Abelheira",
+   "display_name": "Canada da Abelheira, Capelas, Ponta Delgada, Açores, 9545-142, Portugal",
+   "boundingbox": [
+    "37.8205727",
+    "37.8245981",
+    "-25.6858705",
+    "-25.6740300"
+   ]
+  }
+ ],
+ "Candelária, Açores": [
+  {
+   "place_id": 283608447,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540331,
+   "lat": "37.8273089",
+   "lon": "-25.8149801",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.31568281446101826,
+   "addresstype": "city_district",
+   "name": "Candelária",
+   "display_name": "Candelária, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.8103100",
+    "37.8442945",
+    "-25.8410202",
+    "-25.7753906"
+   ]
+  },
+  {
+   "place_id": 284545696,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3693685132,
+   "lat": "37.8246314",
+   "lon": "-25.8200660",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14670166857404435,
+   "addresstype": "village",
+   "name": "Candelária",
+   "display_name": "Candelária, Ponta Delgada, Açores, 9555-024, Portugal",
+   "boundingbox": [
+    "37.8046314",
+    "37.8446314",
+    "-25.8400660",
+    "-25.8000660"
+   ]
+  }
+ ],
+ "Capelas, Açores": [
+  {
+   "place_id": 284082260,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540337,
+   "lat": "37.8370218",
+   "lon": "-25.6888676",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3382445921771202,
+   "addresstype": "town",
+   "name": "Capelas",
+   "display_name": "Capelas, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.8042461",
+    "37.8517081",
+    "-25.7504723",
+    "-25.6693998"
+   ]
+  },
+  {
+   "place_id": 284082460,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5415460689,
+   "lat": "37.8444680",
+   "lon": "-25.6810809",
+   "category": "natural",
+   "type": "peak",
+   "place_rank": 18,
+   "importance": 0.16004500114442663,
+   "addresstype": "peak",
+   "name": "Capelas",
+   "display_name": "Capelas, Ponta Delgada, Açores, 9545-149, Portugal",
+   "boundingbox": [
+    "37.8444180",
+    "37.8445180",
+    "-25.6811309",
+    "-25.6810309"
+   ]
+  }
+ ],
+ "Casa de Galo, Açores": [],
+ "Casa de Galo, São Miguel": [],
+ "Casa de Galo": [],
+ "Conceição das Vinhas, Açores": [
+  {
+   "place_id": 286312608,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 102722553,
+   "lat": "37.7978905",
+   "lon": "-25.5779446",
+   "category": "highway",
+   "type": "unclassified",
+   "place_rank": 26,
+   "importance": 0.05338539482719154,
+   "addresstype": "unclassified",
+   "name": "Conceição das Vinhas",
+   "display_name": "Conceição das Vinhas, Boavista, Rabo de Peixe, Ribeira Grande, Açores, 9600-095, Portugal",
+   "boundingbox": [
+    "37.7971787",
+    "37.7980942",
+    "-25.5820435",
+    "-25.5739728"
+   ]
+  }
+ ],
+ "Covoada, Açores": [
+  {
+   "place_id": 287475673,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540336,
+   "lat": "37.7880999",
+   "lon": "-25.7275848",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.30723887866744215,
+   "addresstype": "city_district",
+   "name": "Covoada",
+   "display_name": "Covoada, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7566691",
+    "37.8195967",
+    "-25.7480665",
+    "-25.7103511"
+   ]
+  },
+  {
+   "place_id": 287247893,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5077752011,
+   "lat": "37.7707996",
+   "lon": "-25.7228378",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Covoada",
+   "display_name": "Covoada, Ponta Delgada, Açores, 9500-406, Portugal",
+   "boundingbox": [
+    "37.7507996",
+    "37.7907996",
+    "-25.7428378",
+    "-25.7028378"
+   ]
+  }
+ ],
+ "EBI Ribeira Grande, Açores": [],
+ "EBI Ribeira Grande, São Miguel": [],
+ "EBI Ribeira Grande": [],
+ "EBI de Arrifes, Açores": [],
+ "EBI de Arrifes, São Miguel": [],
+ "EBI de Arrifes": [],
+ "Faial da Terra, Açores": [
+  {
+   "place_id": 284540369,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540313,
+   "lat": "37.7610804",
+   "lon": "-25.2003897",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2885983973306146,
+   "addresstype": "city_district",
+   "name": "Faial da Terra",
+   "display_name": "Faial da Terra, Povoação, Açores, 9650-107, Portugal",
+   "boundingbox": [
+    "37.7352349",
+    "37.7869837",
+    "-25.2230304",
+    "-25.1721009"
+   ]
+  },
+  {
+   "place_id": 285892618,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 333707395,
+   "lat": "37.7441806",
+   "lon": "-25.1968027",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671769359884027,
+   "addresstype": "village",
+   "name": "Faial da Terra",
+   "display_name": "Faial da Terra, Povoação, Açores, 9650-107, Portugal",
+   "boundingbox": [
+    "37.7241806",
+    "37.7641806",
+    "-25.2168027",
+    "-25.1768027"
+   ]
+  },
+  {
+   "place_id": 285096947,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523893,
+   "lat": "37.7430602",
+   "lon": "-25.1964444",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667176935988403,
+   "addresstype": "census",
+   "name": "Faial da Terra",
+   "display_name": "Faial da Terra, Burguete, Faial da Terra, Povoação, Açores, 9650-107, Portugal",
+   "boundingbox": [
+    "37.7389438",
+    "37.7471053",
+    "-25.2022615",
+    "-25.1913804"
+   ]
+  }
+ ],
+ "Fajã de Baixo, Açores": [
+  {
+   "place_id": 286020078,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540335,
+   "lat": "37.7604340",
+   "lon": "-25.6446772",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3268260957230098,
+   "addresstype": "village",
+   "name": "Fajã de Baixo",
+   "display_name": "Fajã de Baixo, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7485494",
+    "37.7789788",
+    "-25.6582309",
+    "-25.6278281"
+   ]
+  }
+ ],
+ "Fajã de Cima, Açores": [
+  {
+   "place_id": 286047345,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540334,
+   "lat": "37.7692317",
+   "lon": "-25.6601041",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.32547572759041243,
+   "addresstype": "village",
+   "name": "Fajã de Cima",
+   "display_name": "Fajã de Cima, Ponta Delgada, Açores, 9500-516, Portugal",
+   "boundingbox": [
+    "37.7569625",
+    "37.8009135",
+    "-25.6801926",
+    "-25.6282714"
+   ]
+  }
+ ],
+ "Farropo, Açores": [
+  {
+   "place_id": 286577838,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825665444,
+   "lat": "37.8206341",
+   "lon": "-25.6346321",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.1333933783474479,
+   "addresstype": "hamlet",
+   "name": "Farropo",
+   "display_name": "Farropo, Fenais da Luz, Ponta Delgada, Açores, 9545-230, Portugal",
+   "boundingbox": [
+    "37.8006341",
+    "37.8406341",
+    "-25.6546321",
+    "-25.6146321"
+   ]
+  },
+  {
+   "place_id": 286332292,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523851,
+   "lat": "37.8169851",
+   "lon": "-25.6339379",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06672671168078126,
+   "addresstype": "census",
+   "name": "Farropo",
+   "display_name": "Farropo, Fenais da Luz, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.8091424",
+    "37.8249445",
+    "-25.6424414",
+    "-25.6184845"
+   ]
+  }
+ ],
+ "Fenais da Ajuda, Açores": [
+  {
+   "place_id": 285173495,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540307,
+   "lat": "37.8302486",
+   "lon": "-25.3293109",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.29892160108322774,
+   "addresstype": "city_district",
+   "name": "Fenais da Ajuda",
+   "display_name": "Fenais da Ajuda, Ribeira Grande, Açores, 9625-021, Portugal",
+   "boundingbox": [
+    "37.7937183",
+    "37.8667703",
+    "-25.3563280",
+    "-25.3030620"
+   ]
+  },
+  {
+   "place_id": 286796294,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1083961311,
+   "lat": "37.8520942",
+   "lon": "-25.3262977",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "Fenais da Ajuda",
+   "display_name": "Fenais da Ajuda, Ribeira Grande, Açores, 9625-021, Portugal",
+   "boundingbox": [
+    "37.8320942",
+    "37.8720942",
+    "-25.3462977",
+    "-25.3062977"
+   ]
+  }
+ ],
+ "Fenais da Luz, Açores": [
+  {
+   "place_id": 286778086,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540333,
+   "lat": "37.8117828",
+   "lon": "-25.6387242",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.319279276758968,
+   "addresstype": "city_district",
+   "name": "Fenais da Luz",
+   "display_name": "Fenais da Luz, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7900655",
+    "37.8338789",
+    "-25.6549958",
+    "-25.6167179"
+   ]
+  },
+  {
+   "place_id": 286885899,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 383492810,
+   "lat": "37.8256797",
+   "lon": "-25.6412529",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Fenais da Luz",
+   "display_name": "Fenais da Luz, Ponta Delgada, Açores, 9545-221, Portugal",
+   "boundingbox": [
+    "37.8056797",
+    "37.8456797",
+    "-25.6612529",
+    "-25.6212529"
+   ]
+  }
+ ],
+ "Feteira Grande, Açores": [
+  {
+   "place_id": 286061743,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1087017512,
+   "lat": "37.8500709",
+   "lon": "-25.2484929",
+   "category": "place",
+   "type": "neighbourhood",
+   "place_rank": 24,
+   "importance": 0.08005155794613562,
+   "addresstype": "neighbourhood",
+   "name": "Feteira Grande",
+   "display_name": "Feteira Grande, Feteira Pequena, Santana, Nordeste, Açores, 9630-303, Portugal",
+   "boundingbox": [
+    "37.8400709",
+    "37.8600709",
+    "-25.2584929",
+    "-25.2384929"
+   ]
+  },
+  {
+   "place_id": 286026842,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523924,
+   "lat": "37.8513509",
+   "lon": "-25.2470269",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Feteira Grande",
+   "display_name": "Feteira Grande, Feteira Pequena, Santana, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8452700",
+    "37.8574158",
+    "-25.2544980",
+    "-25.2414477"
+   ]
+  }
+ ],
+ "Feteira Pequena, Açores": [
+  {
+   "place_id": 286440165,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1087017510,
+   "lat": "37.8523921",
+   "lon": "-25.2562573",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338489127946895,
+   "addresstype": "hamlet",
+   "name": "Feteira Pequena",
+   "display_name": "Feteira Pequena, Santana, Nordeste, Açores, 9630-312, Portugal",
+   "boundingbox": [
+    "37.8323921",
+    "37.8723921",
+    "-25.2762573",
+    "-25.2362573"
+   ]
+  },
+  {
+   "place_id": 286716730,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523923,
+   "lat": "37.8517493",
+   "lon": "-25.2566641",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Feteira Pequena",
+   "display_name": "Feteira Pequena, Santana, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8451627",
+    "37.8583533",
+    "-25.2611785",
+    "-25.2504152"
+   ]
+  }
+ ],
+ "Feteiras, Açores": [
+  {
+   "place_id": 285883668,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540332,
+   "lat": "37.8020927",
+   "lon": "-25.7900859",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.31074813956852465,
+   "addresstype": "village",
+   "name": "Feteiras",
+   "display_name": "Feteiras, Ponta Delgada, Açores, 9500-557, Portugal",
+   "boundingbox": [
+    "37.7740785",
+    "37.8424274",
+    "-25.8160331",
+    "-25.7487839"
+   ]
+  }
+ ],
+ "Furnas, Açores": [
+  {
+   "place_id": 287534911,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540312,
+   "lat": "37.7724694",
+   "lon": "-25.3133068",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.33711216279521466,
+   "addresstype": "village",
+   "name": "Furnas",
+   "display_name": "Furnas, Povoação, Açores, Portugal",
+   "boundingbox": [
+    "37.7340608",
+    "37.7968667",
+    "-25.3723044",
+    "-25.2759703"
+   ]
+  }
+ ],
+ "Gaiteira, Açores": [],
+ "Gaiteira, São Miguel": [],
+ "Gaiteira": [],
+ "Ginetes, Açores": [
+  {
+   "place_id": 287390951,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540330,
+   "lat": "37.8515359",
+   "lon": "-25.8325573",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.32221217881594816,
+   "addresstype": "city_district",
+   "name": "Ginetes",
+   "display_name": "Ginetes, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.8290143",
+    "37.8740948",
+    "-25.8560805",
+    "-25.8050362"
+   ]
+  },
+  {
+   "place_id": 287279857,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 435415547,
+   "lat": "37.8495536",
+   "lon": "-25.8388244",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Ginetes",
+   "display_name": "Ginetes, Ponta Delgada, Açores, 9555-066, Portugal",
+   "boundingbox": [
+    "37.8295536",
+    "37.8695536",
+    "-25.8588244",
+    "-25.8188244"
+   ]
+  }
+ ],
+ "Gramas de Baixo, Açores": [],
+ "Gramas de Baixo, São Miguel": [],
+ "Gramas de Baixo": [],
+ "Gramas de Cima, Açores": [],
+ "Gramas de Cima, São Miguel": [],
+ "Gramas de Cima": [],
+ "Grota do Morro, Açores": [
+  {
+   "place_id": 286023269,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 173198738,
+   "lat": "37.8422133",
+   "lon": "-25.6944516",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "tertiary",
+   "name": "Rua Grota do Morro",
+   "display_name": "Rua Grota do Morro, Capelas, Ponta Delgada, Açores, 9545-146, Portugal",
+   "boundingbox": [
+    "37.8420275",
+    "37.8424646",
+    "-25.6948744",
+    "-25.6939847"
+   ]
+  },
+  {
+   "place_id": 286123378,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 173198750,
+   "lat": "37.8426173",
+   "lon": "-25.6950685",
+   "category": "highway",
+   "type": "residential",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "residential",
+   "name": "Rua da Grota do Morro",
+   "display_name": "Rua da Grota do Morro, Capelas, Ponta Delgada, Açores, 9545-146, Portugal",
+   "boundingbox": [
+    "37.8424633",
+    "37.8426887",
+    "-25.6950725",
+    "-25.6948139"
+   ]
+  }
+ ],
+ "Grotas Fundas, Açores": [
+  {
+   "place_id": 286591165,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 180017187,
+   "lat": "37.7257280",
+   "lon": "-25.3537679",
+   "category": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.05335803387502858,
+   "addresstype": "secondary",
+   "name": "Grotas Fundas",
+   "display_name": "Grotas Fundas, Ponta Garça, Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.7247848",
+    "37.7261066",
+    "-25.3558950",
+    "-25.3514898"
+   ]
+  }
+ ],
+ "João Bom, Açores": [
+  {
+   "place_id": 286188182,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 635380585,
+   "lat": "37.8926791",
+   "lon": "-25.7927960",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.1333933783474479,
+   "addresstype": "hamlet",
+   "name": "João Bom",
+   "display_name": "João Bom, Pilar da Bretanha, Ponta Delgada, Açores, 9545-062, Portugal",
+   "boundingbox": [
+    "37.8726791",
+    "37.9126791",
+    "-25.8127960",
+    "-25.7727960"
+   ]
+  },
+  {
+   "place_id": 286106517,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523834,
+   "lat": "37.8964541",
+   "lon": "-25.7925881",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06672671168078126,
+   "addresstype": "census",
+   "name": "João Bom",
+   "display_name": "João Bom, Pilar da Bretanha, Ponta Delgada, Açores, 9545-062, Portugal",
+   "boundingbox": [
+    "37.8871921",
+    "37.9056313",
+    "-25.8018903",
+    "-25.7812195"
+   ]
+  }
+ ],
+ "João Bom Baixo, Açores": [],
+ "João Bom Baixo, São Miguel": [],
+ "João Bom Baixo": [],
+ "João Bom Cima, Açores": [],
+ "João Bom Cima, São Miguel": [],
+ "João Bom Cima": [],
+ "Lagoa, Açores": [
+  {
+   "place_id": 286251195,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540360,
+   "lat": "37.7429202",
+   "lon": "-25.5275936",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.44563783957007347,
+   "addresstype": "municipality",
+   "name": "Lagoa",
+   "display_name": "Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7064206",
+    "37.7794420",
+    "-25.6063821",
+    "-25.4835351"
+   ]
+  },
+  {
+   "place_id": 286313804,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540351,
+   "lat": "37.7509455",
+   "lon": "-25.5403672",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2827546027204031,
+   "addresstype": "city",
+   "name": "Lagoa (Santa Cruz)",
+   "display_name": "Lagoa (Santa Cruz), Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7318382",
+    "37.7700700",
+    "-25.5732931",
+    "-25.5052719"
+   ]
+  },
+  {
+   "place_id": 286147979,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540352,
+   "lat": "37.7553380",
+   "lon": "-25.5822316",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2753675655596695,
+   "addresstype": "city",
+   "name": "Lagoa (Nossa Senhora do Rosário)",
+   "display_name": "Lagoa (Nossa Senhora do Rosário), Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7401811",
+    "37.7704666",
+    "-25.6063821",
+    "-25.5643676"
+   ]
+  },
+  {
+   "place_id": 286036412,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 25270675,
+   "lat": "37.7470090",
+   "lon": "-25.5784050",
+   "category": "place",
+   "type": "city",
+   "place_rank": 16,
+   "importance": 0.1867184458686198,
+   "addresstype": "city",
+   "name": "Lagoa",
+   "display_name": "Lagoa, Lagoa (Nossa Senhora do Rosário), Lagoa, Açores, 9560-104, Portugal",
+   "boundingbox": [
+    "37.5870090",
+    "37.9070090",
+    "-25.7384050",
+    "-25.4184050"
+   ]
+  }
+ ],
+ "Livramento, Açores": [
+  {
+   "place_id": 286063071,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523867,
+   "lat": "37.7604531",
+   "lon": "-25.6066582",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06672671168078126,
+   "addresstype": "census",
+   "name": "Livramento",
+   "display_name": "Livramento, Rosto do Cão (Livramento), Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7438010",
+    "37.7769382",
+    "-25.6225253",
+    "-25.5867089"
+   ]
+  },
+  {
+   "place_id": 286180017,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540323,
+   "lat": "37.7604531",
+   "lon": "-25.6066582",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.31827171020639217,
+   "addresstype": "city_district",
+   "name": "Rosto do Cão (Livramento)",
+   "display_name": "Rosto do Cão (Livramento), Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7438010",
+    "37.7769382",
+    "-25.6225253",
+    "-25.5867089"
+   ]
+  }
+ ],
+ "Lomba da Cruz, Açores": [
+  {
+   "place_id": 287538210,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1174906888,
+   "lat": "37.8118475",
+   "lon": "-25.8166524",
+   "category": "natural",
+   "type": "peak",
+   "place_rank": 18,
+   "importance": 0.16006004501411458,
+   "addresstype": "peak",
+   "name": "Lomba da Cruz",
+   "display_name": "Lomba da Cruz, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.8117975",
+    "37.8118975",
+    "-25.8167024",
+    "-25.8166024"
+   ]
+  },
+  {
+   "place_id": 287389107,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825688016,
+   "lat": "37.8414786",
+   "lon": "-25.1551724",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338489127946895,
+   "addresstype": "hamlet",
+   "name": "Lomba da Cruz",
+   "display_name": "Lomba da Cruz, Lomba da Fazenda, Nordeste, Açores, 9630-081, Portugal",
+   "boundingbox": [
+    "37.8214786",
+    "37.8614786",
+    "-25.1751724",
+    "-25.1351724"
+   ]
+  },
+  {
+   "place_id": 286836602,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523932,
+   "lat": "37.8397819",
+   "lon": "-25.1568897",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Lomba da Cruz",
+   "display_name": "Lomba da Cruz, Lomba da Fazenda, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8295047",
+    "37.8500523",
+    "-25.1658733",
+    "-25.1466139"
+   ]
+  }
+ ],
+ "Lomba da Fazenda, Açores": [
+  {
+   "place_id": 286557663,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540345,
+   "lat": "37.8449095",
+   "lon": "-25.1652642",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2772938966131108,
+   "addresstype": "village",
+   "name": "Lomba da Fazenda",
+   "display_name": "Lomba da Fazenda, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.7936254",
+    "37.8568832",
+    "-25.2141384",
+    "-25.1466139"
+   ]
+  },
+  {
+   "place_id": 286876628,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8005048,
+   "lat": "37.8482729",
+   "lon": "-25.1680768",
+   "category": "landuse",
+   "type": "residential",
+   "place_rank": 24,
+   "importance": 0.08005155794613562,
+   "addresstype": "residential",
+   "name": "Lomba da Fazenda",
+   "display_name": "Lomba da Fazenda, Fazenda, Lomba da Fazenda, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8358073",
+    "37.8534852",
+    "-25.1793117",
+    "-25.1512138"
+   ]
+  }
+ ],
+ "Lomba da Maia, Açores": [
+  {
+   "place_id": 287468585,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540306,
+   "lat": "37.8135554",
+   "lon": "-25.3429576",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.29684236187219576,
+   "addresstype": "city_district",
+   "name": "Lomba da Maia",
+   "display_name": "Lomba da Maia, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7832514",
+    "37.8436687",
+    "-25.3722340",
+    "-25.3103265"
+   ]
+  },
+  {
+   "place_id": 287465312,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 435210203,
+   "lat": "37.8297980",
+   "lon": "-25.3525562",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "Lomba da Maia",
+   "display_name": "Lomba da Maia, Ribeira Grande, Açores, 9625-112, Portugal",
+   "boundingbox": [
+    "37.8097980",
+    "37.8497980",
+    "-25.3725562",
+    "-25.3325562"
+   ]
+  }
+ ],
+ "Lomba de São Pedro, Açores": [
+  {
+   "place_id": 288915879,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540305,
+   "lat": "37.8241380",
+   "lon": "-25.3054634",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.29396319343666205,
+   "addresstype": "city_district",
+   "name": "Lomba de São Pedro",
+   "display_name": "Lomba de São Pedro, Ribeira Grande, Açores, 9625-205, Portugal",
+   "boundingbox": [
+    "37.7872266",
+    "37.8612290",
+    "-25.3208049",
+    "-25.2719956"
+   ]
+  },
+  {
+   "place_id": 284398061,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5077751810,
+   "lat": "37.8529455",
+   "lon": "-25.3110624",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671822461280226,
+   "addresstype": "village",
+   "name": "Lomba de São Pedro",
+   "display_name": "Lomba de São Pedro, Ribeira Grande, Açores, 9625-205, Portugal",
+   "boundingbox": [
+    "37.8329455",
+    "37.8729455",
+    "-25.3310624",
+    "-25.2910624"
+   ]
+  },
+  {
+   "place_id": 284514002,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523919,
+   "lat": "37.8516618",
+   "lon": "-25.3132668",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667187281605249,
+   "addresstype": "census",
+   "name": "Lomba de São Pedro",
+   "display_name": "Lomba de São Pedro, Ribeira Grande, Açores, 9625-205, Portugal",
+   "boundingbox": [
+    "37.8421688",
+    "37.8612290",
+    "-25.3208049",
+    "-25.3049858"
+   ]
+  }
+ ],
+ "Lomba do Alcaide, Açores": [
+  {
+   "place_id": 285872824,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 380648482,
+   "lat": "37.7575075",
+   "lon": "-25.2294431",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Alcaide",
+   "display_name": "Lomba do Alcaide, Nossa Senhora dos Remédios, Povoação, Açores, 9650-250, Portugal",
+   "boundingbox": [
+    "37.7375075",
+    "37.7775075",
+    "-25.2494431",
+    "-25.2094431"
+   ]
+  },
+  {
+   "place_id": 286557286,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523895,
+   "lat": "37.7577431",
+   "lon": "-25.2278879",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667176935988403,
+   "addresstype": "census",
+   "name": "Lomba do Alcaide",
+   "display_name": "Lomba do Alcaide, Nossa Senhora dos Remédios, Povoação, Açores, Portugal",
+   "boundingbox": [
+    "37.7499847",
+    "37.7654101",
+    "-25.2386487",
+    "-25.2227170"
+   ]
+  }
+ ],
+ "Lomba do Botão, Açores": [
+  {
+   "place_id": 286175678,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1828167417,
+   "lat": "37.7611245",
+   "lon": "-25.2482985",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Botão",
+   "display_name": "Lomba do Botão, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7411245",
+    "37.7811245",
+    "-25.2682985",
+    "-25.2282985"
+   ]
+  },
+  {
+   "place_id": 286190542,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523899,
+   "lat": "37.7603241",
+   "lon": "-25.2477991",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667176935988403,
+   "addresstype": "census",
+   "name": "Lomba do Botão",
+   "display_name": "Lomba do Botão, Povoação, Açores, Portugal",
+   "boundingbox": [
+    "37.7499762",
+    "37.7706075",
+    "-25.2561079",
+    "-25.2423004"
+   ]
+  }
+ ],
+ "Lomba do Botão 1, Açores": [
+  {
+   "place_id": 287116622,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1828167417,
+   "lat": "37.7611245",
+   "lon": "-25.2482985",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Botão",
+   "display_name": "Lomba do Botão, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7411245",
+    "37.7811245",
+    "-25.2682985",
+    "-25.2282985"
+   ]
+  }
+ ],
+ "Lomba do Botão 2, Açores": [
+  {
+   "place_id": 286428781,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1828167417,
+   "lat": "37.7611245",
+   "lon": "-25.2482985",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Botão",
+   "display_name": "Lomba do Botão, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7411245",
+    "37.7811245",
+    "-25.2682985",
+    "-25.2282985"
+   ]
+  }
+ ],
+ "Lomba do Botão 3, Açores": [
+  {
+   "place_id": 287460632,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1828167417,
+   "lat": "37.7611245",
+   "lon": "-25.2482985",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Botão",
+   "display_name": "Lomba do Botão, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7411245",
+    "37.7811245",
+    "-25.2682985",
+    "-25.2282985"
+   ]
+  }
+ ],
+ "Lomba do Carro, Açores": [
+  {
+   "place_id": 285021536,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1828167423,
+   "lat": "37.7569410",
+   "lon": "-25.2544808",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Carro",
+   "display_name": "Lomba do Carro, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7369410",
+    "37.7769410",
+    "-25.2744808",
+    "-25.2344808"
+   ]
+  },
+  {
+   "place_id": 288305520,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523900,
+   "lat": "37.7558462",
+   "lon": "-25.2543228",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667176935988403,
+   "addresstype": "census",
+   "name": "Lomba do Carro",
+   "display_name": "Lomba do Carro, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7473995",
+    "37.7644150",
+    "-25.2593044",
+    "-25.2464460"
+   ]
+  }
+ ],
+ "Lomba do Carro 1, Açores": [
+  {
+   "place_id": 286126610,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1828167423,
+   "lat": "37.7569410",
+   "lon": "-25.2544808",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Carro",
+   "display_name": "Lomba do Carro, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7369410",
+    "37.7769410",
+    "-25.2744808",
+    "-25.2344808"
+   ]
+  }
+ ],
+ "Lomba do Carro 2, Açores": [
+  {
+   "place_id": 286490792,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1828167423,
+   "lat": "37.7569410",
+   "lon": "-25.2544808",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Carro",
+   "display_name": "Lomba do Carro, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7369410",
+    "37.7769410",
+    "-25.2744808",
+    "-25.2344808"
+   ]
+  }
+ ],
+ "Lomba do Carro 3, Açores": [
+  {
+   "place_id": 286126610,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1828167423,
+   "lat": "37.7569410",
+   "lon": "-25.2544808",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Carro",
+   "display_name": "Lomba do Carro, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7369410",
+    "37.7769410",
+    "-25.2744808",
+    "-25.2344808"
+   ]
+  }
+ ],
+ "Lomba do Cavaleiro, Açores": [
+  {
+   "place_id": 285892533,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 380619649,
+   "lat": "37.7488180",
+   "lon": "-25.2590654",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13336833524071104,
+   "addresstype": "hamlet",
+   "name": "Lomba do Cavaleiro",
+   "display_name": "Lomba do Cavaleiro, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7288180",
+    "37.7688180",
+    "-25.2790654",
+    "-25.2390654"
+   ]
+  },
+  {
+   "place_id": 283727022,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523901,
+   "lat": "37.7497845",
+   "lon": "-25.2587061",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667176935988403,
+   "addresstype": "census",
+   "name": "Lomba do Cavaleiro",
+   "display_name": "Lomba do Cavaleiro, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7470133",
+    "37.7525437",
+    "-25.2675063",
+    "-25.2503172"
+   ]
+  }
+ ],
+ "Lomba do Loução, Açores": [
+  {
+   "place_id": 287350604,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 3890303349,
+   "lat": "37.7604597",
+   "lon": "-25.2341760",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Loução",
+   "display_name": "Lomba do Loução, Nossa Senhora dos Remédios, Povoação, Açores, 9650, Portugal",
+   "boundingbox": [
+    "37.7404597",
+    "37.7804597",
+    "-25.2541760",
+    "-25.2141760"
+   ]
+  },
+  {
+   "place_id": 287286142,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523896,
+   "lat": "37.7602509",
+   "lon": "-25.2355832",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667176935988403,
+   "addresstype": "census",
+   "name": "Lomba do Loução",
+   "display_name": "Lomba do Loução, Nossa Senhora dos Remédios, Povoação, Açores, 9650-250, Portugal",
+   "boundingbox": [
+    "37.7511732",
+    "37.7693702",
+    "-25.2412100",
+    "-25.2223190"
+   ]
+  }
+ ],
+ "Lomba do Pomar, Açores": [
+  {
+   "place_id": 286014358,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825675297,
+   "lat": "37.7639892",
+   "lon": "-25.2409172",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Pomar",
+   "display_name": "Lomba do Pomar, Povoação, Açores, 9650-250, Portugal",
+   "boundingbox": [
+    "37.7439892",
+    "37.7839892",
+    "-25.2609172",
+    "-25.2209172"
+   ]
+  },
+  {
+   "place_id": 286487431,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523897,
+   "lat": "37.7609972",
+   "lon": "-25.2419122",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667176935988403,
+   "addresstype": "census",
+   "name": "Lomba do Pomar",
+   "display_name": "Lomba do Pomar, Povoação, Açores, Portugal",
+   "boundingbox": [
+    "37.7514787",
+    "37.7705976",
+    "-25.2511465",
+    "-25.2348190"
+   ]
+  }
+ ],
+ "Lomba do Pomar 1, Açores": [
+  {
+   "place_id": 283060179,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825675297,
+   "lat": "37.7639892",
+   "lon": "-25.2409172",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Pomar",
+   "display_name": "Lomba do Pomar, Povoação, Açores, 9650-250, Portugal",
+   "boundingbox": [
+    "37.7439892",
+    "37.7839892",
+    "-25.2609172",
+    "-25.2209172"
+   ]
+  }
+ ],
+ "Lomba do Pomar 2, Açores": [
+  {
+   "place_id": 284409889,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825675297,
+   "lat": "37.7639892",
+   "lon": "-25.2409172",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Pomar",
+   "display_name": "Lomba do Pomar, Povoação, Açores, 9650-250, Portugal",
+   "boundingbox": [
+    "37.7439892",
+    "37.7839892",
+    "-25.2609172",
+    "-25.2209172"
+   ]
+  }
+ ],
+ "Lomba do Pomar 3, Açores": [
+  {
+   "place_id": 286014358,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825675297,
+   "lat": "37.7639892",
+   "lon": "-25.2409172",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338436026550696,
+   "addresstype": "hamlet",
+   "name": "Lomba do Pomar",
+   "display_name": "Lomba do Pomar, Povoação, Açores, 9650-250, Portugal",
+   "boundingbox": [
+    "37.7439892",
+    "37.7839892",
+    "-25.2609172",
+    "-25.2209172"
+   ]
+  }
+ ],
+ "Lomba dos Pós, Açores": [
+  {
+   "place_id": 287480065,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5250076961,
+   "lat": "37.7469223",
+   "lon": "-25.2391282",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13337083466849772,
+   "addresstype": "hamlet",
+   "name": "Lomba dos Pós",
+   "display_name": "Lomba dos Pós, Povoação, Açores, 9650-416, Portugal",
+   "boundingbox": [
+    "37.7269223",
+    "37.7669223",
+    "-25.2591282",
+    "-25.2191282"
+   ]
+  }
+ ],
+ "Lombinha da Maia, Açores": [
+  {
+   "place_id": 286941866,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825680138,
+   "lat": "37.8289380",
+   "lon": "-25.3761864",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338539482719156,
+   "addresstype": "hamlet",
+   "name": "Lombinha da Maia",
+   "display_name": "Lombinha da Maia, Maia, Ribeira Grande, Açores, 9500-240, Portugal",
+   "boundingbox": [
+    "37.8089380",
+    "37.8489380",
+    "-25.3961864",
+    "-25.3561864"
+   ]
+  },
+  {
+   "place_id": 285833541,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523911,
+   "lat": "37.8323713",
+   "lon": "-25.3765954",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667187281605249,
+   "addresstype": "census",
+   "name": "Lombinha da Maia",
+   "display_name": "Lombinha da Maia, Maia, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.8252906",
+    "37.8394633",
+    "-25.3837443",
+    "-25.3684700"
+   ]
+  }
+ ],
+ "Maia, Açores": [
+  {
+   "place_id": 285966564,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540304,
+   "lat": "37.8048937",
+   "lon": "-25.3841027",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.31461790426364866,
+   "addresstype": "city_district",
+   "name": "Maia",
+   "display_name": "Maia, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7703451",
+    "37.8394633",
+    "-25.4186281",
+    "-25.3568558"
+   ]
+  },
+  {
+   "place_id": 286424790,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 293229697,
+   "lat": "37.8267070",
+   "lon": "-25.3938782",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "Maia",
+   "display_name": "Maia, Ribeira Grande, Açores, 9625-380, Portugal",
+   "boundingbox": [
+    "37.8067070",
+    "37.8467070",
+    "-25.4138782",
+    "-25.3738782"
+   ]
+  }
+ ],
+ "Mosteiros, Açores": [
+  {
+   "place_id": 287604593,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540329,
+   "lat": "37.8820921",
+   "lon": "-25.8091508",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3245597611328047,
+   "addresstype": "city_district",
+   "name": "Mosteiros",
+   "display_name": "Mosteiros, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.8639774",
+    "37.9007538",
+    "-25.8400756",
+    "-25.7902685"
+   ]
+  },
+  {
+   "place_id": 287467567,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 293105894,
+   "lat": "37.8939728",
+   "lon": "-25.8171594",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14670416800183103,
+   "addresstype": "village",
+   "name": "Mosteiros",
+   "display_name": "Mosteiros, Ponta Delgada, Açores, 9555-150, Portugal",
+   "boundingbox": [
+    "37.8739728",
+    "37.9139728",
+    "-25.8371594",
+    "-25.7971594"
+   ]
+  }
+ ],
+ "Nordeste, Açores": [
+  {
+   "place_id": 286215622,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540359,
+   "lat": "37.8182511",
+   "lon": "-25.2203287",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.4418261338629232,
+   "addresstype": "municipality",
+   "name": "Nordeste",
+   "display_name": "Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.7736604",
+    "37.8628376",
+    "-25.3085401",
+    "-25.1341651"
+   ]
+  },
+  {
+   "place_id": 286276303,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540344,
+   "lat": "37.8334876",
+   "lon": "-25.1468598",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2562004762132184,
+   "addresstype": "town",
+   "name": "Nordeste",
+   "display_name": "Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.7736604",
+    "37.8453010",
+    "-25.2108583",
+    "-25.1341651"
+   ]
+  }
+ ],
+ "Ponta Delgada, Açores": [
+  {
+   "place_id": 286726640,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540361,
+   "lat": "37.7393398",
+   "lon": "-25.6689503",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.5510407881286791,
+   "addresstype": "city",
+   "name": "Ponta Delgada",
+   "display_name": "Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7326420",
+    "37.9106405",
+    "-25.8560805",
+    "-25.5867089"
+   ]
+  },
+  {
+   "place_id": 286548922,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523859,
+   "lat": "37.7476964",
+   "lon": "-25.6726970",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.5510407881286791,
+   "addresstype": "census",
+   "name": "Ponta Delgada",
+   "display_name": "Ponta Delgada, Ponta Delgada (São Sebastião), Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7326420",
+    "37.7627744",
+    "-25.6990801",
+    "-25.6456631"
+   ]
+  },
+  {
+   "place_id": 286628967,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540327,
+   "lat": "37.7437442",
+   "lon": "-25.6786953",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3298727163953751,
+   "addresstype": "city_district",
+   "name": "Ponta Delgada (São José)",
+   "display_name": "Ponta Delgada (São José), Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7338573",
+    "37.7536140",
+    "-25.6866013",
+    "-25.6561460"
+   ]
+  },
+  {
+   "place_id": 286657446,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540328,
+   "lat": "37.7545212",
+   "lon": "-25.6711468",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3281491818164103,
+   "addresstype": "city_district",
+   "name": "Ponta Delgada (São Sebastião)",
+   "display_name": "Ponta Delgada (São Sebastião), Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7378614",
+    "37.7713011",
+    "-25.6818524",
+    "-25.6648015"
+   ]
+  },
+  {
+   "place_id": 283069749,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540326,
+   "lat": "37.7511481",
+   "lon": "-25.6572871",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3250193457146212,
+   "addresstype": "city_district",
+   "name": "Ponta Delgada (São Pedro)",
+   "display_name": "Ponta Delgada (São Pedro), Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7395445",
+    "37.7627744",
+    "-25.6663413",
+    "-25.6456631"
+   ]
+  }
+ ],
+ "Pico da Pedra, Açores": [
+  {
+   "place_id": 286056596,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540303,
+   "lat": "37.7945672",
+   "lon": "-25.6193656",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3047903492217065,
+   "addresstype": "city_district",
+   "name": "Pico da Pedra",
+   "display_name": "Pico da Pedra, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7743066",
+    "37.8144914",
+    "-25.6391604",
+    "-25.5981659"
+   ]
+  },
+  {
+   "place_id": 286028579,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1201449326,
+   "lat": "37.8016973",
+   "lon": "-25.6135957",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "Pico da Pedra",
+   "display_name": "Pico da Pedra, Ribeira Grande, Açores, 9600-074, Portugal",
+   "boundingbox": [
+    "37.7816973",
+    "37.8216973",
+    "-25.6335957",
+    "-25.5935957"
+   ]
+  }
+ ],
+ "Picolar, Açores": [],
+ "Picolar, São Miguel": [],
+ "Picolar": [],
+ "Pilar da Bretanha, Açores": [
+  {
+   "place_id": 286974681,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540316,
+   "lat": "37.8947210",
+   "lon": "-25.7865019",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.31461790426364866,
+   "addresstype": "city_district",
+   "name": "Pilar da Bretanha",
+   "display_name": "Pilar da Bretanha, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.8787209",
+    "37.9106405",
+    "-25.8018903",
+    "-25.7660274"
+   ]
+  },
+  {
+   "place_id": 287392526,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5077751812,
+   "lat": "37.9041921",
+   "lon": "-25.7834423",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Pilar da Bretanha",
+   "display_name": "Pilar da Bretanha, Ponta Delgada, Açores, 9545-080, Portugal",
+   "boundingbox": [
+    "37.8841921",
+    "37.9241921",
+    "-25.8034423",
+    "-25.7634423"
+   ]
+  }
+ ],
+ "Ponta Garça, Açores": [
+  {
+   "place_id": 285982780,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540293,
+   "lat": "37.7473959",
+   "lon": "-25.3731200",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3002719692158251,
+   "addresstype": "city_district",
+   "name": "Ponta Garça",
+   "display_name": "Ponta Garça, Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.7132210",
+    "37.7814040",
+    "-25.4105002",
+    "-25.3354134"
+   ]
+  },
+  {
+   "place_id": 286409580,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1256655356,
+   "lat": "37.7170105",
+   "lon": "-25.3729284",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671947127489124,
+   "addresstype": "village",
+   "name": "Ponta Garça",
+   "display_name": "Ponta Garça, Vila Franca do Campo, Açores, 9680-465, Portugal",
+   "boundingbox": [
+    "37.6970105",
+    "37.7370105",
+    "-25.3929284",
+    "-25.3529284"
+   ]
+  }
+ ],
+ "Porto Formoso, Açores": [
+  {
+   "place_id": 286245610,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540302,
+   "lat": "37.8214952",
+   "lon": "-25.4261452",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.306026056337308,
+   "addresstype": "village",
+   "name": "Porto Formoso",
+   "display_name": "Porto Formoso, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7753023",
+    "37.8326865",
+    "-25.4670452",
+    "-25.4175980"
+   ]
+  }
+ ],
+ "Povoação, Açores": [
+  {
+   "place_id": 285313280,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540358,
+   "lat": "37.7468829",
+   "lon": "-25.2451613",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.43843044507974105,
+   "addresstype": "town",
+   "name": "Povoação",
+   "display_name": "Povoação, Açores, Portugal",
+   "boundingbox": [
+    "37.7244606",
+    "37.8097542",
+    "-25.3723044",
+    "-25.1410186"
+   ]
+  },
+  {
+   "place_id": 286714256,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540310,
+   "lat": "37.7747823",
+   "lon": "-25.2600223",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2924747081334101,
+   "addresstype": "city_district",
+   "name": "Povoação",
+   "display_name": "Povoação, Açores, Portugal",
+   "boundingbox": [
+    "37.7397961",
+    "37.8097542",
+    "-25.2856483",
+    "-25.2131824"
+   ]
+  }
+ ],
+ "Provise/Serviel, Açores": [],
+ "Provise/Serviel, São Miguel": [],
+ "Provise/Serviel": [],
+ "Pópulo, Ponta Delgada, Açores": [
+  {
+   "place_id": 286059255,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 126778939,
+   "lat": "37.7506333",
+   "lon": "-25.6185343",
+   "category": "natural",
+   "type": "beach",
+   "place_rank": 22,
+   "importance": 0.10672671168078124,
+   "addresstype": "beach",
+   "name": "Praia do Pópulo",
+   "display_name": "Praia do Pópulo, Rosto do Cão (Livramento), Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7501213",
+    "37.7511289",
+    "-25.6191761",
+    "-25.6175684"
+   ]
+  },
+  {
+   "place_id": 286030093,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 544757035,
+   "lat": "37.7512211",
+   "lon": "-25.6182511",
+   "category": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "secondary",
+   "name": "Estrada Regional do Pópulo (Livramento)",
+   "display_name": "Estrada Regional do Pópulo (Livramento), Rosto do Cão (Livramento), Ponta Delgada, Açores, 9500-702, Portugal",
+   "boundingbox": [
+    "37.7508357",
+    "37.7516067",
+    "-25.6205527",
+    "-25.6159494"
+   ]
+  },
+  {
+   "place_id": 286016779,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 544897511,
+   "lat": "37.7514626",
+   "lon": "-25.6267579",
+   "category": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "secondary",
+   "name": "Estrada Regional do Pópulo (São Roque)",
+   "display_name": "Estrada Regional do Pópulo (São Roque), Rosto do Cão (São Roque), Ponta Delgada, Açores, 9500-702, Portugal",
+   "boundingbox": [
+    "37.7511278",
+    "37.7517599",
+    "-25.6277794",
+    "-25.6257272"
+   ]
+  },
+  {
+   "place_id": 286203930,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 259197298,
+   "lat": "37.7491914",
+   "lon": "-25.6048987",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.053393378347447895,
+   "addresstype": "tertiary",
+   "name": "Rua Pópulo de Cima",
+   "display_name": "Rua Pópulo de Cima, Rosto do Cão (Livramento), Ponta Delgada, Açores, 9500-614, Portugal",
+   "boundingbox": [
+    "37.7482617",
+    "37.7501248",
+    "-25.6051938",
+    "-25.6045938"
+   ]
+  },
+  {
+   "place_id": 288910377,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 257313637,
+   "lat": "37.7481840",
+   "lon": "-25.6095047",
+   "category": "highway",
+   "type": "secondary",
+   "place_rank": 26,
+   "importance": 0.05337833447775994,
+   "addresstype": "secondary",
+   "name": "Estrada Regional do Pópulo (Livramento)",
+   "display_name": "Estrada Regional do Pópulo (Livramento), Vila Mar, Rosto do Cão (Livramento), Ponta Delgada, Lagoa, Açores, 9500-617, Portugal",
+   "boundingbox": [
+    "37.7468195",
+    "37.7508357",
+    "-25.6159494",
+    "-25.6028361"
+   ]
+  }
+ ],
+ "Rabo de Peixe, Açores": [
+  {
+   "place_id": 287474779,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540301,
+   "lat": "37.7943240",
+   "lon": "-25.5832987",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3331894015087746,
+   "addresstype": "city_district",
+   "name": "Rabo de Peixe",
+   "display_name": "Rabo de Peixe, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7696836",
+    "37.8189868",
+    "-25.6100396",
+    "-25.5570492"
+   ]
+  },
+  {
+   "place_id": 287381534,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 380690733,
+   "lat": "37.8142769",
+   "lon": "-25.5824158",
+   "category": "place",
+   "type": "town",
+   "place_rank": 18,
+   "importance": 0.16005206149385823,
+   "addresstype": "town",
+   "name": "Rabo de Peixe",
+   "display_name": "Rabo de Peixe, Ribeira Grande, Açores, 9600-124, Portugal",
+   "boundingbox": [
+    "37.7742769",
+    "37.8542769",
+    "-25.6224158",
+    "-25.5424158"
+   ]
+  }
+ ],
+ "Ramal Mosteiros, Açores": [
+  {
+   "place_id": 286037918,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 473043224,
+   "lat": "37.8829997",
+   "lon": "-25.8242878",
+   "category": "highway",
+   "type": "tertiary",
+   "place_rank": 26,
+   "importance": 0.05336833524071104,
+   "addresstype": "tertiary",
+   "name": "Ramal das Lombas",
+   "display_name": "Ramal das Lombas, Lombas, Mosteiros, Ponta Delgada, Açores, 9555-150, Portugal",
+   "boundingbox": [
+    "37.8783535",
+    "37.8863484",
+    "-25.8257738",
+    "-25.8213990"
+   ]
+  },
+  {
+   "place_id": 286016870,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 1209891818,
+   "lat": "37.8781008",
+   "lon": "-25.8247836",
+   "category": "tourism",
+   "type": "picnic_site",
+   "place_rank": 30,
+   "importance": 6.0045014114549744e-05,
+   "addresstype": "tourism",
+   "name": "Merendário do Ramal",
+   "display_name": "Merendário do Ramal, Estrada Regional N 1-1ª, Lombas, Mosteiros, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.8777007",
+    "37.8784320",
+    "-25.8250354",
+    "-25.8246177"
+   ]
+  }
+ ],
+ "Redondo da Ribeira Quente, Açores": [],
+ "Redondo da Ribeira Quente, São Miguel": [],
+ "Redondo da Ribeira Quente": [],
+ "Rego d'Água, Açores": [
+  {
+   "place_id": 430933492,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 830295739,
+   "lat": "37.7765854",
+   "lon": "-25.5629695",
+   "category": "landuse",
+   "type": "industrial",
+   "place_rank": 24,
+   "importance": 0.08005177920195312,
+   "addresstype": "industrial",
+   "name": "Zona Industrial Chã do Rego d'Água",
+   "display_name": "Zona Industrial Chã do Rego d'Água, Cabouco, Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7724130",
+    "37.7806125",
+    "-25.5680986",
+    "-25.5579892"
+   ]
+  }
+ ],
+ "Relva, Açores": [
+  {
+   "place_id": 286708981,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540325,
+   "lat": "37.7815253",
+   "lon": "-25.7471983",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3151525238377993,
+   "addresstype": "city_district",
+   "name": "Relva",
+   "display_name": "Relva, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7361654",
+    "37.8269767",
+    "-25.7586485",
+    "-25.6963301"
+   ]
+  },
+  {
+   "place_id": 286254981,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 435406331,
+   "lat": "37.7531645",
+   "lon": "-25.7187387",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Relva",
+   "display_name": "Relva, Ponta Delgada, Açores, 9500-662, Portugal",
+   "boundingbox": [
+    "37.7331645",
+    "37.7731645",
+    "-25.7387387",
+    "-25.6987387"
+   ]
+  }
+ ],
+ "Remédios, Açores": [
+  {
+   "place_id": 286944643,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540324,
+   "lat": "37.8711663",
+   "lon": "-25.7511422",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.27438272693865795,
+   "addresstype": "city_district",
+   "name": "Remédios",
+   "display_name": "Remédios, Ponta Delgada, Açores, 9545-301, Portugal",
+   "boundingbox": [
+    "37.8481386",
+    "37.8940756",
+    "-25.7627889",
+    "-25.7269072"
+   ]
+  },
+  {
+   "place_id": 287418928,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 2459666271,
+   "lat": "37.8875064",
+   "lon": "-25.7378783",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Remédios",
+   "display_name": "Remédios, Ponta Delgada, Açores, 9545-301, Portugal",
+   "boundingbox": [
+    "37.8675064",
+    "37.9075064",
+    "-25.7578783",
+    "-25.7178783"
+   ]
+  },
+  {
+   "place_id": 287455497,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 380784811,
+   "lat": "37.7486002",
+   "lon": "-25.5385056",
+   "category": "place",
+   "type": "neighbourhood",
+   "place_rank": 24,
+   "importance": 0.08005177920195312,
+   "addresstype": "neighbourhood",
+   "name": "Remédios",
+   "display_name": "Remédios, Lagoa (Santa Cruz), Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7386002",
+    "37.7586002",
+    "-25.5485056",
+    "-25.5285056"
+   ]
+  },
+  {
+   "place_id": 286210443,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523838,
+   "lat": "37.8853268",
+   "lon": "-25.7385612",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06672671168078126,
+   "addresstype": "census",
+   "name": "Remédios",
+   "display_name": "Remédios, Ponta Delgada, Açores, 9545-301, Portugal",
+   "boundingbox": [
+    "37.8765615",
+    "37.8940756",
+    "-25.7533547",
+    "-25.7269072"
+   ]
+  },
+  {
+   "place_id": 285301646,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523916,
+   "lat": "37.7486620",
+   "lon": "-25.5378986",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671844586861982,
+   "addresstype": "census",
+   "name": "Remédios",
+   "display_name": "Remédios, Santa Cruz, Lagoa (Santa Cruz), Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7459297",
+    "37.7513428",
+    "-25.5440145",
+    "-25.5331343"
+   ]
+  }
+ ],
+ "Remédios, Lagoa, Açores": [
+  {
+   "place_id": 284836635,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 380784811,
+   "lat": "37.7486002",
+   "lon": "-25.5385056",
+   "category": "place",
+   "type": "neighbourhood",
+   "place_rank": 24,
+   "importance": 0.08005177920195312,
+   "addresstype": "neighbourhood",
+   "name": "Remédios",
+   "display_name": "Remédios, Lagoa (Santa Cruz), Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7386002",
+    "37.7586002",
+    "-25.5485056",
+    "-25.5285056"
+   ]
+  },
+  {
+   "place_id": 286021672,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523916,
+   "lat": "37.7486620",
+   "lon": "-25.5378986",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671844586861982,
+   "addresstype": "census",
+   "name": "Remédios",
+   "display_name": "Remédios, Santa Cruz, Lagoa (Santa Cruz), Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7459297",
+    "37.7513428",
+    "-25.5440145",
+    "-25.5331343"
+   ]
+  }
+ ],
+ "Ribeira Chã, Açores": [
+  {
+   "place_id": 286642448,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540350,
+   "lat": "37.7196236",
+   "lon": "-25.4875140",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2713361062662927,
+   "addresstype": "village",
+   "name": "Ribeira Chã",
+   "display_name": "Ribeira Chã, Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7129906",
+    "37.7463454",
+    "-25.4961618",
+    "-25.4835351"
+   ]
+  },
+  {
+   "place_id": 283078640,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523876,
+   "lat": "37.7198332",
+   "lon": "-25.4885530",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671844586861982,
+   "addresstype": "census",
+   "name": "Ribeira Chã",
+   "display_name": "Ribeira Chã, Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7129906",
+    "37.7266939",
+    "-25.4949209",
+    "-25.4837391"
+   ]
+  }
+ ],
+ "Ribeira Funda, Açores": [
+  {
+   "place_id": 284542547,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825680568,
+   "lat": "37.8362931",
+   "lon": "-25.3465104",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338539482719156,
+   "addresstype": "hamlet",
+   "name": "Ribeira Funda",
+   "display_name": "Ribeira Funda, Fenais da Ajuda, Ribeira Grande, Açores, 9625-121, Portugal",
+   "boundingbox": [
+    "37.8162931",
+    "37.8562931",
+    "-25.3665104",
+    "-25.3265104"
+   ]
+  },
+  {
+   "place_id": 288995014,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523914,
+   "lat": "37.8380393",
+   "lon": "-25.3497707",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667187281605249,
+   "addresstype": "census",
+   "name": "Ribeira Funda",
+   "display_name": "Ribeira Funda, Fenais da Ajuda, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.8299127",
+    "37.8460522",
+    "-25.3563280",
+    "-25.3391393"
+   ]
+  }
+ ],
+ "Ribeira Grande, Açores": [
+  {
+   "place_id": 286010620,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540357,
+   "lat": "37.8225227",
+   "lon": "-25.5194914",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.45219581606325543,
+   "addresstype": "city",
+   "name": "Ribeira Grande",
+   "display_name": "Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7606514",
+    "37.8667703",
+    "-25.6391604",
+    "-25.2719956"
+   ]
+  },
+  {
+   "place_id": 286047572,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540300,
+   "lat": "37.7920472",
+   "lon": "-25.4963719",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.30289193994832775,
+   "addresstype": "city_district",
+   "name": "Ribeira Grande (Conceição)",
+   "display_name": "Ribeira Grande (Conceição), Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7606514",
+    "37.8234498",
+    "-25.5333967",
+    "-25.4613838"
+   ]
+  },
+  {
+   "place_id": 286009220,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540299,
+   "lat": "37.7994466",
+   "lon": "-25.4904317",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2909516038077344,
+   "addresstype": "city_district",
+   "name": "Ribeira Grande (Matriz)",
+   "display_name": "Ribeira Grande (Matriz), Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7656774",
+    "37.8331587",
+    "-25.5262705",
+    "-25.4435609"
+   ]
+  }
+ ],
+ "Ribeira Quente, Açores": [
+  {
+   "place_id": 286068876,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540309,
+   "lat": "37.7416265",
+   "lon": "-25.2986939",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2763378134411431,
+   "addresstype": "city_district",
+   "name": "Ribeira Quente",
+   "display_name": "Ribeira Quente, Povoação, Açores, Portugal",
+   "boundingbox": [
+    "37.7244606",
+    "37.7589274",
+    "-25.3393493",
+    "-25.2791114"
+   ]
+  },
+  {
+   "place_id": 286118766,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 435187172,
+   "lat": "37.7350082",
+   "lon": "-25.2986142",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14670166857404435,
+   "addresstype": "village",
+   "name": "Ribeira Quente",
+   "display_name": "Ribeira Quente, Povoação, Açores, 9675-174, Portugal",
+   "boundingbox": [
+    "37.7150082",
+    "37.7550082",
+    "-25.3186142",
+    "-25.2786142"
+   ]
+  },
+  {
+   "place_id": 286050448,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523903,
+   "lat": "37.7446377",
+   "lon": "-25.2930277",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.0667176935988403,
+   "addresstype": "census",
+   "name": "Ribeira Quente",
+   "display_name": "Ribeira Quente, Povoação, Açores, 9675-174, Portugal",
+   "boundingbox": [
+    "37.7329037",
+    "37.7564066",
+    "-25.3055414",
+    "-25.2791114"
+   ]
+  }
+ ],
+ "Ribeira Seca, Açores": [
+  {
+   "place_id": 287251882,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540298,
+   "lat": "37.7930361",
+   "lon": "-25.5173019",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3022467077917196,
+   "addresstype": "city_district",
+   "name": "Ribeira Seca",
+   "display_name": "Ribeira Seca, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7640845",
+    "37.8220722",
+    "-25.5609464",
+    "-25.4901869"
+   ]
+  },
+  {
+   "place_id": 287487063,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540291,
+   "lat": "37.7370280",
+   "lon": "-25.4166426",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2702882353650111,
+   "addresstype": "city_district",
+   "name": "Ribeira Seca",
+   "display_name": "Ribeira Seca, Vila Franca do Campo, Açores, 9680-029, Portugal",
+   "boundingbox": [
+    "37.7134319",
+    "37.7606099",
+    "-25.4300136",
+    "-25.4087795"
+   ]
+  },
+  {
+   "place_id": 287597846,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5077751999,
+   "lat": "37.7214036",
+   "lon": "-25.4234549",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671947127489124,
+   "addresstype": "village",
+   "name": "Ribeira Seca",
+   "display_name": "Ribeira Seca, Vila Franca do Campo, Açores, 9680-029, Portugal",
+   "boundingbox": [
+    "37.7014036",
+    "37.7414036",
+    "-25.4434549",
+    "-25.4034549"
+   ]
+  },
+  {
+   "place_id": 287668606,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5734002711,
+   "lat": "37.8128015",
+   "lon": "-25.5339862",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "Ribeira Seca",
+   "display_name": "Ribeira Seca, Ribeira Grande, Açores, 9600-231, Portugal",
+   "boundingbox": [
+    "37.7928015",
+    "37.8328015",
+    "-25.5539862",
+    "-25.5139862"
+   ]
+  },
+  {
+   "place_id": 287392384,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 182929401,
+   "lat": "37.8108171",
+   "lon": "-25.5316556",
+   "category": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.10671872816052488,
+   "addresstype": "stream",
+   "name": "Ribeira Seca",
+   "display_name": "Ribeira Seca, Ribeira Grande, Açores, 9600-231, Portugal",
+   "boundingbox": [
+    "37.8052722",
+    "37.8162442",
+    "-25.5344741",
+    "-25.5290830"
+   ]
+  }
+ ],
+ "Ribeira das Tainhas, Açores": [
+  {
+   "place_id": 287423980,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540292,
+   "lat": "37.7467242",
+   "lon": "-25.4061049",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.26922332516764147,
+   "addresstype": "city_district",
+   "name": "Ribeira das Taínhas",
+   "display_name": "Ribeira das Taínhas, Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.7136777",
+    "37.7797463",
+    "-25.4318401",
+    "-25.3967823"
+   ]
+  },
+  {
+   "place_id": 287369070,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5077752000,
+   "lat": "37.7178642",
+   "lon": "-25.4112008",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671947127489124,
+   "addresstype": "village",
+   "name": "Ribeira das Taínhas",
+   "display_name": "Ribeira das Taínhas, Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.6978642",
+    "37.7378642",
+    "-25.4312008",
+    "-25.3912008"
+   ]
+  },
+  {
+   "place_id": 287592434,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523886,
+   "lat": "37.7205964",
+   "lon": "-25.4095532",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671947127489128,
+   "addresstype": "census",
+   "name": "Ribeira das Taínhas",
+   "display_name": "Ribeira das Taínhas, Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.7136777",
+    "37.7278569",
+    "-25.4212770",
+    "-25.3976806"
+   ]
+  }
+ ],
+ "Ribeira dos Caldeirões, Açores": [
+  {
+   "place_id": 285132267,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 528512779,
+   "lat": "37.8412975",
+   "lon": "-25.2673428",
+   "category": "waterway",
+   "type": "stream",
+   "place_rank": 22,
+   "importance": 0.1067182246128023,
+   "addresstype": "stream",
+   "name": "Ribeira dos Caldeirões",
+   "display_name": "Ribeira dos Caldeirões, Achada, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8215458",
+    "37.8588197",
+    "-25.2742390",
+    "-25.2596032"
+   ]
+  },
+  {
+   "place_id": 286172568,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5145527753,
+   "lat": "37.8427778",
+   "lon": "-25.2673770",
+   "category": "tourism",
+   "type": "guest_house",
+   "place_rank": 30,
+   "importance": 5.155794613560719e-05,
+   "addresstype": "tourism",
+   "name": "Ribeira dos Caldeirões (AL)",
+   "display_name": "Ribeira dos Caldeirões (AL), ER 1-1ª, Achada, Nordeste, Açores, 9630-011, Portugal",
+   "boundingbox": [
+    "37.8427278",
+    "37.8428278",
+    "-25.2674270",
+    "-25.2673270"
+   ]
+  }
+ ],
+ "Ribeirinha, Açores": [
+  {
+   "place_id": 286569468,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540297,
+   "lat": "37.8128579",
+   "lon": "-25.4761425",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3047903492217065,
+   "addresstype": "city_district",
+   "name": "Ribeirinha",
+   "display_name": "Ribeirinha, Ribeira Grande, Açores, 9600-313, Portugal",
+   "boundingbox": [
+    "37.7782030",
+    "37.8475973",
+    "-25.5099547",
+    "-25.4415821"
+   ]
+  },
+  {
+   "place_id": 286432448,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 435239575,
+   "lat": "37.8288984",
+   "lon": "-25.4958007",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "Ribeirinha",
+   "display_name": "Ribeirinha, Ribeira Grande, Açores, 9600-313, Portugal",
+   "boundingbox": [
+    "37.8088984",
+    "37.8488984",
+    "-25.5158007",
+    "-25.4758007"
+   ]
+  }
+ ],
+ "São Brás, Ribeira Grande, Açores": [
+  {
+   "place_id": 285987856,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540295,
+   "lat": "37.8042911",
+   "lon": "-25.4113870",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.29823583006172555,
+   "addresstype": "city_district",
+   "name": "São Brás",
+   "display_name": "São Brás, Ribeira Grande, Açores, 9625-511, Portugal",
+   "boundingbox": [
+    "37.7809567",
+    "37.8276450",
+    "-25.4312957",
+    "-25.3986428"
+   ]
+  },
+  {
+   "place_id": 286046322,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 293229681,
+   "lat": "37.8205777",
+   "lon": "-25.4117068",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "São Brás",
+   "display_name": "São Brás, Ribeira Grande, Açores, 9625-511, Portugal",
+   "boundingbox": [
+    "37.8005777",
+    "37.8405777",
+    "-25.4317068",
+    "-25.3917068"
+   ]
+  }
+ ],
+ "São Pedro de Nordestinho, Açores": [
+  {
+   "place_id": 283553727,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540339,
+   "lat": "37.8503906",
+   "lon": "-25.1961919",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2772938966131108,
+   "addresstype": "village",
+   "name": "São Pedro de Nordestinho",
+   "display_name": "São Pedro de Nordestinho, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8090674",
+    "37.8596669",
+    "-25.2114755",
+    "-25.1710840"
+   ]
+  }
+ ],
+ "São Roque, Ponta Delgada, Açores": [
+  {
+   "place_id": 286185523,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523866,
+   "lat": "37.7548875",
+   "lon": "-25.6319551",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06672671168078126,
+   "addresstype": "census",
+   "name": "São Roque",
+   "display_name": "São Roque, Rosto do Cão (São Roque), Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7429966",
+    "37.7669239",
+    "-25.6477964",
+    "-25.6133232"
+   ]
+  }
+ ],
+ "São Vicente Ferreira, Açores": [
+  {
+   "place_id": 286018090,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540319,
+   "lat": "37.8183333",
+   "lon": "-25.6658333",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3113151607222326,
+   "addresstype": "village",
+   "name": "São Vicente Ferreira",
+   "display_name": "São Vicente Ferreira, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7923980",
+    "37.8349484",
+    "-25.6980749",
+    "-25.6473660"
+   ]
+  }
+ ],
+ "Salga, Açores": [
+  {
+   "place_id": 286201350,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540343,
+   "lat": "37.8473817",
+   "lon": "-25.3006580",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2869812649426343,
+   "addresstype": "village",
+   "name": "Salga",
+   "display_name": "Salga, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.7907931",
+    "37.8573948",
+    "-25.3085401",
+    "-25.2667926"
+   ]
+  },
+  {
+   "place_id": 286628668,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523920,
+   "lat": "37.8445215",
+   "lon": "-25.3006535",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Salga",
+   "display_name": "Salga, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8379404",
+    "37.8513474",
+    "-25.3057715",
+    "-25.2947080"
+   ]
+  }
+ ],
+ "Santana, Açores": [
+  {
+   "place_id": 287771981,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540342,
+   "lat": "37.8537328",
+   "lon": "-25.2546382",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.26704010519783294,
+   "addresstype": "village",
+   "name": "Santana",
+   "display_name": "Santana, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8025168",
+    "37.8583533",
+    "-25.2611785",
+    "-25.2319934"
+   ]
+  },
+  {
+   "place_id": 287642113,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 380690732,
+   "lat": "37.8118084",
+   "lon": "-25.5674490",
+   "category": "place",
+   "type": "neighbourhood",
+   "place_rank": 24,
+   "importance": 0.08005206149385821,
+   "addresstype": "neighbourhood",
+   "name": "Santana",
+   "display_name": "Santana, Rabo de Peixe, Ribeira Grande, Açores, 9600-569, Portugal",
+   "boundingbox": [
+    "37.8018084",
+    "37.8218084",
+    "-25.5774490",
+    "-25.5574490"
+   ]
+  }
+ ],
+ "Serra Gorda, Açores": [
+  {
+   "place_id": 286256217,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1386402643,
+   "lat": "37.7896818",
+   "lon": "-25.6828901",
+   "category": "natural",
+   "type": "peak",
+   "place_rank": 18,
+   "importance": 0.16006004501411458,
+   "addresstype": "peak",
+   "name": "Serra Gorda",
+   "display_name": "Serra Gorda, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7896318",
+    "37.7897318",
+    "-25.6829401",
+    "-25.6828401"
+   ]
+  }
+ ],
+ "Sete Cidades, Açores": [
+  {
+   "place_id": 284402201,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540318,
+   "lat": "37.8589091",
+   "lon": "-25.7875601",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.33278388606982795,
+   "addresstype": "city_district",
+   "name": "Sete Cidades",
+   "display_name": "Sete Cidades, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.8365322",
+    "37.8811025",
+    "-25.8165288",
+    "-25.7570838"
+   ]
+  },
+  {
+   "place_id": 284415336,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 10263303411,
+   "lat": "37.8570441",
+   "lon": "-25.7862445",
+   "category": "natural",
+   "type": "volcano",
+   "place_rank": 18,
+   "importance": 0.2763378134411431,
+   "addresstype": "volcano",
+   "name": "Caldeira das Sete Cidades",
+   "display_name": "Caldeira das Sete Cidades, Ponta Delgada, Açores, 9555-201, Portugal",
+   "boundingbox": [
+    "37.8569941",
+    "37.8570941",
+    "-25.7862945",
+    "-25.7861945"
+   ]
+  },
+  {
+   "place_id": 284401752,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 293107003,
+   "lat": "37.8619828",
+   "lon": "-25.7968809",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Sete Cidades",
+   "display_name": "Sete Cidades, Ponta Delgada, Açores, 9555-193, Portugal",
+   "boundingbox": [
+    "37.8419828",
+    "37.8819828",
+    "-25.8168809",
+    "-25.7768809"
+   ]
+  }
+ ],
+ "Santa Bárbara, Ribeira Grande, Açores": [
+  {
+   "place_id": 284526760,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540296,
+   "lat": "37.7863925",
+   "lon": "-25.5435806",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3054111172263137,
+   "addresstype": "city_district",
+   "name": "Santa Bárbara",
+   "display_name": "Santa Bárbara, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7644920",
+    "37.8083897",
+    "-25.5775870",
+    "-25.5048223"
+   ]
+  },
+  {
+   "place_id": 284406134,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4429187715,
+   "lat": "37.7977605",
+   "lon": "-25.5333764",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "Santa Bárbara",
+   "display_name": "Santa Bárbara, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7777605",
+    "37.8177605",
+    "-25.5533764",
+    "-25.5133764"
+   ]
+  }
+ ],
+ "Santo António, Ponta Delgada, Açores": [
+  {
+   "place_id": 284519260,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540320,
+   "lat": "37.8513298",
+   "lon": "-25.7191389",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.31243468429384014,
+   "addresstype": "city_district",
+   "name": "Santo António",
+   "display_name": "Santo António, Ponta Delgada, Açores, 9545-429, Portugal",
+   "boundingbox": [
+    "37.8284161",
+    "37.8742499",
+    "-25.7631615",
+    "-25.6935331"
+   ]
+  },
+  {
+   "place_id": 284418747,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 695597641,
+   "lat": "37.8579740",
+   "lon": "-25.7031958",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Santo António",
+   "display_name": "Santo António, Ponta Delgada, Açores, 9545-429, Portugal",
+   "boundingbox": [
+    "37.8379740",
+    "37.8779740",
+    "-25.7231958",
+    "-25.6831958"
+   ]
+  }
+ ],
+ "Santo António de Nordestinho, Açores": [
+  {
+   "place_id": 283063106,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540340,
+   "lat": "37.8530639",
+   "lon": "-25.2117313",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2782362227145218,
+   "addresstype": "village",
+   "name": "Santo António de Nordestinho",
+   "display_name": "Santo António de Nordestinho, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8084105",
+    "37.8589824",
+    "-25.2320497",
+    "-25.2001779"
+   ]
+  },
+  {
+   "place_id": 286694936,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 560073117,
+   "lat": "37.8528527",
+   "lon": "-25.2169269",
+   "category": "landuse",
+   "type": "residential",
+   "place_rank": 24,
+   "importance": 0.08005155794613562,
+   "addresstype": "residential",
+   "name": "Santo António de Nordestinho",
+   "display_name": "Santo António de Nordestinho, Santo António, Santo António de Nordestinho, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8509250",
+    "37.8547729",
+    "-25.2186235",
+    "-25.2061885"
+   ]
+  }
+ ],
+ "Tecnovia, Açores": [],
+ "Tecnovia, São Miguel": [],
+ "Tecnovia": [],
+ "Vila Franca do Campo, Açores": [
+  {
+   "place_id": 286265598,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540356,
+   "lat": "37.7171624",
+   "lon": "-25.4335352",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.4562703992788498,
+   "addresstype": "town",
+   "name": "Vila Franca do Campo",
+   "display_name": "Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.7041284",
+    "37.7856346",
+    "-25.4957717",
+    "-25.3354134"
+   ]
+  },
+  {
+   "place_id": 286445224,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540290,
+   "lat": "37.7489236",
+   "lon": "-25.4328916",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2924747081334101,
+   "addresstype": "city_district",
+   "name": "Vila Franca do Campo (São Miguel)",
+   "display_name": "Vila Franca do Campo (São Miguel), Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.7122094",
+    "37.7856346",
+    "-25.4676485",
+    "-25.4142174"
+   ]
+  },
+  {
+   "place_id": 286508342,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540289,
+   "lat": "37.7290805",
+   "lon": "-25.4444879",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2763378134411431,
+   "addresstype": "city_district",
+   "name": "Vila Franca do Campo (São Pedro)",
+   "display_name": "Vila Franca do Campo (São Pedro), Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.7041284",
+    "37.7464756",
+    "-25.4509835",
+    "-25.4379064"
+   ]
+  }
+ ],
+ "Vigia das Feteiras, Açores": [
+  {
+   "place_id": 287395369,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4803903322,
+   "lat": "37.7883708",
+   "lon": "-25.7710966",
+   "category": "tourism",
+   "type": "viewpoint",
+   "place_rank": 30,
+   "importance": 6.0045014114549744e-05,
+   "addresstype": "tourism",
+   "name": "Miradouro da Vigia",
+   "display_name": "Miradouro da Vigia, Estrada Regional das Feteiras, Feteiras, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7883208",
+    "37.7884208",
+    "-25.7711466",
+    "-25.7710466"
+   ]
+  }
+ ],
+ "Vila do Nordeste, Açores": [
+  {
+   "place_id": 287274714,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5333146682,
+   "lat": "37.8322338",
+   "lon": "-25.1455548",
+   "category": "office",
+   "type": "energy_supplier",
+   "place_rank": 30,
+   "importance": 5.155794613560719e-05,
+   "addresstype": "office",
+   "name": "EDA - Electricidade dos Açores, S.A.",
+   "display_name": "EDA - Electricidade dos Açores, S.A., Rua de São Jorge, Vila de Nordeste, Nordeste, Açores, 9630-143, Portugal",
+   "boundingbox": [
+    "37.8321838",
+    "37.8322838",
+    "-25.1456048",
+    "-25.1455048"
+   ]
+  },
+  {
+   "place_id": 287269597,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 4343609989,
+   "lat": "37.8448417",
+   "lon": "-25.1613589",
+   "category": "amenity",
+   "type": "bank",
+   "place_rank": 30,
+   "importance": 5.155794613560719e-05,
+   "addresstype": "amenity",
+   "name": "Novo Banco dos Açores",
+   "display_name": "Novo Banco dos Açores, 9, Estrada Regional, Vila de Nordeste, Lomba da Fazenda, Nordeste, Açores, 9630-103, Portugal",
+   "boundingbox": [
+    "37.8447917",
+    "37.8448917",
+    "-25.1614089",
+    "-25.1613089"
+   ]
+  }
+ ],
+ "Várzea, Açores": [
+  {
+   "place_id": 286562663,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 293106148,
+   "lat": "37.8670275",
+   "lon": "-25.8368695",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.1333933783474479,
+   "addresstype": "hamlet",
+   "name": "Várzea",
+   "display_name": "Várzea, Ginetes, Ponta Delgada, Açores, 9555-103, Portugal",
+   "boundingbox": [
+    "37.8470275",
+    "37.8870275",
+    "-25.8568695",
+    "-25.8168695"
+   ]
+  },
+  {
+   "place_id": 285971809,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523843,
+   "lat": "37.8662748",
+   "lon": "-25.8386593",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06672671168078126,
+   "addresstype": "census",
+   "name": "Várzea",
+   "display_name": "Várzea, Ginetes, Ponta Delgada, Açores, 9555-103, Portugal",
+   "boundingbox": [
+    "37.8584514",
+    "37.8740948",
+    "-25.8489515",
+    "-25.8284651"
+   ]
+  }
+ ],
+ "Água Retorta, Açores": [
+  {
+   "place_id": 286267997,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540314,
+   "lat": "37.7655974",
+   "lon": "-25.1668089",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2753675655596695,
+   "addresstype": "city_district",
+   "name": "Água Retorta",
+   "display_name": "Água Retorta, Povoação, Açores, 9650-022, Portugal",
+   "boundingbox": [
+    "37.7419222",
+    "37.7893750",
+    "-25.2012265",
+    "-25.1410186"
+   ]
+  },
+  {
+   "place_id": 286681289,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5415460680,
+   "lat": "37.7551002",
+   "lon": "-25.1768257",
+   "category": "natural",
+   "type": "peak",
+   "place_rank": 18,
+   "importance": 0.16005102693217363,
+   "addresstype": "peak",
+   "name": "Água Retorta",
+   "display_name": "Água Retorta, Povoação, Açores, Portugal",
+   "boundingbox": [
+    "37.7550502",
+    "37.7551502",
+    "-25.1768757",
+    "-25.1767757"
+   ]
+  },
+  {
+   "place_id": 287602652,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 435247428,
+   "lat": "37.7608799",
+   "lon": "-25.1640883",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671769359884027,
+   "addresstype": "village",
+   "name": "Água Retorta",
+   "display_name": "Água Retorta, Povoação, Açores, 9650-022, Portugal",
+   "boundingbox": [
+    "37.7408799",
+    "37.7808799",
+    "-25.1840883",
+    "-25.1440883"
+   ]
+  }
+ ],
+ "Água d'Alto, Açores": [
+  {
+   "place_id": 286731441,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540294,
+   "lat": "37.7400567",
+   "lon": "-25.4670810",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2844781372993679,
+   "addresstype": "city_district",
+   "name": "Água de Alto",
+   "display_name": "Água de Alto, Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.7127080",
+    "37.7674124",
+    "-25.4957717",
+    "-25.4417264"
+   ]
+  },
+  {
+   "place_id": 286207185,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 293153781,
+   "lat": "37.7205401",
+   "lon": "-25.4560143",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671947127489124,
+   "addresstype": "village",
+   "name": "Água de Alto",
+   "display_name": "Água de Alto, Vila Franca do Campo, Açores, 9680-301, Portugal",
+   "boundingbox": [
+    "37.7005401",
+    "37.7405401",
+    "-25.4760143",
+    "-25.4360143"
+   ]
+  },
+  {
+   "place_id": 286669625,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523878,
+   "lat": "37.7224499",
+   "lon": "-25.4557901",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671947127489128,
+   "addresstype": "census",
+   "name": "Água d'Alto",
+   "display_name": "Água d'Alto, Água de Alto, Vila Franca do Campo, Açores, Portugal",
+   "boundingbox": [
+    "37.7127080",
+    "37.7322261",
+    "-25.4760750",
+    "-25.4479079"
+   ]
+  }
+ ],
+ "Água de Pau, Açores": [
+  {
+   "place_id": 283077194,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540355,
+   "lat": "37.7204455",
+   "lon": "-25.5112463",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3078369698940717,
+   "addresstype": "town",
+   "name": "Água de Pau",
+   "display_name": "Água de Pau, Lagoa, Açores, Portugal",
+   "boundingbox": [
+    "37.7064206",
+    "37.7693936",
+    "-25.5513079",
+    "-25.4910778"
+   ]
+  },
+  {
+   "place_id": 286496181,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 10265501084,
+   "lat": "37.7654904",
+   "lon": "-25.4747200",
+   "category": "natural",
+   "type": "volcano",
+   "place_rank": 18,
+   "importance": 0.25876906166717667,
+   "addresstype": "volcano",
+   "name": "Água de Pau",
+   "display_name": "Água de Pau, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7654404",
+    "37.7655404",
+    "-25.4747700",
+    "-25.4746700"
+   ]
+  }
+ ],
+ "Agriloja, Rabo de Peixe, Açores": [
+  {
+   "place_id": 286016619,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 168275042,
+   "lat": "37.7842663",
+   "lon": "-25.6079407",
+   "category": "shop",
+   "type": "agrarian",
+   "place_rank": 30,
+   "importance": 5.2061493858198173e-05,
+   "addresstype": "shop",
+   "name": "Agriloja",
+   "display_name": "Agriloja, ER 3-1ª, Rabo de Peixe, Ribeira Grande, Açores, 9600-055, Portugal",
+   "boundingbox": [
+    "37.7839432",
+    "37.7845893",
+    "-25.6083290",
+    "-25.6075523"
+   ]
+  }
+ ],
+ "Ribeira Grande, Açores, Açores": [
+  {
+   "place_id": 286573189,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540357,
+   "lat": "37.8225227",
+   "lon": "-25.5194914",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 14,
+   "importance": 0.45219581606325543,
+   "addresstype": "city",
+   "name": "Ribeira Grande",
+   "display_name": "Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7606514",
+    "37.8667703",
+    "-25.6391604",
+    "-25.2719956"
+   ]
+  },
+  {
+   "place_id": 286546578,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540300,
+   "lat": "37.7920472",
+   "lon": "-25.4963719",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.30289193994832775,
+   "addresstype": "city_district",
+   "name": "Ribeira Grande (Conceição)",
+   "display_name": "Ribeira Grande (Conceição), Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7606514",
+    "37.8234498",
+    "-25.5333967",
+    "-25.4613838"
+   ]
+  },
+  {
+   "place_id": 286397134,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540299,
+   "lat": "37.7994466",
+   "lon": "-25.4904317",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.2909516038077344,
+   "addresstype": "city_district",
+   "name": "Ribeira Grande (Matriz)",
+   "display_name": "Ribeira Grande (Matriz), Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7656774",
+    "37.8331587",
+    "-25.5262705",
+    "-25.4435609"
+   ]
+  }
+ ],
+ "Arrifes, Ponta Delgada, Açores": [
+  {
+   "place_id": 286445655,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540338,
+   "lat": "37.7879789",
+   "lon": "-25.6962840",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3212490653681812,
+   "addresstype": "city_district",
+   "name": "Arrifes",
+   "display_name": "Arrifes, Ponta Delgada, Açores, Portugal",
+   "boundingbox": [
+    "37.7479205",
+    "37.8279798",
+    "-25.7411652",
+    "-25.6755002"
+   ]
+  },
+  {
+   "place_id": 283073101,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1368545834,
+   "lat": "37.7620638",
+   "lon": "-25.6933089",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14672671168078122,
+   "addresstype": "village",
+   "name": "Arrifes",
+   "display_name": "Arrifes, Ponta Delgada, Açores, 9500-371, Portugal",
+   "boundingbox": [
+    "37.7420638",
+    "37.7820638",
+    "-25.7133089",
+    "-25.6733089"
+   ]
+  }
+ ],
+ "Gramas, Ribeirinha, Ribeira Grande, Açores": [
+  {
+   "place_id": 286245259,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1024110022,
+   "lat": "37.8146495",
+   "lon": "-25.4879173",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338539482719156,
+   "addresstype": "hamlet",
+   "name": "Gramas",
+   "display_name": "Gramas, Ribeirinha, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7946495",
+    "37.8346495",
+    "-25.5079173",
+    "-25.4679173"
+   ]
+  }
+ ],
+ "João Bom, Pilar da Bretanha, Ponta Delgada, Açores": [
+  {
+   "place_id": 286246496,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 635380585,
+   "lat": "37.8926791",
+   "lon": "-25.7927960",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.1333933783474479,
+   "addresstype": "hamlet",
+   "name": "João Bom",
+   "display_name": "João Bom, Pilar da Bretanha, Ponta Delgada, Açores, 9545-062, Portugal",
+   "boundingbox": [
+    "37.8726791",
+    "37.9126791",
+    "-25.8127960",
+    "-25.7727960"
+   ]
+  },
+  {
+   "place_id": 287692302,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523834,
+   "lat": "37.8964541",
+   "lon": "-25.7925881",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06672671168078126,
+   "addresstype": "census",
+   "name": "João Bom",
+   "display_name": "João Bom, Pilar da Bretanha, Ponta Delgada, Açores, 9545-062, Portugal",
+   "boundingbox": [
+    "37.8871921",
+    "37.9056313",
+    "-25.8018903",
+    "-25.7812195"
+   ]
+  }
+ ],
+ "Lomba da Cruz, Lomba da Fazenda, Nordeste, Açores": [
+  {
+   "place_id": 287389107,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 5825688016,
+   "lat": "37.8414786",
+   "lon": "-25.1551724",
+   "category": "place",
+   "type": "hamlet",
+   "place_rank": 20,
+   "importance": 0.13338489127946895,
+   "addresstype": "hamlet",
+   "name": "Lomba da Cruz",
+   "display_name": "Lomba da Cruz, Lomba da Fazenda, Nordeste, Açores, 9630-081, Portugal",
+   "boundingbox": [
+    "37.8214786",
+    "37.8614786",
+    "-25.1751724",
+    "-25.1351724"
+   ]
+  },
+  {
+   "place_id": 286836602,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 8523932,
+   "lat": "37.8397819",
+   "lon": "-25.1568897",
+   "category": "boundary",
+   "type": "census",
+   "place_rank": 25,
+   "importance": 0.06671822461280232,
+   "addresstype": "census",
+   "name": "Lomba da Cruz",
+   "display_name": "Lomba da Cruz, Lomba da Fazenda, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8295047",
+    "37.8500523",
+    "-25.1658733",
+    "-25.1466139"
+   ]
+  }
+ ],
+ "Vila de Nordeste, Nordeste, Açores": [
+  {
+   "place_id": 286042553,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "way",
+   "osm_id": 560073037,
+   "lat": "37.8308711",
+   "lon": "-25.1471957",
+   "category": "landuse",
+   "type": "residential",
+   "place_rank": 24,
+   "importance": 0.08005155794613562,
+   "addresstype": "residential",
+   "name": "Vila de Nordeste",
+   "display_name": "Vila de Nordeste, Nordeste, Açores, Portugal",
+   "boundingbox": [
+    "37.8231003",
+    "37.8390044",
+    "-25.1520557",
+    "-25.1392282"
+   ]
+  }
+ ],
+ "Pico da Pedra, Ribeira Grande, Açores": [
+  {
+   "place_id": 286868194,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "relation",
+   "osm_id": 7540303,
+   "lat": "37.7945672",
+   "lon": "-25.6193656",
+   "category": "boundary",
+   "type": "administrative",
+   "place_rank": 16,
+   "importance": 0.3047903492217065,
+   "addresstype": "city_district",
+   "name": "Pico da Pedra",
+   "display_name": "Pico da Pedra, Ribeira Grande, Açores, Portugal",
+   "boundingbox": [
+    "37.7743066",
+    "37.8144914",
+    "-25.6391604",
+    "-25.5981659"
+   ]
+  },
+  {
+   "place_id": 286781127,
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "osm_type": "node",
+   "osm_id": 1201449326,
+   "lat": "37.8016973",
+   "lon": "-25.6135957",
+   "category": "place",
+   "type": "village",
+   "place_rank": 19,
+   "importance": 0.14671872816052486,
+   "addresstype": "village",
+   "name": "Pico da Pedra",
+   "display_name": "Pico da Pedra, Ribeira Grande, Açores, 9600-074, Portugal",
+   "boundingbox": [
+    "37.7816973",
+    "37.8216973",
+    "-25.6335957",
+    "-25.5935957"
+   ]
+  }
+ ]
+}
