@@ -11,13 +11,21 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: cd gtfs/gohub && python3 build.py && python3 validar.py
-      - run: |
+      # uma fonte lenta/em baixo não deita fora as outras redes: falha no fim, mas publica as que saíram
+      - id: gohub
+        continue-on-error: true
+        run: cd gtfs/gohub && python3 build.py
+      - id: validar
+        continue-on-error: true
+        run: cd gtfs/gohub && python3 validar.py
+      - if: steps.validar.outcome == 'success'
+        run: |
           git config user.name "brutemaps-data"
           git config user.email "neo.quelhas@gmail.com"
-          git add gtfs/*/*.zip
+          git add gtfs/*/*.zip gtfs/*/fonte.json
           git diff --cached --quiet || git commit -m "GTFS regionais atualizados $(date -u +%F)"
-      - run: |
+      - if: steps.validar.outcome == 'success'
+        run: |
           for i in 1 2 3; do
             if git pull --rebase --autostash --quiet && git push --quiet; then exit 0; fi
             sleep 20
@@ -28,3 +36,6 @@ jobs:
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
           gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true
+      - name: Avisar se alguma rede ficou por atualizar
+        if: steps.gohub.outcome == 'failure' || steps.validar.outcome == 'failure'
+        run: exit 1

@@ -23,6 +23,9 @@ import argparse
 import csv
 import io
 import json
+import os
+import sys
+import time
 import urllib.request
 import zipfile
 from datetime import date, datetime
@@ -208,11 +211,35 @@ def intval(v):
     return s
 
 
+def fetch_url(url, headers, timeout=60, attempts=3, what="download"):
+    """Descarrega [url] com tentativas e timeout curto (um servidor lento não prende o job)."""
+    last = None
+    for i in range(attempts):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                chunks = []
+                # 32 KB: um read() grande num servidor lento ficava preso até ao timeout
+                while True:
+                    b = r.read(32768)
+                    if not b:
+                        break
+                    chunks.append(b)
+            return b"".join(chunks)
+        except Exception as e:
+            last = e
+            if i + 1 < attempts:
+                espera = 5 * (i + 1)
+                print(f"{what}: tentativa {i + 1}/{attempts} falhou ({type(e).__name__}: {e}); "
+                      f"nova tentativa em {espera}s", file=sys.stderr)
+                time.sleep(espera)
+    raise last
+
+
 def fetch_plans(org, cache: Path):
     cache.mkdir(parents=True, exist_ok=True)
     fn = cache / f"plans_{org}.json"
-    req = urllib.request.Request(API.format(org=org), headers=UA)
-    raw = urllib.request.urlopen(req, timeout=60).read()
+    raw = fetch_url(API.format(org=org), UA, timeout=30, attempts=2, what=f"plans {org}")
     fn.write_bytes(raw)
     data = json.loads(raw)
     if str(data.get("status_code", "200")) != "200" and data.get("error"):
@@ -263,7 +290,7 @@ def download_plan(plan, cache: Path):
     if fn.is_file() and fn.stat().st_size > 1024 and hfn.is_file() and hfn.read_text().strip() == h:
         return fn
     url = plan["operation_gtfs_normalized_url"]
-    data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180).read()
+    data = fetch_url(url, UA, timeout=120, attempts=3, what=f"plano {pid}")
     if not data.startswith(b"PK"):
         raise SystemExit(f"{pid}: resposta não é zip ({len(data)} B)")
     fn.write_bytes(data)
@@ -271,20 +298,45 @@ def download_plan(plan, cache: Path):
     return fn
 
 
-def download_existing(net, cache: Path):
-    cache.mkdir(parents=True, exist_ok=True)
+def resolver_existing(net):
+    """URL, cabeçalhos e metadados da fonte (dataset dados.gov.pt: recurso zip mais recente)."""
     if net.get("url"):
-        url, headers = net["url"], UA_BROWSER
-    else:
-        d = json.load(urllib.request.urlopen(urllib.request.Request(net["dataset"], headers=UA), timeout=60))
-        res = [r for r in d.get("resources", []) if (r.get("url") or "").lower().endswith(".zip")]
-        if not res:
-            raise SystemExit(f"{net['id']}: dataset sem recursos zip: {net['dataset']}")
-        r = max(res, key=lambda r: r.get("last_modified") or r.get("created_at") or r.get("created") or "")
-        url = r["url"]
-        headers = UA
+        return net["url"], UA_BROWSER, None
+    raw = fetch_url(net["dataset"], UA, timeout=30, attempts=2, what=f"dataset {net['id']}")
+    d = json.loads(raw)
+    res = [r for r in d.get("resources", []) if (r.get("url") or "").lower().endswith(".zip")]
+    if not res:
+        raise SystemExit(f"{net['id']}: dataset sem recursos zip: {net['dataset']}")
+    r = max(res, key=lambda r: r.get("last_modified") or r.get("created_at") or r.get("created") or "")
+    meta = {
+        "id": r.get("id"), "title": r.get("title"), "url": r.get("url"),
+        "filesize": r.get("filesize"), "checksum": r.get("checksum"),
+        "last_modified": r.get("last_modified"),
+    }
+    return r["url"], UA, meta
+
+
+def fonte_file(net) -> Path:
+    return GTFS / net["id"] / "fonte.json"
+
+
+def fonte_inalterada(net, meta) -> bool:
+    """O recurso do dataset é o mesmo que gerou o zip já publicado (evita redescarregar)."""
+    if not meta:
+        return False
+    try:
+        antigo = json.loads(fonte_file(net).read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    return all(antigo.get(k) == meta.get(k) for k in ("url", "filesize", "checksum", "last_modified"))
+
+
+def download_existing(net, cache: Path, url=None, headers=None):
+    cache.mkdir(parents=True, exist_ok=True)
+    if url is None:
+        url, headers, _ = resolver_existing(net)
     fn = cache / f"{net['id']}.zip"
-    data = urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=300).read()
+    data = fetch_url(url, headers, timeout=45, attempts=3, what=f"zip {net['id']}")
     if not data.startswith(b"PK"):
         raise SystemExit(f"{net['id']}: resposta não é zip ({len(data)} B)")
     fn.write_bytes(data)
@@ -317,8 +369,14 @@ def write(dir_: Path, name, header, rows):
 def build_network(net, cache: Path):
     conflicts = []
     units = []  # (label, prefix, rows, plan/org info)
+    fonte_meta = None
     if net.get("mode") == "existing":
-        src, src_url = download_existing(net, cache)
+        url, headers, fonte_meta = resolver_existing(net)
+        zip_existente = GTFS / net["id"] / f"{net['id']}.zip"
+        if fonte_meta is not None and fonte_inalterada(net, fonte_meta) and zip_existente.is_file():
+            print(f"{net['name']}: fonte inalterada ({fonte_meta.get('last_modified')}); mantém o zip anterior")
+            return None
+        src, src_url = download_existing(net, cache, url, headers)
         units.append(("", "", load_rows(src), {"url": src_url}))
         planos_info, org_info = [], ""
     else:
@@ -619,12 +677,24 @@ def build_network(net, cache: Path):
     (out / "relatorio.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
 
     zip_out = net_dir / f"{net['id']}.zip"
-    with zipfile.ZipFile(zip_out, "w", zipfile.ZIP_DEFLATED) as z:
+    zip_tmp = net_dir / f".{net['id']}.zip.tmp"
+    with zipfile.ZipFile(zip_tmp, "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(p for p in out.glob("*.txt")):
             info = zipfile.ZipInfo(f.name, date_time=(2026, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
             z.writestr(info, f.read_bytes())
+    try:
+        import validar
+        res = validar.validar(zip_tmp)
+        if not res["ok"]:
+            raise SystemExit(f"{net['id']}: validação falhou: {res['erros'][:5]}")
+        os.replace(zip_tmp, zip_out)
+    finally:
+        if zip_tmp.exists():
+            zip_tmp.unlink()
+    if fonte_meta is not None:
+        fonte_file(net).write_text(json.dumps(fonte_meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{net['name']}: {len(routes)} rotas, {len(trips)} viagens, {len(stops)} paragens, "
           f"{len(stoptimes)} stop_times, {len({x['shape_id'] for x in shapes})} shapes "
           f"({feed_start}..{feed_end})")
@@ -640,10 +710,22 @@ def main():
     args = ap.parse_args()
     cache = Path(args.cache)
     ids = args.redes or list(NETWORKS)
+    falhas = []
     for nid in ids:
         if nid not in NETWORKS:
             raise SystemExit(f"rede desconhecida: {nid} (opções: {', '.join(NETWORKS)})")
-        build_network(NETWORKS[nid], cache)
+        try:
+            build_network(NETWORKS[nid], cache)
+        except SystemExit as e:
+            print(f"FALHOU {nid}: {e}", file=sys.stderr)
+            falhas.append(nid)
+        except Exception as e:
+            print(f"FALHOU {nid}: {type(e).__name__}: {e}", file=sys.stderr)
+            falhas.append(nid)
+    if falhas:
+        print(f"Redes falhadas ({len(falhas)}/{len(ids)}): {', '.join(falhas)}; "
+              f"as restantes foram atualizadas e os ficheiros anteriores ficam intactos.", file=sys.stderr)
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

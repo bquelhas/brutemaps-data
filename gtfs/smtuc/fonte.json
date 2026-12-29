@@ -1,0 +1,11 @@
+{
+ "id": "59e5882c-c19d-4b3b-bcf1-40aef56cc114",
+ "title": "Dados GTFS",
+ "url": "https://dados.gov.pt/s/resources/gtfs-estaticos-servicos-municipalizados-de-transportes-urbanos-de-coimbra/20261117-115142-bba239d8/smtuc-static-gtfs-20261116-143632-490411-7ac38d95.zip",
+ "filesize": 3731109,
+ "checksum": {
+  "type": "sha1",
+  "value": "b8cc1eefc9e006b859641701a5be88a80f7ef66a"
+ },
+ "last_modified": "2026-11-17T11:51:42.352000+00:00"
+}
