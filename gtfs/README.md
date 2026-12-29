@@ -18,6 +18,9 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | V. N. de Famalicão (MobiAve) | https://bquelhas.github.io/brutemaps-data/gtfs/famalicao/famalicao.zip | 20 abr 2026 – 31 dez 2026* |
 | Metrobus do Metro Mondego (Coimbra – Lousã – Serpins) | https://bquelhas.github.io/brutemaps-data/gtfs/metro-mondego/metro-mondego.zip | 10 set 2026 – 31 mar 2027 |
 | metroBus do Porto (M1 Casa da Música – Império) | https://bquelhas.github.io/brutemaps-data/gtfs/metrobus-porto/metrobus-porto.zip | 20 abr 2026 – 31 mar 2027 |
+| CIM Região de Leiria / Rodoviária do Lis (rede regional, 141 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/cimrl/cimrl.zip | 7 nov 2026 – 31 dez 2027* |
+| Mobilis (Leiria urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/mobilis/mobilis.zip | 5 dez 2026 – 31 dez 2027* |
+| POMBUS (Pombal urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/pombus/pombus.zip | 7 ago 2026 – 31 jul 2027 |
 | Rede Expressos (Lisboa Sete Rios ↔ Porto Campanhã; Lisboa ↔ Coimbra; recolha pessoal do site) | https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip | 22 dez 2026 – 22 jan 2027 |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
@@ -62,6 +65,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
   22 jan 2027, com paragens intermédias e horários por troço; Lisboa ↔ Coimbra de 22 a 28 dez 2026;
   agências Rede Expressos, RENEX e Mundial Turismo; `shapes` OSRM. Validação MobilityData 9.0.1:
   0 erros, 2 avisos (paragens longe do shape OSRM e cobertura de 7 dias). Para actualizar: `gtfs/rede-expressos/scrape.py` (Chrome com perfil persistente para passar o Cloudflare).
+- **CIM Região de Leiria (RDL), Mobilis e POMBUS:** GTFS publicados pela CIMRL/TRENMO na pasta Google Drive do NAP do IMT (#10230), descarregados por `gtfs/gohub/build.py` (modo `existing`) e normalizados como os restantes. Licença **não especificada** nas fontes (confirmar com a CIMRL/TRENMO, `info.gtfs@trenmo.com`), por isso ficam marcados para confirmação. O TUMG (Marinha Grande) ficou de fora: o feed disponível é de 2025, está caducado em 15 set 2026 e tem erros de validação.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.

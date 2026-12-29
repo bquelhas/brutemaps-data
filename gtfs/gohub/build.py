@@ -117,6 +117,48 @@ NETWORKS = {
             "attribution_phone": "+351 239 801 100",
         },
     ),
+    # CIM Região de Leiria (NAP #10230, pasta Google Drive da CIMRL/TRENMO): 3 feeds válidos.
+    # O TUMG (Marinha Grande) ficou de fora: feed de 2025, caducado em set 2026 e com erros.
+    "cimrl": dict(
+        id="cimrl",
+        name="CIM Região de Leiria (Rodoviária do Lis)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1B0i33HpoO_FjkdkguRQYZ9Rm14NNkn38",
+        licence="não especificada (CIM Região de Leiria / TRENMO)",
+        attribution={
+            "organization_name": "CIM Região de Leiria / Rodoviária do Lis — dados via NAP do IMT",
+            "attribution_url": "https://cimregiaodeleiria.pt/mobilidade/mobilidade-regiao-de-leiria/",
+            "attribution_email": "",
+            "attribution_phone": "",
+        },
+    ),
+    "mobilis": dict(
+        id="mobilis",
+        name="Mobilis (Leiria urbano)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1B2HDu9DQZPvmySjcM4W3lVAn-d9FBAKe",
+        licence="não especificada (CIM Região de Leiria / TRENMO)",
+        attribution={
+            "organization_name": "Mobilis — Transportes Urbanos de Leiria / Rodoviária do Lis",
+            "attribution_url": "https://mobilis.pt/",
+            "attribution_email": "",
+            "attribution_phone": "244 735 735",
+        },
+    ),
+    "pombus": dict(
+        id="pombus",
+        name="POMBUS (Pombal urbano)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1PRYohuED6BUGrvIZN6kSV7b0XmP50gg4",
+        licence="não especificada (CIM Região de Leiria / TRENMO)",
+        agency_overrides={"": {"agency_timezone": "Europe/Lisbon"}},
+        attribution={
+            "organization_name": "POMBUS — Transportes Urbanos de Pombal — dados via NAP do IMT",
+            "attribution_url": "https://www.cm-pombal.pt/servicos/pombus",
+            "attribution_email": "",
+            "attribution_phone": "236 210 500",
+        },
+    ),
     "cim-cavado-1": dict(
         id="cim-cavado-1",
         name="CIM do Cávado (L1)",
