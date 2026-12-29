@@ -80,6 +80,12 @@ NETWORKS = [
          url="https://bquelhas.github.io/brutemaps-data/gtfs/aveirobus/aveirobus.zip", trips=True),
     dict(id="trevo-evora", name="Trevo Évora", licence="recolha pessoal (site trevo.com.pt / Ubirider)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/trevo-evora/trevo-evora.zip", trips=True),
+    dict(id="taa", name="TAA — Alto Alentejo", licence="recolha pessoal (site TAA / Opt.MoveMe3)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/taa/taa.zip", trips=True),
+    dict(id="averomar", name="AVEROMAR — Alentejo Litoral", licence="recolha pessoal (site AVEROMAR / Opt.MoveMe3)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/averomar/averomar.zip", trips=True),
+    dict(id="trimbal-aba", name="TRIMBAL / ABA — Baixo Alentejo", licence="recolha pessoal (site TRIMBAL / Opt.MoveMe3)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/trimbal-aba/trimbal-aba.zip", trips=True),
     # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (10 pares entre 8 cidades).
     dict(id="rede-expressos", name="Rede Expressos", licence="recolha pessoal (site Rede Expressos)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip",
