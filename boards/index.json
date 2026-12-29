@@ -354,6 +354,39 @@
    ]
   },
   {
+   "id": "smat-portalegre",
+   "name": "SMAT Portalegre",
+   "licence": "recolha pessoal (SMAT Portalegre)",
+   "bbox": [
+    39.199,
+    -7.461,
+    39.3219,
+    -7.2435
+   ]
+  },
+  {
+   "id": "rodoviaria-alentejo",
+   "name": "Rodoviária do Alentejo",
+   "licence": "recolha pessoal (Rodoviária do Alentejo)",
+   "bbox": [
+    38.5257,
+    -8.8896,
+    38.7406,
+    -7.8979
+   ]
+  },
+  {
+   "id": "oeste-tejo-rapidas",
+   "name": "Oeste/Tejo — Rápidas",
+   "licence": "recolha pessoal (RDO / RodoLezíria)",
+   "bbox": [
+    38.7603,
+    -9.38,
+    39.7455,
+    -8.5845
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
