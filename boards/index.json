@@ -211,6 +211,17 @@
    ]
   },
   {
+   "id": "muv-viseu",
+   "name": "MUV Viseu",
+   "licence": "recolha pessoal (Câmara Municipal de Viseu / MUV)",
+   "bbox": [
+    40.551,
+    -8.0215,
+    40.7549,
+    -7.83
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
