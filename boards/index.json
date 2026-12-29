@@ -288,6 +288,72 @@
    ]
   },
   {
+   "id": "terceira",
+   "name": "Terceira (Açores)",
+   "licence": "recolha pessoal (MobAzores / Ubirider)",
+   "bbox": [
+    38.6448,
+    -27.3678,
+    38.7961,
+    -27.0494
+   ]
+  },
+  {
+   "id": "faial",
+   "name": "Faial (Açores)",
+   "licence": "recolha pessoal (Farias / Ubirider)",
+   "bbox": [
+    38.5221,
+    -28.8225,
+    38.6364,
+    -28.6105
+   ]
+  },
+  {
+   "id": "pico",
+   "name": "Pico (Açores)",
+   "licence": "recolha pessoal (UTC Pico)",
+   "bbox": [
+    38.3916,
+    -28.5287,
+    38.5536,
+    -28.059
+   ]
+  },
+  {
+   "id": "graciosa",
+   "name": "Graciosa (Açores)",
+   "licence": "recolha pessoal (ECTIG)",
+   "bbox": [
+    39.0223,
+    -28.0524,
+    39.0918,
+    -27.9612
+   ]
+  },
+  {
+   "id": "flores",
+   "name": "Flores (Açores)",
+   "licence": "recolha pessoal (UTC)",
+   "bbox": [
+    39.3842,
+    -31.2623,
+    39.5134,
+    -31.1358
+   ]
+  },
+  {
+   "id": "santa-maria",
+   "name": "Santa Maria (Açores)",
+   "licence": "recolha pessoal (TSM)",
+   "bbox": [
+    36.9428,
+    -25.1703,
+    37.0026,
+    -25.0275
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
