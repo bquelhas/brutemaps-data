@@ -72,17 +72,45 @@ trava as outras. Cada entrada do `index.json` inclui também `fuso` (`Europe/Lis
 ## Horários por região da Europa (`packs/`, `build_packs_eu.py`)
 `build_packs_eu.py` lê o catálogo da Mobility Database (`feeds_v2.csv`) e gera os mesmos pacotes
 `packs/<id>.rpk.gz` / `packs/<id>.paragens.json`, actualizando `packs/index.json` sem tocar nas entradas
-portuguesas nem noutras já existentes. Só entram feeds GTFS estático, com `status` vazio/`active`, sem
-autenticação, com URL `https` (`direct_download` ou `latest`) e licença claramente aberta (Etalab 2.0,
-ODbL 1.0, OGL 3.0, CC-BY/BY-SA, CC0/PDDL e equivalentes; ficam de fora vazias, NC/ND/desconhecidas e
-restritivas — as contagens são impressas no relatório da execução).
+portuguesas nem noutras já existentes. Só entram feeds GTFS estático, com `status` vazio/`active`, URL
+`https` e licença claramente aberta: Etalab 2.0, ODbL 1.0, PDDL 1.0, OGL 3.0 (e OGL-ROU),
+CC0/PDM, CC-BY/BY-SA, `LDA-MITRAMS` (NAP Espanha), `CC-BY-4.0` Belgian Mobility,
+`DL-DE-BY-2.0` (NVBW Baden-Württemberg), Trafiklab CC0, `OD-CH` (termos Open Data
+`opentransportdata.swiss`), IODL 2.0 (`dati.gov.it`), Licence Mobilités
+(`lafabriquedesmobilites.fr`) e TFI CC-BY-SA-4.0. Ficam de fora vazias, NC/ND, desconhecidas,
+BusOne/`proxy.busone.app`, `mdb-1172` (VMT Turíngia, CC-BY-ND) e não se copiam chaves do Transitous.
+As contagens são impressas no relatório da execução.
+
+**Autenticação e espelho do MDB:** se o URL directo exigir autenticação
+(`urls.authentication_type` não vazio/0, `api_key_parameter_name` ou `authentication_info`) e existir
+`urls.latest` https, o feed entra só pelo espelho público `files.mobilitydatabase.org/<id>/latest.zip`,
+sem chaves. Sem autenticação, tenta-se primeiro o `direct_download` e o `latest` fica como alternativa
+(o espelho também safa os feeds cujo URL directo devolve 401/403).
+
+**País:** o país não vem só de `location.country_code`. O centro do bbox é validado contra uma bbox
+aproximada de cada país europeu (com uma pequena margem) e há overrides explícitos para rótulos errados
+conhecidos do MDB: `tdg-82683`/`tdg-84121` (DK'BUS/Transvilles → `fr` Hauts-de-France),
+`tdg-76779`/`tdg-80437` (TAC/Distribus → `fr` Auvergne-Rhône-Alpes/Grand Est), `tdg-81026`
+(liO Occitanie → `fr` Occitanie) e `mdb-1077` (OVapi/OpenOV → `nl`). Feeds cujo centro cai fora do
+país indicado são excluídos como `pais_errado` (e listados no relatório).
 
 Os feeds são agrupados por país + `location.subdivision_name` (ex.: `fr-auvergne-rhone-alpes`,
 `gb-england`), ou só pelo país quando a subdivisão falta; variantes inglesas/francesas da mesma região
 são unidas. Alimentadores cujo bbox tem mais de 5° numa direção (agregados nacionais, FlixBus/BlaBlaCar,
 marítimos, etc.) são excluídos dos packs locais e listados no relatório; a `zona` de cada pack é a união
 dos bboxes dos seus feeds. Grupos com mais de 30 feeds são divididos em subpacks `-1`, `-2`, … por
-longitude do centro do bbox (actualmente só acontece em algumas regiões francesas).
+longitude do centro do bbox.
+
+**Packs nacionais (`--nacionais`):** com `--nacionais` entram, de forma controlada, os agregados da
+allowlist `NACIONAIS_MDB` (TFI `mdb-2364` → `ie`, Trafiklab `mdb-2661` → `se`,
+opentransportdata.swiss `mdb-3619` → `ch`, NVBW `mdb-2393` → `de-nvbw`, DELFI `mdb-3215` → `de-delfi`)
+e as fontes nacionais curadas em `fontes_nacionais.json` (tabela pequena, sem chaves): OpenOV NL CC0 →
+`nl`, BODS regionais + National Rail + NI em `gb`, opentransportdata.swiss 2027 + GTFS-Flex em `ch`.
+As entradas curadas são descarregadas directamente dos URLs oficiais/Transitous e deduplicadas por URL
+com o que já veio do MDB. Sem `--nacionais` nada disto é incluído (os feeds continuam a aparecer em
+`grandes`); o workflow semanal usa `--nacionais`. Numa build completa sem `--so`/`--limite`, entradas
+antigas da Europa (fontes `mdb-*`/`tdg-*`/`ts-*`) que já não pertencem a nenhum grupo são removidas do
+índice e do disco (ex.: os antigos packs BE/CH só com feeds franceses).
 
 Cada `agency_timezone` é lido de `agency.txt`; o `fuso` do pack é o do primeiro feed e as horas dos feeds
 noutro fuso são acertadas como em `CityGtfs.java` (com truncagem da janela se a mudança de hora não for
@@ -91,9 +119,9 @@ um grupo que falhe ou cuja fonte encolha (menos de 40 % das viagens, ou zero) ma
 os outros continuam. O gzip é escrito com `mtime=0` (reprodutível).
 
 ```sh
-# todas as regiões (rede); ou só alguns grupos / ensaio limitado:
-python3 build_packs_eu.py
-python3 build_packs_eu.py --so gb-england,fr-corsica
+# todas as regiões (rede); com agregados nacionais; ou só alguns grupos / ensaio limitado:
+python3 build_packs_eu.py --nacionais
+python3 build_packs_eu.py --nacionais --so nl,be-flanders,ch,ie,de-nvbw
 python3 build_packs_eu.py --limite 1 --de 20260112 --dias 27 --saida packs
 # offline, com zips <feed-id>.zip já descarregados:
 python3 build_packs_eu.py --catalogo /tmp/opencode/gtfs/catalog.csv --zips /caminho/zips --saida packs
@@ -103,3 +131,6 @@ Actualização automática semanal: `.github/workflows/packs-eu.yml` (terça-fei
 
 Testes rápidos, sem rede: `python3 -m py_compile build_packs.py build_packs_eu.py test_build_packs_eu.py`
 e `python3 test_build_packs_eu.py -v`.
+
+## Tempo real (`rt.json`)
+Catálogo online de endpoints GTFS-RT abertos para a app (`rt.json`): por fonte `id, nome, pais, bbox [sul,oeste,norte,este], url, url_updates, url_alerts, licenca, modo`. A app guarda uma cópia em cache (6 h) e usa o asset de recurso; só endpoints públicos, sem chaves.

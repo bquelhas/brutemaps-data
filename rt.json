@@ -1,0 +1,4 @@
+{"nota":"Endpoints GTFS-RT abertos (VehiclePositions, TripUpdates, ServiceAlerts). Só http(s) públicos, sem chaves; bbox = [sul, oeste, norte, este]. Os operadores já tratados no código (CP, STCP, UNIR, Carris, Carris Metropolitana, SMTUC) não são pedidos duas vezes.","fontes":[
+{"id":"carris","nome":"Carris - Companhia Carris de Ferro de Lisboa, S.A.","pais":"PT","licenca":"CC-BY-4.0","modo":"bus","bbox":[38.663,-9.258,38.804,-9.088],"url":"https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS/realtime/vehiclepositions"},
+{"id":"smtuc","nome":"SMTUC / Município de Coimbra","pais":"PT","licenca":"","modo":"bus","bbox":[40.103,-8.556,40.354,-8.349],"url":"https://api.planner.agit.pt/v1/datasets/smtuc/realtime/vehicles/feed","url_updates":"https://api.planner.agit.pt/v1/datasets/smtuc/realtime/trip-updates/feed"}
+]}
