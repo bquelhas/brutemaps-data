@@ -109,3 +109,6 @@ Os feeds expiram a 31 mar 2027 de propósito (melhor nada do que horários errad
   (mesma rede, mas com `trip_id`/`route_id`/`shape_id` no formato do GTFS-RT do GO Hub,
   `[plano][agência]…` e `[agência]…`, e os `stop_id` `prg:…` que o RT usa) para o Transitous
   cruzar o feed RT de `53JAZ/vehicles/positions/gtfs.pb`.
+
+## Catálogo online
+O catálogo de fontes de Portugal que a app usa em `assets/gtfs-pt.json` tem uma cópia online em [`gtfs-pt.json`](../gtfs-pt.json). A app lê essa cópia (cache de 6 h em `filesDir`) e só recorre ao asset se não houver rede; para acrescentar uma rede, basta actualizar o `gtfs-pt.json` daqui sem nova APK.
