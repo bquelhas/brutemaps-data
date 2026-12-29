@@ -78,6 +78,8 @@ NETWORKS = [
          url="https://bquelhas.github.io/brutemaps-data/gtfs/cim-alto-minho/cim-alto-minho.zip", trips=True),
     dict(id="aveirobus", name="AveiroBus", licence="recolha pessoal (AveiroBus / aveirobus.pt)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/aveirobus/aveirobus.zip", trips=True),
+    dict(id="trevo-evora", name="Trevo Évora", licence="recolha pessoal (site trevo.com.pt / Ubirider)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/trevo-evora/trevo-evora.zip", trips=True),
     # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (10 pares entre 8 cidades).
     dict(id="rede-expressos", name="Rede Expressos", licence="recolha pessoal (site Rede Expressos)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip",
