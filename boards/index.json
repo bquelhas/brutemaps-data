@@ -255,6 +255,39 @@
    ]
   },
   {
+   "id": "taa",
+   "name": "TAA — Alto Alentejo",
+   "licence": "recolha pessoal (site TAA / Opt.MoveMe3)",
+   "bbox": [
+    38.5285,
+    -9.101,
+    39.617,
+    -7.0312
+   ]
+  },
+  {
+   "id": "averomar",
+   "name": "AVEROMAR — Alentejo Litoral",
+   "licence": "recolha pessoal (site AVEROMAR / Opt.MoveMe3)",
+   "bbox": [
+    37.3887,
+    -9.101,
+    38.7681,
+    -7.8009
+   ]
+  },
+  {
+   "id": "trimbal-aba",
+   "name": "TRIMBAL / ABA — Baixo Alentejo",
+   "licence": "recolha pessoal (site TRIMBAL / Opt.MoveMe3)",
+   "bbox": [
+    37.3549,
+    -8.7838,
+    38.5683,
+    -6.9761
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
