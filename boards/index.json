@@ -189,6 +189,28 @@
    ]
   },
   {
+   "id": "tuviana",
+   "name": "TUViana (Viana do Castelo)",
+   "licence": "recolha pessoal (CM Viana / transportesviana.pt)",
+   "bbox": [
+    41.6499,
+    -8.8659,
+    41.7497,
+    -8.7565
+   ]
+  },
+  {
+   "id": "beja",
+   "name": "Urbanas de Beja",
+   "licence": "recolha pessoal (CM Beja / urbanasbeja.pt)",
+   "bbox": [
+    37.9848,
+    -7.918,
+    38.0263,
+    -7.8428
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
