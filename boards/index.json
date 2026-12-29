@@ -145,6 +145,50 @@
    ]
   },
   {
+   "id": "cimrl",
+   "name": "CIM Região de Leiria (Rodoviária do Lis)",
+   "licence": "CC-BY 4.0 (CIM Região de Leiria / TRENMO)",
+   "bbox": [
+    39.4581,
+    -9.0685,
+    40.1615,
+    -8.0689
+   ]
+  },
+  {
+   "id": "mobilis",
+   "name": "Mobilis (Leiria)",
+   "licence": "CC-BY 4.0 (CIM Região de Leiria / TRENMO)",
+   "bbox": [
+    39.7005,
+    -8.8481,
+    39.7895,
+    -8.7526
+   ]
+  },
+  {
+   "id": "pombus",
+   "name": "POMBUS (Pombal)",
+   "licence": "CC-BY 4.0 (CIM Região de Leiria / TRENMO)",
+   "bbox": [
+    39.8684,
+    -8.7126,
+    39.9669,
+    -8.5786
+   ]
+  },
+  {
+   "id": "cim-terras-tras-os-montes",
+   "name": "CIM Terras de Trás-os-Montes",
+   "licence": "CC-BY-SA 4.0 (CIM TTM)",
+   "bbox": [
+    41.0918,
+    -7.7498,
+    41.9716,
+    -6.2161
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
