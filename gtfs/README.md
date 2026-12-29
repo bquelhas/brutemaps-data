@@ -10,6 +10,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | SIT Metropolitano da Região de Coimbra | https://bquelhas.github.io/brutemaps-data/gtfs/sit-coimbra/sit-coimbra.zip | 14 dez 2026 – 31 jul 2027 |
 | Tâmega e Sousa (4 operadores rodoviários: Transdev, Expressdiagram, Etapas Remotas, Rota da Razão) | https://bquelhas.github.io/brutemaps-data/gtfs/tamega-sousa/tamega-sousa.zip | 1 dez 2026 – 31 dez 2027 |
 | CIRA Busway (Região de Aveiro) | https://bquelhas.github.io/brutemaps-data/gtfs/cira/cira.zip | 5 jan 2026 – 30 set 2027 |
+| CIM Terras de Trás-os-Montes (interurbano; exclui Bragança urbano) | https://bquelhas.github.io/brutemaps-data/gtfs/cim-terras-tras-os-montes/cim-terras-tras-os-montes.zip | 16 nov 2026 – 31 ago 2027 |
 | SMTUC (Coimbra urbano) | https://bquelhas.github.io/brutemaps-data/gtfs/smtuc/smtuc.zip | 16 nov 2026 – 30 dez 2026* |
 | CIM do Cávado L1 (Mov Cávado) | https://bquelhas.github.io/brutemaps-data/gtfs/cim-cavado-1/cim-cavado-1.zip | 2023 – 31 dez 2026* |
 | CIM do Cávado L2 (Transdev & Avic Cávado) | https://bquelhas.github.io/brutemaps-data/gtfs/cim-cavado-2/cim-cavado-2.zip | 2023 – 31 dez 2026* |
@@ -18,8 +19,8 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | V. N. de Famalicão (MobiAve) | https://bquelhas.github.io/brutemaps-data/gtfs/famalicao/famalicao.zip | 20 abr 2026 – 31 dez 2026* |
 | Metrobus do Metro Mondego (Coimbra – Lousã – Serpins) | https://bquelhas.github.io/brutemaps-data/gtfs/metro-mondego/metro-mondego.zip | 10 set 2026 – 31 mar 2027 |
 | metroBus do Porto (M1 Casa da Música – Império) | https://bquelhas.github.io/brutemaps-data/gtfs/metrobus-porto/metrobus-porto.zip | 20 abr 2026 – 31 mar 2027 |
-| CIM Região de Leiria / Rodoviária do Lis (rede regional, 141 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/cimrl/cimrl.zip | 7 nov 2026 – 31 dez 2027* |
-| Mobilis (Leiria urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/mobilis/mobilis.zip | 5 dez 2026 – 31 dez 2027* |
+| CIM Região de Leiria / Rodoviária do Lis (rede regional, 141 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/cimrl/cimrl.zip | 7 nov 2026 – 31 dez 2027 |
+| Mobilis (Leiria urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/mobilis/mobilis.zip | 5 dez 2026 – 31 dez 2027 |
 | POMBUS (Pombal urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/pombus/pombus.zip | 7 ago 2026 – 31 jul 2027 |
 | Rede Expressos (Lisboa Sete Rios ↔ Porto Campanhã; Lisboa ↔ Coimbra; recolha pessoal do site) | https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip | 22 dez 2026 – 22 jan 2027 |
 
@@ -65,7 +66,8 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
   22 jan 2027, com paragens intermédias e horários por troço; Lisboa ↔ Coimbra de 22 a 28 dez 2026;
   agências Rede Expressos, RENEX e Mundial Turismo; `shapes` OSRM. Validação MobilityData 9.0.1:
   0 erros, 2 avisos (paragens longe do shape OSRM e cobertura de 7 dias). Para actualizar: `gtfs/rede-expressos/scrape.py` (Chrome com perfil persistente para passar o Cloudflare).
-- **CIM Região de Leiria (RDL), Mobilis e POMBUS:** GTFS publicados pela CIMRL/TRENMO na pasta Google Drive do NAP do IMT (#10230), descarregados por `gtfs/gohub/build.py` (modo `existing`) e normalizados como os restantes. Licença **não especificada** nas fontes (confirmar com a CIMRL/TRENMO, `info.gtfs@trenmo.com`), por isso ficam marcados para confirmação. O TUMG (Marinha Grande) ficou de fora: o feed disponível é de 2025, está caducado em 15 set 2026 e tem erros de validação.
+- **CIM Região de Leiria (RDL), Mobilis e POMBUS:** GTFS publicados pela CIMRL/TRENMO na pasta Google Drive do NAP do IMT (#10230), descarregados por `gtfs/gohub/build.py` (modo `existing`) e normalizados como os restantes. Licença **CC BY 4.0** (NAP #10230, publicador TRENMO Engenharia), confirmada a 29 dez 2026. O TUMG (Marinha Grande) ficou de fora: o feed disponível é de 2025, está caducado em 15 set 2026 e tem erros de validação.
+- **CIM Terras de Trás-os-Montes:** GTFS oficial do MobilityHub da CIM TTM (NAP #10231), CC BY-SA 4.0; o build limpa o `parent_station` que apontava para a própria paragem em todas as 663 paragens e normaliza o resto. Exclui a rede urbana de Bragança.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.

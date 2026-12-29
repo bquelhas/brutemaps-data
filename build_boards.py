@@ -60,12 +60,14 @@ NETWORKS = [
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rmtejo-ii/rmtejo-ii.zip",
          trips=True),
     # CIM Região de Leiria (NAP #10230): RDL regional, Mobilis (Leiria) e POMBUS (Pombal).
-    dict(id="cimrl", name="CIM Região de Leiria (Rodoviária do Lis)", licence="não especificada (CIM Região de Leiria / TRENMO)",
+    dict(id="cimrl", name="CIM Região de Leiria (Rodoviária do Lis)", licence="CC-BY 4.0 (CIM Região de Leiria / TRENMO)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/cimrl/cimrl.zip", trips=True),
-    dict(id="mobilis", name="Mobilis (Leiria)", licence="não especificada (CIM Região de Leiria / TRENMO)",
+    dict(id="mobilis", name="Mobilis (Leiria)", licence="CC-BY 4.0 (CIM Região de Leiria / TRENMO)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/mobilis/mobilis.zip", trips=True),
-    dict(id="pombus", name="POMBUS (Pombal)", licence="não especificada (CIM Região de Leiria / TRENMO)",
+    dict(id="pombus", name="POMBUS (Pombal)", licence="CC-BY 4.0 (CIM Região de Leiria / TRENMO)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/pombus/pombus.zip", trips=True),
+    dict(id="cim-terras-tras-os-montes", name="CIM Terras de Trás-os-Montes", licence="CC-BY-SA 4.0 (CIM TTM)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/cim-terras-tras-os-montes/cim-terras-tras-os-montes.zip", trips=True),
     # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (Lisboa-Porto e Lisboa-Coimbra).
     dict(id="rede-expressos", name="Rede Expressos", licence="recolha pessoal (site Rede Expressos)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip",

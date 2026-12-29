@@ -124,7 +124,7 @@ NETWORKS = {
         name="CIM Região de Leiria (Rodoviária do Lis)",
         mode="existing",
         url="https://drive.google.com/uc?export=download&id=1B0i33HpoO_FjkdkguRQYZ9Rm14NNkn38",
-        licence="não especificada (CIM Região de Leiria / TRENMO)",
+        licence="CC-BY 4.0 (CIM Região de Leiria / TRENMO)",
         attribution={
             "organization_name": "CIM Região de Leiria / Rodoviária do Lis — dados via NAP do IMT",
             "attribution_url": "https://cimregiaodeleiria.pt/mobilidade/mobilidade-regiao-de-leiria/",
@@ -137,7 +137,7 @@ NETWORKS = {
         name="Mobilis (Leiria urbano)",
         mode="existing",
         url="https://drive.google.com/uc?export=download&id=1B2HDu9DQZPvmySjcM4W3lVAn-d9FBAKe",
-        licence="não especificada (CIM Região de Leiria / TRENMO)",
+        licence="CC-BY 4.0 (CIM Região de Leiria / TRENMO)",
         attribution={
             "organization_name": "Mobilis — Transportes Urbanos de Leiria / Rodoviária do Lis",
             "attribution_url": "https://mobilis.pt/",
@@ -150,13 +150,26 @@ NETWORKS = {
         name="POMBUS (Pombal urbano)",
         mode="existing",
         url="https://drive.google.com/uc?export=download&id=1PRYohuED6BUGrvIZN6kSV7b0XmP50gg4",
-        licence="não especificada (CIM Região de Leiria / TRENMO)",
+        licence="CC-BY 4.0 (CIM Região de Leiria / TRENMO)",
         agency_overrides={"": {"agency_timezone": "Europe/Lisbon"}},
         attribution={
             "organization_name": "POMBUS — Transportes Urbanos de Pombal — dados via NAP do IMT",
             "attribution_url": "https://www.cm-pombal.pt/servicos/pombus",
             "attribution_email": "",
             "attribution_phone": "236 210 500",
+        },
+    ),
+    "cim-terras-tras-os-montes": dict(
+        id="cim-terras-tras-os-montes",
+        name="CIM Terras de Trás-os-Montes",
+        mode="existing",
+        url="https://transporte-regular.cim-ttm.pt/MobilityHub.Api/api/Gtfs",
+        licence="CC-BY-SA 4.0 (CIM Terras de Trás-os-Montes)",
+        attribution={
+            "organization_name": "CIM Terras de Trás-os-Montes — Autoridade de Transportes",
+            "attribution_url": "https://www.cim-ttm.pt/.pt/",
+            "attribution_email": "",
+            "attribution_phone": "",
         },
     ),
     "cim-cavado-1": dict(
@@ -587,8 +600,8 @@ def build_network(net, cache: Path):
     # limpa-se a referência para o feed continuar válido (a paragem mantém-se)
     for s in stops.values():
         ps = s["parent_station"]
-        if ps and ps not in stops:
-            conflicts.append(f"stop {s['stop_id']}: parent_station inexistente {ps} (limpo)")
+        if ps and (ps not in stops or ps == s["stop_id"]):
+            conflicts.append(f"stop {s['stop_id']}: parent_station inválido {ps} (limpo)")
             s["parent_station"] = ""
 
     # calendário: só serviços usados por viagens + datas únicas
