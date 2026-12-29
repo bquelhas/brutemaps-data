@@ -233,6 +233,17 @@
    ]
   },
   {
+   "id": "aveirobus",
+   "name": "AveiroBus",
+   "licence": "recolha pessoal (AveiroBus / aveirobus.pt)",
+   "bbox": [
+    40.5338,
+    -8.7308,
+    40.6898,
+    -8.5304
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
