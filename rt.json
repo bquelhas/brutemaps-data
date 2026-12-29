@@ -1,4 +1,140 @@
-{"nota":"Endpoints GTFS-RT abertos (VehiclePositions, TripUpdates, ServiceAlerts). Só http(s) públicos, sem chaves; bbox = [sul, oeste, norte, este]. Os operadores já tratados no código (CP, STCP, UNIR, Carris, Carris Metropolitana, SMTUC) não são pedidos duas vezes.","fontes":[
-{"id":"carris","nome":"Carris - Companhia Carris de Ferro de Lisboa, S.A.","pais":"PT","licenca":"CC-BY-4.0","modo":"bus","bbox":[38.663,-9.258,38.804,-9.088],"url":"https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS/realtime/vehiclepositions"},
-{"id":"smtuc","nome":"SMTUC / Município de Coimbra","pais":"PT","licenca":"","modo":"bus","bbox":[40.103,-8.556,40.354,-8.349],"url":"https://api.planner.agit.pt/v1/datasets/smtuc/realtime/vehicles/feed","url_updates":"https://api.planner.agit.pt/v1/datasets/smtuc/realtime/trip-updates/feed"}
-]}
+{
+ "nota": "Endpoints GTFS-RT abertos (VehiclePositions, TripUpdates, ServiceAlerts). Só http(s) públicos, sem chaves; bbox = [sul, oeste, norte, este]. Os operadores já tratados no código (CP, STCP, UNIR, Carris, Carris Metropolitana, SMTUC) não são pedidos duas vezes. O id de cada fonte coincide com o id do feed GTFS estático no pack para os trip_id casarem.",
+ "fontes": [
+  {
+   "id": "carris",
+   "nome": "Carris - Companhia Carris de Ferro de Lisboa, S.A.",
+   "pais": "PT",
+   "licenca": "CC-BY-4.0",
+   "modo": "bus",
+   "bbox": [
+    38.663,
+    -9.258,
+    38.804,
+    -9.088
+   ],
+   "url": "https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS/realtime/vehiclepositions"
+  },
+  {
+   "id": "smtuc",
+   "nome": "SMTUC / Município de Coimbra",
+   "pais": "PT",
+   "licenca": "",
+   "modo": "bus",
+   "bbox": [
+    40.103,
+    -8.556,
+    40.354,
+    -8.349
+   ],
+   "url": "https://api.planner.agit.pt/v1/datasets/smtuc/realtime/vehicles/feed",
+   "url_updates": "https://api.planner.agit.pt/v1/datasets/smtuc/realtime/trip-updates/feed"
+  },
+  {
+   "id": "ts-nl-openov-static",
+   "nome": "OpenOV (Países Baixos)",
+   "pais": "NL",
+   "licenca": "CC0-1.0",
+   "modo": "bus",
+   "bbox": [
+    50.7,
+    3.2,
+    53.7,
+    7.3
+   ],
+   "url_updates": "https://gtfs.openov.nl/gtfs-rt/tripUpdates.pb",
+   "url_alerts": "https://gtfs.openov.nl/gtfs-rt/alerts.pb"
+  },
+  {
+   "id": "mdb-3676",
+   "nome": "TEC / LETEC (Valónia)",
+   "pais": "BE",
+   "licenca": "CC-BY-4.0",
+   "modo": "bus",
+   "bbox": [
+    49.506793,
+    2.880873,
+    50.883064,
+    6.384263
+   ],
+   "url": "https://api-management-opendata-production.azure-api.net/api/gtfs/feed/tec/rt/vehicle-position?format=protobuf",
+   "url_updates": "https://api-management-opendata-production.azure-api.net/api/gtfs/feed/tec/rt/trip-update?format=protobuf",
+   "url_alerts": "https://api-management-opendata-production.azure-api.net/api/gtfs/feed/tec/rt/alert?format=protobuf"
+  },
+  {
+   "id": "mdb-3689",
+   "nome": "De Lijn (Flandres)",
+   "pais": "BE",
+   "licenca": "CC-BY-4.0",
+   "modo": "bus",
+   "bbox": [
+    50.64512,
+    2.54116,
+    51.56048,
+    5.89081
+   ],
+   "url_updates": "https://api-management-opendata-production.azure-api.net/api/gtfs/feed/delijn/rt/trip-update?format=protobuf",
+   "url_alerts": "https://api-management-opendata-production.azure-api.net/api/gtfs/feed/delijn/rt/alert?format=protobuf"
+  },
+  {
+   "id": "mdb-3677",
+   "nome": "SNCB / NMBS (Bélgica)",
+   "pais": "BE",
+   "licenca": "CC-BY-4.0",
+   "modo": "train",
+   "bbox": [
+    49.4,
+    2.5,
+    51.6,
+    6.5
+   ],
+   "url_updates": "https://api-management-opendata-production.azure-api.net/api/gtfs/feed/nmbssncb/rt/trip-update?format=protobuf",
+   "url_alerts": "https://api-management-opendata-production.azure-api.net/api/gtfs/feed/nmbssncb/rt/alert?format=protobuf"
+  },
+  {
+   "id": "mdb-1063",
+   "nome": "ACTV Navigazione (Veneza)",
+   "pais": "IT",
+   "licenca": "IODL-2.0 / CC-BY",
+   "modo": "bus",
+   "bbox": [
+    45.22369,
+    12.28028,
+    45.49509,
+    12.447123
+   ],
+   "url": "https://tpl.actv.it/nav/GTFSRT/vehiclePositions",
+   "url_updates": "https://tpl.actv.it/nav/GTFSRT/tripUpdates"
+  },
+  {
+   "id": "it-toscana-autolinee-toscane",
+   "nome": "Autolinee Toscane / Região Toscana",
+   "pais": "IT",
+   "licenca": "CC-BY",
+   "modo": "bus",
+   "bbox": [
+    42.2,
+    9.6,
+    44.5,
+    12.2
+   ],
+   "url": "https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs-rt/vehicle-positions",
+   "url_updates": "https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs-rt/trip-updates",
+   "url_alerts": "https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs-rt/alerts"
+  },
+  {
+   "id": "ts-de-vbn",
+   "nome": "VBN (Baixa Saxónia / Bremen)",
+   "pais": "DE",
+   "licenca": "CC-BY-SA-4.0",
+   "modo": "bus",
+   "bbox": [
+    51.2,
+    6.1,
+    53.9,
+    11.6
+   ],
+   "url_updates": "https://gtfsr.vbn.de/gtfsr_connect.bin"
+  }
+ ]
+}
