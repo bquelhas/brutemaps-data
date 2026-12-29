@@ -1,0 +1,177 @@
+{
+ "lis_por": {
+  "n": 40,
+  "companies": {
+   "REDE EXPRESSOS": 40
+  }
+ },
+ "por_lis": {
+  "n": 48,
+  "companies": {
+   "REDE EXPRESSOS": 48
+  }
+ },
+ "lis_mad": {
+  "n": 40,
+  "companies": {
+   "GIPSYY": 24,
+   "ALSA": 16
+  }
+ },
+ "por_mad": {
+  "n": 16,
+  "companies": {
+   "GIPSYY": 8,
+   "ALSA": 8
+  }
+ },
+ "mad_lis": {
+  "n": 35,
+  "companies": {
+   "GIPSYY": 21,
+   "ALSA": 14
+  }
+ },
+ "mad_por": {
+  "n": 17,
+  "companies": {
+   "GIPSYY": 8,
+   "ALSA": 9
+  }
+ },
+ "lis_bad": {
+  "n": 5,
+  "companies": {
+   "GIPSYY": 5
+  }
+ },
+ "lis_sal": {
+  "n": 0,
+  "companies": {}
+ },
+ "lis_vgo": {
+  "n": 0,
+  "companies": {}
+ },
+ "por_vgo": {
+  "n": 8,
+  "companies": {
+   "ALSA": 8
+  }
+ },
+ "por_bra": {
+  "n": 21,
+  "companies": {
+   "REDE EXPRESSOS": 21
+  }
+ },
+ "por_coi": {
+  "n": 26,
+  "companies": {
+   "REDE EXPRESSOS": 26
+  }
+ },
+ "por_ave": {
+  "n": 10,
+  "companies": {
+   "GIPSYY": 4,
+   "ALSA": 6
+  }
+ },
+ "por_vis": {
+  "n": 26,
+  "companies": {
+   "GIPSYY": 4,
+   "ALSA": 1,
+   "REDE EXPRESSOS": 21
+  }
+ },
+ "lis_coi": {
+  "n": 9,
+  "companies": {
+   "REDE EXPRESSOS": 9
+  }
+ },
+ "lis_ave": {
+  "n": 0,
+  "companies": {}
+ },
+ "lis_vis": {
+  "n": 17,
+  "companies": {
+   "REDE EXPRESSOS": 17
+  }
+ },
+ "lis_bra": {
+  "n": 0,
+  "companies": {}
+ },
+ "lis_alb": {
+  "n": 9,
+  "companies": {
+   "REDE EXPRESSOS": 9
+  }
+ },
+ "lis_far": {
+  "n": 0,
+  "companies": {}
+ },
+ "lis_farap": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "por_alb": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "por_far": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "lis_naz": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "lis_evo": {
+  "n": 0,
+  "companies": {}
+ },
+ "lis_san": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "lis_cas": {
+  "n": 0,
+  "companies": {}
+ },
+ "por_guim": {
+  "n": 0,
+  "companies": {}
+ },
+ "por_set": {
+  "n": 0,
+  "companies": {}
+ },
+ "lis_set": {
+  "n": 0,
+  "companies": {}
+ },
+ "lis_cascais": {
+  "n": 0,
+  "companies": {}
+ },
+ "cas_lis": {
+  "n": 0,
+  "companies": {}
+ }
+}

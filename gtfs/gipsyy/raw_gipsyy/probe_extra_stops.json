@@ -1,0 +1,1784 @@
+{
+ "2026-12-30:10255->52643": [
+  {
+   "control_number": "136321284",
+   "control_number_dailyschedule": "133001215",
+   "departure_time": "13:45:00",
+   "departure_location": {
+    "id": 10255,
+    "partner_location_id": 52708,
+    "code": "STBL",
+    "name": "SETUBAL",
+    "partner_departure_code": "SET",
+    "partner_departure_name": "SETUBAL",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "17:14:00",
+   "arrival_location": {
+    "id": 52643,
+    "partner_location_id": 52643,
+    "code": "BAD",
+    "name": "BADAJOZ",
+    "partner_arrival_code": "BJZ",
+    "partner_arrival_name": "BADAJOZ",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_day": 0,
+   "duration": "02:29:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6321284",
+     "departure_time": "13:45:00",
+     "arrival_time": "17:14:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 10255,
+      "partner_location_id": 52708,
+      "code": "STBL",
+      "name": "SETUBAL",
+      "partner_departure_code": "SET",
+      "partner_departure_name": "SETUBAL",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52643,
+      "partner_location_id": 52643,
+      "code": "BAD",
+      "name": "BADAJOZ",
+      "partner_arrival_code": "BJZ",
+      "partner_arrival_name": "BADAJOZ",
+      "description": null,
+      "country_code": "ES"
+     },
+     "departure_date": "2026-12-30T13:45:00",
+     "arrival_date": "2026-12-30T17:14:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:10193->52643": [
+  {
+   "control_number": "136321301",
+   "control_number_dailyschedule": "133001215",
+   "departure_time": "15:00:00",
+   "departure_location": {
+    "id": 10193,
+    "partner_location_id": 52709,
+    "code": "ÉVXX",
+    "name": "ÉVORA",
+    "partner_departure_code": "EVO",
+    "partner_departure_name": "EVORA",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "17:14:00",
+   "arrival_location": {
+    "id": 52643,
+    "partner_location_id": 52643,
+    "code": "BAD",
+    "name": "BADAJOZ",
+    "partner_arrival_code": "BJZ",
+    "partner_arrival_name": "BADAJOZ",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_day": 0,
+   "duration": "01:14:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6321301",
+     "departure_time": "15:00:00",
+     "arrival_time": "17:14:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 10193,
+      "partner_location_id": 52709,
+      "code": "ÉVXX",
+      "name": "ÉVORA",
+      "partner_departure_code": "EVO",
+      "partner_departure_name": "EVORA",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52643,
+      "partner_location_id": 52643,
+      "code": "BAD",
+      "name": "BADAJOZ",
+      "partner_arrival_code": "BJZ",
+      "partner_arrival_name": "BADAJOZ",
+      "description": null,
+      "country_code": "ES"
+     },
+     "departure_date": "2026-12-30T15:00:00",
+     "arrival_date": "2026-12-30T17:14:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:10255->52641": [
+  {
+   "control_number": "136321286",
+   "control_number_dailyschedule": "133001215",
+   "departure_time": "13:45:00",
+   "departure_location": {
+    "id": 10255,
+    "partner_location_id": 52708,
+    "code": "STBL",
+    "name": "SETUBAL",
+    "partner_departure_code": "SET",
+    "partner_departure_name": "SETUBAL",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "22:15:00",
+   "arrival_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_arrival_code": "MAD",
+    "partner_arrival_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_day": 0,
+   "duration": "07:30:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6321286",
+     "departure_time": "13:45:00",
+     "arrival_time": "22:15:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 10255,
+      "partner_location_id": 52708,
+      "code": "STBL",
+      "name": "SETUBAL",
+      "partner_departure_code": "SET",
+      "partner_departure_name": "SETUBAL",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_arrival_code": "MAD",
+      "partner_arrival_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "departure_date": "2026-12-30T13:45:00",
+     "arrival_date": "2026-12-30T22:15:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:10193->52641": [
+  {
+   "control_number": "136321303",
+   "control_number_dailyschedule": "133001215",
+   "departure_time": "15:00:00",
+   "departure_location": {
+    "id": 10193,
+    "partner_location_id": 52709,
+    "code": "ÉVXX",
+    "name": "ÉVORA",
+    "partner_departure_code": "EVO",
+    "partner_departure_name": "EVORA",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "22:15:00",
+   "arrival_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_arrival_code": "MAD",
+    "partner_arrival_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_day": 0,
+   "duration": "06:15:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6321303",
+     "departure_time": "15:00:00",
+     "arrival_time": "22:15:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 10193,
+      "partner_location_id": 52709,
+      "code": "ÉVXX",
+      "name": "ÉVORA",
+      "partner_departure_code": "EVO",
+      "partner_departure_name": "EVORA",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_arrival_code": "MAD",
+      "partner_arrival_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "departure_date": "2026-12-30T15:00:00",
+     "arrival_date": "2026-12-30T22:15:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52641->10255": [
+  {
+   "control_number": "136406073",
+   "control_number_dailyschedule": "133011915",
+   "departure_time": "17:00:00",
+   "departure_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_departure_code": "MAD",
+    "partner_departure_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "22:12:00",
+   "arrival_location": {
+    "id": 10255,
+    "partner_location_id": 52708,
+    "code": "STBL",
+    "name": "SETUBAL",
+    "partner_arrival_code": "SET",
+    "partner_arrival_name": "SETUBAL",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "06:12:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6406073",
+     "departure_time": "17:00:00",
+     "arrival_time": "22:12:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_departure_code": "MAD",
+      "partner_departure_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 10255,
+      "partner_location_id": 52708,
+      "code": "STBL",
+      "name": "SETUBAL",
+      "partner_arrival_code": "SET",
+      "partner_arrival_name": "SETUBAL",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T17:00:00",
+     "arrival_date": "2026-12-30T22:12:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52641->10193": [
+  {
+   "control_number": "136406072",
+   "control_number_dailyschedule": "133011915",
+   "departure_time": "17:00:00",
+   "departure_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_departure_code": "MAD",
+    "partner_departure_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "21:58:00",
+   "arrival_location": {
+    "id": 10193,
+    "partner_location_id": 52709,
+    "code": "ÉVXX",
+    "name": "ÉVORA",
+    "partner_arrival_code": "EVO",
+    "partner_arrival_name": "EVORA",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "05:58:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6406072",
+     "departure_time": "17:00:00",
+     "arrival_time": "21:58:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_departure_code": "MAD",
+      "partner_departure_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 10193,
+      "partner_location_id": 52709,
+      "code": "ÉVXX",
+      "name": "ÉVORA",
+      "partner_arrival_code": "EVO",
+      "partner_arrival_name": "EVORA",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T17:00:00",
+     "arrival_date": "2026-12-30T21:58:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52643->10255": [
+  {
+   "control_number": "136406086",
+   "control_number_dailyschedule": "133011915",
+   "departure_time": "22:00:00",
+   "departure_location": {
+    "id": 52643,
+    "partner_location_id": 52643,
+    "code": "BAD",
+    "name": "BADAJOZ",
+    "partner_departure_code": "BJZ",
+    "partner_departure_name": "BADAJOZ",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "22:12:00",
+   "arrival_location": {
+    "id": 10255,
+    "partner_location_id": 52708,
+    "code": "STBL",
+    "name": "SETUBAL",
+    "partner_arrival_code": "SET",
+    "partner_arrival_name": "SETUBAL",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "01:12:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6406086",
+     "departure_time": "22:00:00",
+     "arrival_time": "22:12:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52643,
+      "partner_location_id": 52643,
+      "code": "BAD",
+      "name": "BADAJOZ",
+      "partner_departure_code": "BJZ",
+      "partner_departure_name": "BADAJOZ",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 10255,
+      "partner_location_id": 52708,
+      "code": "STBL",
+      "name": "SETUBAL",
+      "partner_arrival_code": "SET",
+      "partner_arrival_name": "SETUBAL",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T22:00:00",
+     "arrival_date": "2026-12-30T22:12:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52643->10193": [
+  {
+   "control_number": "136406085",
+   "control_number_dailyschedule": "133011915",
+   "departure_time": "22:00:00",
+   "departure_location": {
+    "id": 52643,
+    "partner_location_id": 52643,
+    "code": "BAD",
+    "name": "BADAJOZ",
+    "partner_departure_code": "BJZ",
+    "partner_departure_name": "BADAJOZ",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "21:58:00",
+   "arrival_location": {
+    "id": 10193,
+    "partner_location_id": 52709,
+    "code": "ÉVXX",
+    "name": "ÉVORA",
+    "partner_arrival_code": "EVO",
+    "partner_arrival_name": "EVORA",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "00:58:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6406085",
+     "departure_time": "22:00:00",
+     "arrival_time": "21:58:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52643,
+      "partner_location_id": 52643,
+      "code": "BAD",
+      "name": "BADAJOZ",
+      "partner_departure_code": "BJZ",
+      "partner_departure_name": "BADAJOZ",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 10193,
+      "partner_location_id": 52709,
+      "code": "ÉVXX",
+      "name": "ÉVORA",
+      "partner_arrival_code": "EVO",
+      "partner_arrival_name": "EVORA",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T22:00:00",
+     "arrival_date": "2026-12-30T21:58:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2027-01-15:52641->10255": [
+  {
+   "control_number": "136505823",
+   "control_number_dailyschedule": "133011915",
+   "departure_time": "17:00:00",
+   "departure_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_departure_code": "MAD",
+    "partner_departure_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "23:29:00",
+   "arrival_location": {
+    "id": 10255,
+    "partner_location_id": 52708,
+    "code": "STBL",
+    "name": "SETUBAL",
+    "partner_arrival_code": "SET",
+    "partner_arrival_name": "SETUBAL",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "07:29:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6505823",
+     "departure_time": "17:00:00",
+     "arrival_time": "23:29:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_departure_code": "MAD",
+      "partner_departure_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 10255,
+      "partner_location_id": 52708,
+      "code": "STBL",
+      "name": "SETUBAL",
+      "partner_arrival_code": "SET",
+      "partner_arrival_name": "SETUBAL",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2027-01-15T17:00:00",
+     "arrival_date": "2027-01-15T23:29:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2027-01-15:52641->10193": [
+  {
+   "control_number": "136505822",
+   "control_number_dailyschedule": "133011915",
+   "departure_time": "17:00:00",
+   "departure_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_departure_code": "MAD",
+    "partner_departure_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "22:14:00",
+   "arrival_location": {
+    "id": 10193,
+    "partner_location_id": 52709,
+    "code": "ÉVXX",
+    "name": "ÉVORA",
+    "partner_arrival_code": "EVO",
+    "partner_arrival_name": "EVORA",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "06:14:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6505822",
+     "departure_time": "17:00:00",
+     "arrival_time": "22:14:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_departure_code": "MAD",
+      "partner_departure_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 10193,
+      "partner_location_id": 52709,
+      "code": "ÉVXX",
+      "name": "ÉVORA",
+      "partner_arrival_code": "EVO",
+      "partner_arrival_name": "EVORA",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2027-01-15T17:00:00",
+     "arrival_date": "2027-01-15T22:14:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2027-01-15:52643->10255": [
+  {
+   "control_number": "136505836",
+   "control_number_dailyschedule": "133011915",
+   "departure_time": "22:00:00",
+   "departure_location": {
+    "id": 52643,
+    "partner_location_id": 52643,
+    "code": "BAD",
+    "name": "BADAJOZ",
+    "partner_departure_code": "BJZ",
+    "partner_departure_name": "BADAJOZ",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "23:29:00",
+   "arrival_location": {
+    "id": 10255,
+    "partner_location_id": 52708,
+    "code": "STBL",
+    "name": "SETUBAL",
+    "partner_arrival_code": "SET",
+    "partner_arrival_name": "SETUBAL",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "02:29:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6505836",
+     "departure_time": "22:00:00",
+     "arrival_time": "23:29:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52643,
+      "partner_location_id": 52643,
+      "code": "BAD",
+      "name": "BADAJOZ",
+      "partner_departure_code": "BJZ",
+      "partner_departure_name": "BADAJOZ",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 10255,
+      "partner_location_id": 52708,
+      "code": "STBL",
+      "name": "SETUBAL",
+      "partner_arrival_code": "SET",
+      "partner_arrival_name": "SETUBAL",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2027-01-15T22:00:00",
+     "arrival_date": "2027-01-15T23:29:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2027-01-15:52643->10193": [
+  {
+   "control_number": "136505835",
+   "control_number_dailyschedule": "133011915",
+   "departure_time": "22:00:00",
+   "departure_location": {
+    "id": 52643,
+    "partner_location_id": 52643,
+    "code": "BAD",
+    "name": "BADAJOZ",
+    "partner_departure_code": "BJZ",
+    "partner_departure_name": "BADAJOZ",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "22:14:00",
+   "arrival_location": {
+    "id": 10193,
+    "partner_location_id": 52709,
+    "code": "ÉVXX",
+    "name": "ÉVORA",
+    "partner_arrival_code": "EVO",
+    "partner_arrival_name": "EVORA",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "01:14:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6505835",
+     "departure_time": "22:00:00",
+     "arrival_time": "22:14:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52643,
+      "partner_location_id": 52643,
+      "code": "BAD",
+      "name": "BADAJOZ",
+      "partner_departure_code": "BJZ",
+      "partner_departure_name": "BADAJOZ",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 10193,
+      "partner_location_id": 52709,
+      "code": "ÉVXX",
+      "name": "ÉVORA",
+      "partner_arrival_code": "EVO",
+      "partner_arrival_name": "EVORA",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2027-01-15T22:00:00",
+     "arrival_date": "2027-01-15T22:14:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52661->52641": [
+  {
+   "control_number": "136249190",
+   "control_number_dailyschedule": "130002115",
+   "departure_time": "01:20:00",
+   "departure_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_departure_code": "VLF",
+    "partner_departure_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "06:29:00",
+   "arrival_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_arrival_code": "MAD",
+    "partner_arrival_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_day": 0,
+   "duration": "04:09:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6249190",
+     "departure_time": "01:20:00",
+     "arrival_time": "06:29:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_departure_code": "VLF",
+      "partner_departure_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_arrival_code": "MAD",
+      "partner_arrival_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "departure_date": "2026-12-30T01:20:00",
+     "arrival_date": "2026-12-30T06:29:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  },
+  {
+   "control_number": "136217343",
+   "control_number_dailyschedule": "130000910",
+   "departure_time": "13:20:00",
+   "departure_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_departure_code": "VLF",
+    "partner_departure_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "18:44:00",
+   "arrival_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_arrival_code": "MAD",
+    "partner_arrival_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_day": 0,
+   "duration": "04:24:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6217343",
+     "departure_time": "13:20:00",
+     "arrival_time": "18:44:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_departure_code": "VLF",
+      "partner_departure_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_arrival_code": "MAD",
+      "partner_arrival_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "departure_date": "2026-12-30T13:20:00",
+     "arrival_date": "2026-12-30T18:44:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52641->52661": [
+  {
+   "control_number": "136241975",
+   "control_number_dailyschedule": "130010915",
+   "departure_time": "10:00:00",
+   "departure_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_departure_code": "MAD",
+    "partner_departure_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "13:30:00",
+   "arrival_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_arrival_code": "VLF",
+    "partner_arrival_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "04:30:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6241975",
+     "departure_time": "10:00:00",
+     "arrival_time": "13:30:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_departure_code": "MAD",
+      "partner_departure_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_arrival_code": "VLF",
+      "partner_arrival_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T10:00:00",
+     "arrival_date": "2026-12-30T13:30:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  },
+  {
+   "control_number": "136269515",
+   "control_number_dailyschedule": "130012300",
+   "departure_time": "23:45:00",
+   "departure_location": {
+    "id": 52641,
+    "partner_location_id": 52641,
+    "code": "MAD",
+    "name": "MADRID (ESTACIÓN SUR)",
+    "partner_departure_code": "MAD",
+    "partner_departure_name": "MADRID",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "02:59:00",
+   "arrival_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_arrival_code": "VLF",
+    "partner_arrival_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 1,
+   "duration": "04:14:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6269515",
+     "departure_time": "23:45:00",
+     "arrival_time": "02:59:00",
+     "arrival_day": 1,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52641,
+      "partner_location_id": 52641,
+      "code": "MAD",
+      "name": "MADRID (ESTACIÓN SUR)",
+      "partner_departure_code": "MAD",
+      "partner_departure_name": "MADRID",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_arrival_code": "VLF",
+      "partner_arrival_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T23:45:00",
+     "arrival_date": "2026-12-31T02:59:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52661->52664": [
+  {
+   "control_number": "136241991",
+   "control_number_dailyschedule": "130010915",
+   "departure_time": "13:30:00",
+   "departure_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_departure_code": "VLF",
+    "partner_departure_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "14:49:00",
+   "arrival_location": {
+    "id": 52664,
+    "partner_location_id": 52664,
+    "code": "VIS",
+    "name": "VISEU",
+    "partner_arrival_code": "VIS",
+    "partner_arrival_name": "VISEU",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "01:19:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6241991",
+     "departure_time": "13:30:00",
+     "arrival_time": "14:49:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_departure_code": "VLF",
+      "partner_departure_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52664,
+      "partner_location_id": 52664,
+      "code": "VIS",
+      "name": "VISEU",
+      "partner_arrival_code": "VIS",
+      "partner_arrival_name": "VISEU",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T13:30:00",
+     "arrival_date": "2026-12-30T14:49:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52664->52661": [
+  {
+   "control_number": "136217336",
+   "control_number_dailyschedule": "130000910",
+   "departure_time": "12:00:00",
+   "departure_location": {
+    "id": 52664,
+    "partner_location_id": 52664,
+    "code": "VIS",
+    "name": "VISEU",
+    "partner_departure_code": "VIS",
+    "partner_departure_name": "VISEU",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "13:19:00",
+   "arrival_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_arrival_code": "VLF",
+    "partner_arrival_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "01:19:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6217336",
+     "departure_time": "12:00:00",
+     "arrival_time": "13:19:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52664,
+      "partner_location_id": 52664,
+      "code": "VIS",
+      "name": "VISEU",
+      "partner_departure_code": "VIS",
+      "partner_departure_name": "VISEU",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_arrival_code": "VLF",
+      "partner_arrival_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T12:00:00",
+     "arrival_date": "2026-12-30T13:19:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  },
+  {
+   "control_number": "136252492",
+   "control_number_dailyschedule": "130002115",
+   "departure_time": "23:59:00",
+   "departure_location": {
+    "id": 52664,
+    "partner_location_id": 52664,
+    "code": "VIS",
+    "name": "VISEU",
+    "partner_departure_code": "VIS",
+    "partner_departure_name": "VISEU",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "01:19:00",
+   "arrival_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_arrival_code": "VLF",
+    "partner_arrival_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 1,
+   "duration": "01:20:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6252492",
+     "departure_time": "23:59:00",
+     "arrival_time": "01:19:00",
+     "arrival_day": 1,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52664,
+      "partner_location_id": 52664,
+      "code": "VIS",
+      "name": "VISEU",
+      "partner_departure_code": "VIS",
+      "partner_departure_name": "VISEU",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_arrival_code": "VLF",
+      "partner_arrival_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T23:59:00",
+     "arrival_date": "2026-12-31T01:19:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52644->52661": [
+  {
+   "control_number": "136241981",
+   "control_number_dailyschedule": "130010915",
+   "departure_time": "12:30:00",
+   "departure_location": {
+    "id": 52644,
+    "partner_location_id": 52644,
+    "code": "SAL",
+    "name": "SALAMANCA",
+    "partner_departure_code": "SAL",
+    "partner_departure_name": "SALAMANCA",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "13:30:00",
+   "arrival_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_arrival_code": "VLF",
+    "partner_arrival_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "02:00:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6241981",
+     "departure_time": "12:30:00",
+     "arrival_time": "13:30:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52644,
+      "partner_location_id": 52644,
+      "code": "SAL",
+      "name": "SALAMANCA",
+      "partner_departure_code": "SAL",
+      "partner_departure_name": "SALAMANCA",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_arrival_code": "VLF",
+      "partner_arrival_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T12:30:00",
+     "arrival_date": "2026-12-30T13:30:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  },
+  {
+   "control_number": "136266212",
+   "control_number_dailyschedule": "130012300",
+   "departure_time": "02:15:00",
+   "departure_location": {
+    "id": 52644,
+    "partner_location_id": 52644,
+    "code": "SAL",
+    "name": "SALAMANCA",
+    "partner_departure_code": "SAL",
+    "partner_departure_name": "SALAMANCA",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_time": "02:59:00",
+   "arrival_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_arrival_code": "VLF",
+    "partner_arrival_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "01:44:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6266212",
+     "departure_time": "02:15:00",
+     "arrival_time": "02:59:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52644,
+      "partner_location_id": 52644,
+      "code": "SAL",
+      "name": "SALAMANCA",
+      "partner_departure_code": "SAL",
+      "partner_departure_name": "SALAMANCA",
+      "description": null,
+      "country_code": "ES"
+     },
+     "arrival_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_arrival_code": "VLF",
+      "partner_arrival_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T02:15:00",
+     "arrival_date": "2026-12-30T02:59:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52661->52644": [
+  {
+   "control_number": "136217342",
+   "control_number_dailyschedule": "130000910",
+   "departure_time": "13:20:00",
+   "departure_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_departure_code": "VLF",
+    "partner_departure_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "16:29:00",
+   "arrival_location": {
+    "id": 52644,
+    "partner_location_id": 52644,
+    "code": "SAL",
+    "name": "SALAMANCA",
+    "partner_arrival_code": "SAL",
+    "partner_arrival_name": "SALAMANCA",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_day": 0,
+   "duration": "02:09:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6217342",
+     "departure_time": "13:20:00",
+     "arrival_time": "16:29:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_departure_code": "VLF",
+      "partner_departure_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52644,
+      "partner_location_id": 52644,
+      "code": "SAL",
+      "name": "SALAMANCA",
+      "partner_arrival_code": "SAL",
+      "partner_arrival_name": "SALAMANCA",
+      "description": null,
+      "country_code": "ES"
+     },
+     "departure_date": "2026-12-30T13:20:00",
+     "arrival_date": "2026-12-30T16:29:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  },
+  {
+   "control_number": "136249189",
+   "control_number_dailyschedule": "130002115",
+   "departure_time": "01:20:00",
+   "departure_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_departure_code": "VLF",
+    "partner_departure_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "03:59:00",
+   "arrival_location": {
+    "id": 52644,
+    "partner_location_id": 52644,
+    "code": "SAL",
+    "name": "SALAMANCA",
+    "partner_arrival_code": "SAL",
+    "partner_arrival_name": "SALAMANCA",
+    "description": null,
+    "country_code": "ES"
+   },
+   "arrival_day": 0,
+   "duration": "01:39:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6249189",
+     "departure_time": "01:20:00",
+     "arrival_time": "03:59:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_departure_code": "VLF",
+      "partner_departure_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52644,
+      "partner_location_id": 52644,
+      "code": "SAL",
+      "name": "SALAMANCA",
+      "partner_arrival_code": "SAL",
+      "partner_arrival_name": "SALAMANCA",
+      "description": null,
+      "country_code": "ES"
+     },
+     "departure_date": "2026-12-30T01:20:00",
+     "arrival_date": "2026-12-30T03:59:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52681->52661": [
+  {
+   "control_number": "136217331",
+   "control_number_dailyschedule": "130000910",
+   "departure_time": "10:40:00",
+   "departure_location": {
+    "id": 52681,
+    "partner_location_id": 52681,
+    "code": "AVE",
+    "name": "AVEIRO",
+    "partner_departure_code": "AVE",
+    "partner_departure_name": "AVEIRO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "13:19:00",
+   "arrival_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_arrival_code": "VLF",
+    "partner_arrival_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "02:39:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6217331",
+     "departure_time": "10:40:00",
+     "arrival_time": "13:19:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52681,
+      "partner_location_id": 52681,
+      "code": "AVE",
+      "name": "AVEIRO",
+      "partner_departure_code": "AVE",
+      "partner_departure_name": "AVEIRO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_arrival_code": "VLF",
+      "partner_arrival_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T10:40:00",
+     "arrival_date": "2026-12-30T13:19:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  },
+  {
+   "control_number": "136252487",
+   "control_number_dailyschedule": "130002115",
+   "departure_time": "22:55:00",
+   "departure_location": {
+    "id": 52681,
+    "partner_location_id": 52681,
+    "code": "AVE",
+    "name": "AVEIRO",
+    "partner_departure_code": "AVE",
+    "partner_departure_name": "AVEIRO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "01:19:00",
+   "arrival_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_arrival_code": "VLF",
+    "partner_arrival_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 1,
+   "duration": "02:24:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6252487",
+     "departure_time": "22:55:00",
+     "arrival_time": "01:19:00",
+     "arrival_day": 1,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52681,
+      "partner_location_id": 52681,
+      "code": "AVE",
+      "name": "AVEIRO",
+      "partner_departure_code": "AVE",
+      "partner_departure_name": "AVEIRO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_arrival_code": "VLF",
+      "partner_arrival_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T22:55:00",
+     "arrival_date": "2026-12-31T01:19:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ],
+ "2026-12-30:52661->52681": [
+  {
+   "control_number": "136241992",
+   "control_number_dailyschedule": "130010915",
+   "departure_time": "13:30:00",
+   "departure_location": {
+    "id": 52661,
+    "partner_location_id": 52661,
+    "code": "VLFCM",
+    "name": "VILAR FORMOSO",
+    "partner_departure_code": "VLF",
+    "partner_departure_name": "VILAR FORMOSO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_time": "15:54:00",
+   "arrival_location": {
+    "id": 52681,
+    "partner_location_id": 52681,
+    "code": "AVE",
+    "name": "AVEIRO",
+    "partner_arrival_code": "AVE",
+    "partner_arrival_name": "AVEIRO",
+    "description": null,
+    "country_code": "PT"
+   },
+   "arrival_day": 0,
+   "duration": "02:24:00",
+   "has_connection": false,
+   "is_gipsyy_bus": true,
+   "connection_routes": [
+    {
+     "control_number": "6241992",
+     "departure_time": "13:30:00",
+     "arrival_time": "15:54:00",
+     "arrival_day": 0,
+     "id_company": 1,
+     "company_name": "GIPSYY",
+     "class_of_service_name": "PREMIUM",
+     "bpe": true,
+     "departure_location": {
+      "id": 52661,
+      "partner_location_id": 52661,
+      "code": "VLFCM",
+      "name": "VILAR FORMOSO",
+      "partner_departure_code": "VLF",
+      "partner_departure_name": "VILAR FORMOSO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "arrival_location": {
+      "id": 52681,
+      "partner_location_id": 52681,
+      "code": "AVE",
+      "name": "AVEIRO",
+      "partner_arrival_code": "AVE",
+      "partner_arrival_name": "AVEIRO",
+      "description": null,
+      "country_code": "PT"
+     },
+     "departure_date": "2026-12-30T13:30:00",
+     "arrival_date": "2026-12-30T15:54:00",
+     "provider_id": 18,
+     "control_number_daily_schedule": null,
+     "allows_seat_selection": null
+    }
+   ]
+  }
+ ]
+}

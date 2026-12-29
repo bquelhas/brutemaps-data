@@ -1,0 +1,1577 @@
+{
+ "52686->10001": {
+  "n": 2,
+  "companies": {
+   "ALSA": 2
+  }
+ },
+ "52686->10006": {
+  "n": 2,
+  "companies": {
+   "ALSA": 2
+  }
+ },
+ "52686->10010": {
+  "n": 42,
+  "companies": {
+   "REDE EXPRESSOS": 42
+  }
+ },
+ "52686->10011": {
+  "n": 6,
+  "companies": {
+   "ALSA": 6
+  }
+ },
+ "52686->10012": {
+  "n": 21,
+  "companies": {
+   "REDE EXPRESSOS": 21
+  }
+ },
+ "52686->10013": {
+  "n": 2,
+  "companies": {
+   "ALSA": 2
+  }
+ },
+ "52686->10014": {
+  "n": 4,
+  "companies": {
+   "ALSA": 4
+  }
+ },
+ "52686->10019": {
+  "n": 6,
+  "companies": {
+   "GIPSYY": 6
+  }
+ },
+ "52686->10020": {
+  "n": 6,
+  "companies": {
+   "ALSA": 4,
+   "GIPSYY": 2
+  }
+ },
+ "52686->10023": {
+  "n": 2,
+  "companies": {
+   "ALSA": 2
+  }
+ },
+ "52686->10024": {
+  "n": 4,
+  "companies": {
+   "ALSA": 4
+  }
+ },
+ "52686->10028": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52686->10029": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10031": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10034": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10035": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10036": {
+  "n": 14,
+  "companies": {
+   "REDE EXPRESSOS": 14
+  }
+ },
+ "52686->10037": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52686->10040": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52686->10041": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10042": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10043": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10044": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10046": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52686->10048": {
+  "n": 7,
+  "companies": {
+   "REDE EXPRESSOS": 7
+  }
+ },
+ "52686->10049": {
+  "n": 14,
+  "companies": {
+   "REDE EXPRESSOS": 14
+  }
+ },
+ "52686->10051": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10052": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52686->10053": {
+  "n": 18,
+  "companies": {
+   "REDE EXPRESSOS": 18
+  }
+ },
+ "52686->10054": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10056": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10057": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10058": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10059": {
+  "n": 12,
+  "companies": {
+   "REDE EXPRESSOS": 12
+  }
+ },
+ "52686->10060": {
+  "n": 19,
+  "companies": {
+   "REDE EXPRESSOS": 19
+  }
+ },
+ "52686->10061": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52686->10062": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52686->10065": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10067": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52686->10069": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52686->10072": {
+  "n": 15,
+  "companies": {
+   "REDE EXPRESSOS": 15
+  }
+ },
+ "52686->10074": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10076": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10082": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10084": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10085": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10086": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10089": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10092": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10093": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52686->10097": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52686->10098": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10099": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10100": {
+  "n": 8,
+  "companies": {
+   "REDE EXPRESSOS": 8
+  }
+ },
+ "52686->10106": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10107": {
+  "n": 15,
+  "companies": {
+   "REDE EXPRESSOS": 15
+  }
+ },
+ "52686->10109": {
+  "n": 18,
+  "companies": {
+   "REDE EXPRESSOS": 18
+  }
+ },
+ "52686->10111": {
+  "n": 26,
+  "companies": {
+   "REDE EXPRESSOS": 26
+  }
+ },
+ "52686->10113": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10114": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52686->10115": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52686->10117": {
+  "n": 7,
+  "companies": {
+   "REDE EXPRESSOS": 7
+  }
+ },
+ "52686->10118": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52686->10120": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10123": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10125": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10127": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52686->10128": {
+  "n": 7,
+  "companies": {
+   "REDE EXPRESSOS": 7
+  }
+ },
+ "52686->10130": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52686->10131": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52686->10132": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52686->10133": {
+  "n": 7,
+  "companies": {
+   "REDE EXPRESSOS": 7
+  }
+ },
+ "52686->10134": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10135": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10136": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52686->10137": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10139": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10140": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52686->10141": {
+  "n": 28,
+  "companies": {
+   "REDE EXPRESSOS": 28
+  }
+ },
+ "52686->10142": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10144": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10145": {
+  "n": 22,
+  "companies": {
+   "REDE EXPRESSOS": 22
+  }
+ },
+ "52686->10146": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52686->10151": {
+  "n": 14,
+  "companies": {
+   "REDE EXPRESSOS": 14
+  }
+ },
+ "52686->10153": {
+  "n": 9,
+  "companies": {
+   "REDE EXPRESSOS": 9
+  }
+ },
+ "52686->10154": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10156": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10158": {
+  "n": 9,
+  "companies": {
+   "REDE EXPRESSOS": 9
+  }
+ },
+ "52686->10160": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10161": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10164": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52686->10168": {
+  "n": 23,
+  "companies": {
+   "REDE EXPRESSOS": 23
+  }
+ },
+ "52686->10170": {
+  "n": 25,
+  "companies": {
+   "REDE EXPRESSOS": 25
+  }
+ },
+ "52686->10172": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52686->10174": {
+  "n": 23,
+  "companies": {
+   "REDE EXPRESSOS": 23
+  }
+ },
+ "52686->10175": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10177": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10179": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52686->10180": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10181": {
+  "n": 18,
+  "companies": {
+   "REDE EXPRESSOS": 18
+  }
+ },
+ "52686->10184": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52686->10185": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52686->10186": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52686->10188": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10189": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10190": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52686->10191": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52686->10192": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52686->10194": {
+  "n": 23,
+  "companies": {
+   "REDE EXPRESSOS": 23
+  }
+ },
+ "52686->10196": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52686->10197": {
+  "n": 14,
+  "companies": {
+   "REDE EXPRESSOS": 14
+  }
+ },
+ "52686->10198": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10199": {
+  "n": 21,
+  "companies": {
+   "REDE EXPRESSOS": 21
+  }
+ },
+ "52686->10201": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10205": {
+  "n": 7,
+  "companies": {
+   "REDE EXPRESSOS": 7
+  }
+ },
+ "52686->10206": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10207": {
+  "n": 37,
+  "companies": {
+   "REDE EXPRESSOS": 37
+  }
+ },
+ "52686->10208": {
+  "n": 9,
+  "companies": {
+   "REDE EXPRESSOS": 9
+  }
+ },
+ "52686->10212": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10216": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52686->10221": {
+  "n": 5,
+  "companies": {
+   "GIPSYY": 3,
+   "ALSA": 2
+  }
+ },
+ "52686->10225": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52686->10238": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52686->10241": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52686->10244": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52686->10246": {
+  "n": 5,
+  "companies": {
+   "GIPSYY": 3,
+   "ALSA": 2
+  }
+ },
+ "52686->10248": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52686->10249": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52686->10251": {
+  "n": 5,
+  "companies": {
+   "GIPSYY": 3,
+   "ALSA": 2
+  }
+ },
+ "52686->10258": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52686->10259": {
+  "n": 2,
+  "companies": {
+   "GIPSYY": 2
+  }
+ },
+ "52686->10260": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52686->52591": {
+  "n": 98,
+  "companies": {
+   "REDE EXPRESSOS": 98
+  }
+ },
+ "52686->52595": {
+  "n": 2,
+  "companies": {
+   "ALSA": 2
+  }
+ },
+ "52686->52624": {
+  "n": 26,
+  "companies": {
+   "REDE EXPRESSOS": 26
+  }
+ },
+ "52686->52641": {
+  "n": 23,
+  "companies": {
+   "GIPSYY": 12,
+   "ALSA": 11
+  }
+ },
+ "52686->52643": {
+  "n": 5,
+  "companies": {
+   "GIPSYY": 5
+  }
+ },
+ "52686->52644": {
+  "n": 2,
+  "companies": {
+   "ALSA": 2
+  }
+ },
+ "52686->52645": {
+  "n": 23,
+  "companies": {
+   "GIPSYY": 12,
+   "ALSA": 11
+  }
+ },
+ "52686->52662": {
+  "n": 23,
+  "companies": {
+   "REDE EXPRESSOS": 23
+  }
+ },
+ "52686->52664": {
+  "n": 48,
+  "companies": {
+   "REDE EXPRESSOS": 48
+  }
+ },
+ "52686->52683": {
+  "n": 13,
+  "companies": {
+   "REDE EXPRESSOS": 13
+  }
+ },
+ "52686->52685": {
+  "n": 8,
+  "companies": {
+   "ALSA": 6,
+   "GIPSYY": 2
+  }
+ },
+ "52686->52687": {
+  "n": 46,
+  "companies": {
+   "GIPSYY": 24,
+   "ALSA": 22
+  }
+ },
+ "52686->52688": {
+  "n": 140,
+  "companies": {
+   "REDE EXPRESSOS": 140
+  }
+ },
+ "52686->52689": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52688->10001": {
+  "n": 4,
+  "companies": {
+   "ALSA": 4
+  }
+ },
+ "52688->10004": {
+  "n": 19,
+  "companies": {
+   "REDE EXPRESSOS": 19
+  }
+ },
+ "52688->10006": {
+  "n": 8,
+  "companies": {
+   "ALSA": 8
+  }
+ },
+ "52688->10008": {
+  "n": 12,
+  "companies": {
+   "REDE EXPRESSOS": 12
+  }
+ },
+ "52688->10009": {
+  "n": 66,
+  "companies": {
+   "REDE EXPRESSOS": 66
+  }
+ },
+ "52688->10012": {
+  "n": 16,
+  "companies": {
+   "REDE EXPRESSOS": 16
+  }
+ },
+ "52688->10014": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52688->10026": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52688->10028": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52688->10029": {
+  "n": 7,
+  "companies": {
+   "REDE EXPRESSOS": 7
+  }
+ },
+ "52688->10033": {
+  "n": 16,
+  "companies": {
+   "REDE EXPRESSOS": 16
+  }
+ },
+ "52688->10035": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52688->10036": {
+  "n": 11,
+  "companies": {
+   "REDE EXPRESSOS": 11
+  }
+ },
+ "52688->10042": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52688->10043": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10046": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52688->10049": {
+  "n": 7,
+  "companies": {
+   "REDE EXPRESSOS": 7
+  }
+ },
+ "52688->10050": {
+  "n": 12,
+  "companies": {
+   "REDE EXPRESSOS": 12
+  }
+ },
+ "52688->10051": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10052": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10056": {
+  "n": 8,
+  "companies": {
+   "REDE EXPRESSOS": 8
+  }
+ },
+ "52688->10057": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10062": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10067": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52688->10069": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10072": {
+  "n": 9,
+  "companies": {
+   "REDE EXPRESSOS": 9
+  }
+ },
+ "52688->10078": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52688->10081": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52688->10085": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52688->10086": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10089": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10100": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10101": {
+  "n": 16,
+  "companies": {
+   "REDE EXPRESSOS": 16
+  }
+ },
+ "52688->10106": {
+  "n": 15,
+  "companies": {
+   "REDE EXPRESSOS": 15
+  }
+ },
+ "52688->10107": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52688->10108": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10109": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52688->10111": {
+  "n": 19,
+  "companies": {
+   "REDE EXPRESSOS": 19
+  }
+ },
+ "52688->10117": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52688->10118": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10120": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10125": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52688->10130": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52688->10132": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10133": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52688->10134": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10136": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52688->10137": {
+  "n": 7,
+  "companies": {
+   "REDE EXPRESSOS": 7
+  }
+ },
+ "52688->10140": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52688->10141": {
+  "n": 42,
+  "companies": {
+   "REDE EXPRESSOS": 42
+  }
+ },
+ "52688->10144": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52688->10145": {
+  "n": 23,
+  "companies": {
+   "REDE EXPRESSOS": 23
+  }
+ },
+ "52688->10146": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10147": {
+  "n": 20,
+  "companies": {
+   "REDE EXPRESSOS": 20
+  }
+ },
+ "52688->10149": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52688->10151": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52688->10153": {
+  "n": 19,
+  "companies": {
+   "REDE EXPRESSOS": 19
+  }
+ },
+ "52688->10156": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10161": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10164": {
+  "n": 1,
+  "companies": {
+   "REDE EXPRESSOS": 1
+  }
+ },
+ "52688->10168": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52688->10170": {
+  "n": 19,
+  "companies": {
+   "REDE EXPRESSOS": 19
+  }
+ },
+ "52688->10172": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52688->10173": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10174": {
+  "n": 24,
+  "companies": {
+   "REDE EXPRESSOS": 24
+  }
+ },
+ "52688->10175": {
+  "n": 8,
+  "companies": {
+   "REDE EXPRESSOS": 8
+  }
+ },
+ "52688->10176": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52688->10177": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52688->10178": {
+  "n": 3,
+  "companies": {
+   "REDE EXPRESSOS": 3
+  }
+ },
+ "52688->10179": {
+  "n": 10,
+  "companies": {
+   "REDE EXPRESSOS": 10
+  }
+ },
+ "52688->10180": {
+  "n": 7,
+  "companies": {
+   "REDE EXPRESSOS": 7
+  }
+ },
+ "52688->10184": {
+  "n": 12,
+  "companies": {
+   "REDE EXPRESSOS": 12
+  }
+ },
+ "52688->10186": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52688->10192": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52688->10194": {
+  "n": 9,
+  "companies": {
+   "REDE EXPRESSOS": 9
+  }
+ },
+ "52688->10195": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->10198": {
+  "n": 2,
+  "companies": {
+   "REDE EXPRESSOS": 2
+  }
+ },
+ "52688->10199": {
+  "n": 29,
+  "companies": {
+   "REDE EXPRESSOS": 29
+  }
+ },
+ "52688->10205": {
+  "n": 6,
+  "companies": {
+   "REDE EXPRESSOS": 6
+  }
+ },
+ "52688->10207": {
+  "n": 16,
+  "companies": {
+   "REDE EXPRESSOS": 16
+  }
+ },
+ "52688->10209": {
+  "n": 9,
+  "companies": {
+   "REDE EXPRESSOS": 9
+  }
+ },
+ "52688->10213": {
+  "n": 5,
+  "companies": {
+   "REDE EXPRESSOS": 5
+  }
+ },
+ "52688->52589": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52688->52592": {
+  "n": 66,
+  "companies": {
+   "REDE EXPRESSOS": 66
+  }
+ },
+ "52688->52595": {
+  "n": 14,
+  "companies": {
+   "ALSA": 14
+  }
+ },
+ "52688->52624": {
+  "n": 57,
+  "companies": {
+   "REDE EXPRESSOS": 57
+  }
+ },
+ "52688->52641": {
+  "n": 8,
+  "companies": {
+   "GIPSYY": 4,
+   "ALSA": 4
+  }
+ },
+ "52688->52644": {
+  "n": 8,
+  "companies": {
+   "GIPSYY": 4,
+   "ALSA": 4
+  }
+ },
+ "52688->52645": {
+  "n": 8,
+  "companies": {
+   "GIPSYY": 4,
+   "ALSA": 4
+  }
+ },
+ "52688->52647": {
+  "n": 42,
+  "companies": {
+   "REDE EXPRESSOS": 42
+  }
+ },
+ "52688->52664": {
+  "n": 59,
+  "companies": {
+   "GIPSYY": 4,
+   "ALSA": 2,
+   "REDE EXPRESSOS": 53
+  }
+ },
+ "52688->52681": {
+  "n": 10,
+  "companies": {
+   "GIPSYY": 4,
+   "ALSA": 6
+  }
+ },
+ "52688->52683": {
+  "n": 13,
+  "companies": {
+   "REDE EXPRESSOS": 13
+  }
+ },
+ "52688->52686": {
+  "n": 136,
+  "companies": {
+   "REDE EXPRESSOS": 136
+  }
+ },
+ "52688->52687": {
+  "n": 16,
+  "companies": {
+   "GIPSYY": 8,
+   "ALSA": 8
+  }
+ },
+ "52589->10019": {
+  "n": 2,
+  "companies": {
+   "GIPSYY": 2
+  }
+ },
+ "52589->10221": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10225": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10238": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10241": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10244": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10246": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10248": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10249": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10251": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10258": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->10260": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->52591": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52589->52641": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52589->52643": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ },
+ "52589->52645": {
+  "n": 3,
+  "companies": {
+   "GIPSYY": 3
+  }
+ },
+ "52589->52687": {
+  "n": 6,
+  "companies": {
+   "GIPSYY": 6
+  }
+ },
+ "52589->52688": {
+  "n": 4,
+  "companies": {
+   "REDE EXPRESSOS": 4
+  }
+ },
+ "52589->52689": {
+  "n": 1,
+  "companies": {
+   "GIPSYY": 1
+  }
+ }
+}
