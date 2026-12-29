@@ -5,7 +5,7 @@ Recolha pessoal do site `rede-expressos.pt` (API interna `one-way-for-selected-d
 
 ## Conteúdo do zip
 
-`rede-expressos.zip` — 1278 viagens, 70 rotas, 21 paragens, 40 shapes, 29 dez 2026 – 22 jan 2027:
+`rede-expressos.zip` — 1278 viagens, 70 rotas, 71 paragens, 3627 stop_times, 40 shapes, 29 dez 2026 – 22 jan 2027:
 
 - **20 pares de cidades, nos dois sentidos:** Lisboa (Sete Rios) ↔ Porto (Campanhã),
   Lisboa ↔ Coimbra, Porto ↔ Coimbra, Lisboa ↔ Faro, Porto ↔ Faro, Lisboa ↔ Braga,
@@ -14,15 +14,19 @@ Recolha pessoal do site `rede-expressos.pt` (API interna `one-way-for-selected-d
   Lisboa ↔ Fátima, Lisboa ↔ Viana do Castelo, Porto ↔ Chaves, Porto ↔ Bragança;
 - agências separadas: Rede Expressos, RENEX e Mundial Turismo (uma viagem pode mudar de
   agência entre dias, ex. RENEX → Rede Expressos; o serviço é dividido por transportadora);
-- paragens intermédias reais em Lisboa–Porto/Coimbra (Lisboa Oriente, Lisboa Aeroporto,
-  Fátima, Leiria, Coimbra, Aveiro, Santa Maria da Feira); as restantes ligações (incluindo
-  as 10 novas) têm por agora só as pontas, à espera de `rede_itineraries.json`;
+- paragens intermédias e horários por troço onde o site os dá (`rede_itineraries.json`):
+  Lisboa–Porto (Lisboa Oriente, Lisboa Aeroporto, Fátima, Santa Maria da Feira), e as novas
+  ligações (ex. Lisboa–Albufeira com Lisboa Aeroporto/Oriente, Lisboa–Portimão e
+  Lagos via Almada/Albufeira/Algarve, Lisboa–Leiria–Aveiro–Fátima, Lisboa–Viana do Castelo via
+  Porto, Porto–Chaves via Guimarães/Vila Pouca de Aguiar, Porto–Bragança via Vila Real/Mirandela,
+  etc.); Lisboa–Coimbra, Porto–Coimbra, Lisboa–Faro/Braga/Évora/Viseu e Porto–Braga/Faro têm
+  por agora só as pontas;
 - `shapes.txt` via OSRM para os 40 sentidos;
 - `calendar.txt` regular + `calendar_dates.txt` com as excepções dos dias em que o serviço não existe.
 
 Validação MobilityData 9.0.1: **0 erros**; avisos esperados: `feed_expiration_date30_days`,
 `trip_coverage_not_active_for_next7_days`, `route_short_name_too_long` (32) e
-`stop_too_far_from_shape` (14, shape OSRM não passa pelo terminal).
+`stop_too_far_from_shape` (175, shape OSRM directo não passa nas paragens/terminais).
 
 ## Ficheiros
 

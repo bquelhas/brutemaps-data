@@ -72,7 +72,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
   feed oficial; sem relação com a empresa). 20 pares entre 18 cidades (Lisboa, Porto, Coimbra, Faro,
   Braga, Évora, Viseu, Vila Real, Albufeira, Portimão, Lagos, Setúbal, Leiria, Aveiro, Fátima,
   Viana do Castelo, Chaves, Bragança), 29 dez 2026 a 22 jan 2027, com paragens intermédias e horários
-  por troço na Lisboa–Porto/Coimbra (as restantes só com as pontas); agências Rede Expressos, RENEX e
+  por troço onde o site os dá (Lisboa–Porto e as novas ligações); agências Rede Expressos, RENEX e
   Mundial Turismo; `shapes` OSRM. Validação MobilityData 9.0.1: 0 erros (avisos de validade, nome curto
   e paragens longe do shape). Para actualizar: `cd gtfs/rede-expressos && python3 scrape.py` (Chrome
   com perfil persistente para passar o Cloudflare; `routes.json` define as ligações e `--from/--to` a
