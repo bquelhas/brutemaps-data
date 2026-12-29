@@ -72,6 +72,8 @@ NETWORKS = [
          url="https://bquelhas.github.io/brutemaps-data/gtfs/tuviana/tuviana.zip", trips=True),
     dict(id="beja", name="Urbanas de Beja", licence="recolha pessoal (CM Beja / urbanasbeja.pt)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/beja/beja.zip", trips=True),
+    dict(id="muv-viseu", name="MUV Viseu", licence="recolha pessoal (Câmara Municipal de Viseu / MUV)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/muv-viseu/muv-viseu.zip", trips=True),
     # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (10 pares entre 8 cidades).
     dict(id="rede-expressos", name="Rede Expressos", licence="recolha pessoal (site Rede Expressos)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip",
