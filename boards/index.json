@@ -244,6 +244,17 @@
    ]
   },
   {
+   "id": "trevo-evora",
+   "name": "Trevo Évora",
+   "licence": "recolha pessoal (site trevo.com.pt / Ubirider)",
+   "bbox": [
+    38.5343,
+    -7.9477,
+    38.6213,
+    -7.877
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
