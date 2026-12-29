@@ -2002,5 +2002,21 @@
     "zona": null,
     "fonte": "transitous",
     "nota": "URL e licença CC0-1.0 declaradas no config Transitous; NÃO confirmadas em página oficial do operador (amostra de URLs testada; bbox/subdivisão a derivar das paragens do GTFS). [HTTP 2026-12-29] URL não testada individualmente (amostra do host; padrão config Transitous)."
+  },
+  {
+    "id": "at-wienerlinien",
+    "nome": "Wiener Linien + WLB (Viena/Baixa Áustria)",
+    "pais": "at",
+    "pack": "at-wien",
+    "licenca": "CC-BY-4.0",
+    "url": "https://www.wienerlinien.at/ogd_realtime/doku/ogd/gtfs/gtfs.zip",
+    "zona": [
+      47.999502,
+      16.197774,
+      48.301111,
+      16.549402
+    ],
+    "fonte": "fonte oficial",
+    "nota": "GTFS oficial Wiener Linien + WLB, CC-BY-4.0 (confirmado na auditoria de 2026-12-29; 45 MB); MDB mdb-648 sem licença declarada."
   }
 ]
