@@ -1,0 +1,41 @@
+name: Horários por região da Europa (packs EU)
+on:
+  schedule: [{ cron: "0 5 * * 2" }]  # terça-feira, depois dos packs de Portugal (segunda)
+  workflow_dispatch: {}
+permissions: { contents: write, pages: write }
+concurrency: { group: packs-eu }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      # cache dos zips/ETag da Mobility Database entre semanas (máx. 10 GB do GitHub)
+      - uses: actions/cache@v4
+        with:
+          path: cache/packs-europa
+          key: packs-europa-${{ github.run_id }}
+          restore-keys: packs-europa-
+      # cada região que falhe fica com o pacote anterior; as outras publicam-se
+      - id: horarios
+        run: python3 build_packs_eu.py
+        continue-on-error: true
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add packs
+          git diff --cached --quiet || git commit -m "Horários Europa $(date -u +%F)"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash --quiet && git push --quiet; then exit 0; fi
+            sleep 20
+          done
+          exit 1
+      - name: Reconstruir o GitHub Pages
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true
+      - name: Avisar se alguma região ficou por atualizar
+        if: steps.horarios.outcome == 'failure'
+        run: exit 1

@@ -99,5 +99,7 @@ python3 build_packs_eu.py --limite 1 --de 20260112 --dias 27 --saida packs
 python3 build_packs_eu.py --catalogo /tmp/opencode/gtfs/catalog.csv --zips /caminho/zips --saida packs
 ```
 
+Actualização automática semanal: `.github/workflows/packs-eu.yml` (terça-feira, com cache dos zips em `cache/packs-europa/`).
+
 Testes rápidos, sem rede: `python3 -m py_compile build_packs.py build_packs_eu.py test_build_packs_eu.py`
 e `python3 test_build_packs_eu.py -v`.
