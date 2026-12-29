@@ -27,6 +27,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | TUViana (Viana do Castelo; 12 linhas, recolha pessoal do site/PDFs) | https://bquelhas.github.io/brutemaps-data/gtfs/tuviana/tuviana.zip | 2 mar 2026 – 1 mar 2027* |
 | Urbanas de Beja (6 circuitos, recolha pessoal do site/PDFs) | https://bquelhas.github.io/brutemaps-data/gtfs/beja/beja.zip | 15 dez 2025 – 31 dez 2027* |
 | MUV Viseu (24 linhas; recolha pessoal dos PDFs oficiais de dez 2026 + API) | https://bquelhas.github.io/brutemaps-data/gtfs/muv-viseu/muv-viseu.zip | 1 dez 2026 – 31 dez 2027* |
+| CIM Alto Minho (inter-regional + Caminha; 19 linhas; parcial; recolha pessoal de PDFs) | https://bquelhas.github.io/brutemaps-data/gtfs/cim-alto-minho/cim-alto-minho.zip | 29 dez 2026 – 31 dez 2027* |
 | AzoresBus — São Miguel (Açores; 56 linhas, recolha pessoal de PDFs; coordenadas aproximadas) | https://bquelhas.github.io/brutemaps-data/gtfs/azoresbus/azoresbus.zip | 29 dez 2026 – 31 dez 2027* |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
@@ -80,6 +81,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 - **TUViana:** recolha pessoal e não oficial dos horários públicos de Viana do Castelo (12 linhas; PDFs de 2 mar 2026 e horários especiais de 24/31 dez 2026), cruzados com o bundle JS de `transportesviana.pt`; coordenadas das paragens oficiais do site; sem shapes; MobilityData 9.0.1: 0 erros. Validade assumida até 1 mar 2027 (os PDFs não indicam fim).
 - **Urbanas de Beja:** recolha pessoal e não oficial dos 6 circuitos urbanos (1–4, 5A/5B) a partir do BFF público de `urbanasbeja.pt` (Ubirider) e dos PDFs da Câmara de Beja; 162 paragens, 197 viagens, 6 shapes oficiais; MobilityData 9.0.1: 0 erros, 0 avisos. Calendários reconstruídos por sondagem diária até 31 dez 2027; exclui circuitos rurais a pedido.
 - **MUV Viseu:** recolha pessoal e não oficial dos horários da Câmara Municipal de Viseu (PDFs em vigor a 1 dez 2026) + API de paragens/coordenadas do MUV; 24 rotas, 859 paragens, 489 viagens, 24 859 stop_times; 0 erros MobilityData (avisos de `shapes.txt` em falta, nomes em mixed case e contacto). Validade assumida até 31 dez 2027; algumas horas oficiais não-monótonas corrigidas e 19 paragens novas com coordenadas estimadas (documentado).
+- **CIM Alto Minho:** recolha pessoal e não oficial dos PDFs de `cim-altominho.pt/pt/transportes-publicos/` (101 PDFs arquivados); nesta primeira parte, rede inter-regional/intermunicipal completa (16 linhas) + Caminha (3 linhas) = 19 linhas, 84 paragens, 150 viagens, 0 erros MobilityData; faltam os restantes concelhos. Sem shapes; coordenadas OSM/Nominatim e feriados nacionais; período escolar aproximado.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.

@@ -1,0 +1,556 @@
+{
+  "Afife": {
+    "lat": 41.778594,
+    "lon": -8.860871,
+    "source": "manual/override",
+    "note": "centro da freguesia (Nominatim)"
+  },
+  "Agrup. Esc. Muralhas do Minho": {
+    "lat": 42.075777,
+    "lon": -8.489322,
+    "source": "manual/override",
+    "note": "APROXIMADO: assumido Escola Básica Deu-la-Deu Martins, Monção (OSM)"
+  },
+  "Albergaria": {
+    "lat": 42.0793724,
+    "lon": -8.3500062,
+    "source": "nominatim:Albergaria, Monção, Portugal",
+    "display_name": "Albergaria, Sá, Messegães, Valadares e Sá, Monção, Viana do Castelo, Portugal",
+    "type": "neighbourhood"
+  },
+  "Alvaredo": {
+    "lat": 42.0964774,
+    "lon": -8.3044275,
+    "source": "nominatim:Alvaredo, Melgaço, Portugal",
+    "display_name": "Alvaredo, Melgaço, Viana do Castelo, 4960-010, Portugal",
+    "type": "administrative"
+  },
+  "Arcos de Valdevez": {
+    "lat": 41.847198,
+    "lon": -8.417882,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim town)"
+  },
+  "Arcozelo": {
+    "lat": 41.769448,
+    "lon": -8.598564,
+    "source": "manual/override",
+    "note": "centro da freguesia (Nominatim town)"
+  },
+  "Argela": {
+    "lat": 41.8671641,
+    "lon": -8.7916363,
+    "source": "nominatim:Argela, Caminha, Portugal",
+    "display_name": "Argela, Caminha, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Arão": {
+    "lat": 42.0132043,
+    "lon": -8.6441666,
+    "source": "nominatim:Arão, Valença, Portugal",
+    "display_name": "Arão, Valença, Cristelo Covo e Arão, Valença, Viana do Castelo, 4930-002, Portugal",
+    "type": "village"
+  },
+  "Azevedo": {
+    "lat": 41.8422112,
+    "lon": -8.817162,
+    "source": "nominatim:Azevedo, Caminha, Portugal",
+    "display_name": "Azevedo, Venade e Azevedo, Caminha, Viana do Castelo, Portugal",
+    "type": "village"
+  },
+  "Balugães": {
+    "lat": 41.643208,
+    "lon": -8.6355897,
+    "source": "nominatim:Balugães, Barcelos, Portugal",
+    "display_name": "Balugães, Barcelos, Braga, Portugal",
+    "type": "administrative"
+  },
+  "Barbeita": {
+    "lat": 42.0684555,
+    "lon": -8.4107817,
+    "source": "nominatim:Barbeita, Monção, Portugal",
+    "display_name": "Barbeita, Monção, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Barroselas": {
+    "lat": 41.647197,
+    "lon": -8.701451,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim town)"
+  },
+  "Bela": {
+    "lat": 42.0669616,
+    "lon": -8.4281841,
+    "source": "nominatim:Bela, Monção, Portugal",
+    "display_name": "Bela, Monção, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Braga": {
+    "lat": 41.5510583,
+    "lon": -8.4280045,
+    "source": "nominatim:Braga, Portugal",
+    "display_name": "Braga, Portugal",
+    "type": "administrative"
+  },
+  "Bravães": {
+    "lat": 41.7976926,
+    "lon": -8.4509651,
+    "source": "nominatim:Bravães, Ponte da Barca, Portugal",
+    "display_name": "Bravães, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Bárrio": {
+    "lat": 41.84024,
+    "lon": -8.5700824,
+    "source": "nominatim:Bárrio, Ponte de Lima, Portugal",
+    "display_name": "Bárrio, Bárrio e Cepões, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "historic"
+  },
+  "C.C.T. Monção": {
+    "lat": 42.0764851,
+    "lon": -8.4894857,
+    "source": "nominatim:Terminal Rodoviário de Monção, Monção, Portugal",
+    "display_name": "Centro Coordenador de Transportes de Monção, Lugar da Veiga Velha, Monção, Viana do Castelo, 4950, Portugal",
+    "type": "bus_station"
+  },
+  "CCT Melgaço": {
+    "lat": 42.1098509,
+    "lon": -8.261607,
+    "source": "nominatim:Terminal Rodoviário de Melgaço, Melgaço, Portugal",
+    "display_name": "Central de Transportes, Rua de Galvão, Melgaço, Vila e Roussas, Melgaço, Viana do Castelo, 4960-513, Portugal",
+    "type": "bus_station"
+  },
+  "Caminha": {
+    "lat": 41.87576,
+    "lon": -8.838838,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim census)"
+  },
+  "Campos": {
+    "lat": 41.9711741,
+    "lon": -8.7057649,
+    "source": "nominatim:Campos, Vila Nova de Cerveira, Portugal",
+    "display_name": "Campos, Campos e Vila Meã, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "historic"
+  },
+  "Cardielos": {
+    "lat": 41.7130468,
+    "lon": -8.7391575,
+    "source": "nominatim:Cardielos, Viana do Castelo, Portugal",
+    "display_name": "Cardielos, Viana do Castelo, 4925-340, Portugal",
+    "type": "administrative"
+  },
+  "Carvoeiro": {
+    "lat": 41.6509991,
+    "lon": -8.6636379,
+    "source": "nominatim:Carvoeiro, Viana do Castelo, Portugal",
+    "display_name": "Carvoeiro, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Centro Saúde Monção": {
+    "lat": 42.0688822,
+    "lon": -8.4864254,
+    "source": "nominatim:Centro de Saúde de Monção, Monção, Portugal",
+    "display_name": "Centro de Saúde de Monção, Travessa das Barreiras, Pegadeira, Padrões, Mazedo, Monção, Viana do Castelo, 4950-277, Portugal",
+    "type": "clinic"
+  },
+  "Correlhã": {
+    "lat": 41.7469111,
+    "lon": -8.6114993,
+    "source": "nominatim:Correlhã, Ponte de Lima, Portugal",
+    "display_name": "Correlhã, Ponte de Lima, Viana do Castelo, 4990-306, Portugal",
+    "type": "administrative"
+  },
+  "Corvos": {
+    "lat": 41.68,
+    "lon": -8.507,
+    "source": "manual/override",
+    "note": "APROXIMADO: entre Prado e Freixo (Braga-Viana); lugar ausente do OSM/Nominatim"
+  },
+  "Coura Seixas": {
+    "lat": 41.8818,
+    "lon": -8.8225,
+    "source": "manual/override",
+    "note": "APROXIMADO: nó OSM 'Coura' junto a Seixas (Caminha)"
+  },
+  "Covas": {
+    "lat": 41.8853512,
+    "lon": -8.6941022,
+    "source": "nominatim:Covas, Vila Nova de Cerveira, Portugal",
+    "display_name": "Covas, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Cruzeiro": {
+    "lat": 41.8831,
+    "lon": -8.7993,
+    "source": "manual/override",
+    "note": "nó OSM 'Cruzeiro' em Vilar de Mouros/Caminha"
+  },
+  "Darque": {
+    "lat": 41.683106,
+    "lon": -8.796185,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim town)"
+  },
+  "Dedo": {
+    "lat": 41.691,
+    "lon": -8.742,
+    "source": "manual/override",
+    "note": "APROXIMADO: entre Geraz do Lima e Darque; lugar ausente do OSM/Nominatim"
+  },
+  "EBS Vale do Âncora": {
+    "lat": 41.8096046,
+    "lon": -8.8537665,
+    "source": "nominatim:Escola Básica e Secundária do Vale do Âncora, Vila Praia de Âncora, Portugal",
+    "display_name": "Escola Básica e Secundária do Vale do Âncora, 121, Rua Alexandre Herculano, Vila Praia de Âncora, Caminha, Viana do Castelo, 4910-457, Portugal",
+    "type": "school"
+  },
+  "Ferreira": {
+    "lat": 41.9305132,
+    "lon": -8.5932664,
+    "source": "nominatim:Ferreira, Paredes de Coura, Portugal",
+    "display_name": "Ferreira, Formariz e Ferreira, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "village"
+  },
+  "Fontoura - S. Miguel": {
+    "lat": 41.956145,
+    "lon": -8.6328706,
+    "source": "nominatim:Fontoura, Valença, Portugal",
+    "display_name": "Fontoura, Valença, Viana do Castelo, 4930-241, Portugal",
+    "type": "administrative"
+  },
+  "Freixo": {
+    "lat": 41.662,
+    "lon": -8.572,
+    "source": "manual/override",
+    "note": "APROXIMADO: entre Corvos e Balugães (Braga-Viana); lugar ausente do OSM/Nominatim"
+  },
+  "Friestas": {
+    "lat": 42.0447506,
+    "lon": -8.5679013,
+    "source": "nominatim:Friestas, Valença, Portugal",
+    "display_name": "Friestas, Valença, Viana do Castelo, 4930-290, Portugal",
+    "type": "administrative"
+  },
+  "Gandra": {
+    "lat": 42.0055903,
+    "lon": -8.6164853,
+    "source": "nominatim:Gandra, Valença, Portugal",
+    "display_name": "Gandra, Gandra e Taião, Valença, Viana do Castelo, 4930-325, Portugal",
+    "type": "village"
+  },
+  "Ganfei": {
+    "lat": 42.0445783,
+    "lon": -8.6117008,
+    "source": "nominatim:Ganfei, Valença, Portugal",
+    "display_name": "Ganfei, Valença, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Gondarém": {
+    "lat": 41.919981,
+    "lon": -8.76314,
+    "source": "manual/override",
+    "note": "paragem EN13 em Gondarém (OSM stop)"
+  },
+  "Lanhelas": {
+    "lat": 41.907897,
+    "lon": -8.7913359,
+    "source": "nominatim:Lanhelas, Caminha, Portugal",
+    "display_name": "Lanhelas, Caminha, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Lanheses": {
+    "lat": 41.7382855,
+    "lon": -8.6743377,
+    "source": "nominatim:Lanheses, Viana do Castelo, Portugal",
+    "display_name": "Lanheses, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Linhares": {
+    "lat": 41.9339535,
+    "lon": -8.6131099,
+    "source": "nominatim:Linhares, Paredes de Coura, Portugal",
+    "display_name": "Linhares, Cossourado e Linhares, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "historic"
+  },
+  "Loivo": {
+    "lat": 41.9300787,
+    "lon": -8.7404119,
+    "source": "nominatim:Loivo, Vila Nova de Cerveira, Portugal",
+    "display_name": "Loivo, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Melgaço": {
+    "lat": 42.113041,
+    "lon": -8.259342,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim town)"
+  },
+  "Moledo": {
+    "lat": 41.8475,
+    "lon": -8.8570387,
+    "source": "nominatim:Moledo, Caminha, Portugal",
+    "display_name": "Moledo, Moledo e Cristelo, Caminha, Viana do Castelo, 4910-253, Portugal",
+    "type": "village"
+  },
+  "Monção": {
+    "lat": 42.078702,
+    "lon": -8.48139,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim town)"
+  },
+  "Paredes de Coura": {
+    "lat": 41.913252,
+    "lon": -8.557262,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim census)"
+  },
+  "Penso": {
+    "lat": 42.079846,
+    "lon": -8.324161,
+    "source": "manual/override",
+    "note": "lugar (Nominatim hamlet)"
+  },
+  "Pereiro": {
+    "lat": 41.877,
+    "lon": -8.564,
+    "source": "manual/override",
+    "note": "APROXIMADO: entre Paredes de Coura e Bárrio; lugar ausente do OSM/Nominatim"
+  },
+  "Peso": {
+    "lat": 42.103836,
+    "lon": -8.286915,
+    "source": "manual/override",
+    "note": "Peso, Paderne (Melgaço)"
+  },
+  "Ponte da Barca": {
+    "lat": 41.807648,
+    "lon": -8.416428,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim town)"
+  },
+  "Ponte de Lima": {
+    "lat": 41.767502,
+    "lon": -8.583099,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim town)"
+  },
+  "Prado": {
+    "lat": 41.698327,
+    "lon": -8.443079,
+    "source": "manual/override",
+    "note": "lugar (Nominatim hamlet)"
+  },
+  "Reboreda": {
+    "lat": 41.9599882,
+    "lon": -8.7245088,
+    "source": "nominatim:Reboreda, Vila Nova de Cerveira, Portugal",
+    "display_name": "Reboreda, Reboreda e Nogueira, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "village"
+  },
+  "Refóios": {
+    "lat": 41.7933146,
+    "lon": -8.542976,
+    "source": "nominatim:Refóios do Lima, Ponte de Lima, Portugal",
+    "display_name": "Refóios do Lima, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Riba de Âncora": {
+    "lat": 41.8112515,
+    "lon": -8.8186725,
+    "source": "nominatim:Riba de Âncora, Caminha, Portugal",
+    "display_name": "Riba de Âncora, Caminha, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "S. Bento": {
+    "lat": 41.9320264,
+    "lon": -8.6292452,
+    "source": "nominatim:São Bento, Paredes de Coura, Portugal",
+    "display_name": "Travessa de São Bento, Linhares, Cossourado e Linhares, Paredes de Coura, Viana do Castelo, 4940-136, Portugal",
+    "type": "residential"
+  },
+  "S. Bento da Lagoa": {
+    "lat": 41.995223,
+    "lon": -8.662978,
+    "source": "manual/override",
+    "note": "Lagoa, São Pedro da Torre (Valença), aproximado"
+  },
+  "S. Bento da Porta Aberta": {
+    "lat": 41.931979,
+    "lon": -8.628866,
+    "source": "manual/override",
+    "note": "Igreja de São Bento da Porta Aberta, Linhares (Paredes de Coura)"
+  },
+  "S. M Geraz do Lima": {
+    "lat": 41.7013067,
+    "lon": -8.6639539,
+    "source": "nominatim:Geraz do Lima, Ponte de Lima, Portugal",
+    "display_name": "Escola Básica do 1º Ciclo de Santa Leocádia, Lugar da Ponte, Geraz do Lima (Santa Maria, Santa Leocádia e Moreira) e Deão, Viana do Castelo, 4905-558, Portugal",
+    "type": "school"
+  },
+  "S. Martinho": {
+    "lat": 41.78437,
+    "lon": -8.489063,
+    "source": "manual/override",
+    "note": "APROXIMADO: Rua Foral de São Martinho, Santa Cruz do Lima (Ponte de Lima)"
+  },
+  "S. Paio": {
+    "lat": 41.8431302,
+    "lon": -8.4054284,
+    "source": "nominatim:São Paio, Arcos de Valdevez, Portugal",
+    "display_name": "São Paio, Arcos de Valdevez (São Paio) e Giela, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "historic"
+  },
+  "S. Pedro Torre - Cruzamento": {
+    "lat": 41.9936275,
+    "lon": -8.666387,
+    "source": "nominatim:São Pedro da Torre, Valença, Portugal",
+    "display_name": "São Pedro da Torre, Rua da Estação, Poço, Chamosinhos, São Pedro da Torre, Valença, Viana do Castelo, 4930-512, Portugal",
+    "type": "stop"
+  },
+  "S. Pedro da Torre": {
+    "lat": 41.9936275,
+    "lon": -8.666387,
+    "source": "nominatim:São Pedro da Torre, Valença, Portugal",
+    "display_name": "São Pedro da Torre, Rua da Estação, Poço, Chamosinhos, São Pedro da Torre, Valença, Viana do Castelo, 4930-512, Portugal",
+    "type": "stop"
+  },
+  "Seixas": {
+    "lat": 41.8964324,
+    "lon": -8.8187697,
+    "source": "nominatim:Seixas, Caminha, Portugal",
+    "display_name": "Seixas, Caminha, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Sopo - Cima": {
+    "lat": 41.9069165,
+    "lon": -8.7368647,
+    "source": "nominatim:Sopo, Vila Nova de Cerveira, Portugal",
+    "display_name": "Sopo, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Sr.ª da Lapa": {
+    "lat": 41.8865,
+    "lon": -8.7965,
+    "source": "manual/override",
+    "note": "APROXIMADO: entre Vilar de Mouros e o Cruzeiro; sem ponto OSM inequívoco"
+  },
+  "Terminal Esc. Sec. Monção": {
+    "lat": 42.0709781,
+    "lon": -8.4867868,
+    "source": "nominatim:Escola Secundária de Monção, Monção, Portugal",
+    "display_name": "Escola Secundária de Monção, 375, Avenida da Porta do Sol, Oliveira, Mazedo e Cortes, Monção, Viana do Castelo, 4950-277, Portugal",
+    "type": "school"
+  },
+  "Távora": {
+    "lat": 41.8138422,
+    "lon": -8.46216,
+    "source": "nominatim:Távora, Arcos de Valdevez, Portugal",
+    "display_name": "Távora (Santa Maria), Távora (Santa Maria e São Vicente), Arcos de Valdevez, Viana do Castelo, 4970-527, Portugal",
+    "type": "village"
+  },
+  "Valadares": {
+    "lat": 42.077046,
+    "lon": -8.3596756,
+    "source": "nominatim:Valadares, Monção, Portugal",
+    "display_name": "Valadares, Messegães, Valadares e Sá, Monção, Viana do Castelo, 4950-840, Portugal",
+    "type": "village"
+  },
+  "Valença": {
+    "lat": 42.027503,
+    "lon": -8.64034,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim town)"
+  },
+  "Valença C.C.T.": {
+    "lat": 42.022558,
+    "lon": -8.642506,
+    "source": "manual/override",
+    "note": "Centro Coordenador de Transportes - Central de Camionagem (OSM bus_stop)"
+  },
+  "Valença CP": {
+    "lat": 42.024704,
+    "lon": -8.639295,
+    "source": "manual/override",
+    "note": "Estação ferroviária de Valença (OSM station)"
+  },
+  "Valença Terminal": {
+    "lat": 42.022558,
+    "lon": -8.642506,
+    "source": "manual/override",
+    "note": "assumido igual ao Centro Coordenador de Transportes de Valença"
+  },
+  "Valinha": {
+    "lat": 42.0724745,
+    "lon": -8.382865,
+    "source": "nominatim:Valinha, Monção, Portugal",
+    "display_name": "Valinha, Ceivães, Ceivães e Badim, Monção, Viana do Castelo, 4950-132, Portugal",
+    "type": "hamlet"
+  },
+  "Venade": {
+    "lat": 41.8603964,
+    "lon": -8.8095563,
+    "source": "nominatim:Venade, Caminha, Portugal",
+    "display_name": "Venade, Venade e Azevedo, Caminha, Viana do Castelo, 4910-354, Portugal",
+    "type": "village"
+  },
+  "Verdoejo": {
+    "lat": 42.0439658,
+    "lon": -8.5905247,
+    "source": "nominatim:Verdoejo, Valença, Portugal",
+    "display_name": "Verdoejo, Valença, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Viana do Castelo": {
+    "lat": 41.693513,
+    "lon": -8.828277,
+    "source": "manual/override",
+    "note": "centro da cidade (Nominatim city)"
+  },
+  "Vila Mea": {
+    "lat": 41.9775748,
+    "lon": -8.6844271,
+    "source": "nominatim:Vila Meã, Vila Nova de Cerveira, Portugal",
+    "display_name": "Vila Meã, Campos e Vila Meã, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "historic"
+  },
+  "Vila Nova de Cerveira": {
+    "lat": 41.940391,
+    "lon": -8.743607,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim census)"
+  },
+  "Vila Praia de Âncora": {
+    "lat": 41.813537,
+    "lon": -8.862468,
+    "source": "manual/override",
+    "note": "centro da vila (Nominatim town)"
+  },
+  "Vilar": {
+    "lat": 41.968479,
+    "lon": -8.627645,
+    "source": "manual/override",
+    "note": "Vilar, Cerdal (Valença), aproximado"
+  },
+  "Vilar de Mouros": {
+    "lat": 41.8887316,
+    "lon": -8.7909404,
+    "source": "nominatim:Vilar de Mouros, Caminha, Portugal",
+    "display_name": "Vilar de Mouros, Caminha, Viana do Castelo, Portugal",
+    "type": "administrative"
+  },
+  "Vilarelho": {
+    "lat": 41.8646734,
+    "lon": -8.8307122,
+    "source": "nominatim:Vilarelho, Caminha, Portugal",
+    "display_name": "Vilarelho, Caminha (Matriz) e Vilarelho, Caminha, Viana do Castelo, 4910-616, Portugal",
+    "type": "village"
+  },
+  "Âncora": {
+    "lat": 41.7959527,
+    "lon": -8.8510326,
+    "source": "nominatim:Âncora, Caminha, Portugal",
+    "display_name": "Âncora, Caminha, Viana do Castelo, Portugal",
+    "type": "administrative"
+  }
+}

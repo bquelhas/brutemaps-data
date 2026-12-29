@@ -1,0 +1,265 @@
+#!/usr/bin/env python3
+"""Build unofficial personal GTFS for CIM Alto Minho from transcribed PDF schedules."""
+import argparse, csv, datetime as dt, json, os, sys, zipfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import schedules
+
+START = dt.date(2026, 12, 29)
+END = dt.date(2027, 12, 31)
+START_S = START.strftime("%Y%m%d")
+END_S = END.strftime("%Y%m%d")
+
+# Portuguese national holidays within [START, END] (fixed + Easter 2027 = 28 Mar)
+HOLIDAYS = [
+    dt.date(2027, 1, 1),   # Ano Novo
+    dt.date(2027, 3, 26),  # Sexta-feira Santa
+    dt.date(2027, 3, 28),  # Domingo de Páscoa
+    dt.date(2027, 4, 25),  # Dia da Liberdade
+    dt.date(2027, 5, 1),   # Dia do Trabalhador
+    dt.date(2027, 6, 10),  # Dia de Portugal
+    dt.date(2027, 8, 15),  # Assunção de Nossa Senhora
+    dt.date(2027, 10, 5),  # Implantação da República
+    dt.date(2027, 11, 1),  # Todos os Santos
+    dt.date(2027, 12, 1),  # Restauração da Independência
+    dt.date(2027, 12, 8),  # Imaculada Conceição
+    dt.date(2027, 12, 25), # Natal
+]
+HOLIDAY_SET = set(HOLIDAYS)
+
+# Service patterns.  Each maps to weekday flags and a set of removed dates.
+SERVICE_DEFS = {
+    # calendar id: (mon,tue,wed,thu,fri,sat,sun)
+    "SVC_WEEKDAY": (1,1,1,1,1,0,0),
+    "SVC_WEEKDAY_NO_AUG": (1,1,1,1,1,0,0),
+    "SVC_WEEKDAY_SCHOOL": (1,1,1,1,1,0,0),
+    "SVC_WED_SCHOOL": (0,0,1,0,0,0,0),
+    "SVC_SAT": (0,0,0,0,0,1,0),
+    "SVC_DAILY": (1,1,1,1,1,1,1),
+    "SVC_WEEKDAY_INTER13": (1,1,1,1,1,0,0),
+    "SVC_SAT_INTER13": (0,0,0,0,0,1,0),
+}
+SERVICE_MAP = {
+    "weekday_no_holiday": "SVC_WEEKDAY",
+    "weekday_all_year": "SVC_WEEKDAY",
+    "weekday_no_august": "SVC_WEEKDAY_NO_AUG",
+    "weekday_school": "SVC_WEEKDAY_SCHOOL",
+    "wednesday_school": "SVC_WED_SCHOOL",
+    "saturday_no_holiday": "SVC_SAT",
+    "daily_all_year": "SVC_DAILY",
+}
+# INTER_13 needs route-specific services to carry the extra date exclusions.
+ROUTE_SERVICE_OVERRIDE = {
+    ("INTER_13", "SVC_WEEKDAY"): "SVC_WEEKDAY_INTER13",
+    ("INTER_13", "SVC_SAT"): "SVC_SAT_INTER13",
+}
+
+def daterange(a, b):
+    d = a
+    while d <= b:
+        yield d
+        d += dt.timedelta(days=1)
+
+def weekday_ok(flags, d):
+    # weekday(): Mon=0..Sun=6
+    return flags[d.weekday()] == 1
+
+def removed_dates_for(svc):
+    flags = SERVICE_DEFS[svc]
+    out = set()
+    for d in daterange(START, END):
+        if not weekday_ok(flags, d):
+            continue
+        remove = False
+        if svc != "SVC_DAILY":
+            if d in HOLIDAY_SET:
+                remove = True
+        if svc in ("SVC_WEEKDAY_SCHOOL", "SVC_WED_SCHOOL"):
+            if d.month in (7, 8):
+                remove = True
+        if svc == "SVC_WEEKDAY_NO_AUG":
+            if d.month == 8:
+                remove = True
+        if svc in ("SVC_WEEKDAY_INTER13", "SVC_SAT_INTER13"):
+            # Nota do PDF: não se realiza na 3.ª feira de Carnaval, 24 e 31 de dezembro
+            if d in {dt.date(2027, 2, 9), dt.date(2027, 12, 24), dt.date(2027, 12, 31)}:
+                remove = True
+        if remove:
+            out.add(d)
+    return sorted(out)
+
+def hhmm(t):
+    h, m = t.split(":")
+    return f"{int(h):02d}:{int(m):02d}:00"
+
+def canonical_stop(s):
+    return schedules.STOP_ALIASES.get(s, s)
+
+class FeedWriter:
+    def __init__(self, routes, name):
+        self.routes = routes
+        self.name = name
+        self.coords = json.load(open(os.path.join(ROOT, "data", "stops_coords.json"), encoding="utf-8"))
+
+    def write_files(self, outdir):
+        os.makedirs(outdir, exist_ok=True)
+        # Collect stops and operators
+        used_stops = set()
+        for r in self.routes:
+            for d in r["directions"]:
+                for ti, t in enumerate(d["trips"]):
+                    for s in d.get("partial_stops", {}).get(ti, d["stops"]):
+                        used_stops.add(canonical_stop(s))
+        all_stops = sorted(self.coords.keys())
+        stop_id = {s: f"STOP_{i+1:03d}" for i, s in enumerate(all_stops)}
+        operators = []
+        for r in self.routes:
+            if r["operator"] not in operators:
+                operators.append(r["operator"])
+        op_id = {o: f"OP_{i+1:02d}" for i, o in enumerate(operators)}
+
+        # agency.txt
+        with open(os.path.join(outdir, "agency.txt"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["agency_id", "agency_name", "agency_url", "agency_timezone", "agency_lang"])
+            for o in operators:
+                w.writerow([op_id[o], o, "https://www.cim-altominho.pt/pt/transportes-publicos/", "Europe/Lisbon", "pt"])
+
+        # stops.txt
+        with open(os.path.join(outdir, "stops.txt"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["stop_id", "stop_name", "stop_desc", "stop_lat", "stop_lon", "location_type"])
+            for s in all_stops:
+                if s not in used_stops:
+                    continue
+                c = self.coords[s]
+                desc = ""
+                note = c.get("note", "")
+                if "APROXIMADO" in note:
+                    desc = "Coordenadas aproximadas (geocodificação OSM/Nominatim): " + note
+                elif c.get("source", "").startswith("manual"):
+                    desc = note
+                w.writerow([stop_id[s], s, desc, f"{c['lat']:.6f}", f"{c['lon']:.6f}", 0])
+
+        # routes.txt
+        with open(os.path.join(outdir, "routes.txt"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["route_id", "agency_id", "route_short_name", "route_long_name", "route_desc", "route_type"])
+            for r in self.routes:
+                desc = f"Horário PDF v{r['version']} ({r['date']}); {r['notes']} Fonte: https://www.cim-altominho.pt/pt/transportes-publicos/"
+                w.writerow([r["id"], op_id[r["operator"]], r["short_name"], r["long_name"], desc, 3])
+
+        # trips.txt + stop_times.txt
+        trips_rows = []
+        st_rows = []
+        used_services = set()
+        for r in self.routes:
+            for di, d in enumerate(r["directions"]):
+                for ti, t in enumerate(d["trips"]):
+                    raw_svc = SERVICE_MAP[t["service"]]
+                    svc = ROUTE_SERVICE_OVERRIDE.get((r["id"], raw_svc), raw_svc)
+                    used_services.add(svc)
+                    trip_id = f"{r['id']}_{di+1}_{ti+1:02d}"
+                    trips_rows.append([trip_id, r["id"], svc, d["headsign"], di])
+                    stops = d.get("partial_stops", {}).get(ti, d["stops"])
+                    assert len(stops) == len(t["times"]), (r["id"], di, ti, stops, t["times"])
+                    for seq, (s, tm) in enumerate(zip(stops, t["times"]), start=1):
+                        cs = canonical_stop(s)
+                        assert cs in stop_id, (cs, s)
+                        st_rows.append([trip_id, hhmm(tm), hhmm(tm), stop_id[cs], seq, 1])
+        with open(os.path.join(outdir, "trips.txt"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["trip_id", "route_id", "service_id", "trip_headsign", "direction_id"])
+            w.writerows(trips_rows)
+        with open(os.path.join(outdir, "stop_times.txt"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["trip_id", "arrival_time", "departure_time", "stop_id", "stop_sequence", "timepoint"])
+            w.writerows(st_rows)
+
+        # calendar.txt
+        with open(os.path.join(outdir, "calendar.txt"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["service_id", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "start_date", "end_date"])
+            for svc in sorted(used_services):
+                flags = SERVICE_DEFS[svc]
+                w.writerow([svc, *flags, START_S, END_S])
+
+        # calendar_dates.txt
+        with open(os.path.join(outdir, "calendar_dates.txt"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["service_id", "date", "exception_type"])
+            for svc in sorted(used_services):
+                for d in removed_dates_for(svc):
+                    w.writerow([svc, d.strftime("%Y%m%d"), 2])
+
+        # feed_info.txt
+        with open(os.path.join(outdir, "feed_info.txt"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["feed_publisher_name", "feed_publisher_url", "feed_lang", "feed_start_date", "feed_end_date", "feed_version", "feed_contact_url"])
+            w.writerow([
+                "Recolha pessoal não oficial (horários públicos CIM Alto Minho)",
+                "https://www.cim-altominho.pt/pt/transportes-publicos/",
+                "pt", START_S, END_S, "2026-12-29",
+                "https://www.cim-altominho.pt/pt/transportes-publicos/",
+            ])
+
+        # attributions.txt
+        with open(os.path.join(outdir, "attributions.txt"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            w.writerow(["attribution_id", "agency_id", "organization_name", "is_producer", "is_operator", "is_authority", "attribution_url"])
+            w.writerow(["ATT_CIM", "", "CIM Alto Minho / Autoridade de Transportes do Alto Minho", 0, 0, 1,
+                        "https://www.cim-altominho.pt/pt/transportes-publicos/"])
+            for o in operators:
+                w.writerow([f"ATT_{op_id[o]}", op_id[o], o, 0, 1, 0,
+                            "https://www.cim-altominho.pt/pt/transportes-publicos/"])
+            if any(r["id"].startswith("CAMINHA_") for r in self.routes):
+                w.writerow(["ATT_MUN_CAMINHA", "", "Município de Caminha", 0, 0, 1,
+                            "https://www.cim-altominho.pt/pt/transportes-publicos/"])
+
+        stats = {
+            "feed": self.name,
+            "routes": len(self.routes),
+            "stops": len(used_stops),
+            "trips": len(trips_rows),
+            "stop_times": len(st_rows),
+            "services": sorted(used_services),
+            "operators": operators,
+        }
+        return stats
+
+def zip_dir(srcdir, zippath):
+    if os.path.exists(zippath):
+        os.remove(zippath)
+    with zipfile.ZipFile(zippath, "w", zipfile.ZIP_DEFLATED) as z:
+        for fn in sorted(os.listdir(srcdir)):
+            if fn.endswith(".txt"):
+                z.write(os.path.join(srcdir, fn), fn)
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--outdir", default=os.path.join(ROOT, "gtfs"))
+    args = ap.parse_args()
+    os.makedirs(args.outdir, exist_ok=True)
+    all_routes = schedules.ROUTES
+    inter = [r for r in all_routes if r["id"].startswith("INTER_")]
+    caminha = [r for r in all_routes if r["id"].startswith("CAMINHA_")]
+    sets = [
+        ("cim-alto-minho-inter", inter),
+        ("cim-alto-minho-caminha", caminha),
+        ("cim-alto-minho-inter-caminha", all_routes),
+    ]
+    summary = []
+    for name, routes in sets:
+        outdir = os.path.join(args.outdir, name)
+        fw = FeedWriter(routes, name)
+        stats = fw.write_files(outdir)
+        zp = os.path.join(args.outdir, name + ".zip")
+        zip_dir(outdir, zp)
+        stats["zip"] = zp
+        summary.append(stats)
+        print(json.dumps(stats, ensure_ascii=False))
+    json.dump(summary, open(os.path.join(args.outdir, "build_summary.json"), "w"), ensure_ascii=False, indent=2)
+
+if __name__ == "__main__":
+    main()
