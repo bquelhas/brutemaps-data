@@ -11,7 +11,7 @@ from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-START, END = '2026-12-29', '2027-01-22'
+START, END = '2026-12-29', '2027-03-31'
 ENDPOINTS = {
     'Lisboa (Sete Rios)': ('RE_LIS_SR', 38.7418596, -9.1660970),
     'Porto (Campanhã)': ('RE_POR_CA', 41.1517313, -8.5831745),

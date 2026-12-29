@@ -22,7 +22,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | CIM Região de Leiria / Rodoviária do Lis (rede regional, 141 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/cimrl/cimrl.zip | 7 nov 2026 – 31 dez 2027 |
 | Mobilis (Leiria urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/mobilis/mobilis.zip | 5 dez 2026 – 31 dez 2027 |
 | POMBUS (Pombal urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/pombus/pombus.zip | 7 ago 2026 – 31 jul 2027 |
-| Rede Expressos (Lisboa–Porto–Coimbra–Faro–Braga–Évora–Viseu–Albufeira–Portimão–Lagos–Setúbal–Leiria–Aveiro–Fátima–Viana do Castelo, Porto–Vila Real–Chaves–Bragança; 20 pares; recolha pessoal do site) | https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip | 29 dez 2026 – 22 jan 2027 |
+| Rede Expressos (Lisboa–Porto–Coimbra–Faro–Braga–Évora–Viseu–Albufeira–Portimão–Lagos–Setúbal–Leiria–Aveiro–Fátima–Viana do Castelo, Porto–Vila Real–Chaves–Bragança; 20 pares; recolha pessoal do site) | https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip | 29 dez 2026 – 31 mar 2027 |
 | Gipsyy (serviços próprios que tocam Portugal: Lisboa/Cascais/Setúbal/Évora ↔ Madrid e Porto/Aveiro/Viseu ↔ Madrid; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/gipsyy/gipsyy.zip | 29 dez 2026 – 31 mar 2027 |
 | TUViana (Viana do Castelo; 12 linhas, recolha pessoal do site/PDFs) | https://bquelhas.github.io/brutemaps-data/gtfs/tuviana/tuviana.zip | 2 mar 2026 – 1 mar 2027* |
 | Urbanas de Beja (6 circuitos, recolha pessoal do site/PDFs) | https://bquelhas.github.io/brutemaps-data/gtfs/beja/beja.zip | 15 dez 2025 – 31 dez 2027* |
@@ -85,7 +85,8 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 - **Rede Expressos:** recolha pessoal do site `rede-expressos.pt` (API de pesquisa do site, não é
   feed oficial; sem relação com a empresa). 20 pares entre 18 cidades (Lisboa, Porto, Coimbra, Faro,
   Braga, Évora, Viseu, Vila Real, Albufeira, Portimão, Lagos, Setúbal, Leiria, Aveiro, Fátima,
-  Viana do Castelo, Chaves, Bragança), 29 dez 2026 a 22 jan 2027, com paragens intermédias e horários
+  Viana do Castelo, Chaves, Bragança), 29 dez 2026 a 31 mar 2027 (o site não dá viagens a 31 mar;
+  algumas direções também não têm a 30 mar), com paragens intermédias e horários
   por troço onde o site os dá (Lisboa–Porto e as novas ligações); agências Rede Expressos, RENEX e
   Mundial Turismo; `shapes` OSRM. Validação MobilityData 9.0.1: 0 erros (avisos de validade, nome curto
   e paragens longe do shape). Para actualizar: `cd gtfs/rede-expressos && python3 scrape.py` (Chrome

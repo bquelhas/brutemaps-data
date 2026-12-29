@@ -5,7 +5,7 @@ Recolha pessoal do site `rede-expressos.pt` (API interna `one-way-for-selected-d
 
 ## Conteúdo do zip
 
-`rede-expressos.zip` — 1278 viagens, 70 rotas, 71 paragens, 3627 stop_times, 40 shapes, 29 dez 2026 – 22 jan 2027:
+`rede-expressos.zip` — 1300 viagens, 70 rotas, 71 paragens, 3671 stop_times, 40 shapes, 29 dez 2026 – 31 mar 2027 (o site não dá viagens a 31 mar; algumas direções também não têm a 30 mar):
 
 - **20 pares de cidades, nos dois sentidos:** Lisboa (Sete Rios) ↔ Porto (Campanhã),
   Lisboa ↔ Coimbra, Porto ↔ Coimbra, Lisboa ↔ Faro, Porto ↔ Faro, Lisboa ↔ Braga,
@@ -20,18 +20,20 @@ Recolha pessoal do site `rede-expressos.pt` (API interna `one-way-for-selected-d
   Lagos via Almada/Albufeira/Algarve, Lisboa–Leiria–Aveiro–Fátima, Lisboa–Viana do Castelo via
   Porto, Porto–Chaves via Guimarães/Vila Pouca de Aguiar, Porto–Bragança via Vila Real/Mirandela,
   etc.); Lisboa–Coimbra, Porto–Coimbra, Lisboa–Faro/Braga/Évora/Viseu e Porto–Braga/Faro têm
-  por agora só as pontas;
+  por agora só as pontas; nos horários novos de 23 jan–31 mar 2027 não foi recolhido
+  `one-way-itinerary`, pelo que essas viagens ficam com as pontas quando o padrão não estava
+  já em cache;
 - `shapes.txt` via OSRM para os 40 sentidos;
 - `calendar.txt` regular + `calendar_dates.txt` com as excepções dos dias em que o serviço não existe.
 
-Validação MobilityData 9.0.1: **0 erros**; avisos esperados: `feed_expiration_date30_days`,
+Validação MobilityData 9.0.1: **0 erros**; avisos esperados:
 `trip_coverage_not_active_for_next7_days`, `route_short_name_too_long` (32) e
 `stop_too_far_from_shape` (175, shape OSRM directo não passa nas paragens/terminais).
 
 ## Ficheiros
 
 - `routes.json` — a fonte das rotas: par de paragens, IDs do site (`Rel3`…), nomes, raw e shape;
-- `raw_<direção>.json` — respostas da pesquisa por dia (25 dias: 29 dez 2026 a 22 jan 2027);
+- `raw_<direção>.json` — respostas da pesquisa por dia (93 dias: 29 dez 2026 a 31 mar 2027);
 - `rede_itineraries.json` — `one-way-itinerary` (paragens/horas por troço, quando existem);
 - `osrm_<direção>.json` — geometria OSRM para `shapes.txt`;
 - `stop_coords.json` — cache Nominatim das paragens;
@@ -39,7 +41,7 @@ Validação MobilityData 9.0.1: **0 erros**; avisos esperados: `feed_expiration_
 - `scrape.py` — Chrome com sessão (perfil persistente em `~/.cache/rede-expressos-chrome` ou
   `REDE_PROFILE`) para passar o Cloudflare; completa datas em falta e no fim corre
   `build_gtfs.py`. Exemplos:
-  - `python3 scrape.py` — todas as rotas, janela 29 dez 2026..22 jan 2027;
+  - `python3 scrape.py` — todas as rotas, janela 29 dez 2026..31 mar 2027;
   - `python3 scrape.py --from 2027-01-23 --to 2027-03-31` — alargar a janela;
   - `python3 scrape.py --only lis_far,far_lis --no-itineraries --no-build` — só um par;
 - `query_test.py DATA ORIGEM DESTINO` — lista as viagens do zip para essa data.

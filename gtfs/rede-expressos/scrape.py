@@ -18,7 +18,7 @@ PROFILE = Path(os.environ.get('REDE_PROFILE') or (Path.home() / '.cache' / 'rede
 PORT = 9223
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 ROUTES = json.load(open(HERE / 'routes.json'))
-START, END = datetime.date(2026, 12, 29), datetime.date(2027, 1, 22)
+START, END = datetime.date(2026, 12, 29), datetime.date(2027, 3, 31)
 DELAY = 3.6
 
 SEARCH_JS = '''(async (from,to,date)=>{
