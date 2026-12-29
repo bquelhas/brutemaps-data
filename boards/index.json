@@ -387,6 +387,17 @@
    ]
   },
   {
+   "id": "rodoviaria-alentejo-restantes",
+   "name": "Rodoviária do Alentejo (restantes)",
+   "licence": "recolha pessoal (Rodoviária do Alentejo)",
+   "bbox": [
+    38.3354,
+    -8.2286,
+    39.0542,
+    -7.3459
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
