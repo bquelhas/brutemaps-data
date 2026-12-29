@@ -11,6 +11,14 @@ route_obj = {}
 for r in schedules.ROUTES:
     pdf_to_route[r["pdf"]] = r["id"]
     route_obj[r["id"]] = r
+muni_path = os.path.join(ROOT, "data", "municipal_routes.json")
+muni_skipped = {}
+if os.path.exists(muni_path):
+    mdata = json.load(open(muni_path, encoding="utf-8"))
+    for r in mdata.get("routes", []):
+        pdf_to_route[r["pdf"]] = r["id"]
+        route_obj[r["id"]] = r
+    muni_skipped = mdata.get("skipped", {})
 
 PAGE_NAMES = {
     "linhas-inter-regionais-e-intermunicipais": "Inter-regional / Intermunicipal (CIM Alto Minho)",
@@ -59,7 +67,7 @@ for x in m["pdfs"]:
         ro = route_obj[route]
         dirs = " / ".join(sorted({d["headsign"] for d in ro["directions"]}))
         svcs = sorted({t["service"] for d in ro["directions"] for t in d["trips"]})
-        svc_pt = "; ".join({
+        OLD_PT = {
             "weekday_no_holiday": "Seg-Sex excepto feriados",
             "weekday_all_year": "Seg-Sex todo o ano",
             "weekday_no_august": "Seg-Sex excepto agosto",
@@ -67,7 +75,32 @@ for x in m["pdfs"]:
             "wednesday_school": "Quarta-feira período escolar (aprox.)",
             "saturday_no_holiday": "Sábados excepto feriados",
             "daily_all_year": "Diário todo o ano (assumido)",
-        }.get(x, x) for x in svcs)
+        }
+        RULE_PT = {
+            "WD_SCHOOL": "Seg-Sex período escolar (aprox.)",
+            "WD_ALL_NOHOL": "Seg-Sex excepto feriados",
+            "WD_NO_AUG": "Seg-Sex excepto agosto",
+            "WD_NO_JULAUG": "Seg-Sex excepto julho/agosto",
+            "WD_OUT": "Seg-Sex fora do período escolar (aprox. jul-ago)",
+            "WD_CARNIVAL": "Seg-Sex excepto feriados/Carnaval/24 e 31 Dez",
+            "MWF_SCHOOL": "Seg/Qua/Sex período escolar",
+            "MWF_OUT": "Seg/Qua/Sex fora do período escolar",
+            "MWF_ALL": "Seg/Qua/Sex excepto feriados",
+            "MTTF_SCHOOL": "Seg/Ter/Qui/Sex período escolar",
+            "MTT_SCHOOL": "Seg/Ter/Qui período escolar",
+            "MON_WED_ALL": "Seg/Qua excepto feriados",
+            "MON_WED_OUT": "Seg/Qua fora do período escolar",
+            "WED_SCHOOL": "Quarta período escolar",
+            "WED_OUT": "Quarta fora do período escolar",
+            "WED_ALL": "Quartas excepto feriados",
+            "SAT_ALL_NOHOL": "Sábados excepto feriados",
+            "DAILY_ALL": "Diário todo o ano",
+        }
+        def svc_label(x):
+            if x in OLD_PT: return OLD_PT[x]
+            if x in RULE_PT: return RULE_PT[x]
+            return " + ".join(RULE_PT.get(k, k) for k in x.split("+"))
+        svc_pt = "; ".join(svc_label(x) for x in svcs)
         directions = dirs
         service_days = svc_pt
     elif status.startswith("arquivado"):
@@ -85,6 +118,13 @@ for x in m["pdfs"]:
                     hits.append(l)
         directions = "ver tabela do PDF (ida/volta)"
         service_days = " | ".join(hits[:4]) if hits else "não extraído (pendente)"
+    base_pdf = "pdf/" + base
+    if base in muni_skipped or base_pdf in muni_skipped:
+        status = "parcial_nao_convertido"
+        note = muni_skipped.get(base, muni_skipped.get(base_pdf))
+    if base_pdf.endswith("escola_de_barroselas.pdf") or base_pdf.endswith("escola_de_castelo_do_neiva.pdf") or base_pdf.endswith("escola_de_monte_da_ola.pdf"):
+        status = "convertido_parcial"
+        note = (note + " " if note else "") + "Viagens de ida para a escola convertidas; as horas de 'Saídas Escola' não indicam destino/paragens/hora de chegada e não foram modeladas."
     rows.append({
         "file": fn,
         "page": page,
@@ -116,4 +156,4 @@ for r in rows:
     by[r["network_or_municipality"]][r["status"]] += 1
 for k in sorted(by):
     print(f"{k:45s}", dict(by[k]), "total", sum(by[k].values()))
-print("routes with PDFs:", len(pdf_to_route), "unique routes:", len(schedules.ROUTES))
+print("routes with PDFs:", len(pdf_to_route), "unique routes:", len(route_obj))

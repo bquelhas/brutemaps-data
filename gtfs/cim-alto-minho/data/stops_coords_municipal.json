@@ -1,0 +1,3071 @@
+{
+  "MUNI:arcos-de-valdevez:Aboim": {
+    "lat": 41.9237483,
+    "lon": -8.456035,
+    "source": "nominatim:Aboim, Arcos de Valdevez, Portugal",
+    "display_name": "Aboim das Choças, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Aboim",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Aguiã": {
+    "lat": 41.8845639,
+    "lon": -8.4433445,
+    "source": "nominatim:Aguiã, Arcos de Valdevez, Portugal",
+    "display_name": "Aguiã, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Aguiã",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Borralhões": {
+    "lat": 41.83552376666667,
+    "lon": -8.3837266,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:arcos-de-valdevez:Vale / MUNI:arcos-de-valdevez:Paçô).",
+    "municipality": "arcos-de-valdevez",
+    "label": "Borralhões"
+  },
+  "MUNI:arcos-de-valdevez:CCT Arcos de Valdevez": {
+    "lat": 41.8464924,
+    "lon": -8.4206738,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:arcos-de-valdevez:Mercado Arcos).",
+    "municipality": "arcos-de-valdevez",
+    "label": "CCT Arcos de Valdevez"
+  },
+  "MUNI:arcos-de-valdevez:Cabreiro": {
+    "lat": 41.9327534,
+    "lon": -8.4151051,
+    "source": "nominatim:Cabreiro, Arcos de Valdevez, Portugal",
+    "display_name": "Cabreiro, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Cabreiro",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Campos de Sá": {
+    "lat": 41.825604,
+    "lon": -8.379221,
+    "source": "nominatim:Campos de Sá, Arcos de Valdevez, Portugal",
+    "display_name": "Campos de Sá, São Jorge e Ermelo, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "arcos-de-valdevez",
+    "label": "Campos de Sá",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Couto": {
+    "lat": 41.874892,
+    "lon": -8.4084898,
+    "source": "nominatim:Couto, Arcos de Valdevez, Portugal",
+    "display_name": "Couto, Arcos de Valdevez, Viana do Castelo, 4970-130, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Couto",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Eiras": {
+    "lat": 41.9304669,
+    "lon": -8.4734638,
+    "source": "nominatim:Eiras, Arcos de Valdevez, Portugal",
+    "display_name": "Eiras, Eiras e Mei, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "arcos-de-valdevez",
+    "label": "Eiras",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Escolas Távora": {
+    "lat": 41.847198,
+    "lon": -8.417882,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (Arcos de Valdevez).",
+    "municipality": "arcos-de-valdevez",
+    "label": "Escolas Távora"
+  },
+  "MUNI:arcos-de-valdevez:Extremo": {
+    "lat": 41.9620744,
+    "lon": -8.4683747,
+    "source": "nominatim:Extremo, Arcos de Valdevez, Portugal",
+    "display_name": "Extremo, Portela e Extremo, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "arcos-de-valdevez",
+    "label": "Extremo",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Fenteira": {
+    "lat": 41.8536816,
+    "lon": -8.2892237,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:arcos-de-valdevez:Mosteiro).",
+    "municipality": "arcos-de-valdevez",
+    "label": "Fenteira"
+  },
+  "MUNI:arcos-de-valdevez:Gondoriz": {
+    "lat": 41.905206,
+    "lon": -8.4075995,
+    "source": "nominatim:Gondoriz, Arcos de Valdevez, Portugal",
+    "display_name": "Gondoriz, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Gondoriz",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Grade": {
+    "lat": 41.8728476,
+    "lon": -8.3702026,
+    "source": "nominatim:Grade, Arcos de Valdevez, Portugal",
+    "display_name": "Grade, Grade e Carralcova, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "arcos-de-valdevez",
+    "label": "Grade",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Gração": {
+    "lat": 41.8263114,
+    "lon": -8.3350916,
+    "source": "nominatim:Gração, Arcos de Valdevez, Portugal",
+    "display_name": "Gração, São Jorge, São Jorge e Ermelo, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "arcos-de-valdevez",
+    "label": "Gração",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Igreja de S. Jorge": {
+    "lat": 41.8536816,
+    "lon": -8.2892237,
+    "source": "nominatim:Igreja de S. Jorge, Arcos de Valdevez, Portugal",
+    "display_name": "Mosteiro de Ermelo, EM 530, Felgueira, Ermelo, São Jorge e Ermelo, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "place_of_worship",
+    "municipality": "arcos-de-valdevez",
+    "label": "Igreja de S. Jorge",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Largo da Feira": {
+    "lat": 41.8464924,
+    "lon": -8.4206738,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:arcos-de-valdevez:Mercado Arcos).",
+    "municipality": "arcos-de-valdevez",
+    "label": "Largo da Feira"
+  },
+  "MUNI:arcos-de-valdevez:Loureda": {
+    "lat": 41.9352408,
+    "lon": -8.4386757,
+    "source": "nominatim:Loureda, Arcos de Valdevez, Portugal",
+    "display_name": "Loureda, Alvora e Loureda, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "arcos-de-valdevez",
+    "label": "Loureda",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Mercado Arcos": {
+    "lat": 41.8464924,
+    "lon": -8.4206738,
+    "source": "nominatim:Mercado Arcos, Arcos de Valdevez, Portugal",
+    "display_name": "Mercado Municipal de Arcos de Valdevez, Rua Soares Pereira, Salvador, Arcos de Valdevez (Salvador), Vila Fonche e Parada, Arcos de Valdevez, Viana do Castelo, 4970-465, Portugal",
+    "type": "marketplace",
+    "municipality": "arcos-de-valdevez",
+    "label": "Mercado Arcos",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Monte Redondo": {
+    "lat": 41.8365439,
+    "lon": -8.4515321,
+    "source": "nominatim:Monte Redondo, Arcos de Valdevez, Portugal",
+    "display_name": "Monte Redondo, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Monte Redondo",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Morelhões": {
+    "lat": 41.83254903333333,
+    "lon": -8.3977917,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:arcos-de-valdevez:Vale / MUNI:arcos-de-valdevez:Paçô).",
+    "municipality": "arcos-de-valdevez",
+    "label": "Morelhões"
+  },
+  "MUNI:arcos-de-valdevez:Mosteiro": {
+    "lat": 41.8536816,
+    "lon": -8.2892237,
+    "source": "nominatim:Mosteiro, Arcos de Valdevez, Portugal",
+    "display_name": "Mosteiro de Ermelo, EM 530, Felgueira, Ermelo, São Jorge e Ermelo, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "place_of_worship",
+    "municipality": "arcos-de-valdevez",
+    "label": "Mosteiro",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Oliveira": {
+    "lat": 41.824957,
+    "lon": -8.3944689,
+    "source": "nominatim:Oliveira, Arcos de Valdevez, Portugal",
+    "display_name": "Oliveira, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Oliveira",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Padroso": {
+    "lat": 41.9418847,
+    "lon": -8.490082,
+    "source": "nominatim:Padroso, Arcos de Valdevez, Portugal",
+    "display_name": "Padroso, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Padroso",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Paradela": {
+    "lat": 41.9437008,
+    "lon": -8.4375035,
+    "source": "nominatim:Paradela, Arcos de Valdevez, Portugal",
+    "display_name": "Paradela, Alvora, Alvora e Loureda, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "arcos-de-valdevez",
+    "label": "Paradela",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Paçô": {
+    "lat": 41.8295743,
+    "lon": -8.4118568,
+    "source": "nominatim:Paçô, Arcos de Valdevez, Portugal",
+    "display_name": "Paçô, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Paçô",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Pogido": {
+    "lat": 41.883397,
+    "lon": -8.4269429,
+    "source": "nominatim:Pogido, Arcos de Valdevez, Portugal",
+    "display_name": "Pogido, Gondoriz, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "arcos-de-valdevez",
+    "label": "Pogido",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Portela de Alvite": {
+    "lat": 41.9808379,
+    "lon": -8.3754587,
+    "source": "nominatim:Portela de Alvite, Arcos de Valdevez, Portugal",
+    "display_name": "Portela de Alvite, Sistelo, Arcos de Valdevez, Viana do Castelo, 4970-645, Portugal",
+    "type": "hamlet",
+    "municipality": "arcos-de-valdevez",
+    "label": "Portela de Alvite",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Portela do Mezio": {
+    "lat": 41.88384725,
+    "lon": -8.3165063,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:arcos-de-valdevez:Soajo / MUNI:arcos-de-valdevez:Grade).",
+    "municipality": "arcos-de-valdevez",
+    "label": "Portela do Mezio"
+  },
+  "MUNI:arcos-de-valdevez:Redondelo": {
+    "lat": 41.8252805,
+    "lon": -8.38684495,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:arcos-de-valdevez:Campos de Sá / MUNI:arcos-de-valdevez:Oliveira).",
+    "municipality": "arcos-de-valdevez",
+    "label": "Redondelo"
+  },
+  "MUNI:arcos-de-valdevez:Rio Frio": {
+    "lat": 41.8593809,
+    "lon": -8.4742031,
+    "source": "nominatim:Rio Frio, Arcos de Valdevez, Portugal",
+    "display_name": "Rio Frio, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Rio Frio",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Sabadim": {
+    "lat": 41.907053,
+    "lon": -8.4581156,
+    "source": "nominatim:Sabadim, Arcos de Valdevez, Portugal",
+    "display_name": "Sabadim, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Sabadim",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Senharei": {
+    "lat": 41.8926895,
+    "lon": -8.4711589,
+    "source": "nominatim:Senharei, Arcos de Valdevez, Portugal",
+    "display_name": "Senharei, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Senharei",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Sistelo": {
+    "lat": 41.9732402,
+    "lon": -8.3741474,
+    "source": "nominatim:Sistelo, Arcos de Valdevez, Portugal",
+    "display_name": "Sistelo, Arcos de Valdevez, Viana do Castelo, 4970-645, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Sistelo",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Soajo": {
+    "lat": 41.8948469,
+    "lon": -8.26281,
+    "source": "nominatim:Soajo, Arcos de Valdevez, Portugal",
+    "display_name": "Soajo, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Soajo",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Stª. Cristina": {
+    "lat": 41.8253325,
+    "lon": -8.4924707,
+    "source": "nominatim:Stª. Cristina, Arcos de Valdevez, Portugal",
+    "display_name": "Padreiro (Salvador e Santa Cristina), Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Stª. Cristina",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Sá": {
+    "lat": 41.926771,
+    "lon": -8.4276029,
+    "source": "nominatim:Sá, Arcos de Valdevez, Portugal",
+    "display_name": "Sá, Vilela, São Cosme e São Damião e Sá, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "arcos-de-valdevez",
+    "label": "Sá",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:São Jorge": {
+    "lat": 41.8240265,
+    "lon": -8.3570955,
+    "source": "nominatim:São Jorge, Arcos de Valdevez, Portugal",
+    "display_name": "São Jorge, São Jorge e Ermelo, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "arcos-de-valdevez",
+    "label": "São Jorge",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:São Mamede": {
+    "lat": 41.8883172,
+    "lon": -8.4812308,
+    "source": "nominatim:São Mamede, Arcos de Valdevez, Portugal",
+    "display_name": "São Mamede, Senharei, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "arcos-de-valdevez",
+    "label": "São Mamede",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Travassos": {
+    "lat": 41.8180564,
+    "lon": -8.3975029,
+    "source": "nominatim:Travassos, Arcos de Valdevez, Portugal",
+    "display_name": "Travassos, Oliveira, Arcos de Valdevez, Viana do Castelo, 4970-241, Portugal",
+    "type": "hamlet",
+    "municipality": "arcos-de-valdevez",
+    "label": "Travassos",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Vale": {
+    "lat": 41.8384985,
+    "lon": -8.3696615,
+    "source": "nominatim:Vale, Arcos de Valdevez, Portugal",
+    "display_name": "Vale, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Vale",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Vilar": {
+    "lat": 41.9362387,
+    "lon": -8.401936,
+    "source": "nominatim:Vilar, Arcos de Valdevez, Portugal",
+    "display_name": "Vilar, Cabreiro, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "arcos-de-valdevez",
+    "label": "Vilar",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Vilarinho de Souto": {
+    "lat": 41.8297395,
+    "lon": -8.3101304,
+    "source": "nominatim:Vilarinho de Souto, Arcos de Valdevez, Portugal",
+    "display_name": "Área de Lazer de Vilarinho de Souto, Ecovia Laranja do Rio Lima, Felgueira, Ermelo, São Jorge e Ermelo, Arcos de Valdevez, Viana do Castelo, 4980-312, Portugal",
+    "type": "rest_area",
+    "municipality": "arcos-de-valdevez",
+    "label": "Vilarinho de Souto",
+    "match_muni_name": true
+  },
+  "MUNI:arcos-de-valdevez:Zona Ind. Paçô": {
+    "lat": 41.82726565,
+    "lon": -8.403162850000001,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:arcos-de-valdevez:Oliveira / MUNI:arcos-de-valdevez:Paçô).",
+    "municipality": "arcos-de-valdevez",
+    "label": "Zona Ind. Paçô"
+  },
+  "MUNI:melgaco:Castro Laboreiro": {
+    "lat": 42.0305322,
+    "lon": -8.1593375,
+    "source": "nominatim:Castro Laboreiro, Melgaço, Portugal",
+    "display_name": "Castro Laboreiro, Castro Laboreiro e Lamas de Mouro, Melgaço, Viana do Castelo, 4960-035, Portugal",
+    "type": "town",
+    "municipality": "melgaco",
+    "label": "Castro Laboreiro",
+    "match_muni_name": true
+  },
+  "MUNI:melgaco:S. Gregório": {
+    "lat": 42.141178,
+    "lon": -8.1968025,
+    "source": "nominatim:S. Gregório, Melgaço, Portugal",
+    "display_name": "São Gregório, Cristoval, Melgaço, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "melgaco",
+    "label": "S. Gregório",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Abedim": {
+    "lat": 41.986155,
+    "lon": -8.5041773,
+    "source": "nominatim:Abedim, Monção, Portugal",
+    "display_name": "Abedim, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Abedim",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Alderiz": {
+    "lat": 42.0297448,
+    "lon": -8.5065974,
+    "source": "nominatim:Alderiz, Monção, Portugal",
+    "display_name": "Alderiz, Pias, Monção, Viana do Castelo, 4950-614, Portugal",
+    "type": "hamlet",
+    "municipality": "moncao",
+    "label": "Alderiz",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Anhões": {
+    "lat": 41.9941148,
+    "lon": -8.4374465,
+    "source": "nominatim:Anhões, Monção, Portugal",
+    "display_name": "Anhões, Anhões e Luzio, Monção, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "moncao",
+    "label": "Anhões",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Barbeita (Tarendo)": {
+    "lat": 42.0684555,
+    "lon": -8.4107817,
+    "source": "nominatim:Barbeita, Monção, Portugal",
+    "display_name": "Barbeita, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Barbeita (Tarendo)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Bela (Cruz.)": {
+    "lat": 42.0669616,
+    "lon": -8.4281841,
+    "source": "nominatim:Bela, Monção, Portugal",
+    "display_name": "Bela, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Bela (Cruz.)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Cambeses": {
+    "lat": 42.0411536,
+    "lon": -8.4726373,
+    "source": "nominatim:Cambeses, Monção, Portugal",
+    "display_name": "Cambeses, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Cambeses",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Cavenca": {
+    "lat": 42.0299263,
+    "lon": -8.3096536,
+    "source": "nominatim:Cavenca, Monção, Portugal",
+    "display_name": "Cavenca, Riba de Mouro, Monção, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "moncao",
+    "label": "Cavenca",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Cortes (Bouças)": {
+    "lat": 42.0723201,
+    "lon": -8.5170021,
+    "source": "nominatim:Cortes (Bouças), Monção, Portugal",
+    "display_name": "Jardim de Infância de Cortes, Ecopista do Minho, Carriça, Barca, Cortes, Mazedo e Cortes, Monção, Viana do Castelo, 4950-852, Portugal",
+    "type": "kindergarten",
+    "municipality": "moncao",
+    "label": "Cortes (Bouças)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Cortes (Cruz.)": {
+    "lat": 42.0701828,
+    "lon": -8.5137925,
+    "source": "nominatim:Cortes, Monção, Portugal",
+    "display_name": "Cortes, Mazedo e Cortes, Monção, Viana do Castelo, 4950-298, Portugal",
+    "type": "village",
+    "municipality": "moncao",
+    "label": "Cortes (Cruz.)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Extremo": {
+    "lat": 41.986155,
+    "lon": -8.5041773,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:moncao:Abedim).",
+    "municipality": "moncao",
+    "label": "Extremo"
+  },
+  "MUNI:moncao:Guimiol": {
+    "lat": 42.0250591,
+    "lon": -8.47127275,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:moncao:Santo André / MUNI:moncao:Longos Vales).",
+    "municipality": "moncao",
+    "label": "Guimiol"
+  },
+  "MUNI:moncao:Lapela (Cruz)": {
+    "lat": 42.0540729,
+    "lon": -8.5360295,
+    "source": "nominatim:Lapela, Monção, Portugal",
+    "display_name": "Lapela, Troporiz e Lapela, Monção, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "moncao",
+    "label": "Lapela (Cruz)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Lara": {
+    "lat": 42.0419419,
+    "lon": -8.5295106,
+    "source": "nominatim:Lara, Monção, Portugal",
+    "display_name": "Lara, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Lara",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Leiradelo": {
+    "lat": 41.982478,
+    "lon": -8.4620655,
+    "source": "nominatim:Leiradelo, Monção, Portugal",
+    "display_name": "Leiradelo, Luzio, Anhões e Luzio, Monção, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "moncao",
+    "label": "Leiradelo",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Longos Vales": {
+    "lat": 42.0496148,
+    "lon": -8.4404588,
+    "source": "nominatim:Longos Vales, Monção, Portugal",
+    "display_name": "Longos Vales, Monção, Viana do Castelo, 4950-220, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Longos Vales",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Mazedo": {
+    "lat": 42.0571577,
+    "lon": -8.4901852,
+    "source": "nominatim:Mazedo, Monção, Portugal",
+    "display_name": "Mazedo, Mazedo e Cortes, Monção, Viana do Castelo, 4950-288, Portugal",
+    "type": "village",
+    "municipality": "moncao",
+    "label": "Mazedo",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Mazedo (Cruzeiro)": {
+    "lat": 42.0571577,
+    "lon": -8.4901852,
+    "source": "nominatim:Mazedo, Monção, Portugal",
+    "display_name": "Mazedo, Mazedo e Cortes, Monção, Viana do Castelo, 4950-288, Portugal",
+    "type": "village",
+    "municipality": "moncao",
+    "label": "Mazedo (Cruzeiro)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Merufe": {
+    "lat": 42.0297394,
+    "lon": -8.3967117,
+    "source": "nominatim:Merufe, Monção, Portugal",
+    "display_name": "Merufe, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Merufe",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Merufe (Mosteiro)": {
+    "lat": 42.0312491,
+    "lon": -8.3939211,
+    "source": "nominatim:Merufe (Mosteiro), Monção, Portugal",
+    "display_name": "Padaria Merufe, EM 304, Nogueira, Guimil, Merufe, Monção, Viana do Castelo, Portugal",
+    "type": "bakery",
+    "municipality": "moncao",
+    "label": "Merufe (Mosteiro)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Milagres": {
+    "lat": 42.0467536,
+    "lon": -8.470773,
+    "source": "nominatim:Milagres, Monção, Portugal",
+    "display_name": "Milagres, Cambeses, Monção, Viana do Castelo, 4950-104, Portugal",
+    "type": "hamlet",
+    "municipality": "moncao",
+    "label": "Milagres",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Monte do Santo": {
+    "lat": 42.03445585,
+    "lon": -8.3195741,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:moncao:Cavenca / MUNI:moncao:Riba de Mouro).",
+    "municipality": "moncao",
+    "label": "Milagres"
+  },
+  "MUNI:moncao:Moreira": {
+    "lat": 42.0234185,
+    "lon": -8.4853967,
+    "source": "nominatim:Moreira, Monção, Portugal",
+    "display_name": "Moreira, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Moreira",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Pias": {
+    "lat": 42.0211452,
+    "lon": -8.5079393,
+    "source": "nominatim:Pias, Monção, Portugal",
+    "display_name": "Pias, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Pias",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Pinheiros": {
+    "lat": 42.0389394,
+    "lon": -8.5022274,
+    "source": "nominatim:Pinheiros, Monção, Portugal",
+    "display_name": "Pinheiros, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Pinheiros",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Pisado": {
+    "lat": 41.988296399999996,
+    "lon": -8.449756,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:moncao:Leiradelo / MUNI:moncao:Anhões).",
+    "municipality": "moncao",
+    "label": "Pisado"
+  },
+  "MUNI:moncao:Podame": {
+    "lat": 42.0420535,
+    "lon": -8.369954,
+    "source": "nominatim:Podame, Monção, Portugal",
+    "display_name": "Podame, Monção, Viana do Castelo, 4950-670, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Podame",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Ponte da Naia": {
+    "lat": 42.0044363,
+    "lon": -8.493316,
+    "source": "nominatim:Ponte da Naia, Monção, Portugal",
+    "display_name": "Ponte da Naia, Santo André, Barroças e Taias, Monção, Viana do Castelo, Portugal",
+    "type": "neighbourhood",
+    "municipality": "moncao",
+    "label": "Ponte da Naia",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Portela de Alvite": {
+    "lat": 42.0297394,
+    "lon": -8.3967117,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:moncao:Merufe).",
+    "municipality": "moncao",
+    "label": "Portela de Alvite"
+  },
+  "MUNI:moncao:Pretos": {
+    "lat": 42.0385821,
+    "lon": -8.3962771,
+    "source": "nominatim:Pretos, Monção, Portugal",
+    "display_name": "Pretos, Merufe, Monção, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "moncao",
+    "label": "Pretos",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Riba de Mouro": {
+    "lat": 42.0389854,
+    "lon": -8.3294946,
+    "source": "nominatim:Riba de Mouro, Monção, Portugal",
+    "display_name": "Riba de Mouro, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Riba de Mouro",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:S. Marinha (Mosteiro)": {
+    "lat": 42.002169,
+    "lon": -8.3501015,
+    "source": "nominatim:S. Marinha, Monção, Portugal",
+    "display_name": "Santa Marinha, Tangil, Monção, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "moncao",
+    "label": "S. Marinha (Mosteiro)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:S. Martinho Parada": {
+    "lat": 42.0136458,
+    "lon": -8.4465354,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:moncao:Anhões / MUNI:moncao:Sago).",
+    "municipality": "moncao",
+    "label": "S. Martinho Parada"
+  },
+  "MUNI:moncao:Sago": {
+    "lat": 42.0331768,
+    "lon": -8.4556243,
+    "source": "nominatim:Sago, Monção, Portugal",
+    "display_name": "Sago, Sago, Lordelo e Parada, Monção, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "moncao",
+    "label": "Sago",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Sagude": {
+    "lat": 42.057264,
+    "lon": -8.376409500000001,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (Valinha / MUNI:moncao:Podame).",
+    "municipality": "moncao",
+    "label": "Sagude"
+  },
+  "MUNI:moncao:Salgueiro": {
+    "lat": 42.0294103,
+    "lon": -8.3883461,
+    "source": "nominatim:Salgueiro, Monção, Portugal",
+    "display_name": "Salgueiro, Senra, Merufe, Monção, Viana do Castelo, 4950-670, Portugal",
+    "type": "neighbourhood",
+    "municipality": "moncao",
+    "label": "Salgueiro",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Santo André": {
+    "lat": 42.0005034,
+    "lon": -8.5020867,
+    "source": "nominatim:Santo André, Monção, Portugal",
+    "display_name": "Santo André, Barroças e Taias, Monção, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "moncao",
+    "label": "Santo André",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Tangil": {
+    "lat": 42.022956,
+    "lon": -8.364877,
+    "source": "nominatim:Tangil, Monção, Portugal",
+    "display_name": "Tangil, Monção, Viana do Castelo, 4950-770, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Tangil",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Tangil (Cruzeiro)": {
+    "lat": 42.0213142,
+    "lon": -8.3642499,
+    "source": "nominatim:Tangil (Cruzeiro), Monção, Portugal",
+    "display_name": "Igreja Paroquial do Divino Salvador de Tangil, Rua Coronel Arnaldo Gomes, Pedral, Vilar, Tangil, Monção, Viana do Castelo, 4950-770, Portugal",
+    "type": "place_of_worship",
+    "municipality": "moncao",
+    "label": "Tangil (Cruzeiro)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Troporiz": {
+    "lat": 42.0585189,
+    "lon": -8.5242691,
+    "source": "nominatim:Troporiz, Monção, Portugal",
+    "display_name": "Troporiz, Troporiz e Lapela, Monção, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "moncao",
+    "label": "Troporiz",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Troviscoso (Cruz.)": {
+    "lat": 42.0722451,
+    "lon": -8.4571773,
+    "source": "nominatim:Troviscoso, Monção, Portugal",
+    "display_name": "Troviscoso, Monção e Troviscoso, Monção, Viana do Castelo, 4950, Portugal",
+    "type": "village",
+    "municipality": "moncao",
+    "label": "Troviscoso (Cruz.)",
+    "match_muni_name": true
+  },
+  "MUNI:moncao:Trute": {
+    "lat": 42.0103089,
+    "lon": -8.4753657,
+    "source": "nominatim:Trute, Monção, Portugal",
+    "display_name": "Trute, Monção, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "moncao",
+    "label": "Trute",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Agualonga": {
+    "lat": 41.881299,
+    "lon": -8.6193203,
+    "source": "nominatim:Agualonga, Paredes de Coura, Portugal",
+    "display_name": "Agualonga, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "paredes-de-coura",
+    "label": "Agualonga",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Amieira": {
+    "lat": 41.892286049999996,
+    "lon": -8.572923450000001,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:paredes-de-coura:Cunha / MUNI:paredes-de-coura:Resende).",
+    "municipality": "paredes-de-coura",
+    "label": "Amieira"
+  },
+  "MUNI:paredes-de-coura:Antas": {
+    "lat": 41.8992072,
+    "lon": -8.6428668,
+    "source": "nominatim:Antas, Paredes de Coura, Portugal",
+    "display_name": "Miliários de Antas de Rubiães, Estrada do Crasto, Rubiães, Paredes de Coura, Viana do Castelo, 4940-686, Portugal",
+    "type": "attraction",
+    "municipality": "paredes-de-coura",
+    "label": "Antas",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Bico": {
+    "lat": 41.8803368,
+    "lon": -8.5215705,
+    "source": "nominatim:Bico, Paredes de Coura, Portugal",
+    "display_name": "Bico, Bico e Cristelo, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "paredes-de-coura",
+    "label": "Bico",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Castanheira": {
+    "lat": 41.8911734,
+    "lon": -8.5455629,
+    "source": "nominatim:Castanheira, Paredes de Coura, Portugal",
+    "display_name": "Castanheira, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "paredes-de-coura",
+    "label": "Castanheira",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Cerdeira": {
+    "lat": 41.8817505,
+    "lon": -8.5666148,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:paredes-de-coura:Lisouros).",
+    "municipality": "paredes-de-coura",
+    "label": "Cerdeira"
+  },
+  "MUNI:paredes-de-coura:Cossourado": {
+    "lat": 41.9221015,
+    "lon": -8.630591,
+    "source": "nominatim:Cossourado, Paredes de Coura, Portugal",
+    "display_name": "Cossourado, Cossourado e Linhares, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "paredes-de-coura",
+    "label": "Cossourado",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Cunha": {
+    "lat": 41.8852786,
+    "lon": -8.5787402,
+    "source": "nominatim:Cunha, Paredes de Coura, Portugal",
+    "display_name": "Cunha, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "paredes-de-coura",
+    "label": "Cunha",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Formariz": {
+    "lat": 41.9215528,
+    "lon": -8.5757697,
+    "source": "nominatim:Formariz, Paredes de Coura, Portugal",
+    "display_name": "Formariz, Formariz e Ferreira, Paredes de Coura, Viana do Castelo, 4940-542, Portugal",
+    "type": "village",
+    "municipality": "paredes-de-coura",
+    "label": "Formariz",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Infesta": {
+    "lat": 41.9051877,
+    "lon": -8.5930067,
+    "source": "nominatim:Infesta, Paredes de Coura, Portugal",
+    "display_name": "Infesta, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "paredes-de-coura",
+    "label": "Infesta",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Insalde": {
+    "lat": 41.9485994,
+    "lon": -8.5329017,
+    "source": "nominatim:Insalde, Paredes de Coura, Portugal",
+    "display_name": "Insalde, Insalde e Porreiras, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "paredes-de-coura",
+    "label": "Insalde",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Lisouros": {
+    "lat": 41.8817505,
+    "lon": -8.5666148,
+    "source": "nominatim:Lisouros, Paredes de Coura, Portugal",
+    "display_name": "Rua de Lisouros, Cunha, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "residential",
+    "municipality": "paredes-de-coura",
+    "label": "Lisouros",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Moselos": {
+    "lat": 41.9121806,
+    "lon": -8.5603001,
+    "source": "nominatim:Moselos, Paredes de Coura, Portugal",
+    "display_name": "Largo Visconde de Moselos, Paredes de Coura, Paredes de Coura e Resende, Paredes de Coura, Viana do Castelo, 4940-521, Portugal",
+    "type": "pedestrian",
+    "municipality": "paredes-de-coura",
+    "label": "Moselos",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Parada": {
+    "lat": 41.919291,
+    "lon": -8.5248816,
+    "source": "nominatim:Parada, Paredes de Coura, Portugal",
+    "display_name": "Parada, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "paredes-de-coura",
+    "label": "Parada",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Penim": {
+    "lat": 41.88646195,
+    "lon": -8.55608885,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:paredes-de-coura:Lisouros / MUNI:paredes-de-coura:Castanheira).",
+    "municipality": "paredes-de-coura",
+    "label": "Penim"
+  },
+  "MUNI:paredes-de-coura:Porreiras": {
+    "lat": 41.9517972,
+    "lon": -8.5558859,
+    "source": "nominatim:Porreiras, Paredes de Coura, Portugal",
+    "display_name": "Porreiras, Insalde e Porreiras, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "paredes-de-coura",
+    "label": "Porreiras",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Resende": {
+    "lat": 41.8992935,
+    "lon": -8.5671067,
+    "source": "nominatim:Resende, Paredes de Coura, Portugal",
+    "display_name": "Resende, Paredes de Coura e Resende, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "paredes-de-coura",
+    "label": "Resende",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Romarigães": {
+    "lat": 41.8683341,
+    "lon": -8.6273273,
+    "source": "nominatim:Romarigães, Paredes de Coura, Portugal",
+    "display_name": "Romarigães, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "paredes-de-coura",
+    "label": "Romarigães",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Sobreiro": {
+    "lat": 41.9249257,
+    "lon": -8.6213997,
+    "source": "nominatim:Sobreiro, Paredes de Coura, Portugal",
+    "display_name": "Calçada do Sobreiro, Linhares, Cossourado e Linhares, Paredes de Coura, Viana do Castelo, 4940-136, Portugal",
+    "type": "residential",
+    "municipality": "paredes-de-coura",
+    "label": "Sobreiro",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:São Martinho": {
+    "lat": 41.8805765,
+    "lon": -8.652361,
+    "source": "nominatim:São Martinho, Paredes de Coura, Portugal",
+    "display_name": "Estrada de São Martinho, Ribeirinho, Coura, Paredes de Coura, Viana do Castelo, 4920-090, Portugal",
+    "type": "primary",
+    "municipality": "paredes-de-coura",
+    "label": "São Martinho",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:São Paio": {
+    "lat": 41.87492045,
+    "lon": -8.6313064,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:paredes-de-coura:Romarigães / MUNI:paredes-de-coura:São Roque).",
+    "municipality": "paredes-de-coura",
+    "label": "São Paio"
+  },
+  "MUNI:paredes-de-coura:São Roque": {
+    "lat": 41.8815068,
+    "lon": -8.6352855,
+    "source": "nominatim:São Roque, Paredes de Coura, Portugal",
+    "display_name": "Estrada de São Roque, Rubiães, Paredes de Coura, Viana do Castelo, 4940-691, Portugal",
+    "type": "primary",
+    "municipality": "paredes-de-coura",
+    "label": "São Roque",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Vascões": {
+    "lat": 41.8986465,
+    "lon": -8.5101008,
+    "source": "nominatim:Vascões, Paredes de Coura, Portugal",
+    "display_name": "Vascões, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "paredes-de-coura",
+    "label": "Vascões",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Venade": {
+    "lat": 41.9456186,
+    "lon": -8.5648029,
+    "source": "nominatim:Venade, Paredes de Coura, Portugal",
+    "display_name": "Venade, Formariz e Ferreira, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "paredes-de-coura",
+    "label": "Venade",
+    "match_muni_name": true
+  },
+  "MUNI:paredes-de-coura:Vencemal": {
+    "lat": 41.878982,
+    "lon": -8.5308652,
+    "source": "nominatim:Vencemal, Paredes de Coura, Portugal",
+    "display_name": "Vencemal, Bico, Bico e Cristelo, Paredes de Coura, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "paredes-de-coura",
+    "label": "Vencemal",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Agr. Escolas Ponte da Barca": {
+    "lat": 41.803439,
+    "lon": -8.4103971,
+    "source": "nominatim:Escola Secundária de Ponte da Barca, Portugal",
+    "display_name": "Escola Secundária de Ponte da Barca, 57, Rua Mira Lima, Cruzeiro, Ponte da Barca, Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães, Ponte da Barca, Viana do Castelo, 4980-609, Portugal",
+    "type": "school",
+    "municipality": "ponte-da-barca",
+    "label": "Vencemal",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Azias": {
+    "lat": 41.771489,
+    "lon": -8.3542351,
+    "source": "nominatim:Azias, Ponte da Barca, Portugal",
+    "display_name": "Azias, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-da-barca",
+    "label": "Azias",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Barral": {
+    "lat": 41.8006391,
+    "lon": -8.3407366,
+    "source": "nominatim:Barral, Ponte da Barca, Portugal",
+    "display_name": "Barral, Vila Chã (São João Baptista), Vila Chã (São João Baptista e Santiago), Ponte da Barca, Viana do Castelo, 4980-741, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Barral",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Barreiro": {
+    "lat": 41.7956623,
+    "lon": -8.4382085,
+    "source": "nominatim:Barreiro, Ponte da Barca, Portugal",
+    "display_name": "Rua Barreiro Sermil, Oleiros, Ponte da Barca, Viana do Castelo, 4980-521, Portugal",
+    "type": "residential",
+    "municipality": "ponte-da-barca",
+    "label": "Barreiro",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Boivães": {
+    "lat": 41.7636212,
+    "lon": -8.4518719,
+    "source": "nominatim:Boivães, Ponte da Barca, Portugal",
+    "display_name": "Boivães, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-da-barca",
+    "label": "Boivães",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Britelo": {
+    "lat": 41.840286,
+    "lon": -8.2926572,
+    "source": "nominatim:Britelo, Ponte da Barca, Portugal",
+    "display_name": "Britelo, Ponte da Barca, Viana do Castelo, 4980-213, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-da-barca",
+    "label": "Britelo",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Bruzende": {
+    "lat": 41.786693,
+    "lon": -8.4449405,
+    "source": "nominatim:Bruzende, Ponte da Barca, Portugal",
+    "display_name": "Bruzende, Bravães, Ponte da Barca, Viana do Castelo, 4980-521, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Bruzende",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Cimo de Vila": {
+    "lat": 41.8010152,
+    "lon": -8.3796921,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Mosteiro).",
+    "municipality": "ponte-da-barca",
+    "label": "Cimo de Vila"
+  },
+  "MUNI:ponte-da-barca:Couto": {
+    "lat": 41.8010152,
+    "lon": -8.3796921,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Mosteiro).",
+    "municipality": "ponte-da-barca",
+    "label": "Couto"
+  },
+  "MUNI:ponte-da-barca:Cova do Lobo (Bravães)": {
+    "lat": 41.78319175,
+    "lon": -8.452747075,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Ginzo (Lavradas) / MUNI:ponte-da-barca:Bruzende).",
+    "municipality": "ponte-da-barca",
+    "label": "Cova do Lobo (Bravães)"
+  },
+  "MUNI:ponte-da-barca:Crasto": {
+    "lat": 41.7740223,
+    "lon": -8.431444,
+    "source": "nominatim:Crasto, Ponte da Barca, Portugal",
+    "display_name": "Crasto, Crasto, Ruivos e Grovelas, Ponte da Barca, Viana do Castelo, 4980-256, Portugal",
+    "type": "village",
+    "municipality": "ponte-da-barca",
+    "label": "Crasto",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Empalme": {
+    "lat": 41.852868799999996,
+    "lon": -8.24619605,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Lindoso / MUNI:ponte-da-barca:Britelo).",
+    "municipality": "ponte-da-barca",
+    "label": "Empalme"
+  },
+  "MUNI:ponte-da-barca:Fonte Coberta": {
+    "lat": 41.772944,
+    "lon": -8.4590006,
+    "source": "nominatim:Fonte Coberta, Ponte da Barca, Portugal",
+    "display_name": "Fonte Coberta, Lavradas, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Fonte Coberta",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Fontes de S. João": {
+    "lat": 41.79351364791667,
+    "lon": -8.4333023625,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Pinheiro (Oleiros) / MUNI:ponte-da-barca:Agr. Escolas Ponte da Barca).",
+    "municipality": "ponte-da-barca",
+    "label": "Fontes de S. João"
+  },
+  "MUNI:ponte-da-barca:Froufe": {
+    "lat": 41.820667,
+    "lon": -8.3021105,
+    "source": "nominatim:Froufe, Ponte da Barca, Portugal",
+    "display_name": "Froufe, Entre Ambos-os-Rios, Entre Ambos-os-Rios, Ermida e Germil, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Froufe",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Ginzo (Lavradas)": {
+    "lat": 41.772688,
+    "lon": -8.4761668,
+    "source": "nominatim:Ginzo (Lavradas), Ponte da Barca, Portugal",
+    "display_name": "Ginzo, Lavradas, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Ginzo (Lavradas)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Granja": {
+    "lat": 41.7753192,
+    "lon": -8.3635652,
+    "source": "nominatim:Granja, Ponte da Barca, Portugal",
+    "display_name": "Rua da Granja, Chãos, Azias, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "tertiary",
+    "municipality": "ponte-da-barca",
+    "label": "Granja",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Grovelas": {
+    "lat": 41.7560066,
+    "lon": -8.4369323,
+    "source": "nominatim:Grovelas, Ponte da Barca, Portugal",
+    "display_name": "Grovelas, Crasto, Ruivos e Grovelas, Ponte da Barca, Viana do Castelo, 4980-351, Portugal",
+    "type": "village",
+    "municipality": "ponte-da-barca",
+    "label": "Grovelas",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Lages": {
+    "lat": 41.802947225,
+    "lon": -8.399896,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Mosteiro / MUNI:ponte-da-barca:Agr. Escolas Ponte da Barca).",
+    "municipality": "ponte-da-barca",
+    "label": "Lages"
+  },
+  "MUNI:ponte-da-barca:Lama": {
+    "lat": 41.802303216666665,
+    "lon": -8.393161366666666,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Mosteiro / MUNI:ponte-da-barca:Agr. Escolas Ponte da Barca).",
+    "municipality": "ponte-da-barca",
+    "label": "Lama"
+  },
+  "MUNI:ponte-da-barca:Landim": {
+    "lat": 41.7796905,
+    "lon": -8.46055365,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Ginzo (Lavradas) / MUNI:ponte-da-barca:Bruzende).",
+    "municipality": "ponte-da-barca",
+    "label": "Landim"
+  },
+  "MUNI:ponte-da-barca:Lavradas": {
+    "lat": 41.7948893,
+    "lon": -8.4609854,
+    "source": "nominatim:Lavradas, Ponte da Barca, Portugal",
+    "display_name": "Lavradas, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-da-barca",
+    "label": "Lavradas",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Lindoso": {
+    "lat": 41.8654516,
+    "lon": -8.1997349,
+    "source": "nominatim:Lindoso, Ponte da Barca, Portugal",
+    "display_name": "Lindoso, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-da-barca",
+    "label": "Lindoso",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Lourido": {
+    "lat": 41.8215025,
+    "lon": -8.2823825,
+    "source": "nominatim:Lourido, Ponte da Barca, Portugal",
+    "display_name": "Lourido, Ermida, Entre Ambos-os-Rios, Ermida e Germil, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Lourido",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Mosteiro": {
+    "lat": 41.8010152,
+    "lon": -8.3796921,
+    "source": "nominatim:Mosteiro de Vila Nova de Muia, Requeixo, Ponte da Barca, Portugal",
+    "display_name": "Mosteiro de Vila Nova de Muia, CM 1343, Requeixo, Vila Nova de Muía, Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "yes",
+    "municipality": "ponte-da-barca",
+    "label": "Lourido",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Oleiros": {
+    "lat": 41.8009208,
+    "lon": -8.4369581,
+    "source": "nominatim:Oleiros, Ponte da Barca, Portugal",
+    "display_name": "Oleiros, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-da-barca",
+    "label": "Oleiros",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Pinheiro (Oleiros)": {
+    "lat": 41.7829807,
+    "lon": -8.4509706,
+    "source": "nominatim:Pinheiro, Ponte da Barca, Portugal",
+    "display_name": "Caminho do Pinheiro Manso, Bruzende, Bravães, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "track",
+    "municipality": "ponte-da-barca",
+    "label": "Pinheiro (Oleiros)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Porto Bom": {
+    "lat": 41.7456554,
+    "lon": -8.4682023,
+    "source": "nominatim:Porto Bom, Ponte da Barca, Portugal",
+    "display_name": "Porto Bom, Crasto, Ruivos e Grovelas, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Porto Bom",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:R. Dr. Carlos Araújo": {
+    "lat": 41.8079523,
+    "lon": -8.4167575,
+    "source": "nominatim:R. Dr. Carlos Araújo, Ponte da Barca, Portugal",
+    "display_name": "Rua Doutor Carlos Araújo, Cruzeiro, Ponte da Barca, Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães, Ponte da Barca, Viana do Castelo, 4980-632, Portugal",
+    "type": "primary",
+    "municipality": "ponte-da-barca",
+    "label": "R. Dr. Carlos Araújo",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:R. Francisco Sá Carneiro": {
+    "lat": 41.8051076,
+    "lon": -8.4144502,
+    "source": "nominatim:R. Francisco Sá Carneiro, Ponte da Barca, Portugal",
+    "display_name": "Rua Doutor Francisco Sá Carneiro, Cruzeiro, Ponte da Barca, Ponte da Barca, Vila Nova de Muía e Paço Vedro de Magalhães, Ponte da Barca, Viana do Castelo, 4980-633, Portugal",
+    "type": "tertiary",
+    "municipality": "ponte-da-barca",
+    "label": "R. Francisco Sá Carneiro",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:R. J. Moreira Barros": {
+    "lat": 41.800968266666665,
+    "lon": -8.41651792,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Agr. Escolas Ponte da Barca).",
+    "municipality": "ponte-da-barca",
+    "label": "R. J. Moreira Barros"
+  },
+  "MUNI:ponte-da-barca:Requeixe": {
+    "lat": 41.801659208333334,
+    "lon": -8.386426733333332,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Mosteiro / MUNI:ponte-da-barca:Agr. Escolas Ponte da Barca).",
+    "municipality": "ponte-da-barca",
+    "label": "Requeixe"
+  },
+  "MUNI:ponte-da-barca:Rua Heróis da Índia": {
+    "lat": 41.80263106666666,
+    "lon": -8.400162100000001,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Agr. Escolas Ponte da Barca).",
+    "municipality": "ponte-da-barca",
+    "label": "Rua Heróis da Índia"
+  },
+  "MUNI:ponte-da-barca:S. João": {
+    "lat": 41.7936363,
+    "lon": -8.3311297,
+    "source": "nominatim:S. João, Ponte da Barca, Portugal",
+    "display_name": "S. João, Rua do Côto da Guarda, Seixas, Vila Chã (São João Baptista), Vila Chã (São João Baptista e Santiago), Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "cafe",
+    "municipality": "ponte-da-barca",
+    "label": "S. João",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:S. Miguel": {
+    "lat": 41.793676,
+    "lon": -8.4607245,
+    "source": "nominatim:S. Miguel, Ponte da Barca, Portugal",
+    "display_name": "Praça S.Miguel, Paço, Lavradas, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "square",
+    "municipality": "ponte-da-barca",
+    "label": "S. Miguel",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:S. Sebastião": {
+    "lat": 41.7758587,
+    "lon": -8.4147788,
+    "source": "nominatim:S. Sebastião, Ponte da Barca, Portugal",
+    "display_name": "Rua Caminho de São Sebastião, São Mamede, Cuide de Vila Verde, Ponte da Barca, Viana do Castelo, 4980-791, Portugal",
+    "type": "residential",
+    "municipality": "ponte-da-barca",
+    "label": "S. Sebastião",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Sampriz": {
+    "lat": 41.7862876,
+    "lon": -8.3880126,
+    "source": "nominatim:Sampriz, Ponte da Barca, Portugal",
+    "display_name": "Sampriz, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-da-barca",
+    "label": "Sampriz",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Santiago": {
+    "lat": 41.8073966,
+    "lon": -8.3268017,
+    "source": "nominatim:Santiago, Ponte da Barca, Portugal",
+    "display_name": "Vila Chã (Santiago), Vila Chã (São João Baptista e Santiago), Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "ponte-da-barca",
+    "label": "Santiago",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Simães": {
+    "lat": 41.77618925,
+    "lon": -8.468360225,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-da-barca:Ginzo (Lavradas) / MUNI:ponte-da-barca:Bruzende).",
+    "municipality": "ponte-da-barca",
+    "label": "Simães"
+  },
+  "MUNI:ponte-da-barca:Sobrado": {
+    "lat": 41.7941924,
+    "lon": -8.4443021,
+    "source": "nominatim:Sobrado, Ponte da Barca, Portugal",
+    "display_name": "Sobrado, Bravães, Ponte da Barca, Viana do Castelo, 4980-521, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Sobrado",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Tamente": {
+    "lat": 41.8161693,
+    "lon": -8.3249009,
+    "source": "nominatim:Tamente, Ponte da Barca, Portugal",
+    "display_name": "Tamente, Entre Ambos-os-Rios, Entre Ambos-os-Rios, Ermida e Germil, Ponte da Barca, Viana do Castelo, 4980-315, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Tamente",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Touvedo S. Lourenço": {
+    "lat": 41.7972187,
+    "lon": -8.366401,
+    "source": "nominatim:Touvedo S. Lourenço, Ponte da Barca, Portugal",
+    "display_name": "Touvedo (São Lourenço), Touvedo (São Lourenço e Salvador), Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "ponte-da-barca",
+    "label": "Touvedo S. Lourenço",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Touvedo Salvador": {
+    "lat": 41.7969018,
+    "lon": -8.3545778,
+    "source": "nominatim:Touvedo Salvador, Ponte da Barca, Portugal",
+    "display_name": "Touvedo (Salvador), Touvedo (São Lourenço e Salvador), Ponte da Barca, Viana do Castelo, 4980, Portugal",
+    "type": "historic",
+    "municipality": "ponte-da-barca",
+    "label": "Touvedo Salvador",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-da-barca:Ventuzelo": {
+    "lat": 41.7747611,
+    "lon": -8.3791171,
+    "source": "nominatim:Ventuzelo, Ponte da Barca, Portugal",
+    "display_name": "Ventuzelo, Sampriz, Ponte da Barca, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-da-barca",
+    "label": "Ventuzelo",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Arcozelo Escola (EBS)": {
+    "lat": 41.7888411,
+    "lon": -8.5832163,
+    "source": "nominatim:Arcozelo Escola, Ponte de Lima, Portugal",
+    "display_name": "Escola Básica do 2º e 3º Ciclo e Secundária de Arcozelo, 527, Autoestrada do Vale do Lima, Arcozelo, Ponte de Lima, Viana do Castelo, 4990-240, Portugal",
+    "type": "school",
+    "municipality": "ponte-de-lima",
+    "label": "Arcozelo Escola (EBS)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Ardegão": {
+    "lat": 41.6451539,
+    "lon": -8.5934576,
+    "source": "nominatim:Ardegão, Ponte de Lima, Portugal",
+    "display_name": "Ardegão, Ardegão, Freixo e Mato, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "ponte-de-lima",
+    "label": "Ardegão",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Armada": {
+    "lat": 41.7466778,
+    "lon": -8.4828615,
+    "source": "nominatim:Armada, Ponte de Lima, Portugal",
+    "display_name": "Armada, Beiral do Lima, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-de-lima",
+    "label": "Armada",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Beiral": {
+    "lat": 41.7637598,
+    "lon": -8.4841489,
+    "source": "nominatim:Beiral, Ponte de Lima, Portugal",
+    "display_name": "Beiral do Lima, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Beiral",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Boalhosa": {
+    "lat": 41.7352953,
+    "lon": -8.4788464,
+    "source": "nominatim:Boalhosa, Ponte de Lima, Portugal",
+    "display_name": "Boalhosa, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Boalhosa",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Brandara": {
+    "lat": 41.79005,
+    "lon": -8.5731664,
+    "source": "nominatim:Brandara, Ponte de Lima, Portugal",
+    "display_name": "Brandara, Ponte de Lima, Viana do Castelo, 4990-560, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Brandara",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Breia": {
+    "lat": 41.7982936,
+    "lon": -8.5955293,
+    "source": "nominatim:Breia, Ponte de Lima, Portugal",
+    "display_name": "Rua da Breia, Arcozelo, Ponte de Lima, Viana do Castelo, 4990-250, Portugal",
+    "type": "residential",
+    "municipality": "ponte-de-lima",
+    "label": "Breia",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Cabaços e Fojo Lobal": {
+    "lat": 41.6935932,
+    "lon": -8.5704603,
+    "source": "nominatim:Cabaços e Fojo Lobal, Ponte de Lima, Portugal",
+    "display_name": "Cabaços e Fojo Lobal, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Cabaços e Fojo Lobal",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Cadém": {
+    "lat": 41.6783346,
+    "lon": -8.5353553,
+    "source": "nominatim:Cadém, Ponte de Lima, Portugal",
+    "display_name": "rua de cadém, Marrancos e Arcozelo, Calvelo, Ponte de Lima, Viana do Castelo, 4730-280, Portugal",
+    "type": "unclassified",
+    "municipality": "ponte-de-lima",
+    "label": "Cadém",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Calheiros": {
+    "lat": 41.8064192,
+    "lon": -8.570225,
+    "source": "nominatim:Calheiros, Ponte de Lima, Portugal",
+    "display_name": "Calheiros, Ponte de Lima, Viana do Castelo, 4990-575, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Calheiros",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Campo de Fut.": {
+    "lat": 41.732973870833334,
+    "lon": -8.583113383333334,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-de-lima:Felgueiras / MUNI:ponte-de-lima:Arcozelo Escola (EBS)).",
+    "municipality": "ponte-de-lima",
+    "label": "Campo de Fut."
+  },
+  "MUNI:ponte-de-lima:Correlhã (Escola)": {
+    "lat": 41.7460528,
+    "lon": -8.6124363,
+    "source": "nominatim:Correlhã (Escola), Ponte de Lima, Portugal",
+    "display_name": "Escola Básica da Correlhã, 196, Avenida do Campo do Santíssimo, Correlhã, Ponte de Lima, Viana do Castelo, 4990-306, Portugal",
+    "type": "school",
+    "municipality": "ponte-de-lima",
+    "label": "Correlhã (Escola)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Crasto": {
+    "lat": 41.7629744,
+    "lon": -8.6201409,
+    "source": "nominatim:Crasto, Ponte de Lima, Portugal",
+    "display_name": "Rua de Crasto, Santa Comba, Ponte de Lima, Viana do Castelo, 4990-740, Portugal",
+    "type": "residential",
+    "municipality": "ponte-de-lima",
+    "label": "Crasto",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Escola Arcozelo": {
+    "lat": 41.7888411,
+    "lon": -8.5832163,
+    "source": "nominatim:Escola Arcozelo, Ponte de Lima, Portugal",
+    "display_name": "Escola Básica do 2º e 3º Ciclo e Secundária de Arcozelo, 527, Autoestrada do Vale do Lima, Arcozelo, Ponte de Lima, Viana do Castelo, 4990-240, Portugal",
+    "type": "school",
+    "municipality": "ponte-de-lima",
+    "label": "Escola Arcozelo",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Esmorigo": {
+    "lat": 41.8170887,
+    "lon": -8.5707141,
+    "source": "nominatim:Esmorigo, Ponte de Lima, Portugal",
+    "display_name": "Rua de Esmorigo, Calheiros, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "residential",
+    "municipality": "ponte-de-lima",
+    "label": "Esmorigo",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Estorãos (Igreja)": {
+    "lat": 41.7853744,
+    "lon": -8.6465838,
+    "source": "nominatim:Estorãos (Igreja), Ponte de Lima, Portugal",
+    "display_name": "Igreja de Estorãos, EM 525, Lacada, Estorãos, Ponte de Lima, Viana do Castelo, 4990-590, Portugal",
+    "type": "place_of_worship",
+    "municipality": "ponte-de-lima",
+    "label": "Estorãos (Igreja)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Estorãos (Pica)": {
+    "lat": 41.7880771,
+    "lon": -8.6484732,
+    "source": "nominatim:Estorãos, Ponte de Lima, Portugal",
+    "display_name": "Estorãos, Ponte de Lima, Viana do Castelo, 4990-590, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Estorãos (Pica)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Facha (Casal)": {
+    "lat": 41.7138908,
+    "lon": -8.6170908,
+    "source": "nominatim:Facha, Ponte de Lima, Portugal",
+    "display_name": "Facha, Ponte de Lima, Viana do Castelo, 4990-600, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Facha (Casal)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Facha (Caseiros)": {
+    "lat": 41.7138908,
+    "lon": -8.6170908,
+    "source": "nominatim:Facha, Ponte de Lima, Portugal",
+    "display_name": "Facha, Ponte de Lima, Viana do Castelo, 4990-600, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Facha (Caseiros)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Facha (Trás-o-rio)": {
+    "lat": 41.7138908,
+    "lon": -8.6170908,
+    "source": "nominatim:Facha, Ponte de Lima, Portugal",
+    "display_name": "Facha, Ponte de Lima, Viana do Castelo, 4990-600, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Facha (Trás-o-rio)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Faldejães": {
+    "lat": 41.778776,
+    "lon": -8.578132700000001,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-de-lima:Brandara / Ponte de Lima).",
+    "municipality": "ponte-de-lima",
+    "label": "Faldejães"
+  },
+  "MUNI:ponte-de-lima:Felgueiras": {
+    "lat": 41.6857016,
+    "lon": -8.5830263,
+    "source": "nominatim:Felgueiras, Ponte de Lima, Portugal",
+    "display_name": "Casa Felgueiras, EN 306, Fojo Lobal, Cabaços e Fojo Lobal, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "greengrocer",
+    "municipality": "ponte-de-lima",
+    "label": "Felgueiras",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Fontão": {
+    "lat": 41.747525,
+    "lon": -8.659438,
+    "source": "nominatim:Fontão, Ponte de Lima, Portugal",
+    "display_name": "Fontão, Ponte de Lima, Viana do Castelo, 4990-610, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Fontão",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Fontão (Igreja)": {
+    "lat": 41.747525,
+    "lon": -8.659438,
+    "source": "nominatim:Fontão, Ponte de Lima, Portugal",
+    "display_name": "Fontão, Ponte de Lima, Viana do Castelo, 4990-610, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Fontão (Igreja)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Freixo (por Rebordões)": {
+    "lat": 41.6603279,
+    "lon": -8.5941771,
+    "source": "nominatim:Freixo, Ponte de Lima, Portugal",
+    "display_name": "Freixo, Ardegão, Freixo e Mato, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "ponte-de-lima",
+    "label": "Freixo (por Rebordões)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Gemieira": {
+    "lat": 41.7793831,
+    "lon": -8.5203845,
+    "source": "nominatim:Gemieira, Ponte de Lima, Portugal",
+    "display_name": "Gemieira, Ponte de Lima, Viana do Castelo, 4980-020, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Gemieira",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Gondufe": {
+    "lat": 41.7655223,
+    "lon": -8.5126716,
+    "source": "nominatim:Gondufe, Ponte de Lima, Portugal",
+    "display_name": "Gondufe, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Gondufe",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Labruja": {
+    "lat": 41.8413022,
+    "lon": -8.5951337,
+    "source": "nominatim:Labruja, Ponte de Lima, Portugal",
+    "display_name": "Labruja, Ponte de Lima, Viana do Castelo, 4990-655, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Labruja",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Lavacido": {
+    "lat": 41.7551043,
+    "lon": -8.4873837,
+    "source": "nominatim:Lavacido, Ponte de Lima, Portugal",
+    "display_name": "Lavacido, Beiral do Lima, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-de-lima",
+    "label": "Lavacido",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Lourinhal": {
+    "lat": 41.80758825,
+    "lon": -8.61660735,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-de-lima:Breia / MUNI:ponte-de-lima:Moreira).",
+    "municipality": "ponte-de-lima",
+    "label": "Lourinhal"
+  },
+  "MUNI:ponte-de-lima:Mato (por Calvelo e Rebordões)": {
+    "lat": 41.6635172,
+    "lon": -8.5696067,
+    "source": "nominatim:Mato, Ponte de Lima, Portugal",
+    "display_name": "Mato, Ardegão, Freixo e Mato, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "ponte-de-lima",
+    "label": "Mato (por Calvelo e Rebordões)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Moreira": {
+    "lat": 41.8168829,
+    "lon": -8.6376854,
+    "source": "nominatim:Moreira, Ponte de Lima, Portugal",
+    "display_name": "Cabração e Moreira do Lima, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Moreira",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Oliveira": {
+    "lat": 41.767502,
+    "lon": -8.583099,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (Ponte de Lima).",
+    "municipality": "ponte-de-lima",
+    "label": "Oliveira"
+  },
+  "MUNI:ponte-de-lima:Paradela": {
+    "lat": 41.734356,
+    "lon": -8.6213196,
+    "source": "nominatim:Paradela, Ponte de Lima, Portugal",
+    "display_name": "Rua de Paradela da Seara, Seara, Ponte de Lima, Viana do Castelo, 4990-755, Portugal",
+    "type": "primary",
+    "municipality": "ponte-de-lima",
+    "label": "Paradela",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Poiares": {
+    "lat": 41.65107,
+    "lon": -8.6240637,
+    "source": "nominatim:Poiares, Ponte de Lima, Portugal",
+    "display_name": "Poiares, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Poiares",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Quinta Pentieiros": {
+    "lat": 41.7738949,
+    "lon": -8.6516523,
+    "source": "nominatim:Quinta Pentieiros, Ponte de Lima, Portugal",
+    "display_name": "Quinta Pedagógica Dos Pentieiros, Foio, São Pedro d'Arcos, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "garden",
+    "municipality": "ponte-de-lima",
+    "label": "Quinta Pentieiros",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Real": {
+    "lat": 41.7933146,
+    "lon": -8.542976,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (Refóios).",
+    "municipality": "ponte-de-lima",
+    "label": "Real"
+  },
+  "MUNI:ponte-de-lima:Rebordões Souto": {
+    "lat": 41.7198831,
+    "lon": -8.5566572,
+    "source": "nominatim:Rebordões Souto, Ponte de Lima, Portugal",
+    "display_name": "Rebordões (Souto), Ponte de Lima, Viana do Castelo, 4990-770, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Rebordões Souto",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Ribeira": {
+    "lat": 41.7633736,
+    "lon": -8.555046,
+    "source": "nominatim:Ribeira, Ponte de Lima, Portugal",
+    "display_name": "Ribeira, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Ribeira",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Ribeira (Chouso)": {
+    "lat": 41.7633736,
+    "lon": -8.555046,
+    "source": "nominatim:Ribeira, Ponte de Lima, Portugal",
+    "display_name": "Ribeira, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Ribeira (Chouso)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Rio Mau": {
+    "lat": 41.6924299,
+    "lon": -8.5099921,
+    "source": "nominatim:Rio Mau, Portugal",
+    "display_name": "Rio Mau, Vila Verde, Braga, 4730-423, Portugal",
+    "type": "village",
+    "municipality": "ponte-de-lima",
+    "label": "Rio Mau",
+    "note": "APROXIMADO/CONCELHO VIZINHO: Sem 'Rio Mau' em Ponte de Lima no OSM; usado Rio Mau (Vila Verde), coordenada aproximada.",
+    "match_muni_name": false
+  },
+  "MUNI:ponte-de-lima:S. Joanes": {
+    "lat": 41.748506750000004,
+    "lon": -8.51130345,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-de-lima:Armada / MUNI:ponte-de-lima:Serdedelo).",
+    "municipality": "ponte-de-lima",
+    "label": "S. Joanes"
+  },
+  "MUNI:ponte-de-lima:S. Julião de Freixo (Escola)": {
+    "lat": 41.6566748,
+    "lon": -8.5857323,
+    "source": "nominatim:S. Julião de Freixo, Ponte de Lima, Portugal",
+    "display_name": "GNR - Posto Territorial de São Julião do Freixo, 270, EN 306, Fojo Lobal, Ardegão, Freixo e Mato, Ponte de Lima, Viana do Castelo, 4990-445, Portugal",
+    "type": "police",
+    "municipality": "ponte-de-lima",
+    "label": "S. Julião de Freixo (Escola)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:S. Martinho": {
+    "lat": 41.78437,
+    "lon": -8.4890633,
+    "source": "nominatim:S. Martinho, Ponte de Lima, Portugal",
+    "display_name": "Rua Foral de São Martinho, Portelas, Lugar do Brichal, Santa Cruz do Lima, Ponte de Lima, Viana do Castelo, 4990-642, Portugal",
+    "type": "primary",
+    "municipality": "ponte-de-lima",
+    "label": "S. Martinho",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:S. Pedro (Cruzam.)": {
+    "lat": 41.7634894,
+    "lon": -8.6557934,
+    "source": "nominatim:S. Pedro, Ponte de Lima, Portugal",
+    "display_name": "São Pedro d'Arcos, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "S. Pedro (Cruzam.)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Sabadão": {
+    "lat": 41.77026812222222,
+    "lon": -8.58315608888889,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-de-lima:Felgueiras / MUNI:ponte-de-lima:Arcozelo Escola (EBS)).",
+    "municipality": "ponte-de-lima",
+    "label": "Sabadão"
+  },
+  "MUNI:ponte-de-lima:Santa Comba": {
+    "lat": 41.7665629,
+    "lon": -8.6096543,
+    "source": "nominatim:Santa Comba, Ponte de Lima, Portugal",
+    "display_name": "Santa Comba, Ponte de Lima, Viana do Castelo, 4990-740, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Santa Comba",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Seara (Marieta)": {
+    "lat": 41.734539,
+    "lon": -8.620222,
+    "source": "nominatim:Seara, Ponte de Lima, Portugal",
+    "display_name": "Seara, Ponte de Lima, Viana do Castelo, 4990-755, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Seara (Marieta)",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Serdedelo": {
+    "lat": 41.7503357,
+    "lon": -8.5397454,
+    "source": "nominatim:Serdedelo, Ponte de Lima, Portugal",
+    "display_name": "Serdedelo, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Serdedelo",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Sá": {
+    "lat": 41.7746726,
+    "lon": -8.6186022,
+    "source": "nominatim:Sá, Ponte de Lima, Portugal",
+    "display_name": "Sá, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Sá",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Torgal": {
+    "lat": 41.7550791,
+    "lon": -8.6641555,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:ponte-de-lima:Quinta Pentieiros / MUNI_SHARED|Escola de Lanheses).",
+    "municipality": "ponte-de-lima",
+    "label": "Torgal"
+  },
+  "MUNI:ponte-de-lima:Vila Chã": {
+    "lat": 41.7613569,
+    "lon": -8.4844494,
+    "source": "nominatim:Vila Chã, Ponte de Lima, Portugal",
+    "display_name": "Vila Chã, Beiral do Lima, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "ponte-de-lima",
+    "label": "Vila Chã",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Vilar do Monte": {
+    "lat": 41.836137,
+    "lon": -8.5495344,
+    "source": "nominatim:Vilar do Monte, Ponte de Lima, Portugal",
+    "display_name": "Labrujó, Rendufe e Vilar do Monte, Ponte de Lima, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "ponte-de-lima",
+    "label": "Vilar do Monte",
+    "match_muni_name": true
+  },
+  "MUNI:ponte-de-lima:Vitorino de Piães": {
+    "lat": 41.6832323,
+    "lon": -8.6141711,
+    "source": "nominatim:Vitorino de Piães, Ponte de Lima, Portugal",
+    "display_name": "Vitorino dos Piães, Navió e Vitorino dos Piães, Ponte de Lima, Viana do Castelo, 4990-824, Portugal",
+    "type": "historic",
+    "municipality": "ponte-de-lima",
+    "label": "Vitorino de Piães",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Arão - Centro de Emprego": {
+    "lat": 42.0220817,
+    "lon": -8.6398451,
+    "source": "nominatim:Centro de Emprego, Valença, Portugal",
+    "display_name": "IEFP - Centro de Emprego de Valença, Avenida Miguel Dantas, Arão, Valença, Cristelo Covo e Arão, Valença, Viana do Castelo, 4930-678, Portugal",
+    "type": "government",
+    "municipality": "valenca",
+    "label": "Arão - Centro de Emprego",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Arão - Escape Rápido": {
+    "lat": 42.0132043,
+    "lon": -8.6441666,
+    "source": "nominatim:Arão, Valença, Portugal",
+    "display_name": "Arão, Valença, Cristelo Covo e Arão, Valença, Viana do Castelo, 4930-002, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "Arão - Escape Rápido",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Arão Crz. Sta. Luzia": {
+    "lat": 42.011287422222225,
+    "lon": -8.651203066666666,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:valenca:Valença - EB23/S / MUNI:valenca:S. Pedro - Ponte Romana).",
+    "municipality": "valenca",
+    "label": "Arão Crz. Sta. Luzia"
+  },
+  "MUNI:valenca:Boivão - Cruzeiro": {
+    "lat": 42.0103856,
+    "lon": -8.5360974,
+    "source": "nominatim:Boivão, Valença, Portugal",
+    "display_name": "Boivão, Valença, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "valenca",
+    "label": "Arão Crz. Sta. Luzia",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cerdal - Bade": {
+    "lat": 41.9798511,
+    "lon": -8.6011403,
+    "source": "nominatim:Bade, Valença, Portugal",
+    "display_name": "Bade, Cerdal, Valença, Viana do Castelo, 4930-085, Portugal",
+    "type": "neighbourhood",
+    "municipality": "valenca",
+    "label": "Cerdal - Bade",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cerdal - Bairro": {
+    "lat": 41.9789,
+    "lon": -8.622752,
+    "source": "nominatim:Cerdal, Valença, Portugal",
+    "display_name": "Cerdal, Valença, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "valenca",
+    "label": "Cerdal - Bairro",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cerdal - Bogim": {
+    "lat": 41.9861219,
+    "lon": -8.6234096,
+    "source": "nominatim:Bogim, Valença, Portugal",
+    "display_name": "Jardim de Infância de Bogim, Bogim, Cerdal, Valença, Viana do Castelo, 4930-087, Portugal",
+    "type": "kindergarten",
+    "municipality": "valenca",
+    "label": "Cerdal - Bogim",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cerdal - Estr. Pedreira": {
+    "lat": 41.9789,
+    "lon": -8.622752,
+    "source": "nominatim:Cerdal, Valença, Portugal",
+    "display_name": "Cerdal, Valença, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "valenca",
+    "label": "Cerdal - Estr. Pedreira",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cerdal - Gondelim": {
+    "lat": 41.966323,
+    "lon": -8.5815508,
+    "source": "nominatim:Gondelim, Valença, Portugal",
+    "display_name": "Gondelim, Cerdal, Valença, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "valenca",
+    "label": "Cerdal - Gondelim",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cerdal - Igreja": {
+    "lat": 41.9817023,
+    "lon": -8.6251705,
+    "source": "nominatim:Igreja, Valença, Portugal",
+    "display_name": "Igreja, Cerdal, Valença, Viana do Castelo, 4930-087, Portugal",
+    "type": "neighbourhood",
+    "municipality": "valenca",
+    "label": "Cerdal - Igreja",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cerdal - Mira": {
+    "lat": 41.9768563,
+    "lon": -8.6115804,
+    "source": "nominatim:Mira, Valença, Portugal",
+    "display_name": "Mira, Cerdal, Valença, Viana do Castelo, Portugal",
+    "type": "neighbourhood",
+    "municipality": "valenca",
+    "label": "Cerdal - Mira",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cerdal - S. Bento da Lagoa": {
+    "lat": 41.9789,
+    "lon": -8.622752,
+    "source": "nominatim:Cerdal, Valença, Portugal",
+    "display_name": "Cerdal, Valença, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "valenca",
+    "label": "Cerdal - S. Bento da Lagoa",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cerdal - Telheira": {
+    "lat": 41.9829837,
+    "lon": -8.6582433,
+    "source": "nominatim:Telheira, Valença, Portugal",
+    "display_name": "Rua da Telheira do Monte, Monte, São Pedro da Torre, Valença, Viana do Castelo, 4930-509, Portugal",
+    "type": "residential",
+    "municipality": "valenca",
+    "label": "Cerdal - Telheira",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Cristelo Covo": {
+    "lat": 42.0186407,
+    "lon": -8.6529095,
+    "source": "nominatim:Cristelo Covo, Valença, Portugal",
+    "display_name": "Cristelo Côvo, Valença, Cristelo Covo e Arão, Valença, Viana do Castelo, 4930-632, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "Cristelo Covo",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Crz. Gandra (dentro)": {
+    "lat": 42.00760044444444,
+    "lon": -8.651499333333334,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:valenca:S. Pedro - Ponte Romana / Arão).",
+    "municipality": "valenca",
+    "label": "Crz. Gandra (dentro)"
+  },
+  "MUNI:valenca:Fontoura - Igreja": {
+    "lat": 41.956189,
+    "lon": -8.6345997,
+    "source": "nominatim:Fontoura - Igreja, Valença, Portugal",
+    "display_name": "Igreja Matriz de Fontoura, Estrada de São Miguel, Bárrio, Fontoura, Valença, Viana do Castelo, 4930-241, Portugal",
+    "type": "place_of_worship",
+    "municipality": "valenca",
+    "label": "Fontoura - Igreja",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Friestas - Bairro": {
+    "lat": 42.0447506,
+    "lon": -8.5679013,
+    "source": "nominatim:Friestas, Valença, Portugal",
+    "display_name": "Friestas, Valença, Viana do Castelo, 4930-290, Portugal",
+    "type": "administrative",
+    "municipality": "valenca",
+    "label": "Friestas - Bairro",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Gandra - Picões (Cruz.)": {
+    "lat": 42.0055903,
+    "lon": -8.6164853,
+    "source": "nominatim:Gandra, Valença, Portugal",
+    "display_name": "Gandra, Gandra e Taião, Valença, Viana do Castelo, 4930-325, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "Gandra - Picões (Cruz.)",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Gandra Fonte da Formigosa": {
+    "lat": 42.006480366666665,
+    "lon": -8.654045,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (Arão / MUNI:valenca:S. Pedro - Igreja).",
+    "municipality": "valenca",
+    "label": "Gandra Fonte da Formigosa"
+  },
+  "MUNI:valenca:Ganfei - Vilar": {
+    "lat": 41.9684787,
+    "lon": -8.6276448,
+    "source": "nominatim:Vilar, Valença, Portugal",
+    "display_name": "Vilar, Cerdal, Valença, Viana do Castelo, 4930-106, Portugal",
+    "type": "neighbourhood",
+    "municipality": "valenca",
+    "label": "Ganfei - Vilar",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Gondomil": {
+    "lat": 42.0299181,
+    "lon": -8.549773,
+    "source": "nominatim:Gondomil, Valença, Portugal",
+    "display_name": "Gondomil, Gondomil e Safins, Valença, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "Gondomil",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Gondomil - Pedreiras": {
+    "lat": 42.0299181,
+    "lon": -8.549773,
+    "source": "nominatim:Gondomil, Valença, Portugal",
+    "display_name": "Gondomil, Gondomil e Safins, Valença, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "Gondomil - Pedreiras",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:S. Julião - Alminhas": {
+    "lat": 41.9429791,
+    "lon": -8.6556759,
+    "source": "nominatim:S. Julião, Valença, Portugal",
+    "display_name": "São Julião, São Julião e Silva, Valença, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "S. Julião - Alminhas",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:S. Julião - Cancelada": {
+    "lat": 41.9480603,
+    "lon": -8.6555789,
+    "source": "nominatim:S. Julião - Cancelada, Valença, Portugal",
+    "display_name": "Torre da Silva, Autoestrada de Entre-Douro-e-Minho, Cachada, São Julião, São Julião e Silva, Valença, Viana do Castelo, Portugal",
+    "type": "tower",
+    "municipality": "valenca",
+    "label": "S. Julião - Cancelada",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:S. Julião - Igreja": {
+    "lat": 41.9429791,
+    "lon": -8.6556759,
+    "source": "nominatim:São Julião, Valença, Portugal",
+    "display_name": "São Julião, São Julião e Silva, Valença, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "S. Julião - Cancelada",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:S. Julião - Raso": {
+    "lat": 41.9429791,
+    "lon": -8.6556759,
+    "source": "nominatim:S. Julião, Valença, Portugal",
+    "display_name": "São Julião, São Julião e Silva, Valença, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "S. Julião - Raso",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:S. Pedro - Carpinteiras": {
+    "lat": 41.9840439,
+    "lon": -8.6691242,
+    "source": "nominatim:Carpinteiras, Valença, Portugal",
+    "display_name": "Rua das Carpinteiras, Além da Ponte, Chamosinhos, São Pedro da Torre, Valença, Viana do Castelo, 4930-000, Portugal",
+    "type": "residential",
+    "municipality": "valenca",
+    "label": "S. Pedro - Carpinteiras",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:S. Pedro - Igreja": {
+    "lat": 41.9930325,
+    "lon": -8.6738018,
+    "source": "nominatim:S. Pedro - Igreja, Valença, Portugal",
+    "display_name": "Parque Ribeirinho de São Pedro da Torre, Ecopista do Rio Minho, Igreja, Chamosinhos, São Pedro da Torre, Valença, Viana do Castelo, 4930-512, Portugal",
+    "type": "picnic_site",
+    "municipality": "valenca",
+    "label": "S. Pedro - Igreja",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:S. Pedro - Ponte Romana": {
+    "lat": 41.9936275,
+    "lon": -8.666387,
+    "source": "nominatim:S. Pedro, Valença, Portugal",
+    "display_name": "São Pedro da Torre, Rua da Estação, Poço, Chamosinhos, São Pedro da Torre, Valença, Viana do Castelo, 4930-512, Portugal",
+    "type": "stop",
+    "municipality": "valenca",
+    "label": "S. Pedro - Ponte Romana",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:S. Pedro - Rua Chamozinhos": {
+    "lat": 41.9936275,
+    "lon": -8.666387,
+    "source": "nominatim:S. Pedro, Valença, Portugal",
+    "display_name": "São Pedro da Torre, Rua da Estação, Poço, Chamosinhos, São Pedro da Torre, Valença, Viana do Castelo, 4930-512, Portugal",
+    "type": "stop",
+    "municipality": "valenca",
+    "label": "S. Pedro - Rua Chamozinhos",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:S. Pedro Rotunda N13": {
+    "lat": 41.99975643333333,
+    "lon": -8.6639234,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (Arão / MUNI:valenca:S. Pedro - Igreja).",
+    "municipality": "valenca",
+    "label": "S. Pedro Rotunda N13"
+  },
+  "MUNI:valenca:Sanfins - Cruz - Convento": {
+    "lat": 42.018387,
+    "lon": -8.5788326,
+    "source": "nominatim:Sanfins, Valença, Portugal",
+    "display_name": "Sanfins, Gondomil e Safins, Valença, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "Sanfins - Cruz - Convento",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Sanfins - Sto. Ovideo": {
+    "lat": 42.018387,
+    "lon": -8.5788326,
+    "source": "nominatim:Sanfins, Valença, Portugal",
+    "display_name": "Sanfins, Gondomil e Safins, Valença, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "Sanfins - Sto. Ovideo",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Silva - Cruz. Cornes": {
+    "lat": 41.9604684,
+    "lon": -8.6579652,
+    "source": "nominatim:Silva, Valença, Portugal",
+    "display_name": "Silva, São Julião e Silva, Valença, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "valenca",
+    "label": "Silva - Cruz. Cornes",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Silva - Fradeira": {
+    "lat": 41.9531578,
+    "lon": -8.6658291,
+    "source": "nominatim:Fradeira, Valença, Portugal",
+    "display_name": "Fradeira, Campelo, Silva, São Julião e Silva, Valença, Viana do Castelo, Portugal",
+    "type": "neighbourhood",
+    "municipality": "valenca",
+    "label": "Silva - Fradeira",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Taião - Felgueiras": {
+    "lat": 41.990382,
+    "lon": -8.5846855,
+    "source": "nominatim:Taião, Valença, Portugal",
+    "display_name": "Taião, Gandra e Taião, Valença, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "valenca",
+    "label": "Taião - Felgueiras",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Urgeira (Escola Superior)": {
+    "lat": 42.032199,
+    "lon": -8.632845,
+    "source": "manual/approx",
+    "note": "Escola Superior de Ciências Empresariais de Valença (Nominatim).",
+    "municipality": "valenca",
+    "label": "Urgeira (Escola Superior)"
+  },
+  "MUNI:valenca:Valença - Alfandega": {
+    "lat": 42.034516,
+    "lon": -8.644955,
+    "source": "nominatim:Antigo Edifício da Alfândega de Valença, Portugal",
+    "display_name": "Antigo Edifício da Alfândega de Valença, Avenida de Espanha, Cristelo Côvo, Valença, Cristelo Covo e Arão, Valença, Viana do Castelo, 4930-733, Portugal",
+    "type": "yes",
+    "municipality": "valenca",
+    "label": "Urgeira (Escola Superior)",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Valença - CTT": {
+    "lat": 42.0252001,
+    "lon": -8.6401049,
+    "source": "nominatim:Correios de Valença, Portugal",
+    "display_name": "Correios de Valença, Avenida Colégio Poetuguês, Arão, Valença, Cristelo Covo e Arão, Valença, Viana do Castelo, 4930-692, Portugal",
+    "type": "post_office",
+    "municipality": "valenca",
+    "label": "Urgeira (Escola Superior)",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Valença - EB23/S": {
+    "lat": 42.0215,
+    "lon": -8.6435,
+    "source": "manual/approx",
+    "note": "APROXIMADO: Escola EB23/S de Valença sem resultado OSM; coordenada aproximada na vila de Valença.",
+    "municipality": "valenca",
+    "label": "Valença - EB23/S"
+  },
+  "MUNI:valenca:Valença Centro de Saúde": {
+    "lat": 42.022941,
+    "lon": -8.6471885,
+    "source": "nominatim:Centro de Saúde de Valença, Portugal",
+    "display_name": "Centro de Saúde de Valença, Rua Nossa Senhora de Fátima, Cristelo Côvo, Valença, Cristelo Covo e Arão, Valença, Viana do Castelo, 4930-632, Portugal",
+    "type": "clinic",
+    "municipality": "valenca",
+    "label": "Valença - EB23/S",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Valença Portas do Sol": {
+    "lat": 42.0300358,
+    "lon": -8.6438418,
+    "source": "nominatim:Portas Do Sol, Valença, Portugal",
+    "display_name": "Portas Do Sol, Avenida dos Combatentes da Grande Guerra, Cristelo Côvo, Valença, Cristelo Covo e Arão, Valença, Viana do Castelo, 4930, Portugal",
+    "type": "board",
+    "municipality": "valenca",
+    "label": "Valença - EB23/S",
+    "match_muni_name": true
+  },
+  "MUNI:valenca:Verdoejo - Igreja": {
+    "lat": 41.9817023,
+    "lon": -8.6251705,
+    "source": "nominatim:Igreja, Valença, Portugal",
+    "display_name": "Igreja, Cerdal, Valença, Viana do Castelo, 4930-087, Portugal",
+    "type": "neighbourhood",
+    "municipality": "valenca",
+    "label": "Verdoejo - Igreja",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Alto da Portela": {
+    "lat": 41.6922448,
+    "lon": -8.715621299999999,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Deocriste / MUNI:viana-do-castelo:Subportela).",
+    "municipality": "viana-do-castelo",
+    "label": "Alto da Portela"
+  },
+  "MUNI:viana-do-castelo:Alvarães": {
+    "lat": 41.6360642,
+    "lon": -8.7466489,
+    "source": "nominatim:Alvarães, Viana do Castelo, Portugal",
+    "display_name": "Alvarães, Viana do Castelo, 4905-205, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Alvarães",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Alvarães (Rosas)": {
+    "lat": 41.6360642,
+    "lon": -8.7466489,
+    "source": "nominatim:Alvarães, Viana do Castelo, Portugal",
+    "display_name": "Alvarães, Viana do Castelo, 4905-205, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Alvarães (Rosas)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Alvarães Cruzeiro": {
+    "lat": 41.6444458,
+    "lon": -8.7420615,
+    "source": "nominatim:Alvarães Cruzeiro, Viana do Castelo, Portugal",
+    "display_name": "Cruzeiro de Alvarães, Rua de São Miguel, Alvarães, Viana do Castelo, 4935-308, Portugal",
+    "type": "wayside_cross",
+    "municipality": "viana-do-castelo",
+    "label": "Alvarães Cruzeiro",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Alvarães Telheira": {
+    "lat": 41.6686498,
+    "lon": -8.7828677,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Escola C+S (Monte da Ola)).",
+    "municipality": "viana-do-castelo",
+    "label": "Alvarães Telheira"
+  },
+  "MUNI:viana-do-castelo:Alvas": {
+    "lat": 41.6569172,
+    "lon": -8.7352724,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Vila de Punhe).",
+    "municipality": "viana-do-castelo",
+    "label": "Alvas"
+  },
+  "MUNI:viana-do-castelo:Amorosa": {
+    "lat": 41.6461962,
+    "lon": -8.8201419,
+    "source": "nominatim:Amorosa, Viana do Castelo, Portugal",
+    "display_name": "Amorosa, Chafé, Viana do Castelo, 4935-580, Portugal",
+    "type": "hamlet",
+    "municipality": "viana-do-castelo",
+    "label": "Amorosa",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Anha (Igreja)": {
+    "lat": 41.6632795,
+    "lon": -8.7931449,
+    "source": "nominatim:Anha (Igreja), Viana do Castelo, Portugal",
+    "display_name": "Igreja Matriz de Vila Nova de Anha, Avenida da Igreja, Vila Nova de Anha, Anha, Viana do Castelo, 4935-331, Portugal",
+    "type": "place_of_worship",
+    "municipality": "viana-do-castelo",
+    "label": "Anha (Igreja)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Avenida Geraz": {
+    "lat": 41.721932100000004,
+    "lon": -8.68990415,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Deão (Igreja) / MUNI_SHARED|Escola de Lanheses).",
+    "municipality": "viana-do-castelo",
+    "label": "Avenida Geraz"
+  },
+  "MUNI:viana-do-castelo:Azoria": {
+    "lat": 41.631776900000006,
+    "lon": -8.783218250000001,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Chafé / MUNI:viana-do-castelo:Moldes).",
+    "municipality": "viana-do-castelo",
+    "label": "Azoria"
+  },
+  "MUNI:viana-do-castelo:Boavista": {
+    "lat": 41.7071247,
+    "lon": -8.680829,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Sta. Maria).",
+    "municipality": "viana-do-castelo",
+    "label": "Boavista"
+  },
+  "MUNI:viana-do-castelo:Bombas da Galp": {
+    "lat": 41.69250145,
+    "lon": -8.7380477,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Portucel / MUNI:viana-do-castelo:Deão (Igreja)).",
+    "municipality": "viana-do-castelo",
+    "label": "Bombas da Galp"
+  },
+  "MUNI:viana-do-castelo:C. Neiva (Cruzamento)": {
+    "lat": 41.6257946,
+    "lon": -8.7726431,
+    "source": "nominatim:C. Neiva, Viana do Castelo, Portugal",
+    "display_name": "São Romão de Neiva, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "C. Neiva (Cruzamento)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:C. Neiva (Pedra Alta)": {
+    "lat": 41.6257946,
+    "lon": -8.7726431,
+    "source": "nominatim:C. Neiva, Viana do Castelo, Portugal",
+    "display_name": "São Romão de Neiva, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "C. Neiva (Pedra Alta)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Cais Novo": {
+    "lat": 41.6698546,
+    "lon": -8.82420945,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Amorosa / Viana do Castelo).",
+    "municipality": "viana-do-castelo",
+    "label": "Cais Novo"
+  },
+  "MUNI:viana-do-castelo:Carvoeiro": {
+    "lat": 41.6509991,
+    "lon": -8.6636379,
+    "source": "nominatim:Carvoeiro, Viana do Castelo, Portugal",
+    "display_name": "Carvoeiro, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Carvoeiro",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Chafé": {
+    "lat": 41.6497565,
+    "lon": -8.7812698,
+    "source": "nominatim:Chafé, Viana do Castelo, Portugal",
+    "display_name": "Chafé, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Chafé",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Chafé (S.Sebastião)": {
+    "lat": 41.6495564,
+    "lon": -8.7814957,
+    "source": "nominatim:Chafé (S.Sebastião), Viana do Castelo, Portugal",
+    "display_name": "Igreja de Chafé, Rua de São Sebastião, Chafé, Viana do Castelo, 4935-586, Portugal",
+    "type": "place_of_worship",
+    "municipality": "viana-do-castelo",
+    "label": "Chafé (S.Sebastião)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Corredouras": {
+    "lat": 41.761958,
+    "lon": -8.7395902,
+    "source": "nominatim:Corredouras, Viana do Castelo, Portugal",
+    "display_name": "Lugar das Corredouras, Vilar de Murteda, Nogueira, Meixedo e Vilar de Murteda, Viana do Castelo, Portugal",
+    "type": "hamlet",
+    "municipality": "viana-do-castelo",
+    "label": "Corredouras",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Deocriste": {
+    "lat": 41.6904909,
+    "lon": -8.7043822,
+    "source": "nominatim:Deocriste, Viana do Castelo, Portugal",
+    "display_name": "Deocriste, Subportela, Deocriste e Portela Susã, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "viana-do-castelo",
+    "label": "Deocriste",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Deão (Igreja)": {
+    "lat": 41.7076009,
+    "lon": -8.7031496,
+    "source": "nominatim:Deão (Igreja), Viana do Castelo, Portugal",
+    "display_name": "igreja Paroquial de Deão, EN 203, Moreira de Geraz do Lima, Geraz do Lima (Santa Maria, Santa Leocádia e Moreira) e Deão, Viana do Castelo, 4905-255, Portugal",
+    "type": "place_of_worship",
+    "municipality": "viana-do-castelo",
+    "label": "Deão (Igreja)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Escola C+S (Barroselas)": {
+    "lat": 41.6481832,
+    "lon": -8.6951752,
+    "source": "nominatim:Escola Básica de Barroselas, Viana do Castelo, Portugal",
+    "display_name": "Escola Básica de Barroselas, 118, ER 308, Barroselas, Viana do Castelo, 4905-470, Portugal",
+    "type": "school",
+    "municipality": "viana-do-castelo",
+    "label": "Deão (Igreja)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Escola C+S (Castelo do Neiva)": {
+    "lat": 41.624503,
+    "lon": -8.800168,
+    "source": "manual/approx",
+    "note": "APROXIMADO: escola sem resultado OSM; coordenada no centro de Castelo do Neiva.",
+    "municipality": "viana-do-castelo",
+    "label": "Escola C+S (Castelo do Neiva)"
+  },
+  "MUNI:viana-do-castelo:Escola C+S (Monte da Ola)": {
+    "lat": 41.6686498,
+    "lon": -8.7828677,
+    "source": "nominatim:Escola Básica e Secundária de Monte da Ola, Viana do Castelo, Portugal",
+    "display_name": "Escola Básica e Secundária de Monte da Ola, 257, EN 13, Vila Nova de Anha, Anha, Viana do Castelo, 4935-370, Portugal",
+    "type": "school",
+    "municipality": "viana-do-castelo",
+    "label": "Escola C+S (Castelo do Neiva)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Forjães": {
+    "lat": 41.6047821,
+    "lon": -8.7431537,
+    "source": "nominatim:Forjães, Portugal",
+    "display_name": "Forjães, Esposende, Braga, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Forjães",
+    "note": "APROXIMADO/CONCELHO VIZINHO: Forjães (Esposende), concelho vizinho; rota municipal de Viana chega lá.",
+    "match_muni_name": false
+  },
+  "MUNI:viana-do-castelo:Fragoso": {
+    "lat": 41.6104682,
+    "lon": -8.6958178,
+    "source": "nominatim:Fragoso, Portugal",
+    "display_name": "Fragoso, Barcelos, Braga, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Fragoso",
+    "note": "APROXIMADO/CONCELHO VIZINHO: Fragoso (Barcelos), concelho vizinho; rota municipal de Viana chega lá.",
+    "match_muni_name": false
+  },
+  "MUNI:viana-do-castelo:Gandra": {
+    "lat": 41.710992000000005,
+    "lon": -8.68061665,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Santa Maria (cemitério) / MUNI:viana-do-castelo:Moreira).",
+    "municipality": "viana-do-castelo",
+    "label": "Gandra"
+  },
+  "MUNI:viana-do-castelo:Mamua": {
+    "lat": 41.6534728,
+    "lon": -8.7038319,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Mujães / MUNI:viana-do-castelo:Escola C+S (Barroselas)).",
+    "municipality": "viana-do-castelo",
+    "label": "Mamua"
+  },
+  "MUNI:viana-do-castelo:Meadela": {
+    "lat": 41.7079893,
+    "lon": -8.8096973,
+    "source": "nominatim:Meadela, Viana do Castelo, Portugal",
+    "display_name": "Meadela, Viana do Castelo (Santa Maria Maior e Monserrate) e Meadela, Viana do Castelo, 4900-714, Portugal",
+    "type": "suburb",
+    "municipality": "viana-do-castelo",
+    "label": "Meadela",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Moldes": {
+    "lat": 41.6137973,
+    "lon": -8.7851667,
+    "source": "nominatim:Moldes, Viana do Castelo, Portugal",
+    "display_name": "Castro de Moldes, Rua das Azenhas, Castelo do Neiva, Viana do Castelo, 4935-574, Portugal",
+    "type": "archaeological_site",
+    "municipality": "viana-do-castelo",
+    "label": "Moldes",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Moreira": {
+    "lat": 41.7148593,
+    "lon": -8.6804043,
+    "source": "nominatim:Moreira, Viana do Castelo, Portugal",
+    "display_name": "Moreira de Geraz do Lima, Geraz do Lima (Santa Maria, Santa Leocádia e Moreira) e Deão, Viana do Castelo, 4905-604, Portugal",
+    "type": "village",
+    "municipality": "viana-do-castelo",
+    "label": "Moreira",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Mosteiro": {
+    "lat": 41.6499922,
+    "lon": -8.72062575,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Santana / MUNI:viana-do-castelo:Chafé).",
+    "municipality": "viana-do-castelo",
+    "label": "Mosteiro"
+  },
+  "MUNI:viana-do-castelo:Mujães": {
+    "lat": 41.6587624,
+    "lon": -8.7124886,
+    "source": "nominatim:Mujães, Viana do Castelo, Portugal",
+    "display_name": "Mujães, Viana do Castelo, 4905-512, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Mujães",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Neiva": {
+    "lat": 41.6257946,
+    "lon": -8.7726431,
+    "source": "nominatim:Neiva, Viana do Castelo, Portugal",
+    "display_name": "São Romão de Neiva, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Neiva",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Neiva (Santana)": {
+    "lat": 41.6257946,
+    "lon": -8.7726431,
+    "source": "nominatim:Neiva, Viana do Castelo, Portugal",
+    "display_name": "São Romão de Neiva, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Neiva (Santana)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Neves": {
+    "lat": 41.6523468,
+    "lon": -8.7191837,
+    "source": "nominatim:Neves, Viana do Castelo, Portugal",
+    "display_name": "Neves, Mujães, Viana do Castelo, 4905-512, Portugal",
+    "type": "hamlet",
+    "municipality": "viana-do-castelo",
+    "label": "Neves",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Nogueira (Sra da Rocha)": {
+    "lat": 41.7427983,
+    "lon": -8.7376459,
+    "source": "nominatim:Nogueira, Viana do Castelo, Portugal",
+    "display_name": "Nogueira, Nogueira, Meixedo e Vilar de Murteda, Viana do Castelo, 4925-001, Portugal",
+    "type": "historic",
+    "municipality": "viana-do-castelo",
+    "label": "Nogueira (Sra da Rocha)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Outeiro": {
+    "lat": 41.7617367,
+    "lon": -8.78937,
+    "source": "nominatim:Outeiro, Viana do Castelo, Portugal",
+    "display_name": "Outeiro, Viana do Castelo, 4925-541, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Outeiro",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Padrão": {
+    "lat": 41.6686498,
+    "lon": -8.7828677,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Escola C+S (Monte da Ola)).",
+    "municipality": "viana-do-castelo",
+    "label": "Padrão"
+  },
+  "MUNI:viana-do-castelo:Pedra Alta": {
+    "lat": 41.628977,
+    "lon": -8.8180696,
+    "source": "nominatim:Pedra Alta, Viana do Castelo, Portugal",
+    "display_name": "Travessa da Pedra Alta, Castelo do Neiva, Viana do Castelo, Portugal",
+    "type": "residential",
+    "municipality": "viana-do-castelo",
+    "label": "Pedra Alta",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Perre": {
+    "lat": 41.7226783,
+    "lon": -8.7785788,
+    "source": "nominatim:Perre, Viana do Castelo, Portugal",
+    "display_name": "Perre, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Perre",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Portela de Susã": {
+    "lat": 41.6890362,
+    "lon": -8.7059638,
+    "source": "nominatim:Portela de Susã, Viana do Castelo, Portugal",
+    "display_name": "Subportela, Deocriste e Portela Susã, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Portela de Susã",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Portucel": {
+    "lat": 41.677402,
+    "lon": -8.7729458,
+    "source": "nominatim:Portucel, Viana do Castelo, Portugal",
+    "display_name": "Darque - Portucel, Autoestrada do Litoral Norte, Mazarefes, Viana do Castelo, 4935-000, Portugal",
+    "type": "yard",
+    "municipality": "viana-do-castelo",
+    "label": "Portucel",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Reis Magos": {
+    "lat": 41.6355434,
+    "lon": -8.7087114,
+    "source": "nominatim:Reis Magos, Viana do Castelo, Portugal",
+    "display_name": "Ribeiro dos Reis Magos, Barroselas, Viana do Castelo, 4905-362, Portugal",
+    "type": "stream",
+    "municipality": "viana-do-castelo",
+    "label": "Reis Magos",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Romãe": {
+    "lat": 41.76794405,
+    "lon": -8.78130535,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Valadares / MUNI:viana-do-castelo:Outeiro).",
+    "municipality": "viana-do-castelo",
+    "label": "Romãe"
+  },
+  "MUNI:viana-do-castelo:Santa Maria (cemitério)": {
+    "lat": 41.7071247,
+    "lon": -8.680829,
+    "source": "nominatim:Santa Maria, Viana do Castelo, Portugal",
+    "display_name": "Geraz do Lima (Santa Maria), Geraz do Lima (Santa Maria, Santa Leocádia e Moreira) e Deão, Viana do Castelo, 4905-604, Portugal",
+    "type": "village",
+    "municipality": "viana-do-castelo",
+    "label": "Santa Maria (cemitério)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Santa Marta": {
+    "lat": 41.7088049,
+    "lon": -8.7701948,
+    "source": "nominatim:Santa Marta, Viana do Castelo, Portugal",
+    "display_name": "Santa Marta de Portuzelo, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Santa Marta",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Santa Marta (Escola)": {
+    "lat": 41.70755,
+    "lon": -8.7705412,
+    "source": "nominatim:Santa Marta (Escola), Viana do Castelo, Portugal",
+    "display_name": "Escola Básica de Santa Marta de Portuzelo, Rua Grupo Foclórico de Santa Marta de Portuzelo, Petigueiras, Santa Marta de Portuzelo, Viana do Castelo, 4925-179, Portugal",
+    "type": "school",
+    "municipality": "viana-do-castelo",
+    "label": "Santa Marta (Escola)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Santana": {
+    "lat": 41.6502279,
+    "lon": -8.6599817,
+    "source": "nominatim:Santana, Viana do Castelo, Portugal",
+    "display_name": "Rua de Santana, Carvoeiro, Viana do Castelo, 4905-231, Portugal",
+    "type": "tertiary",
+    "municipality": "viana-do-castelo",
+    "label": "Santana",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Sta. Leocádia Igreja": {
+    "lat": 41.7071247,
+    "lon": -8.680829,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Sta. Maria).",
+    "municipality": "viana-do-castelo",
+    "label": "Sta. Leocádia Igreja"
+  },
+  "MUNI:viana-do-castelo:Sta. Maria": {
+    "lat": 41.7071247,
+    "lon": -8.680829,
+    "source": "nominatim:Sta. Maria, Viana do Castelo, Portugal",
+    "display_name": "Geraz do Lima (Santa Maria), Geraz do Lima (Santa Maria, Santa Leocádia e Moreira) e Deão, Viana do Castelo, 4905-604, Portugal",
+    "type": "village",
+    "municipality": "viana-do-castelo",
+    "label": "Sta. Maria",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Subportela": {
+    "lat": 41.6939987,
+    "lon": -8.7268604,
+    "source": "nominatim:Subportela, Viana do Castelo, Portugal",
+    "display_name": "Subportela, Subportela, Deocriste e Portela Susã, Viana do Castelo, 4905-631, Portugal",
+    "type": "village",
+    "municipality": "viana-do-castelo",
+    "label": "Subportela",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Valadares": {
+    "lat": 41.7741514,
+    "lon": -8.7732407,
+    "source": "nominatim:Valadares, Viana do Castelo, Portugal",
+    "display_name": "Valadares, Outeiro, Viana do Castelo, 4925-541, Portugal",
+    "type": "hamlet",
+    "municipality": "viana-do-castelo",
+    "label": "Valadares",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Valverde": {
+    "lat": 41.6565478,
+    "lon": -8.762464600000001,
+    "source": "approx:neighbor",
+    "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:viana-do-castelo:Alvarães Cruzeiro / MUNI:viana-do-castelo:Escola C+S (Monte da Ola)).",
+    "municipality": "viana-do-castelo",
+    "label": "Valverde"
+  },
+  "MUNI:viana-do-castelo:Vila Franca (Igreja)": {
+    "lat": 41.6845345,
+    "lon": -8.7416926,
+    "source": "nominatim:Vila Franca, Viana do Castelo, Portugal",
+    "display_name": "Vila Franca, Viana do Castelo, 4935-682, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Vila Franca (Igreja)",
+    "match_muni_name": true
+  },
+  "MUNI:viana-do-castelo:Vila de Punhe": {
+    "lat": 41.6569172,
+    "lon": -8.7352724,
+    "source": "nominatim:Vila de Punhe, Viana do Castelo, Portugal",
+    "display_name": "Vila de Punhe, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "viana-do-castelo",
+    "label": "Vila de Punhe",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Campos (ZIC Polo 1 e Sobreiros)": {
+    "lat": 41.9711741,
+    "lon": -8.7057649,
+    "source": "nominatim:Campos, Vila Nova de Cerveira, Portugal",
+    "display_name": "Campos, Campos e Vila Meã, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Campos (ZIC Polo 1 e Sobreiros)",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Candemil": {
+    "lat": 41.9353247,
+    "lon": -8.6971998,
+    "source": "nominatim:Candemil, Vila Nova de Cerveira, Portugal",
+    "display_name": "Candemil, Candemil e Gondar, Vila Nova de Cerveira, Viana do Castelo, 4920-020, Portugal",
+    "type": "historic",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Candemil",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Cornes": {
+    "lat": 41.9520006,
+    "lon": -8.6792268,
+    "source": "nominatim:Cornes, Vila Nova de Cerveira, Portugal",
+    "display_name": "Cornes, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Cornes",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Gondar": {
+    "lat": 41.9140015,
+    "lon": -8.6832059,
+    "source": "nominatim:Gondar, Vila Nova de Cerveira, Portugal",
+    "display_name": "Gondar, Candemil e Gondar, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Gondar",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Lovelhe": {
+    "lat": 41.950794,
+    "lon": -8.7380161,
+    "source": "nominatim:Lovelhe, Vila Nova de Cerveira, Portugal",
+    "display_name": "Lovelhe, Vila Nova de Cerveira e Lovelhe, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Lovelhe",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Mentrestido": {
+    "lat": 41.9004841,
+    "lon": -8.6682033,
+    "source": "nominatim:Mentrestido, Vila Nova de Cerveira, Portugal",
+    "display_name": "Mentrestido, Vila Nova de Cerveira, Viana do Castelo, 4920-090, Portugal",
+    "type": "administrative",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Mentrestido",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Nogueira": {
+    "lat": 41.958989,
+    "lon": -8.6978067,
+    "source": "nominatim:Nogueira, Vila Nova de Cerveira, Portugal",
+    "display_name": "Nogueira, Reboreda e Nogueira, Vila Nova de Cerveira, Viana do Castelo, 4920-012, Portugal",
+    "type": "village",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Nogueira",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Reboreda (EN13)": {
+    "lat": 41.9599882,
+    "lon": -8.7245088,
+    "source": "nominatim:Reboreda (EN13), Vila Nova de Cerveira, Portugal",
+    "display_name": "Reboreda, Reboreda e Nogueira, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "village",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Reboreda (EN13)",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Sapardos": {
+    "lat": 41.921823,
+    "lon": -8.6575842,
+    "source": "nominatim:Sapardos, Vila Nova de Cerveira, Portugal",
+    "display_name": "Sapardos, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Sapardos",
+    "match_muni_name": true
+  },
+  "MUNI:vila-nova-de-cerveira:Vila Meã (Moutorros)": {
+    "lat": 41.9775748,
+    "lon": -8.6844271,
+    "source": "nominatim:Vila Meã, Vila Nova de Cerveira, Portugal",
+    "display_name": "Vila Meã, Campos e Vila Meã, Vila Nova de Cerveira, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "vila-nova-de-cerveira",
+    "label": "Vila Meã (Moutorros)",
+    "match_muni_name": true
+  },
+  "MUNI_SHARED|Escola de Lanheses": {
+    "lat": 41.7362633,
+    "lon": -8.6766587,
+    "source": "nominatim:Centro Escolar de Lanheses, Viana do Castelo, Portugal",
+    "display_name": "Centro Escolar de Lanheses, Largo Capitão Gaspar Castro, Romão, Lanheses, Viana do Castelo, 4925-001, Portugal",
+    "type": "school",
+    "municipality": "viana-do-castelo",
+    "label": "Escola de Lanheses",
+    "match_muni_name": true
+  }
+}
