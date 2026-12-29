@@ -1,25 +1,27 @@
-# Rede Expressos — GTFS pessoal (10 ligações entre 8 cidades)
+# Rede Expressos — GTFS pessoal (20 ligações entre 18 cidades)
 
 Recolha pessoal do site `rede-expressos.pt` (API interna `one-way-for-selected-date` e
 `one-way-itinerary`). Não é oficial e não deve ser publicado como se fosse.
 
 ## Conteúdo do zip
 
-`rede-expressos.zip` — 744 viagens, 38 rotas, 14 paragens, 20 shapes, 29 dez 2026 – 22 jan 2027:
+`rede-expressos.zip` — 1278 viagens, 70 rotas, 21 paragens, 40 shapes, 29 dez 2026 – 22 jan 2027:
 
-- **10 pares de cidades, nos dois sentidos:** Lisboa (Sete Rios) ↔ Porto (Campanhã),
+- **20 pares de cidades, nos dois sentidos:** Lisboa (Sete Rios) ↔ Porto (Campanhã),
   Lisboa ↔ Coimbra, Porto ↔ Coimbra, Lisboa ↔ Faro, Porto ↔ Faro, Lisboa ↔ Braga,
-  Porto ↔ Braga, Lisboa ↔ Évora, Lisboa ↔ Viseu, Porto ↔ Vila Real;
+  Porto ↔ Braga, Lisboa ↔ Évora, Lisboa ↔ Viseu, Porto ↔ Vila Real, Lisboa ↔ Albufeira,
+  Lisboa ↔ Portimão, Lisboa ↔ Lagos, Lisboa ↔ Setúbal, Lisboa ↔ Leiria, Lisboa ↔ Aveiro,
+  Lisboa ↔ Fátima, Lisboa ↔ Viana do Castelo, Porto ↔ Chaves, Porto ↔ Bragança;
 - agências separadas: Rede Expressos, RENEX e Mundial Turismo (uma viagem pode mudar de
   agência entre dias, ex. RENEX → Rede Expressos; o serviço é dividido por transportadora);
 - paragens intermédias reais em Lisboa–Porto/Coimbra (Lisboa Oriente, Lisboa Aeroporto,
-  Fátima, Leiria, Coimbra, Aveiro, Santa Maria da Feira); as restantes ligações têm por
-  agora só as pontas;
-- `shapes.txt` via OSRM para os 20 sentidos;
+  Fátima, Leiria, Coimbra, Aveiro, Santa Maria da Feira); as restantes ligações (incluindo
+  as 10 novas) têm por agora só as pontas, à espera de `rede_itineraries.json`;
+- `shapes.txt` via OSRM para os 40 sentidos;
 - `calendar.txt` regular + `calendar_dates.txt` com as excepções dos dias em que o serviço não existe.
 
 Validação MobilityData 9.0.1: **0 erros**; avisos esperados: `feed_expiration_date30_days`,
-`trip_coverage_not_active_for_next7_days`, `route_short_name_too_long` (8) e
+`trip_coverage_not_active_for_next7_days`, `route_short_name_too_long` (32) e
 `stop_too_far_from_shape` (14, shape OSRM não passa pelo terminal).
 
 ## Ficheiros

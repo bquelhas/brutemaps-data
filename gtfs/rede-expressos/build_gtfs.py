@@ -21,6 +21,16 @@ ENDPOINTS = {
     'Évora': ('RE_EVORA', 38.5678970, -7.9179091),
     'Viseu': ('RE_VISEU', 40.6613104, -7.9160660),
     'Vila Real': ('RE_VILA_REAL', 41.2997036, -7.7499407),
+    'Albufeira': ('RE_ALBUFEIRA', 37.0990015, -8.2454026),
+    'Portimão': ('RE_PORTIMAO', 37.1471485, -8.5348869),
+    'Lagos': ('RE_LAGOS', 37.1072310, -8.6763912),
+    'Setúbal': ('RE_SETUBAL', 38.5297119, -8.8857581),
+    'Leiria': ('RE_LEIRIA', 39.7459884, -8.8047618),
+    'Aveiro': ('RE_AVEIRO', 40.6437672, -8.6385639),
+    'Fátima': ('RE_FATIMA', 39.6312487, -8.6807893),
+    'Viana do Castelo': ('RE_VIANA_CASTELO', 41.6952925, -8.8320229),
+    'Chaves': ('RE_CHAVES', 41.7456580, -7.4681144),
+    'Bragança': ('RE_BRAGANCA', 41.8106032, -6.7612138),
 }
 DIRS = {r['direction_key']: r for r in json.load(open(HERE / 'routes.json'))}
 AGENCIES = {
