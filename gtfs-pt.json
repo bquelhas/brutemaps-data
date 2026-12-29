@@ -49,5 +49,6 @@
 {"id": "santa-maria", "nome": "Santa Maria (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/santa-maria/santa-maria.zip", "caixa": [36.9428, -25.1703, 37.006, -25.0275]},
 {"id": "smat-portalegre", "nome": "SMAT Portalegre", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/smat-portalegre/smat-portalegre.zip", "caixa": [39.199, -7.461, 39.3219, -7.2435]},
 {"id": "rodoviaria-alentejo", "nome": "Rodoviária do Alentejo", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/rodoviaria-alentejo/rodoviaria-alentejo.zip", "caixa": [38.5257, -8.8896, 38.7406, -7.8979]},
-{"id": "oeste-tejo-rapidas", "nome": "Oeste/Tejo — Rápidas", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/oeste-tejo-rapidas/oeste-tejo-rapidas.zip", "caixa": [38.7603, -9.38, 39.7455, -8.5845]}
+{"id": "oeste-tejo-rapidas", "nome": "Oeste/Tejo — Rápidas", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/oeste-tejo-rapidas/oeste-tejo-rapidas.zip", "caixa": [38.7603, -9.38, 39.7455, -8.5845]},
+{"id": "rodoviaria-alentejo-restantes", "nome": "Rodoviária do Alentejo (restantes)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/rodoviaria-alentejo-restantes/rodoviaria-alentejo-restantes.zip", "caixa": [38.3354, -8.2286, 39.0542, -7.3459]}
 ]}

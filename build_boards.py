@@ -104,6 +104,8 @@ NETWORKS = [
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rodoviaria-alentejo/rodoviaria-alentejo.zip", trips=True),
     dict(id="oeste-tejo-rapidas", name="Oeste/Tejo — Rápidas", licence="recolha pessoal (RDO / RodoLezíria)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/oeste-tejo-rapidas/oeste-tejo-rapidas.zip", trips=True),
+    dict(id="rodoviaria-alentejo-restantes", name="Rodoviária do Alentejo (restantes)", licence="recolha pessoal (Rodoviária do Alentejo)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/rodoviaria-alentejo-restantes/rodoviaria-alentejo-restantes.zip", trips=True),
     # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (10 pares entre 8 cidades).
     dict(id="rede-expressos", name="Rede Expressos", licence="recolha pessoal (site Rede Expressos)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip",

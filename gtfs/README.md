@@ -39,6 +39,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | Santa Maria (Açores; 6 linhas; PDFs TSM; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/santa-maria/santa-maria.zip | 29 dez 2026 – 31 dez 2027* |
 | SMAT Portalegre (10 linhas: urbanos, interurbanos e ligação à CP; recolha pessoal de PDFs/OCR, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/smat-portalegre/smat-portalegre.zip | 29 dez 2026 – 31 dez 2027* |
 | Rodoviária do Alentejo (3 linhas atuais: 8902, 8205, 8975; recolha pessoal de PDFs, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/rodoviaria-alentejo/rodoviaria-alentejo.zip | 29 dez 2026 – 31 dez 2027* |
+| Rodoviária do Alentejo — restantes (7 linhas atuais: 8178, 8202, 8919, 8937, 8076, 8146, 8931; recolha pessoal de PDFs) | https://bquelhas.github.io/brutemaps-data/gtfs/rodoviaria-alentejo-restantes/rodoviaria-alentejo-restantes.zip | 29 dez 2026 – 31 dez 2027* |
 | Oeste/Tejo — Rápidas RDO e RodoLezíria (5 linhas, parcial; recolha pessoal de PDFs, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/oeste-tejo-rapidas/oeste-tejo-rapidas.zip | 29 dez 2026 – 31 dez 2027* |
 | TRIMBAL / ABA — Baixo Alentejo (52 linhas; recolha pessoal da API do site, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/trimbal-aba/trimbal-aba.zip | 29 dez 2026 – 31 dez 2027* |
 | Trevo — Évora (13 circuitos urbanos; recolha pessoal da API do site, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/trevo-evora/trevo-evora.zip | 15 dez 2025 – 31 dez 2027* |
@@ -105,6 +106,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 - **SMAT Portalegre:** recolha pessoal e não oficial dos PDFs atuais (OCR/transcrição verificada), 10 linhas, 43 paragens, 92 viagens; 0 erros MobilityData.
 - **Rodoviária do Alentejo:** 3 linhas atuais extraídas de PDFs (8902 Évora–Setúbal, 8205 Arraiolos–Évora, 8975 Cabrela–Vendas Novas), 0 erros; linhas antigas e complexas pendentes.
 - **Oeste/Tejo — Rápidas:** feed parcial com RDO Rápida Verde/Azul/Rosa + RodoLezíria Laranja/Vermelha (5 linhas, 220 viagens); 0 erros. Redes completas via Bitcliq continuam por converter.
+- **Rodoviária do Alentejo — restantes:** add-on com 7 linhas atuais (8178, 8202, 8919, 8937, 8076, 8146, 8931), 51 paragens, 145 viagens, 749 stop_times; 0 erros MobilityData; ambiguidades de horário documentadas no README.
 - **Metro Mondego:** horários oficiais em PDF (metromondego.pt › Viajar › Horários, "Desde 10 de setembro
   2026"). Suburbanas (S1, S2) com a hora de cada viagem em cada paragem; urbanas (U1, U2, U3) por
   frequências (o PDF só dá 1.ª/última viagem e intervalos), com os tempos entre paragens das suburbanas.
