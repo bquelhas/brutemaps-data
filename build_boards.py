@@ -98,6 +98,12 @@ NETWORKS = [
          url="https://bquelhas.github.io/brutemaps-data/gtfs/flores/flores.zip", trips=True),
     dict(id="santa-maria", name="Santa Maria (Açores)", licence="recolha pessoal (TSM)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/santa-maria/santa-maria.zip", trips=True),
+    dict(id="smat-portalegre", name="SMAT Portalegre", licence="recolha pessoal (SMAT Portalegre)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/smat-portalegre/smat-portalegre.zip", trips=True),
+    dict(id="rodoviaria-alentejo", name="Rodoviária do Alentejo", licence="recolha pessoal (Rodoviária do Alentejo)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/rodoviaria-alentejo/rodoviaria-alentejo.zip", trips=True),
+    dict(id="oeste-tejo-rapidas", name="Oeste/Tejo — Rápidas", licence="recolha pessoal (RDO / RodoLezíria)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/oeste-tejo-rapidas/oeste-tejo-rapidas.zip", trips=True),
     # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (10 pares entre 8 cidades).
     dict(id="rede-expressos", name="Rede Expressos", licence="recolha pessoal (site Rede Expressos)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip",

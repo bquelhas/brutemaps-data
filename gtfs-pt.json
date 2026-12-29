@@ -46,5 +46,8 @@
 {"id": "pico", "nome": "Pico (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/pico/pico.zip", "caixa": [38.3916, -28.5287, 38.5536, -28.059]},
 {"id": "graciosa", "nome": "Graciosa (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/graciosa/graciosa.zip", "caixa": [39.0112, -28.0524, 39.0918, -27.9612]},
 {"id": "flores", "nome": "Flores (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/flores/flores.zip", "caixa": [39.3842, -31.2623, 39.5134, -31.1358]},
-{"id": "santa-maria", "nome": "Santa Maria (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/santa-maria/santa-maria.zip", "caixa": [36.9428, -25.1703, 37.006, -25.0275]}
+{"id": "santa-maria", "nome": "Santa Maria (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/santa-maria/santa-maria.zip", "caixa": [36.9428, -25.1703, 37.006, -25.0275]},
+{"id": "smat-portalegre", "nome": "SMAT Portalegre", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/smat-portalegre/smat-portalegre.zip", "caixa": [39.199, -7.461, 39.3219, -7.2435]},
+{"id": "rodoviaria-alentejo", "nome": "Rodoviária do Alentejo", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/rodoviaria-alentejo/rodoviaria-alentejo.zip", "caixa": [38.5257, -8.8896, 38.7406, -7.8979]},
+{"id": "oeste-tejo-rapidas", "nome": "Oeste/Tejo — Rápidas", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/oeste-tejo-rapidas/oeste-tejo-rapidas.zip", "caixa": [38.7603, -9.38, 39.7455, -8.5845]}
 ]}
