@@ -82,6 +82,13 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 - **SMTUC:** recurso zip mais recente do dataset dados.gov.pt (GTFS estático, sem `calendar.txt`; licença não especificada — no Transitous usa-se `mdb-2851`).
 - **Minho (5 feeds):** recursos das versões mais recentes no **Minho Access Point** (CC-BY 4.0);
   o build limpa parent_stations inexistentes (Guimabus `GUI466`), inteiros em float e tarifários.
+  O **CIM do Ave** ficou **fora do catálogo e dos packs** desde 29 dez 2026: o último feed oficial
+  (`gtfs_ave_v9.13_20261103-2.zip`, Minho Access Point / NAP IMT #10226) termina a 31 dez 2026 e
+  não existe versão para 2027 (verificado no Minho Access Point, NAP do IMT, `cim-ave.pt`/
+  `avemobilidade.pt` e dados.gov.pt); esse feed também falha a validação (46 444
+  `foreign_key_violation` em `fare_rules.txt`, 20 `decreasing_or_equal_stop_time_distance`, 3
+  `trip_distance_exceeds_shape_distance`). Voltar a incluir quando a CIM do Ave/Ave Mobilidade
+  publicar um GTFS válido para 2027.
 - **Rede Expressos:** recolha pessoal do site `rede-expressos.pt` (API de pesquisa do site, não é
   feed oficial; sem relação com a empresa). 20 pares entre 18 cidades (Lisboa, Porto, Coimbra, Faro,
   Braga, Évora, Viseu, Vila Real, Albufeira, Portimão, Lagos, Setúbal, Leiria, Aveiro, Fátima,

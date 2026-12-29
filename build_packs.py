@@ -42,7 +42,7 @@ CIDADES = {
             ('guimabus', 'Município de Guimarães / Guimabus', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/ee6d46e4-9f19-4f4a-ab93-1a3cd69df349/resource/8ccbc875-55ac-4adb-85e2-88294cd7e39e/download/xi_gmr_gtfs_complete.zip'),
             ('barcelos', 'Município de Barcelos (TUBA)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/1842a15c-1aec-4f65-8e29-e57c8b4cbd74/resource/6221b66c-f160-45be-810d-0fb16aa7ab6f/download/11_gtfs_bcl_v4.4.1_20251120-tuba.zip'),
             ('famalicao', 'Município de Vila Nova de Famalicão', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/fe6015e4-86c7-437a-8d31-10759fe21a1d/resource/f4c4f4c2-0397-41dc-98d3-6afd52bae32e/download/opengtfs_famalicao.zip'),
-            ('cim-ave', 'CIM do Ave / Associação de Municípios Pentágono Urbano', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/d4d6e951-1fb5-45f7-a36f-5484cc79a95d/resource/6c0214b5-cd48-40dd-b62e-47fcacce2af9/download/gtfs_ave_v9.13_20261103-2.zip'),
+            # CIM do Ave fora até haver feed 2027: v9.13_20261103 acaba a 31 dez 2026 e tem erros.
         ],
     },
     'coimbra': {

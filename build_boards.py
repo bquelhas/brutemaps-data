@@ -23,7 +23,7 @@ UA = {"User-Agent": "curl/8 (brutemaps-data)"}  # o servidor da Busway recusa Us
 
 MINHO = "https://minhoaccesspoint.eu/dataset"
 NETWORKS = [
-    # o CIM do Ave (gtfs_ave.zip) acabou a 31 dez 2025 e não há versão nova: fica de fora até haver
+    # o CIM do Ave (v9.13_20261103) acaba a 31 dez 2026 e não há versão 2027: fica de fora até haver
     dict(id="cim-cavado-1", name="CIM do Cávado", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
          url=f"{MINHO}/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/b42515d8-f6c6-44dd-bba4-1756d675340a/download/gtfs_cav_9.4.2_20251120_l1.zip"),
     dict(id="cim-cavado-2", name="CIM do Cávado", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
