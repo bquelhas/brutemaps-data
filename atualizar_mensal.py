@@ -232,8 +232,8 @@ def verificar_fontes():
     return rel, len(expirados) + len(a_expirar)
 
 
-def _datas_rede_expressos(work, hoje, ate):
-    """Datas com viagens nos raw_*.json dentro de [hoje, ate] por direcção."""
+def _datas_rede_expressos(work, hoje, ate=None):
+    """Datas com viagens nos raw_*.json (a partir de hoje) por direcção."""
     datas_dir = {}
     datas_todas = set()
     for raw_path in sorted(work.glob('raw_*.json')):
@@ -244,7 +244,7 @@ def _datas_rede_expressos(work, hoje, ate):
         dir_datas = set()
         for rec in data:
             d = rec.get('date')
-            if not d or not (hoje <= d <= ate):
+            if not d or d < hoje or (ate and d > ate):
                 continue
             r = rec.get('response') or {}
             if r.get('status') not in (200, None):
@@ -297,7 +297,7 @@ def actualizar_rede_expressos(args, hoje):
     correr([sys.executable, 'scrape.py', '--from', hoje.isoformat(), '--to', ate,
             '--no-itineraries', '--no-build'], cwd=work, env=env)
     # cobertura: quantos dias/direcção têm viagens
-    datas_dir, datas_todas = _datas_rede_expressos(work, hoje.isoformat(), ate)
+    datas_dir, datas_todas = _datas_rede_expressos(work, hoje.isoformat())
     if not datas_todas:
         log('Rede Expressos: nenhuma viagem nova/relevante; fica o feed anterior')
         return None
@@ -330,6 +330,7 @@ def actualizar_rede_expressos(args, hoje):
                 p.write_text(s2, encoding='utf-8')
     try:
         correr([sys.executable, 'build_gtfs.py'], cwd=work)
+        shutil.rmtree(work / 'gtfs_txt', ignore_errors=True)
         erros, avisos, codigos = validar(zpath)
         novo_n, _, _ = datas_do_zip(zpath)
         log(f'Rede Expressos: validação {erros} erros, {avisos} avisos, {novo_n} viagens (antes {prev_n})')
@@ -344,7 +345,7 @@ def actualizar_rede_expressos(args, hoje):
             'erros': erros, 'avisos': avisos}
 
 
-def _datas_gipsyy(work, hoje, ate):
+def _datas_gipsyy(work, hoje, ate=None):
     raw_path = work / 'raw_gipsyy' / 'trips_lis_por_madrid.json.gz'
     if not raw_path.exists():
         return set(), {}
@@ -352,7 +353,7 @@ def _datas_gipsyy(work, hoje, ate):
         raw = json.load(f)
     datas = set()
     for d, rec in list(raw.items()):
-        if not (hoje <= d <= ate):
+        if d < hoje or (ate and d > ate):
             continue
         if any(isinstance((rec.get(p) or {}).get('trips'), list) and rec[p].get('trips')
                for p in rec):
@@ -387,7 +388,7 @@ def actualizar_gipsyy(args, hoje):
         shutil.copy2(zpath, backup)
     log(f'Gipsyy: recolher {hoje.isoformat()}..{ate}')
     correr([sys.executable, 'scrape.py', '--from', hoje.isoformat(), '--to', ate, '--no-build'], cwd=work)
-    datas, _ = _datas_gipsyy(work, hoje.isoformat(), ate)
+    datas, _ = _datas_gipsyy(work, hoje.isoformat())
     if not datas:
         log('Gipsyy: sem datas com viagens na janela; fica o feed anterior')
         return None
@@ -407,6 +408,7 @@ def actualizar_gipsyy(args, hoje):
                 p.write_text(s2, encoding='utf-8')
     try:
         correr([sys.executable, 'build_gtfs.py'], cwd=work)
+        shutil.rmtree(work / 'gtfs_txt', ignore_errors=True)
         erros, avisos, codigos = validar(zpath)
         novo_n, _, _ = datas_do_zip(zpath)
         log(f'Gipsyy: validação {erros} erros, {avisos} avisos, {novo_n} viagens (antes {prev_n})')
