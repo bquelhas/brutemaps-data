@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Converte os JSONs da pesquisa Rede Expressos (Lisboa <-> Porto) em GTFS pessoal.
+"""Converte os JSONs da pesquisa Rede Expressos em GTFS pessoal.
 
-Lê raw_*.json, rede_itineraries.json (paragens intermédias), osrm_*.json (shapes) e
-stop_coords.json (cache de geocodificação). Gera um zip GTFS na mesma pasta.
+As rotas e os pares de paragens estão em routes.json; lê raw_*.json, rede_itineraries.json
+(paragens intermédias quando existem), osrm_*.json (shapes) e stop_coords.json (cache de
+geocodificação). Gera rede-expressos.zip na mesma pasta.
 """
 import csv, io, json, math, re, sys, time, unicodedata, urllib.parse, urllib.request, zipfile
 from collections import defaultdict
@@ -10,28 +11,18 @@ from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-START, END = '2026-12-22', '2027-01-22'
+START, END = '2026-12-29', '2027-01-22'
 ENDPOINTS = {
     'Lisboa (Sete Rios)': ('RE_LIS_SR', 38.7418596, -9.1660970),
     'Porto (Campanhã)': ('RE_POR_CA', 41.1517313, -8.5831745),
+    'Coimbra': ('RE_COIMBRA', 40.2165033, -8.4376456),
+    'Faro': ('RE_FARO', 37.0174119, -7.9380765),
+    'Braga': ('RE_BRAGA', 41.5555000, -8.4258210),
+    'Évora': ('RE_EVORA', 38.5678970, -7.9179091),
+    'Viseu': ('RE_VISEU', 40.6613104, -7.9160660),
+    'Vila Real': ('RE_VILA_REAL', 41.2997036, -7.7499407),
 }
-DIRS = {
-    'lis_por': dict(route='RE_LIS_POR', short='Lisboa–Porto', long='Lisboa (Sete Rios) – Porto (Campanhã)',
-                    headsign='Porto (Campanhã)', frm='Lisboa (Sete Rios)', to='Porto (Campanhã)',
-                    raw='raw_lis_por_2026-12-22_2027-01-22.json', osrm='osrm_lis_por.json', direction='0'),
-    'por_lis': dict(route='RE_POR_LIS', short='Porto–Lisboa', long='Porto (Campanhã) – Lisboa (Sete Rios)',
-                    headsign='Lisboa (Sete Rios)', frm='Porto (Campanhã)', to='Lisboa (Sete Rios)',
-                    raw='raw_por_lis_2026-12-22_2027-01-22.json', osrm='osrm_por_lis.json', direction='1'),
-}
-# rotas extra opcionais (extra_routes.json: lista de dicts com route, short, long, headsign, frm, to, raw, osrm, direction, endpoints)
-extra_path = HERE / 'extra_routes.json'
-if extra_path.exists():
-    extra = json.load(open(extra_path))
-    for e in extra:
-        ends = e.pop('endpoints', {})
-        for name, val in ends.items():
-            ENDPOINTS[name] = (val[0], val[1], val[2])
-        DIRS[e['direction_key']] = e
+DIRS = {r['direction_key']: r for r in json.load(open(HERE / 'routes.json'))}
 AGENCIES = {
     'Rede Expressos': 'RE',
     'RENEX': 'RENEX',
@@ -107,7 +98,8 @@ def main():
         rows = {}
         for rec in raw:
             if rec['direction'] != direction: continue
-            r = rec['response']
+            r = rec.get('response') or {}
+            if r.get('status') not in (200, None): continue
             for kind in ('outgoing', 'next'):
                 for s in r.get(kind, []):
                     depdate = s['departureDate'][:10]
@@ -116,12 +108,15 @@ def main():
                     # next-day entries are duplicates of the next queried date; keep within window
                     rows[(depdate, s['scheduleId'])] = s
         by = defaultdict(list)
+        carriers = defaultdict(set)
         for (d, sid), s in rows.items():
-            key = (s['departureTime'], s['arrivalTime'], s['travelTime'], s['distance'], s['stopsCount'], s['carrier'])
-            by[sid].append((d, key, s))
-        for sid, v in by.items():
+            carrier0 = s.get('carrier') or 'Rede Expressos'
+            key = (s['departureTime'], s['arrivalTime'], s['travelTime'], s['distance'], s['stopsCount'], carrier0)
+            by[(sid, carrier0)].append((d, key, s))
+            carriers[sid].add(carrier0)
+        for (sid, carrier0), v in by.items():
             if len({k for _, k, _ in v}) != 1:
-                raise SystemExit(f'{direction}: schedule {sid} varies beyond busNumber')
+                raise SystemExit(f'{direction}: schedule {sid} ({carrier0}) varies beyond busNumber')
         # shape from OSRM
         shape_id = f"{cfg['route']}_shape"
         osrm_path = HERE / cfg.get('osrm', '')
@@ -131,10 +126,9 @@ def main():
             shapes[shape_id] = pts
         else:
             shape_id = ''
-        for sid in sorted(by, key=lambda x: (len(x), x)):
-            dates = sorted(d for d, _, _ in by[sid])
-            s = by[sid][0][2]
-            carrier = s.get('carrier') or 'Rede Expressos'
+        for sid, carrier in sorted(by, key=lambda x: (len(x[0]), x[0], x[1])):
+            dates = sorted(d for d, _, _ in by[(sid, carrier)])
+            s = by[(sid, carrier)][0][2]
             agency_id = AGENCIES.setdefault(carrier, norm_key(carrier))
             AGENCY_NAMES.setdefault(agency_id, carrier)
             route_id = f"{cfg['route']}_{agency_id}"
@@ -144,7 +138,7 @@ def main():
                                         route_long_name=f"{cfg['long']}" + ('' if agency_id == 'RE' else f' ({AGENCY_NAMES[agency_id]})'),
                                         route_desc='', route_type='3', route_color='00B3EF', route_text_color='000000')
             trip_id = f"{route_id}_{sid}"
-            service_id = f"{cfg['route']}_{sid}"
+            service_id = f"{cfg['route']}_{sid}" + ("" if len(carriers[sid]) == 1 else f"_{agency_id}")
             trips.append(dict(route_id=route_id, service_id=service_id, trip_id=trip_id,
                               trip_headsign=cfg['headsign'], trip_short_name=s.get('busNumber') or '',
                               direction_id=cfg['direction'], block_id='', shape_id=shape_id,
@@ -153,7 +147,17 @@ def main():
             stop_seq = []
             if s.get('stopsCount', 0) > 0:
                 key = f"{direction}:{sid}:{dates[0]}"
-                it = itineraries.get(key)
+                it = itineraries.get(key); it_date = dates[0]
+                if not (it and it.get('status') == 200 and it.get('outgoing') and not any(seg.get('needChangeBus') for seg in it['outgoing'])):
+                    # o horário do padrão pode estar guardado num dia diferente (a cache é por scheduleId+dia)
+                    pref = f"{direction}:{sid}:"
+                    found = next(((k, v) for k, v in itineraries.items()
+                                  if k.startswith(pref) and v.get('status') == 200 and v.get('outgoing')
+                                  and not any(seg.get('needChangeBus') for seg in v['outgoing'])), None)
+                    if found:
+                        it_date = found[0].rsplit(':', 1)[-1]; it = found[1]
+                    else:
+                        it = None
                 segs = it.get('outgoing', []) if it and it.get('status') == 200 else []
                 if segs and not any(seg.get('needChangeBus') for seg in segs):
                     # chain segments: departure stop/time of first; arrival of each at next departure
@@ -162,8 +166,9 @@ def main():
                         dn = seg['departure']['nameStop']; an = seg['arrival']['nameStop']
                         if i > 0 and stop_seq[-1][0] != dn:
                             ok = False; break
-                        dep_t = gtfs_time(dates[0], seg['departure']['date'], seg['departure']['time'])
-                        arr_t = gtfs_time(dates[0], seg['arrival']['date'], seg['arrival']['time'])
+                        # horas relativas à meia-noite do dia do itinerário em cache (o mesmo padrão noutro dia)
+                        dep_t = gtfs_time(it_date, seg['departure']['date'], seg['departure']['time'])
+                        arr_t = gtfs_time(it_date, seg['arrival']['date'], seg['arrival']['time'])
                         if i == 0:
                             stop_seq.append([dn, dep_t, dep_t])
                         else:

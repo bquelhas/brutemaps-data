@@ -68,7 +68,7 @@ NETWORKS = [
          url="https://bquelhas.github.io/brutemaps-data/gtfs/pombus/pombus.zip", trips=True),
     dict(id="cim-terras-tras-os-montes", name="CIM Terras de Trás-os-Montes", licence="CC-BY-SA 4.0 (CIM TTM)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/cim-terras-tras-os-montes/cim-terras-tras-os-montes.zip", trips=True),
-    # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (Lisboa-Porto e Lisboa-Coimbra).
+    # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (10 pares entre 8 cidades).
     dict(id="rede-expressos", name="Rede Expressos", licence="recolha pessoal (site Rede Expressos)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip",
          trips=True),

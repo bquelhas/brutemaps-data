@@ -22,7 +22,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | CIM Região de Leiria / Rodoviária do Lis (rede regional, 141 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/cimrl/cimrl.zip | 7 nov 2026 – 31 dez 2027 |
 | Mobilis (Leiria urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/mobilis/mobilis.zip | 5 dez 2026 – 31 dez 2027 |
 | POMBUS (Pombal urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/pombus/pombus.zip | 7 ago 2026 – 31 jul 2027 |
-| Rede Expressos (Lisboa Sete Rios ↔ Porto Campanhã; Lisboa ↔ Coimbra; recolha pessoal do site) | https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip | 22 dez 2026 – 22 jan 2027 |
+| Rede Expressos (Lisboa–Porto–Coimbra, Lisboa–Faro–Braga–Évora–Viseu, Porto–Faro–Braga–Vila Real; 10 pares; recolha pessoal do site) | https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip | 29 dez 2026 – 22 jan 2027 |
 | Gipsyy (serviços próprios que tocam Portugal: Lisboa/Cascais/Setúbal/Évora ↔ Madrid e Porto/Aveiro/Viseu ↔ Madrid; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/gipsyy/gipsyy.zip | 29 dez 2026 – 31 mar 2027 |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
@@ -63,10 +63,12 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 - **Minho (5 feeds):** recursos das versões mais recentes no **Minho Access Point** (CC-BY 4.0);
   o build limpa parent_stations inexistentes (Guimabus `GUI466`), inteiros em float e tarifários.
 - **Rede Expressos:** recolha pessoal do site `rede-expressos.pt` (API de pesquisa do site, não é
-  feed oficial; sem relação com a empresa). Lisboa (Sete Rios) ↔ Porto (Campanhã) de 22 dez 2026 a
-  22 jan 2027, com paragens intermédias e horários por troço; Lisboa ↔ Coimbra de 22 a 28 dez 2026;
-  agências Rede Expressos, RENEX e Mundial Turismo; `shapes` OSRM. Validação MobilityData 9.0.1:
-  0 erros, 2 avisos (paragens longe do shape OSRM e cobertura de 7 dias). Para actualizar: `gtfs/rede-expressos/scrape.py` (Chrome com perfil persistente para passar o Cloudflare).
+  feed oficial; sem relação com a empresa). 10 pares entre 8 cidades (Lisboa, Porto, Coimbra, Faro,
+  Braga, Évora, Viseu, Vila Real), 29 dez 2026 a 22 jan 2027, com paragens intermédias e horários por
+  troço na Lisboa–Porto/Coimbra; agências Rede Expressos, RENEX e Mundial Turismo; `shapes` OSRM.
+  Validação MobilityData 9.0.1: 0 erros (avisos de validade, nome curto e paragens longe do shape).
+  Para actualizar: `cd gtfs/rede-expressos && python3 scrape.py` (Chrome com perfil persistente para
+  passar o Cloudflare; `routes.json` define as ligações e `--from/--to` a janela).
 - **CIM Região de Leiria (RDL), Mobilis e POMBUS:** GTFS publicados pela CIMRL/TRENMO na pasta Google Drive do NAP do IMT (#10230), descarregados por `gtfs/gohub/build.py` (modo `existing`) e normalizados como os restantes. Licença **CC BY 4.0** (NAP #10230, publicador TRENMO Engenharia), confirmada a 29 dez 2026. O TUMG (Marinha Grande) ficou de fora: o feed disponível é de 2025, está caducado em 15 set 2026 e tem erros de validação.
 - **CIM Terras de Trás-os-Montes:** GTFS oficial do MobilityHub da CIM TTM (NAP #10231), CC BY-SA 4.0; o build limpa o `parent_station` que apontava para a própria paragem em todas as 663 paragens e normaliza o resto. Exclui a rede urbana de Bragança.
 - **Gipsyy:** recolha pessoal e não oficial da API pública do site `gipsyy.com/pt` (`api.gipsyy.com/api/trips`), feita a 29 dez 2026; só os serviços operados pela Gipsyy que tocam Portugal (os domésticos vendidos no site são operados pela Rede Expressos e ficam no feed dela). Horas convertidas para `Europe/Lisbon` (paragens em Espanha −1 h); `shapes` OSRM. Validação MobilityData 9.0.1: 0 erros, 0 avisos. Para actualizar: `gtfs/gipsyy/scrape.py` (não precisa de browser; a API responde a `urllib`/`curl`).

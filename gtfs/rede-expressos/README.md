@@ -1,32 +1,41 @@
-# Rede Expressos — GTFS pessoal (Lisboa/Porto/Coimbra)
+# Rede Expressos — GTFS pessoal (10 ligações entre 8 cidades)
 
 Recolha pessoal do site `rede-expressos.pt` (API interna `one-way-for-selected-date` e
 `one-way-itinerary`). Não é oficial e não deve ser publicado como se fosse.
 
 ## Conteúdo do zip
 
-`rede-expressos.zip` — 231 viagens, 8 rotas, 9 paragens, 4 shapes:
-- Lisboa (Sete Rios) ↔ Porto (Campanhã), 2026-12-22..2027-01-22, com paragens intermédias reais
-  quando existem na pesquisa (Lisboa Oriente, Lisboa Aeroporto, Fátima, Leiria, Coimbra, Aveiro,
-  Santa Maria da Feira);
-- Lisboa (Sete Rios) ↔ Coimbra, 2026-12-22..2026-12-28, só com as pontas (sem paragens intermédias);
-- agências separadas: Rede Expressos, RENEX, Mundial Turismo;
-- `shapes.txt` via OSRM (Lisboa↔Porto e Lisboa↔Coimbra);
+`rede-expressos.zip` — 744 viagens, 38 rotas, 14 paragens, 20 shapes, 29 dez 2026 – 22 jan 2027:
+
+- **10 pares de cidades, nos dois sentidos:** Lisboa (Sete Rios) ↔ Porto (Campanhã),
+  Lisboa ↔ Coimbra, Porto ↔ Coimbra, Lisboa ↔ Faro, Porto ↔ Faro, Lisboa ↔ Braga,
+  Porto ↔ Braga, Lisboa ↔ Évora, Lisboa ↔ Viseu, Porto ↔ Vila Real;
+- agências separadas: Rede Expressos, RENEX e Mundial Turismo (uma viagem pode mudar de
+  agência entre dias, ex. RENEX → Rede Expressos; o serviço é dividido por transportadora);
+- paragens intermédias reais em Lisboa–Porto/Coimbra (Lisboa Oriente, Lisboa Aeroporto,
+  Fátima, Leiria, Coimbra, Aveiro, Santa Maria da Feira); as restantes ligações têm por
+  agora só as pontas;
+- `shapes.txt` via OSRM para os 20 sentidos;
 - `calendar.txt` regular + `calendar_dates.txt` com as excepções dos dias em que o serviço não existe.
 
-Validação MobilityData 9.0.1: 0 erros; 2 avisos (`stop_too_far_from_shape` em 14 paragens porque o
-shape OSRM não passa pelo terminal; `trip_coverage_not_active_for_next7_days`).
+Validação MobilityData 9.0.1: **0 erros**; avisos esperados: `feed_expiration_date30_days`,
+`trip_coverage_not_active_for_next7_days`, `route_short_name_too_long` (8) e
+`stop_too_far_from_shape` (14, shape OSRM não passa pelo terminal).
 
 ## Ficheiros
 
-- `raw_lis_por_...json`, `raw_por_lis_...json`, `raw_lis_coi_...json`, `raw_coi_lis_...json` — pesquisa;
-- `rede_itineraries.json` — `one-way-itinerary` (paragens/horas por troço);
-- `osrm_*.json` — geometria OSRM para `shapes.txt`;
+- `routes.json` — a fonte das rotas: par de paragens, IDs do site (`Rel3`…), nomes, raw e shape;
+- `raw_<direção>.json` — respostas da pesquisa por dia (25 dias: 29 dez 2026 a 22 jan 2027);
+- `rede_itineraries.json` — `one-way-itinerary` (paragens/horas por troço, quando existem);
+- `osrm_<direção>.json` — geometria OSRM para `shapes.txt`;
 - `stop_coords.json` — cache Nominatim das paragens;
-- `build_gtfs.py` — gera o zip;
-- `scrape.py` — volta a correr a pesquisa Lisboa↔Porto com Chrome (perfil persistente em
-  `~/.cache/rede-expressos-chrome`) e no fim corre `build_gtfs.py`. O troço Lisboa↔Coimbra está nos
-  raw próprios (`Rel3`↔`Rel15`); para o actualizar repetir os mesmos pedidos ou acrescentar a `CX`;
+- `build_gtfs.py` — gera `rede-expressos.zip` a partir de `routes.json`;
+- `scrape.py` — Chrome com sessão (perfil persistente em `~/.cache/rede-expressos-chrome` ou
+  `REDE_PROFILE`) para passar o Cloudflare; completa datas em falta e no fim corre
+  `build_gtfs.py`. Exemplos:
+  - `python3 scrape.py` — todas as rotas, janela 29 dez 2026..22 jan 2027;
+  - `python3 scrape.py --from 2027-01-23 --to 2027-03-31` — alargar a janela;
+  - `python3 scrape.py --only lis_far,far_lis --no-itineraries --no-build` — só um par;
 - `query_test.py DATA ORIGEM DESTINO` — lista as viagens do zip para essa data.
 
 ## Actualizar
@@ -37,3 +46,6 @@ python3 scrape.py
 ```
 
 A API limita a ~20 pedidos/minuto; o script espera 3,6 s entre pedidos e respeita `429`.
+A janela útil do site chega a 31 mar 2027 (em 29 dez 2026). Para acrescentar outra cidade,
+basta uma entrada em `routes.json` (e `osrm_<direção>.json`); as paragens terminais estão
+em `ENDPOINTS` no `build_gtfs.py`.

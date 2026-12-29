@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
 """Recolhe horários Rede Expressos via Chrome com sessão (Cloudflare) e actualiza o GTFS.
 
+As rotas (direções e pares origem/destino) estão em routes.json. Cada direção acumula os dias
+pedidos em raw_<direção>.json; datas já presentes não se repetem.
+
 Uso:
-  python3 scrape.py                 # actualiza a janela definida em build_gtfs.py
-  python3 scrape.py --no-geo        # só scrape + build (geocodificação já em cache)
+  python3 scrape.py                                    # completa a janela START..END de todas as rotas
+  python3 scrape.py --from 2026-12-29 --to 2027-01-22 --only por_coi,coi_por --no-itineraries
 Requer google-chrome e sessão gráfica (DISPLAY). O perfil fica em ~/.cache/rede-expressos-chrome
-para reaproveitar o cookie do Cloudflare entre execuções.
+(ou REDE_PROFILE) para reaproveitar o cookie do Cloudflare entre execuções.
 """
-import argparse, datetime, json, re, subprocess, sys, time, urllib.request, websocket
+import argparse, datetime, json, os, re, subprocess, sys, time, urllib.request, websocket
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PROFILE = Path.home() / '.cache' / 'rede-expressos-chrome'
+PROFILE = Path(os.environ.get('REDE_PROFILE') or (Path.home() / '.cache' / 'rede-expressos-chrome'))
 PORT = 9223
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-CX = {
-    'lis_por': ('Rel3', 'Rel4', HERE / 'raw_lis_por_2026-12-22_2027-01-22.json'),
-    'por_lis': ('Rel4', 'Rel3', HERE / 'raw_por_lis_2026-12-22_2027-01-22.json'),
-}
-START, END = datetime.date(2026, 12, 22), datetime.date(2027, 1, 22)
+ROUTES = json.load(open(HERE / 'routes.json'))
+START, END = datetime.date(2026, 12, 29), datetime.date(2027, 1, 22)
 DELAY = 3.6
 
 SEARCH_JS = '''(async (from,to,date)=>{
@@ -104,18 +104,30 @@ class CDP:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--days', type=int, default=0, help='limitar a N dias a partir de START (0 = START..END)')
+    ap.add_argument('--from', dest='de', default=None, help='aaaa-mm-dd (por omissão START)')
+    ap.add_argument('--to', dest='ate', default=None, help='aaaa-mm-dd (por omissão END)')
+    ap.add_argument('--only', default='', help='direções separadas por vírgula (por omissão todas)')
+    ap.add_argument('--no-itineraries', action='store_true', help='só pesquisa, sem one-way-itinerary')
+    ap.add_argument('--no-build', action='store_true', help='não correr build_gtfs.py no fim')
     args = ap.parse_args()
+    d0 = datetime.date.fromisoformat(args.de) if args.de else START
+    d1 = datetime.date.fromisoformat(args.ate) if args.ate else END
+    dates = [(d0 + datetime.timedelta(days=k)).isoformat() for k in range((d1 - d0).days + 1)]
+    only = {x.strip() for x in args.only.split(',') if x.strip()}
+    routes = [r for r in ROUTES if not only or r['direction_key'] in only]
+    if not routes:
+        raise SystemExit('nenhuma rota escolhida')
     tab = ensure_chrome()
     cdp = CDP(tab['webSocketDebuggerUrl'])
-    end = END if not args.days else START + datetime.timedelta(days=args.days - 1)
-    dates = [(START + datetime.timedelta(days=k)).isoformat() for k in range((end - START).days + 1)]
-    for direction, (f, t, path) in CX.items():
+    for cfg in routes:
+        direction = cfg['direction_key']
+        f, t = cfg['from_id'], cfg['to_id']
+        path = HERE / cfg.get('raw', f'raw_{direction}.json')
         data = json.load(open(path)) if path.exists() else []
-        seen = {r['date'] for r in data}
-        for d in dates:
-            if d in seen:
-                continue
+        seen = {r['date'] for r in data if (r.get('response') or {}).get('status') == 200}
+        missing = [d for d in dates if d not in seen]
+        print(f'{direction}: {len(missing)}/{len(dates)} dias em falta', flush=True)
+        for d in missing:
             res = cdp.call(lambda f=f, t=t, d=d: f'({SEARCH_JS})({json.dumps(f)},{json.dumps(t)},{json.dumps(d)})', f'search {direction} {d}')
             if res.get('status') == 200:
                 data.append({'direction': direction, 'date': d, 'response': res})
@@ -124,37 +136,42 @@ def main():
             else:
                 print('search FAIL', direction, d, res, flush=True)
             time.sleep(DELAY)
-    # itineraries for patterns with stopsCount>0
-    itin_path = HERE / 'rede_itineraries.json'
-    cache = json.load(open(itin_path)) if itin_path.exists() else {}
-    for direction, (_, _, path) in CX.items():
-        raw = json.load(open(path)) if path.exists() else []
-        pats = {}
-        for rec in raw:
-            if rec['direction'] != direction:
-                continue
-            r = rec['response']
-            for k in ('outgoing', 'next'):
-                for s in r.get(k, []):
-                    dd = s['departureDate'][:10]
-                    if dd < START.isoformat() or dd > end.isoformat():
-                        continue
-                    prev = pats.get(s['scheduleId'])
-                    if prev is None or dd < prev[1]:
-                        pats[s['scheduleId']] = (s['stopsCount'], dd)
-        for sid, (sc, dd) in sorted(pats.items()):
-            if sc <= 0:
-                continue
-            key = f'{direction}:{sid}:{dd}'
-            if key in cache and cache[key].get('status') == 200:
-                continue
-            res = cdp.call(lambda sid=sid, dd=dd: f'({ITIN_JS})({json.dumps(sid)},{json.dumps(dd)})', f'itin {direction} {sid}')
-            cache[key] = res
-            itin_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
-            print('itin', key, res.get('status'), len(res.get('outgoing', [])), flush=True)
-            time.sleep(DELAY)
+    if not args.no_itineraries:
+        itin_path = HERE / 'rede_itineraries.json'
+        cache = json.load(open(itin_path)) if itin_path.exists() else {}
+        for cfg in routes:
+            direction = cfg['direction_key']
+            path = HERE / cfg.get('raw', f'raw_{direction}.json')
+            raw = json.load(open(path)) if path.exists() else []
+            pats = {}
+            for rec in raw:
+                if rec['direction'] != direction:
+                    continue
+                r = rec.get('response') or {}
+                if r.get('status') not in (200, None):
+                    continue
+                for k in ('outgoing', 'next'):
+                    for s in r.get(k, []):
+                        dd = s['departureDate'][:10]
+                        if dd < d0.isoformat() or dd > d1.isoformat():
+                            continue
+                        prev = pats.get(s['scheduleId'])
+                        if prev is None or dd < prev[1]:
+                            pats[s['scheduleId']] = (s['stopsCount'], dd)
+            for sid, (sc, dd) in sorted(pats.items()):
+                if sc <= 0:
+                    continue
+                key = f'{direction}:{sid}:{dd}'
+                if key in cache and cache[key].get('status') == 200:
+                    continue
+                res = cdp.call(lambda sid=sid, dd=dd: f'({ITIN_JS})({json.dumps(sid)},{json.dumps(dd)})', f'itin {direction} {sid}')
+                cache[key] = res
+                itin_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
+                print('itin', key, res.get('status'), len(res.get('outgoing', [])), flush=True)
+                time.sleep(DELAY)
     print('scrape done; a gerar GTFS...', flush=True)
-    subprocess.run([sys.executable, str(HERE / 'build_gtfs.py')], check=True)
+    if not args.no_build:
+        subprocess.run([sys.executable, str(HERE / 'build_gtfs.py')], check=True)
 
 if __name__ == '__main__':
     main()
