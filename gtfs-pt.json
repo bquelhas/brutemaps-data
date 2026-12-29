@@ -33,5 +33,6 @@
 {"id": "pombus", "nome": "POMBUS — Transportes Urbanos de Pombal", "licenca": "CC-BY-4.0", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/pombus/pombus.zip", "caixa": [39.868401, -8.712551, 39.966873, -8.578586]},
 {"id": "tuviana", "nome": "TUViana — Viana do Castelo", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/tuviana/tuviana.zip", "caixa": [41.6499, -8.8659, 41.7497, -8.7565]},
 {"id": "beja", "nome": "Urbanas de Beja", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/beja/beja.zip", "caixa": [37.9848, -7.918, 38.0263, -7.8428]},
-{"id": "muv-viseu", "nome": "MUV Viseu", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/muv-viseu/muv-viseu.zip", "caixa": [40.551, -8.0215, 40.7549, -7.83]}
+{"id": "muv-viseu", "nome": "MUV Viseu", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/muv-viseu/muv-viseu.zip", "caixa": [40.551, -8.0215, 40.7549, -7.83]},
+{"id": "azoresbus", "nome": "AzoresBus — São Miguel (Açores)", "licenca": "", "url": "https://bquelhas.github.io/brutemaps-data/gtfs/azoresbus/azoresbus.zip", "caixa": [37.7172, -25.8369, 37.8962, -25.1472]}
 ]}
