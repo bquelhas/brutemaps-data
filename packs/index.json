@@ -352,104 +352,52 @@
  "be-flanders": {
   "ficheiro": "be-flanders.rpk.gz",
   "zona": [
-   50.940872,
-   2.099884,
-   51.082111,
-   2.601023
+   50.64512,
+   2.54116,
+   51.56048,
+   5.89081
   ],
-  "de": 20261225,
-  "ate": 20261231,
+  "de": 20261228,
+  "ate": 20270124,
   "fuso": "Europe/Brussels",
-  "bytes": 137296,
-  "sha256": "bd4b20e34dd16de160982d5a45ae32ae7e698105ae99b75cbb64e14b165a95d3",
-  "paragens": 784,
-  "viagens": 2961,
+  "bytes": 7813448,
+  "sha256": "80d8ac28a106a99771977e808cac24137d05a80d9dcb16ce47a99ac4b4b93ca4",
+  "paragens": 25172,
+  "viagens": 246052,
   "viagens_por_fonte": {
-   "tdg-82683": 2961
+   "mdb-3689": 246052
   },
   "fontes": [
    {
-    "id": "tdg-82683",
-    "nome": "Réseau urbain DK'BUS",
-    "licenca": "ODbL-1.0"
+    "id": "mdb-3689",
+    "nome": "De Lijn",
+    "licenca": "CC-BY-4.0"
    }
   ]
  },
  "be-wallonia": {
   "ficheiro": "be-wallonia.rpk.gz",
   "zona": [
-   50.24471,
-   3.254264,
-   50.513608,
-   3.686519
+   49.506793,
+   2.880873,
+   50.883064,
+   6.384263
   ],
-  "de": 20261225,
-  "ate": 20270121,
-  "fuso": "Europe/Paris",
-  "bytes": 249679,
-  "sha256": "a16628789dee4d899e02f66231217b1412682dc96f7ae129fe12f03d80fc37e6",
-  "paragens": 1350,
-  "viagens": 6466,
+  "de": 20261228,
+  "ate": 20270124,
+  "fuso": "Europe/Brussels",
+  "bytes": 4978483,
+  "sha256": "f240bacdf745bd9dbbd93939f0f2e895776120968f4dba64d3458efba3def03f",
+  "paragens": 30866,
+  "viagens": 87646,
   "viagens_por_fonte": {
-   "tdg-84121": 6466
+   "mdb-3676": 87646
   },
   "fontes": [
    {
-    "id": "tdg-84121",
-    "nome": "Réseau urbain Transvilles",
-    "licenca": "Etalab-2.0"
-   }
-  ]
- },
- "ch-basel-city": {
-  "ficheiro": "ch-basel-city.rpk.gz",
-  "zona": [
-   47.4954102,
-   7.2392626,
-   47.6926845,
-   7.6298654
-  ],
-  "de": 20261225,
-  "ate": 20270121,
-  "fuso": "Europe/Paris",
-  "bytes": 52009,
-  "sha256": "a5df0fcf042d6379fa676b7f0d58d8b6fceea3f495b2ae4d3985cbeefb3db5d6",
-  "paragens": 391,
-  "viagens": 1615,
-  "viagens_por_fonte": {
-   "tdg-80437": 1615
-  },
-  "fontes": [
-   {
-    "id": "tdg-80437",
-    "nome": "Réseau urbain Distribus",
-    "licenca": "Etalab-2.0"
-   }
-  ]
- },
- "ch-geneva": {
-  "ficheiro": "ch-geneva.rpk.gz",
-  "zona": [
-   46.116021,
-   6.069999,
-   46.251427,
-   6.333951
-  ],
-  "de": 20261225,
-  "ate": 20270121,
-  "fuso": "Europe/Paris",
-  "bytes": 52923,
-  "sha256": "0a25b8eb757f15c2eb46f708dddd436b354880570ea5eb27ead59568f83a9232",
-  "paragens": 280,
-  "viagens": 1357,
-  "viagens_por_fonte": {
-   "tdg-76779": 1357
-  },
-  "fontes": [
-   {
-    "id": "tdg-76779",
-    "nome": "Réseau urbain TAC Mobilité",
-    "licenca": "Etalab-2.0"
+    "id": "mdb-3676",
+    "nome": "LETEC - Belgian Mobility Company",
+    "licenca": "CC-BY-4.0"
    }
   ]
  },
@@ -4106,6 +4054,116 @@
     "id": "mdb-991",
     "nome": "Quadri orari ATP Nuoro",
     "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "be-brussels-capital": {
+  "ficheiro": "be-brussels-capital.rpk.gz",
+  "zona": [
+   50.765858,
+   4.26531,
+   50.92666,
+   4.513476
+  ],
+  "de": 20261228,
+  "ate": 20270117,
+  "fuso": "Europe/Brussels",
+  "bytes": 3154212,
+  "sha256": "afed3939e0fc8d7c4ec19dbeb2320b0b0e8682716a6d93f3bd030aa95e2aad87",
+  "paragens": 2432,
+  "viagens": 84436,
+  "viagens_por_fonte": {
+   "mdb-3675": 84436
+  },
+  "fontes": [
+   {
+    "id": "mdb-3675",
+    "nome": "Belgian Mobility Company",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "es-castile-la-mancha": {
+  "ficheiro": "es-castile-la-mancha.rpk.gz",
+  "zona": [
+   39.8438005263069,
+   -4.07180072416334,
+   39.9047096481639,
+   -3.92316038449436
+  ],
+  "de": 20261228,
+  "ate": 20270124,
+  "fuso": "Europe/Madrid",
+  "bytes": 275694,
+  "sha256": "e65d652dd8373241bff752163b02cfdf9420db260e581742b4b909c9d444e553",
+  "paragens": 270,
+  "viagens": 26653,
+  "viagens_por_fonte": {
+   "mdb-2723": 26653
+  },
+  "fontes": [
+   {
+    "id": "mdb-2723",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "es-extremadura": {
+  "ficheiro": "es-extremadura.rpk.gz",
+  "zona": [
+   39.1966753268454,
+   -6.42259967617028,
+   39.5032811919715,
+   -6.33001158304222
+  ],
+  "de": 20261228,
+  "ate": 20270124,
+  "fuso": "Europe/Madrid",
+  "bytes": 115321,
+  "sha256": "7e71e9714bf6295f9518e12440e547f8f31691d65277c8ae3e783fb9afa7b22a",
+  "paragens": 236,
+  "viagens": 6597,
+  "viagens_por_fonte": {
+   "mdb-2714": 6597
+  },
+  "fontes": [
+   {
+    "id": "mdb-2714",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "es-region-of-murcia": {
+  "ficheiro": "es-region-of-murcia.rpk.gz",
+  "zona": [
+   37.9465028822736,
+   -1.1990478297503,
+   38.040332,
+   -1.08816066520261
+  ],
+  "de": 20261228,
+  "ate": 20270124,
+  "fuso": "Europe/Madrid",
+  "bytes": 107847,
+  "sha256": "f7a5cbf621d16c4cc3d3c84e799500b462a402c270d07f2d1c8a682080a0db08",
+  "paragens": 246,
+  "viagens": 4646,
+  "viagens_por_fonte": {
+   "mdb-2729": 4259,
+   "mdb-2828": 387
+  },
+  "fontes": [
+   {
+    "id": "mdb-2729",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2828",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
    }
   ]
  }

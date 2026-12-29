@@ -11,3 +11,5 @@ gtfs/*/out/
 
 # bundle JS do site de Beja com chave Google Maps (não voltar a versionar)
 gtfs/beja/raw/beja/site_index.js
+
+cache/packs-europa/

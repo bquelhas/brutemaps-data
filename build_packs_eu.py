@@ -3,17 +3,27 @@
 
   python3 build_packs_eu.py [--catalogo URL_OU_CSV] [--so IDS] [--limite N]
                             [--zips PASTA] [--saida PASTA] [--dias N] [--de AAAAMMDD]
+                            [--nacionais]
 
-O catálogo é filtrado a GTFS estático, activo, sem autenticação, com URL https e
-licença claramente aberta. Os feeds são agrupados por país + subdivisão (ou só
-país), com um id seguro (ex.: `fr-auvergne-rhone-alpes`, `gb-england`). Feeds
-com bbox maior que 5° numa direção (agregados nacionais, FlixBus, etc.) ficam
-de fora dos packs locais; grupos com mais de 30 feeds são divididos em
-subpacks `-1`, `-2`, ... por longitude do centro do bbox.
+O catálogo é filtrado a GTFS estático, activo, com URL https e licença
+claramente aberta. Feeds que exigem autenticação no URL directo entram pelo
+espelho sem chave `urls.latest` do MDB; sem autenticação, o directo é tentado
+primeiro e o `latest` fica como alternativa. O país é validado pelo centro do
+bbox (com overrides explícitos para rótulos errados conhecidos no MDB).
+
+Os feeds são agrupados por país + subdivisão (ou só país), com um id seguro
+(ex.: `fr-auvergne-rhone-alpes`, `gb-england`). Feeds com bbox maior que 5° numa
+direção (agregados nacionais, FlixBus, etc.) ficam de fora dos packs locais,
+excepto os agregados nacionais da allowlist `NACIONAIS_MDB` e as fontes
+curadas em `fontes_nacionais.json`, ambas só quando se passa `--nacionais`.
+Grupos com mais de 30 feeds são divididos em subpacks `-1`, `-2`, ... por
+longitude do centro do bbox.
 
 O índice `packs/index.json` é actualizado preservando as entradas existentes
 (incluindo as zonas portuguesas de build_packs.py). Um grupo que falhe ou cuja
-fonte encolha fica com o pacote anterior; os outros continuam.
+fonte encolha fica com o pacote anterior; os outros continuam. Numa build
+completa, entradas antigas da Europa cujas fontes já não estão em nenhum grupo
+são removidas do índice.
 """
 import argparse, collections, csv, datetime, gzip, hashlib, io, json, math, os, re, shutil
 import sys, time, unicodedata, urllib.error, urllib.parse, urllib.request, zipfile
@@ -29,6 +39,90 @@ MAX_FEEDS_GRUPO = 30       # acima disto divide o grupo em subpacks
 VAZIOS_PADRAO_EU = 8       # fins de semana/feriados dentro da janela de 4 semanas
 EU_LAT_S, EU_LAT_N, EU_LON_O, EU_LON_E = 34.0, 72.0, -12.0, 45.0
 CACHE = os.path.join(AQUI, 'cache', 'packs-europa')
+FONTES_CURADAS = os.path.join(AQUI, 'fontes_nacionais.json')
+MARGEM_PAIS_GRAUS = 0.6
+IDS_EXCLUIDOS = {
+    'mdb-1172',                          # VMT Turíngia (CC-BY-ND)
+    'mdb-2687', 'mdb-2695', 'mdb-2696', 'mdb-2705',  # GTT Turim (não comercial)
+    'mdb-2360',                          # MDV (zip só com README, sem GTFS)
+    'mdb-3462', 'mdb-3463',              # Casablanca sem licença/inactivos
+    'mdb-3718', 'mdb-3719',              # Trenitalia/Italo comunitários sem licença
+    'ts-pl-manikar-stronie-slaskie',     # CC-BY-NC-SA
+    'ts-pl-oborniki-slaskie',            # 404 em 2026-12-29
+}
+HOSTS_EXCLUIDOS = ('proxy.busone.app',)  # BusOne pago
+
+# BBox aproximada de cada país/território europeu (para validar o centro do
+# bbox do feed e impedir packs com feeds do país errado; ver overrides abaixo).
+PAIS_BBOX = {
+    'ad': (42.4, 1.4, 42.7, 1.8),
+    'al': (39.6, 19.2, 42.7, 21.1),
+    'at': (46.3, 9.4, 49.1, 17.2),
+    'ba': (42.5, 15.7, 45.3, 19.7),
+    'be': (49.5, 2.5, 51.6, 6.4),
+    'bg': (41.2, 22.3, 44.2, 28.7),
+    'by': (51.2, 23.1, 56.2, 32.8),
+    'ch': (45.8, 5.9, 47.9, 10.5),
+    'cy': (34.5, 32.2, 35.8, 34.7),
+    'cz': (48.5, 12.0, 51.1, 18.9),
+    'de': (47.2, 5.8, 55.1, 15.1),
+    'dk': (54.5, 8.0, 57.8, 15.2),
+    'ee': (57.5, 21.7, 59.7, 28.2),
+    'es': (35.9, -9.4, 43.9, 4.4),
+    'fi': (59.7, 19.5, 70.1, 31.6),
+    'fr': (41.2, -5.2, 51.1, 9.6),
+    'gb': (49.8, -8.7, 60.9, 2.0),
+    'gr': (34.8, 19.3, 41.8, 29.7),
+    'hr': (42.3, 13.4, 46.6, 19.5),
+    'hu': (45.7, 16.0, 48.6, 22.9),
+    'ie': (51.3, -10.6, 55.5, -5.9),
+    'is': (63.2, -24.6, 66.6, -13.4),
+    'it': (35.4, 6.6, 47.1, 18.6),
+    'li': (47.0, 9.4, 47.3, 9.7),
+    'lt': (53.8, 20.9, 56.5, 26.9),
+    'lu': (49.4, 5.7, 50.2, 6.6),
+    'lv': (55.6, 20.9, 58.1, 28.3),
+    'ma': (27.6, -13.3, 36.0, -0.9),
+    'mc': (43.7, 7.3, 43.8, 7.6),
+    'md': (45.4, 26.6, 48.5, 30.2),
+    'me': (41.8, 18.4, 43.6, 20.4),
+    'mk': (40.8, 20.4, 42.4, 23.1),
+    'mt': (35.7, 14.1, 36.1, 14.6),
+    'nl': (50.7, 3.2, 53.7, 7.3),
+    'no': (57.9, 4.5, 71.5, 31.4),
+    'pl': (48.9, 14.0, 55.1, 24.2),
+    'pt': (36.8, -9.6, 42.2, -6.1),
+    'ro': (43.6, 20.2, 48.3, 29.8),
+    'rs': (42.2, 18.8, 46.2, 23.1),
+    'se': (55.3, 10.9, 69.1, 24.3),
+    'si': (45.4, 13.3, 46.9, 16.7),
+    'sk': (47.7, 16.8, 49.7, 22.7),
+    'sm': (43.8, 12.3, 43.99, 12.6),
+    'ua': (43.3, 22.0, 53.0, 41.0),
+    'xk': (41.8, 20.0, 43.3, 21.8),
+}
+PAIS_BBOX['uk'] = PAIS_BBOX['gb']
+
+# Rótulos errados conhecidos no MDB: id -> (país correcto, subdivisão correcta).
+OVERRIDES_LOCALIZACAO = {
+    'tdg-82683': ('fr', 'Hauts-de-France'),        # DK'BUS (Dunkerque)
+    'tdg-84121': ('fr', 'Hauts-de-France'),        # Transvilles (Valenciennes)
+    'tdg-76779': ('fr', 'Auvergne-Rhône-Alpes'),   # TAC Mobilité (Annemasse)
+    'tdg-80437': ('fr', 'Grand Est'),              # Distribus (Saint-Louis)
+    'tdg-81026': ('fr', 'Occitanie'),              # liO Occitanie
+    'mdb-1077': ('nl', ''),                        # OVapi / OpenOV (Países Baixos)
+}
+
+# Agregados nacionais/estaduais úteis da MDB (bbox > MAX_SPAN_GRAUS), só com --nacionais.
+# id -> pack, licença a usar se o MDB vier vazio, zona de recorte e ordem dos URLs.
+NACIONAIS_MDB = {
+    'mdb-2364': {'pack': 'ie', 'pais': 'ie', 'licenca': 'CC-BY-4.0'},          # TFI (Transport for Ireland)
+    'mdb-2661': {'pack': 'se', 'pais': 'se', 'zona': [55.3, 10.9, 69.1, 24.3]},  # Trafiklab GTFS Sverige 2
+    'mdb-3619': {'pack': 'ch', 'pais': 'ch', 'zona': [45.8, 5.9, 47.9, 10.5]},   # opentransportdata.swiss
+    'mdb-2393': {'pack': 'de-nvbw', 'pais': 'de', 'zona': [47.2, 7.3, 49.9, 10.7]},  # NVBW Baden-Württemberg
+    'mdb-3215': {'pack': 'de-delfi', 'pais': 'de', 'zona': [47.2, 5.8, 55.1, 15.1],
+                 'licenca': 'CC-BY-4.0', 'preferir_latest': True},  # DELFI nacional
+}
 
 # Nomes duplicados no catálogo (inglês/francês) para não partir regiões ao meio.
 ALIAS_SUBDIVISAO = {
@@ -64,7 +158,7 @@ def classificar_licenca(url):
     u = (url or '').strip().lower()
     if not u:
         return None, 'vazia'
-    if re.search(r'(?:^|[/._-])(?:by-nc|by-nd|nc|nd)(?:[/._-]|$)|by-nc|by-nd', u):
+    if re.search(r'(?:^|[/._-])(?:by-nc|by-nd|nc|nd)(?:[/._-]|$)|by-nc|by-nd|noncommercial|noderivatives', u):
         return None, 'restritiva'
     if 'etalab' in u or 'licence-ouverte' in u or 'licence_ouverte' in u or 'licence ouverte' in u:
         return 'Etalab-2.0', None
@@ -72,12 +166,37 @@ def classificar_licenca(url):
         return 'ODbL-1.0', None
     if 'opendatacommons.org/licenses/pddl' in u or re.search(r'(?:^|[/._-])pddl(?:[/._-]|$)', u):
         return 'PDDL-1.0', None
-    if re.search(r'open-government-licence/version/3(?:/|$)', u) or 'open-government-licence/version/3' in u:
+    if 'open-government-licence/version/3' in u:
         return 'OGL-3.0', None
-    if 'dl-de/by' in u:
+    if ('opensource.org/licenses/mit' in u or 'spdx.org/licenses/mit' in u
+            or u == 'mit' or re.search(r'(?:^|[/._])mit(?:[/._]|$)', u)):
+        return 'MIT', None
+    if ('opendefinition.org/licenses/odc-by' in u
+            or 'opendatacommons.org/licenses/by/' in u
+            or re.search(r'(?:^|[/._-])odc[-_]by(?:[/._-]|$)', u)):
+        return 'ODC-BY-1.0', None
+    if 'dl-de/by' in u or 'dl-de-by' in u:
+        return 'DL-DE-BY-2.0', None
+    if 'nvbw.de/open-data/' in u:
         return 'DL-DE-BY-2.0', None
     if 'ogl-rou' in u or ('data.gov.ro' in u and 'ogl' in u):
         return 'OGL-ROU-1.0', None
+    if 'nap.transportes.gob.es/licencia-datos' in u:
+        return 'LDA-MITRAMS', None
+    if 'data.belgianmobility.io/en/terms.html' in u or 'belgianmobility.io' in u and 'terms' in u:
+        return 'CC-BY-4.0', None
+    if 'trafiklab.se' in u:
+        return 'CC0-1.0', None
+    if 'opentransportdata.swiss' in u and ('terms-of-use' in u or 'terms_of_use' in u or 'terms' in u):
+        return 'OD-CH', None
+    if 'italian-open-data-license' in u or re.search(r'(?:^|[/._-])iodl(?:[/._-]|$)', u):
+        return 'IODL-2.0', None
+    if 'lafabriquedesmobilites' in u or re.search(r'licence[-_ ]mobilit', u):
+        return 'Licence-Mobilites', None
+    if 'transportforireland.ie/transitdata' in u:
+        return 'CC-BY-4.0', None
+    if 'vbb.de/vbbgtfs' in u:
+        return 'CC-BY-4.0', None
     if 'creativecommons.org' in u or 'opendefinition.org' in u:
         if '/publicdomain/zero' in u or 'cc-zero' in u:
             return 'CC0-1.0', None
@@ -118,16 +237,92 @@ def span(b):
     return max(b[2] - b[0], b[3] - b[1])
 
 
-def chover_urls(row):
-    """URLs https do catálogo, direct_download primeiro e latest como alternativa."""
+def chover_urls(row, so_latest=False, preferir_latest=False):
+    """URLs https do catálogo; direct_download primeiro, salvo se pedido o espelho."""
+    if so_latest:
+        campos = ('urls.latest',)
+    elif preferir_latest:
+        campos = ('urls.latest', 'urls.direct_download')
+    else:
+        campos = ('urls.direct_download', 'urls.latest')
     out = []
-    for campo in ('urls.direct_download', 'urls.latest'):
+    for campo in campos:
         u = (row.get(campo) or '').strip()
         if not u:
             continue
         p = urllib.parse.urlsplit(u)
         if p.scheme == 'https' and p.netloc and u not in out:
             out.append(u)
+    return out
+
+
+def precisa_auth(row):
+    auth = (row.get('urls.authentication_type') or '').strip()
+    return (auth not in ('', '0')
+            or bool((row.get('urls.api_key_parameter_name') or '').strip())
+            or bool((row.get('urls.authentication_info') or '').strip()))
+
+
+def centro_dentro(b, bbox, margem=MARGEM_PAIS_GRAUS):
+    la = (b[0] + b[2]) / 2
+    lo = (b[1] + b[3]) / 2
+    return (bbox[0] - margem <= la <= bbox[2] + margem
+            and bbox[1] - margem <= lo <= bbox[3] + margem)
+
+
+def licenca_spdx_aberta(spdx):
+    s = (spdx or '').strip().upper()
+    if not s or 'NC' in s or 'ND' in s:
+        return False
+    return s.startswith(('CC0', 'CC-BY', 'OGL', 'ODBL', 'PDDL', 'ETALAB',
+                         'DL-DE-BY', 'OD-CH', 'LDA-', 'IODL', 'LICENCE-MOBILITES',
+                         'MIT', 'ODC-BY'))
+
+
+def ler_fontes_curadas(caminho=None):
+    """Lê a tabela curada de fontes nacionais só-Transitous (sem chaves)."""
+    caminho = caminho or FONTES_CURADAS
+    try:
+        with open(caminho, encoding='utf-8') as f:
+            dados = json.load(f)
+    except FileNotFoundError:
+        return []
+    out = []
+    vistos = set()
+    for x in dados:
+        fid = (x.get('id') or '').strip()
+        url = (x.get('url') or '').strip()
+        spdx = (x.get('licenca') or '').strip()
+        pais = (x.get('pais') or '').strip().lower()
+        p = urllib.parse.urlsplit(url)
+        if (not fid or fid in vistos or not pais or p.scheme != 'https' or not p.netloc
+                or not licenca_spdx_aberta(spdx)):
+            continue
+        zona_raw = x.get('zona') if x.get('zona') is not None else x.get('bbox')
+        if zona_raw is None and pais in PAIS_BBOX:
+            # bbox/zona nula (ex.: PL): usa a bbox aproximada do país até derivar das paragens
+            zona_raw = PAIS_BBOX[pais]
+        try:
+            zona = tuple(float(v) for v in zona_raw)
+        except (TypeError, ValueError):
+            continue
+        if len(zona) != 4:
+            continue
+        vistos.add(fid)
+        out.append({
+            'id': fid,
+            'nome': (x.get('nome') or fid).strip(),
+            'licenca': spdx,
+            'url': url,
+            'urls': [url],
+            'zona': zona,
+            'pais': pais,
+            'subdivisao': (x.get('subdivisao') or '').strip(),
+            'municipio': '',
+            'pack': (x.get('pack') or pais).strip(),
+            'nacional': True,
+            'fonte': (x.get('fonte') or 'transitous-curada').strip(),
+        })
     return out
 
 
@@ -177,13 +372,13 @@ def ler_catalogo(origem, cache=CACHE):
         return list(csv.DictReader(f))
 
 
-def selecionar_feeds(rows):
+def selecionar_feeds(rows, nacionais=False, fontes_curadas=None):
     """Filtra o catálogo e devolve (feeds, relatorio)."""
     feeds = []
     rel = {
         'total': len(rows), 'excluidos': collections.Counter(),
         'licencas_aceites': collections.Counter(), 'licencas_excluidas': collections.Counter(),
-        'grandes': [],
+        'grandes': [], 'paises_errados': [],
     }
 
     def excluir(motivo):
@@ -196,10 +391,14 @@ def selecionar_feeds(rows):
         if (row.get('status') or '').strip().lower() not in ('', 'active'):
             excluir('status')
             continue
-        auth = (row.get('urls.authentication_type') or '').strip()
-        if (auth not in ('', '0') or (row.get('urls.api_key_parameter_name') or '').strip()
-                or (row.get('urls.authentication_info') or '').strip()):
-            excluir('autenticacao')
+        fid = (row.get('id') or '').strip()
+        blob_urls = ' '.join((row.get(k) or '') for k in
+                             ('urls.direct_download', 'urls.latest', 'urls.license')).lower()
+        if fid in IDS_EXCLUIDOS:
+            excluir('excluido_explicitamente')
+            continue
+        if any(h in blob_urls for h in HOSTS_EXCLUIDOS):
+            excluir('pago')
             continue
         b = bbox_do_registo(row)
         if b is None:
@@ -208,30 +407,54 @@ def selecionar_feeds(rows):
         if not intersecta_europa(b):
             excluir('fora_europa')
             continue
-        urls = chover_urls(row)
-        if not urls:
-            excluir('url_nao_https')
+        cfg = NACIONAIS_MDB.get(fid) if nacionais else None
+        pais = (row.get('location.country_code') or '').strip().lower() or 'eu'
+        sub = normalizar_subdivisao(pais, row.get('location.subdivision_name'))
+        validar_pais = True
+        if cfg and cfg.get('pais'):
+            pais, sub, validar_pais = cfg['pais'], '', False
+        elif fid in OVERRIDES_LOCALIZACAO:
+            pais, sub, validar_pais = (*OVERRIDES_LOCALIZACAO[fid], False)
+        if validar_pais and pais in PAIS_BBOX and not centro_dentro(b, PAIS_BBOX[pais]):
+            rel['paises_errados'].append({
+                'id': fid, 'pais': pais, 'nome': (row.get('name') or '').strip(),
+                'zona': list(b),
+            })
+            excluir('pais_errado')
             continue
+        if precisa_auth(row):
+            # O URL directo pede chave/registo: só o espelho público latest.zip.
+            urls = chover_urls(row, so_latest=True)
+            if not urls:
+                excluir('autenticacao')
+                continue
+        else:
+            urls = chover_urls(row, preferir_latest=bool(cfg and cfg.get('preferir_latest')))
+            if not urls:
+                excluir('url_nao_https')
+                continue
         spdx, motivo = classificar_licenca(row.get('urls.license'))
+        if cfg and cfg.get('licenca'):
+            spdx, motivo = cfg['licenca'], None
         if spdx is None:
             rel['licencas_excluidas'][motivo] += 1
             excluir('licenca_' + motivo)
             continue
-        if span(b) > MAX_SPAN_GRAUS:
-            rel['grandes'].append({
-                'id': (row.get('id') or '').strip(),
-                'nome': (row.get('name') or row.get('provider') or '').strip(),
-                'pais': (row.get('location.country_code') or '').strip(),
-                'subdivisao': (row.get('location.subdivision_name') or '').strip(),
-                'zona': list(b), 'span': round(span(b), 2),
-            })
-            excluir('bbox_grande')
-            continue
+        if not nacionais or not cfg:
+            if span(b) > MAX_SPAN_GRAUS:
+                rel['grandes'].append({
+                    'id': fid,
+                    'nome': (row.get('name') or row.get('provider') or '').strip(),
+                    'pais': pais,
+                    'subdivisao': sub,
+                    'zona': list(b), 'span': round(span(b), 2),
+                })
+                excluir('bbox_grande')
+                continue
+        if cfg and cfg.get('zona'):
+            b = tuple(float(v) for v in cfg['zona'])
         rel['licencas_aceites'][spdx] += 1
-        fid = (row.get('id') or '').strip()
-        pais = (row.get('location.country_code') or '').strip().lower() or 'eu'
-        sub = normalizar_subdivisao(pais, row.get('location.subdivision_name'))
-        feeds.append({
+        feed = {
             'id': fid,
             'nome': (row.get('name') or row.get('provider') or fid).strip(),
             'licenca': spdx,
@@ -241,16 +464,37 @@ def selecionar_feeds(rows):
             'pais': pais,
             'subdivisao': sub,
             'municipio': (row.get('location.municipality') or '').strip(),
-        })
+            'fonte': 'mdb',
+        }
+        if cfg:
+            feed['pack'] = cfg['pack']
+            feed['nacional'] = True
+        feeds.append(feed)
+    if nacionais:
+        if fontes_curadas is None:
+            fontes_curadas = ler_fontes_curadas()
+        urls_vistos = {u for f in feeds for u in f.get('urls', [])}
+        ids_vistos = {f['id'] for f in feeds}
+        for f in fontes_curadas:
+            if f['id'] in ids_vistos:
+                continue
+            if any(u in urls_vistos for u in f.get('urls', [])):
+                continue
+            urls_vistos.update(f.get('urls', []))
+            ids_vistos.add(f['id'])
+            rel['licencas_aceites'][f['licenca']] += 1
+            feeds.append(f)
     rel['selecionados'] = len(feeds)
     return feeds, rel
-
 
 def agrupar(feeds, max_feeds=MAX_FEEDS_GRUPO):
     """Agrupa por país + subdivisão e divide grupos grandes em subpacks."""
     por_id = {}
     for f in sorted(feeds, key=lambda x: x['id']):
-        base = f['pais'] + ('-' + slug(f['subdivisao']) if f['subdivisao'] else '')
+        if f.get('pack'):
+            base = f['pack']
+        else:
+            base = f['pais'] + ('-' + slug(f['subdivisao']) if f['subdivisao'] else '')
         por_id.setdefault(base, []).append(f)
     grupos = []
     for base in sorted(por_id):
@@ -380,8 +624,11 @@ def construir_grupo(grupo, de, ate, cache, saida, velho, zips=None, vazios_max=V
     # paragens filhas, calendário fora da janela) não trava o grupo. Se antes dava
     # viagens, encolheu: mantém-se o pacote anterior.
     ignorados = [f for f, n in porfonte.items() if n == 0 and antes.get(f, 0) <= 0]
+    ids_grupo = {f['id'] for f in grupo['feeds']}
     maus = [f for f, n in porfonte.items() if n > 0 and n < antes.get(f, 0) * 0.4]
-    maus += [f for f in antes if antes.get(f, 0) > 0 and porfonte.get(f, 0) == 0]
+    # Uma fonte que saiu do grupo (ex.: feed corrigido para outro país) não é
+    # encolhimento; só falha se uma fonte que continua no grupo desapareceu.
+    maus += [f for f in antes if f in ids_grupo and antes.get(f, 0) > 0 and porfonte.get(f, 0) == 0]
     usados = [f for f in grupo['feeds'] if f['id'] not in set(ignorados)]
     if not maus and ignorados:
         if not usados:
@@ -429,6 +676,10 @@ def imprimir_relatorio(rel, grupos):
     print(f"BBox grande (> {MAX_SPAN_GRAUS:g}°) excluída: {len(rel['grandes'])} feeds")
     for g in sorted(rel['grandes'], key=lambda x: -x['span'])[:10]:
         print(f"  {g['span']:g}° {g['id']} {g['pais']}/{g['subdivisao']} {g['nome'][:60]}")
+    if rel.get('paises_errados'):
+        print(f"País errado no catálogo (excluídos/corrigidos): {len(rel['paises_errados'])} feeds")
+        for g in rel['paises_errados'][:10]:
+            print(f"  {g['id']} diz {g['pais']} {g['nome'][:60]}")
 
 
 def main(argv=None):
@@ -440,6 +691,8 @@ def main(argv=None):
     ap.add_argument('--saida', default=os.path.join(AQUI, 'packs'))
     ap.add_argument('--dias', type=int, default=DIAS)
     ap.add_argument('--de', type=int)
+    ap.add_argument('--nacionais', action='store_true',
+                    help='inclui agregados nacionais da allowlist e fontes curadas (NL/GB/CH/IE/SE/DE/NVBW)')
     a = ap.parse_args(argv)
     d0 = datetime.datetime.strptime(str(a.de), '%Y%m%d').date() if a.de else datetime.date.today() - datetime.timedelta(1)
     de, ate = (int((d0 + datetime.timedelta(n)).strftime('%Y%m%d')) for n in (0, a.dias))
@@ -447,7 +700,7 @@ def main(argv=None):
     os.makedirs(cache, exist_ok=True)
     os.makedirs(a.saida, exist_ok=True)
     rows = ler_catalogo(a.catalogo, cache)
-    feeds, rel = selecionar_feeds(rows)
+    feeds, rel = selecionar_feeds(rows, nacionais=a.nacionais)
     grupos = agrupar(feeds)
     imprimir_relatorio(rel, grupos)
     indice = os.path.join(a.saida, 'index.json')
@@ -467,6 +720,21 @@ def main(argv=None):
         escolhidos = grupos
     if a.limite is not None:
         escolhidos = escolhidos[:max(0, a.limite)]
+    if not a.so and a.limite is None:
+        # Build completa: limpar entradas antigas da Europa que já não têm grupo
+        # (ex.: packs BE/CH que só tinham feeds franceses mal rotulados no MDB).
+        ids_gerados = {g['id'] for g in grupos}
+        def _entrada_eu(ent):
+            fontes = (ent or {}).get('fontes') or []
+            return bool(fontes) and all(
+                str(f.get('id', '')).startswith(('mdb-', 'tdg-', 'ts-')) for f in fontes)
+        for k in list(novo):
+            if k not in ids_gerados and _entrada_eu(novo[k]):
+                del novo[k]
+                for suf in ('.rpk.gz', '.paragens.json'):
+                    caminho = os.path.join(a.saida, k + suf)
+                    if os.path.exists(caminho):
+                        os.remove(caminho)
     falhas = []
     for grupo in escolhidos:
         try:

@@ -8,7 +8,7 @@ SMTUC e TUB só entram com autorização escrita). `<cidade>.paragens.json` = as
 Uma viagem que pare na zona fica inteira, com as paragens de fora. As mudanças a pé são em linha reta
 x1,3 a 1,1 m/s, até 400 m. Se uma fonte falhar ou encolher muito, não escreve nada: fica o de antes.
 """
-import argparse, csv, datetime, gzip, hashlib, io, json, math, os, struct, sys, time, urllib.request, zipfile
+import argparse, csv, datetime, gzip, hashlib, io, json, math, os, re, struct, sys, time, urllib.request, zipfile
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -185,17 +185,37 @@ def fnv(s):
     return h or 1
 
 
+_CM_VARIANT = re.compile(r'^\[[^\]]*\](\[[^\]]*\]\d+_\d+_\d+)')
+
+
 def chaves(fonte, viagem):
-    """(exata, variante): com o que se reconhece a viagem de um veículo ao vivo. 0 = sem chave."""
-    if fonte == 'stcp':
-        p = viagem.rstrip('|').split('|')
+    """(exata, variante): com o que se reconhece a viagem de um veículo ao vivo. 0 = sem chave.
+    Igual a live_keys() em build_gtfs_package.py / RaptorLive.java."""
+    exact = variant = None
+    if fonte == 'stcp':          # 107_0_2|340|D1|T2|N14
+        p = viagem.split('|')
         if len(p) >= 4:
-            return fnv('stcp:' + '|'.join([p[0]] + p[2:])), fnv('stcp#' + p[0])
-    elif fonte == 'unir':
-        p = viagem.rstrip(':').split(':')
+            exact, variant = '|'.join([p[0]] + p[2:]), p[0]
+    elif fonte == 'smtuc':       # 19T_0_1|D5|0610_0635|C107|S63|V85
+        variant = viagem.split('|')[0]
+    elif fonte == 'carris':      # 5465_20260606_199_3_3
+        p = viagem.split('_')
+        exact = viagem
+        if len(p) == 5:
+            variant = p[2] + '_' + p[3]
+    elif fonte == 'carris-metropolitana':
+        m = _CM_VARIANT.match(viagem)
+        variant = m.group(1) if m else None
+    elif fonte == 'unir':        # ut1:A-U:6009:0:2:0615
+        p = viagem.split(':')
         if len(p) == 6:
-            return 0, fnv('unir#' + ':'.join([p[0]] + p[2:5]))
-    return 0, 0
+            variant = ':'.join([p[0]] + p[2:5])
+    elif fonte == 'cp':          # 5104_20261213
+        exact = viagem.split('_')[0]
+    elif viagem:                 # fontes GTFS-RT genéricas: trip_id completo
+        exact = viagem
+    return (fnv(fonte + ':' + exact) if exact else 0,
+            fnv(fonte + '#' + variant) if variant else 0)
 
 
 def cor(s):

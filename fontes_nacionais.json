@@ -1,0 +1,398 @@
+[
+  {
+    "id": "ts-nl-openov",
+    "nome": "OpenOV (Países Baixos)",
+    "pais": "nl",
+    "pack": "nl",
+    "licenca": "CC0-1.0",
+    "url": "https://gtfs.openov.nl/gtfs-rt/gtfs-openov-nl.zip",
+    "zona": [
+      50.7,
+      3.2,
+      53.7,
+      7.3
+    ],
+    "fonte": "transitous",
+    "nota": "Único GTFS estático nacional NL; CC0 (LICENSE.TXT do OpenOV)."
+  },
+  {
+    "id": "ts-gb-bods-east-anglia",
+    "nome": "BODS East Anglia",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_anglia/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-east-midlands",
+    "nome": "BODS East Midlands",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_midlands/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-london",
+    "nome": "BODS London",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/london/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-north-east",
+    "nome": "BODS North East",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/north_east/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-north-west",
+    "nome": "BODS North West",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/north_west/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-scotland",
+    "nome": "BODS Scotland",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/scotland/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-south-east",
+    "nome": "BODS South East",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/south_east/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-south-west",
+    "nome": "BODS South West",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/south_west/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-wales",
+    "nome": "BODS Wales",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/wales/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-west-midlands",
+    "nome": "BODS West Midlands",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/west_midlands/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-bods-yorkshire",
+    "nome": "BODS Yorkshire",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "OGL-3.0",
+    "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/yorkshire/",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-gb-northern-ireland",
+    "nome": "Northern Ireland (NTA/Translink)",
+    "pais": "gb",
+    "pack": "gb",
+    "licenca": "CC-BY-4.0",
+    "url": "https://www.transportforireland.ie/transitData/Data/GTFS_NI.zip",
+    "zona": [
+      49.8,
+      -8.7,
+      60.9,
+      2.0
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-ch-opentransportdata-2027",
+    "nome": "opentransportdata.swiss 2027",
+    "pais": "ch",
+    "pack": "ch",
+    "licenca": "OD-CH",
+    "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020/permalink",
+    "zona": [
+      45.8,
+      5.9,
+      47.9,
+      10.5
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "ts-ch-opentransportdata-flex",
+    "nome": "opentransportdata.swiss GTFS-Flex",
+    "pais": "ch",
+    "pack": "ch",
+    "licenca": "OD-CH",
+    "url": "https://data.opentransportdata.swiss/en/dataset/gtfsflex/permalink",
+    "zona": [
+      45.8,
+      5.9,
+      47.9,
+      10.5
+    ],
+    "fonte": "transitous"
+  },
+  {
+    "id": "es-vitrasa-vigo",
+    "nome": "Vitrasa Vigo",
+    "pais": "es",
+    "subdivisao": "Galicia",
+    "pack": "es-galicia",
+    "licenca": "ODC-BY-1.0",
+    "url": "https://datos.vigo.org/data/transporte/gtfs_vigo.zip",
+    "zona": [
+      42.149222,
+      -8.813069,
+      42.274451,
+      -8.632841
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Dataset CKAN declara ODC-BY; atribuição Concello de Vigo / Vitrasa."
+  },
+  {
+    "id": "it-toscana-autolinee-toscane",
+    "nome": "Autolinee Toscane (consolidado)",
+    "pais": "it",
+    "subdivisao": "Tuscany",
+    "pack": "it-tuscany",
+    "licenca": "CC-BY",
+    "url": "https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs",
+    "zona": [
+      42.2,
+      9.6,
+      44.5,
+      12.2
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Recurso actual do CKAN rt-oraritb (CC-BY genérica); substitui os tld-69xx 404."
+  },
+  {
+    "id": "it-toscana-trenitalia",
+    "nome": "Trenitalia regionale Toscana",
+    "pais": "it",
+    "subdivisao": "Tuscany",
+    "pack": "it-tuscany",
+    "licenca": "CC-BY",
+    "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/4f85393b-357d-443d-8378-65de4198505f/download/trenitalia.gtfs",
+    "zona": [
+      42.2,
+      9.6,
+      44.5,
+      12.2
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Recurso actual do CKAN rt-oraritb (CC-BY genérica); substitui os tld-69xx 404."
+  },
+  {
+    "id": "it-toscana-tft",
+    "nome": "Trasporto Ferroviario Toscano (TFT)",
+    "pais": "it",
+    "subdivisao": "Tuscany",
+    "pack": "it-tuscany",
+    "licenca": "CC-BY",
+    "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/59aeacbc-99ee-410b-ac1e-622b5574a666/download/tft.gtfs",
+    "zona": [
+      43.2,
+      11.6,
+      43.8,
+      12.1
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Recurso actual do CKAN rt-oraritb (CC-BY genérica); substitui os tld-69xx 404."
+  },
+  {
+    "id": "it-toscana-toremar",
+    "nome": "Toremar (ferries Toscana)",
+    "pais": "it",
+    "subdivisao": "Tuscany",
+    "pack": "it-tuscany",
+    "licenca": "CC-BY",
+    "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/56539a5a-e0be-49eb-b3ac-052a42ad0de0/download/toremar.gtfs",
+    "zona": [
+      42.3,
+      9.8,
+      43.6,
+      11.2
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Recurso actual do CKAN rt-oraritb (CC-BY genérica); substitui os tld-69xx 404."
+  },
+  {
+    "id": "it-toscana-gest",
+    "nome": "GEST Firenze (tram)",
+    "pais": "it",
+    "subdivisao": "Tuscany",
+    "pack": "it-tuscany",
+    "licenca": "CC-BY",
+    "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/1f62d551-65f4-49f8-9a99-e19b02077be3/download/gest.gtfs",
+    "zona": [
+      43.7,
+      11.1,
+      43.85,
+      11.35
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Recurso actual do CKAN rt-oraritb (CC-BY genérica); substitui os tld-69xx 404."
+  },
+  {
+    "id": "it-toscana-colbus-scolastico",
+    "nome": "Colbus scolastico (Firenze)",
+    "pais": "it",
+    "subdivisao": "Tuscany",
+    "pack": "it-tuscany",
+    "licenca": "CC-BY",
+    "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/5fb6d2bd-8146-456a-91fe-23009ffae253/download/01-colbusscolastico.gtfs",
+    "zona": [
+      43.6,
+      11.0,
+      44.0,
+      11.4
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Recurso actual do CKAN rt-oraritb (CC-BY genérica); substitui os tld-69xx 404."
+  },
+  {
+    "id": "it-toscana-colbus-nonscolastico",
+    "nome": "Colbus non scolastico (Firenze)",
+    "pais": "it",
+    "subdivisao": "Tuscany",
+    "pack": "it-tuscany",
+    "licenca": "CC-BY",
+    "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/61fada72-e2de-4dee-aa23-66629152fa0d/download/02-colbusnonscolastico.gtfs",
+    "zona": [
+      43.6,
+      11.0,
+      44.0,
+      11.4
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Recurso actual do CKAN rt-oraritb (CC-BY genérica); substitui os tld-69xx 404."
+  },
+  {
+    "id": "it-toscana-at-scolastico",
+    "nome": "Autolinee Toscane scolastico (Firenze)",
+    "pais": "it",
+    "subdivisao": "Tuscany",
+    "pack": "it-tuscany",
+    "licenca": "CC-BY",
+    "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/8b38e763-e349-404c-a274-442312f7e3b2/download/03-atscolastico.gtfs",
+    "zona": [
+      43.6,
+      11.0,
+      44.0,
+      11.4
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Recurso actual do CKAN rt-oraritb (CC-BY genérica); substitui os tld-69xx 404."
+  },
+  {
+    "id": "it-toscana-at-nonscolastico",
+    "nome": "Autolinee Toscane non scolastico (Firenze)",
+    "pais": "it",
+    "subdivisao": "Tuscany",
+    "pack": "it-tuscany",
+    "licenca": "CC-BY",
+    "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/6969571a-96d7-490d-a944-17af386717b6/download/04-atnonscolastico.gtfs",
+    "zona": [
+      43.6,
+      11.0,
+      44.0,
+      11.4
+    ],
+    "fonte": "auditoria-europa",
+    "nota": "Recurso actual do CKAN rt-oraritb (CC-BY genérica); substitui os tld-69xx 404."
+  }
+]

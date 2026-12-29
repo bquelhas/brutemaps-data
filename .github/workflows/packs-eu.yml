@@ -20,7 +20,7 @@ jobs:
           restore-keys: packs-europa-
       # cada região que falhe fica com o pacote anterior; as outras publicam-se
       - id: horarios
-        run: python3 build_packs_eu.py
+        run: python3 build_packs_eu.py --nacionais
         continue-on-error: true
       - run: |
           git config user.name "github-actions[bot]"
