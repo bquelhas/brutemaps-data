@@ -19,6 +19,10 @@ curadas em `fontes_nacionais.json`, ambas só quando se passa `--nacionais`.
 Grupos com mais de 30 feeds são divididos em subpacks `-1`, `-2`, ... por
 longitude do centro do bbox.
 
+Fontes curadas com `zona`/`bbox` nula (ex.: Polónia) derivam a zona das paragens
+de `stops.txt` do próprio GTFS, com cache em `cache/packs-europa/bbox-<id>.json`;
+se o download/leitura falhar, usam a bbox aproximada do país e avisam no stderr.
+
 O índice `packs/index.json` é actualizado preservando as entradas existentes
 (incluindo as zonas portuguesas de build_packs.py). Um grupo que falhe ou cuja
 fonte encolha fica com o pacote anterior; os outros continuam. Numa build
@@ -39,8 +43,10 @@ MAX_FEEDS_GRUPO = 30       # acima disto divide o grupo em subpacks
 VAZIOS_PADRAO_EU = 8       # fins de semana/feriados dentro da janela de 4 semanas
 EU_LAT_S, EU_LAT_N, EU_LON_O, EU_LON_E = 34.0, 72.0, -12.0, 45.0
 CACHE = os.path.join(AQUI, 'cache', 'packs-europa')
+_OBTIDOS_AGORA = set()   # zips já descarregados nesta execução (evita 2.º GET)
 FONTES_CURADAS = os.path.join(AQUI, 'fontes_nacionais.json')
 MARGEM_PAIS_GRAUS = 0.6
+MARGEM_ZONA_GRAUS = 1e-5   # inclui as paragens no limite apesar do f32 do pack
 IDS_EXCLUIDOS = {
     'mdb-1172',                          # VMT Turíngia (CC-BY-ND)
     'mdb-2687', 'mdb-2695', 'mdb-2696', 'mdb-2705',  # GTT Turim (não comercial)
@@ -279,8 +285,113 @@ def licenca_spdx_aberta(spdx):
                          'MIT', 'ODC-BY'))
 
 
-def ler_fontes_curadas(caminho=None):
-    """Lê a tabela curada de fontes nacionais só-Transitous (sem chaves)."""
+def _zona_valida(zona):
+    try:
+        if len(zona) != 4:
+            return False
+        s, o, n, e = (float(v) for v in zona)
+    except (TypeError, ValueError):
+        return False
+    return (all(math.isfinite(v) for v in (s, o, n, e))
+            and -90 <= s <= n <= 90 and -180 <= o <= e <= 180)
+
+
+def bbox_das_paragens(caminho):
+    """(sul, oeste, norte, este) das paragens com lat/lon válidos de stops.txt, ou None."""
+    try:
+        with zipfile.ZipFile(caminho) as z:
+            membros = [i.filename for i in z.infolist()
+                       if not i.is_dir() and os.path.basename(i.filename).lower() == 'stops.txt']
+            if not membros:
+                return None
+            membros.sort(key=lambda n: (n.count('/'), n))
+            with z.open(membros[0]) as f:
+                leitor = csv.reader(io.TextIOWrapper(f, encoding='utf-8-sig', newline=''))
+                cab = None
+                for linha in leitor:
+                    if linha:
+                        cab = [c.strip().lower() for c in linha]
+                        break
+                if not cab or 'stop_lat' not in cab or 'stop_lon' not in cab:
+                    return None
+                ilat, ilon = cab.index('stop_lat'), cab.index('stop_lon')
+                sul = oeste = norte = este = None
+                for linha in leitor:
+                    if len(linha) <= max(ilat, ilon):
+                        continue
+                    try:
+                        la = float(linha[ilat])
+                        lo = float(linha[ilon])
+                    except (TypeError, ValueError):
+                        continue
+                    if not (math.isfinite(la) and math.isfinite(lo)):
+                        continue
+                    if not (-90 <= la <= 90 and -180 <= lo <= 180):
+                        continue
+                    if la == 0.0 and lo == 0.0:
+                        continue
+                    if sul is None:
+                        sul = norte = la
+                        oeste = este = lo
+                    else:
+                        sul, norte = min(sul, la), max(norte, la)
+                        oeste, este = min(oeste, lo), max(este, lo)
+                if sul is None:
+                    return None
+                return (max(-90.0, sul - MARGEM_ZONA_GRAUS),
+                        max(-180.0, oeste - MARGEM_ZONA_GRAUS),
+                        min(90.0, norte + MARGEM_ZONA_GRAUS),
+                        min(180.0, este + MARGEM_ZONA_GRAUS))
+    except Exception:
+        return None
+
+
+def _ler_bbox_cache(caminho):
+    try:
+        with open(caminho, encoding='utf-8') as f:
+            d = json.load(f)
+        zona = d.get('zona') if isinstance(d, dict) else None
+    except Exception:
+        return None
+    if isinstance(zona, (list, tuple)) and len(zona) == 4 and _zona_valida(zona):
+        return tuple(float(v) for v in zona)
+    return None
+
+
+def zona_da_fonte(feed, cache=CACHE, zips=None):
+    """Zona derivada de stops.txt (com cache bbox-<id>.json); None se falhar."""
+    os.makedirs(cache, exist_ok=True)
+    destino = os.path.join(cache, 'bbox-' + _nome_seguro(feed['id']) + '.json')
+    zona = _ler_bbox_cache(destino)
+    if zona is not None:
+        return zona
+    try:
+        caminho = obter_feed(feed, cache, zips)
+        zona = bbox_das_paragens(caminho)
+    except (Exception, SystemExit) as e:
+        print(f'  zona {feed["id"]}: {type(e).__name__} {e}; uso a bbox do país', file=sys.stderr)
+        return None
+    if zona is None or not _zona_valida(zona):
+        print(f'  zona {feed["id"]}: stops.txt sem coordenadas válidas; uso a bbox do país',
+              file=sys.stderr)
+        return None
+    pais = (feed.get('pais') or '').lower()
+    if pais in PAIS_BBOX and not centro_dentro(zona, PAIS_BBOX[pais]):
+        print(f'  zona {feed["id"]}: centro fora de {pais.upper()}; uso a bbox do país',
+              file=sys.stderr)
+        return None
+    try:
+        with open(destino + '.tmp', 'w', encoding='utf-8') as f:
+            json.dump({'id': feed['id'], 'url': feed.get('url', ''), 'zona': list(zona)},
+                      f, ensure_ascii=False)
+        os.replace(destino + '.tmp', destino)
+    except OSError as e:
+        print(f'  zona {feed["id"]}: não gravei o cache: {e}', file=sys.stderr)
+    return zona
+
+
+def ler_fontes_curadas(caminho=None, cache=None, zips=None, so=None, urls_excluir=None):
+    """Lê a tabela curada; com cache, deriva zonas nulas das paragens do GTFS."""
     caminho = caminho or FONTES_CURADAS
     try:
         with open(caminho, encoding='utf-8') as f:
@@ -289,37 +400,52 @@ def ler_fontes_curadas(caminho=None):
         return []
     out = []
     vistos = set()
+    urls_excluir = urls_excluir or set()
     for x in dados:
         fid = (x.get('id') or '').strip()
         url = (x.get('url') or '').strip()
         spdx = (x.get('licenca') or '').strip()
         pais = (x.get('pais') or '').strip().lower()
         p = urllib.parse.urlsplit(url)
-        if (not fid or fid in vistos or not pais or p.scheme != 'https' or not p.netloc
-                or not licenca_spdx_aberta(spdx)):
+        if (not fid or fid in vistos or fid in IDS_EXCLUIDOS or not pais
+                or p.scheme != 'https' or not p.netloc or not licenca_spdx_aberta(spdx)
+                or url in urls_excluir):
             continue
+        nome = (x.get('nome') or fid).strip()
+        sub = (x.get('subdivisao') or '').strip()
+        pack = (x.get('pack') or '').strip()
+        if so is not None:
+            base = pack or (pais + ('-' + slug(sub) if sub else ''))
+            if fid not in so and base not in so:
+                continue
         zona_raw = x.get('zona') if x.get('zona') is not None else x.get('bbox')
-        if zona_raw is None and pais in PAIS_BBOX:
-            # bbox/zona nula (ex.: PL): usa a bbox aproximada do país até derivar das paragens
-            zona_raw = PAIS_BBOX[pais]
+        if zona_raw is None:
+            zona = None
+            if pais in PAIS_BBOX:
+                if cache is not None:
+                    provisorio = {'id': fid, 'url': url, 'urls': [url], 'pais': pais}
+                    zona = zona_da_fonte(provisorio, cache, zips)
+                if zona is None:
+                    zona = PAIS_BBOX[pais]
+            zona_raw = zona
         try:
             zona = tuple(float(v) for v in zona_raw)
         except (TypeError, ValueError):
             continue
-        if len(zona) != 4:
+        if not _zona_valida(zona):
             continue
         vistos.add(fid)
         out.append({
             'id': fid,
-            'nome': (x.get('nome') or fid).strip(),
+            'nome': nome,
             'licenca': spdx,
             'url': url,
             'urls': [url],
             'zona': zona,
             'pais': pais,
-            'subdivisao': (x.get('subdivisao') or '').strip(),
+            'subdivisao': sub,
             'municipio': '',
-            'pack': (x.get('pack') or pais).strip(),
+            'pack': pack,
             'nacional': True,
             'fonte': (x.get('fonte') or 'transitous-curada').strip(),
         })
@@ -372,7 +498,7 @@ def ler_catalogo(origem, cache=CACHE):
         return list(csv.DictReader(f))
 
 
-def selecionar_feeds(rows, nacionais=False, fontes_curadas=None):
+def selecionar_feeds(rows, nacionais=False, fontes_curadas=None, cache=None, zips=None, so=None):
     """Filtra o catálogo e devolve (feeds, relatorio)."""
     feeds = []
     rel = {
@@ -471,9 +597,10 @@ def selecionar_feeds(rows, nacionais=False, fontes_curadas=None):
             feed['nacional'] = True
         feeds.append(feed)
     if nacionais:
-        if fontes_curadas is None:
-            fontes_curadas = ler_fontes_curadas()
         urls_vistos = {u for f in feeds for u in f.get('urls', [])}
+        if fontes_curadas is None:
+            fontes_curadas = ler_fontes_curadas(
+                cache=cache, zips=zips, so=so, urls_excluir=urls_vistos)
         ids_vistos = {f['id'] for f in feeds}
         for f in fontes_curadas:
             if f['id'] in ids_vistos:
@@ -541,6 +668,8 @@ def obter_feed(feed, cache=CACHE, zips=None):
         return p
     os.makedirs(cache, exist_ok=True)
     destino = os.path.join(cache, fid + '.zip')
+    if destino in _OBTIDOS_AGORA and os.path.isfile(destino):
+        return destino
     meta_path = os.path.join(cache, fid + '.json')
     meta = {}
     if os.path.exists(meta_path):
@@ -579,9 +708,11 @@ def obter_feed(feed, cache=CACHE, zips=None):
                             'bytes': os.path.getsize(destino),
                         }, f)
                     os.replace(meta_path + '.tmp', meta_path)
+                    _OBTIDOS_AGORA.add(destino)
                     return destino
             except urllib.error.HTTPError as e:
                 if e.code == 304 and os.path.exists(destino):
+                    _OBTIDOS_AGORA.add(destino)
                     return destino
                 print(f'  {feed["id"]}: {url}: {e}', file=sys.stderr)
             except Exception as e:
@@ -593,6 +724,7 @@ def obter_feed(feed, cache=CACHE, zips=None):
         try:
             zipfile.ZipFile(destino).close()
             print(f'  {feed["id"]}: sem rede, uso o zip em cache', file=sys.stderr)
+            _OBTIDOS_AGORA.add(destino)
             return destino
         except Exception:
             pass
@@ -692,7 +824,7 @@ def main(argv=None):
     ap.add_argument('--dias', type=int, default=DIAS)
     ap.add_argument('--de', type=int)
     ap.add_argument('--nacionais', action='store_true',
-                    help='inclui agregados nacionais da allowlist e fontes curadas (NL/GB/CH/IE/SE/DE/NVBW)')
+                    help='inclui agregados nacionais da allowlist e fontes curadas (NL/GB/CH/IE/SE/DE/PL/... )')
     a = ap.parse_args(argv)
     d0 = datetime.datetime.strptime(str(a.de), '%Y%m%d').date() if a.de else datetime.date.today() - datetime.timedelta(1)
     de, ate = (int((d0 + datetime.timedelta(n)).strftime('%Y%m%d')) for n in (0, a.dias))
@@ -700,7 +832,8 @@ def main(argv=None):
     os.makedirs(cache, exist_ok=True)
     os.makedirs(a.saida, exist_ok=True)
     rows = ler_catalogo(a.catalogo, cache)
-    feeds, rel = selecionar_feeds(rows, nacionais=a.nacionais)
+    queridos = ({x.strip() for x in a.so.split(',') if x.strip()} if a.so else None)
+    feeds, rel = selecionar_feeds(rows, nacionais=a.nacionais, cache=cache, zips=a.zips, so=queridos)
     grupos = agrupar(feeds)
     imprimir_relatorio(rel, grupos)
     indice = os.path.join(a.saida, 'index.json')
@@ -711,7 +844,6 @@ def main(argv=None):
         velho = {}
     novo = dict(velho)
     if a.so:
-        queridos = {x.strip() for x in a.so.split(',') if x.strip()}
         escolhidos = [g for g in grupos if g['id'] in queridos or g['base'] in queridos
                       or any(f['id'] in queridos for f in g['feeds'])]
         if not escolhidos:

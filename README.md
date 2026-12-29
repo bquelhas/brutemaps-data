@@ -110,14 +110,21 @@ os agregados da allowlist `NACIONAIS_MDB` (TFI `mdb-2364` → `ie` com CC-BY-4.0
 DELFI `mdb-3215` → `de-delfi`) e as fontes curadas em `fontes_nacionais.json` (tabela pequena, sem
 chaves): OpenOV NL CC0 → `nl`, 11 BODS regionais + NI em `gb` (National Rail fica de fora enquanto a
 licença composta RDG/RSP/NRE estiver em revisão), opentransportdata.swiss 2027 + GTFS-Flex em `ch`,
-os 9 recursos actuais do CKAN `rt-oraritb` da Toscana em `it-tuscany` (substituem os `tld-69xx` 404) e
-Vitrasa Vigo ODC-BY-1.0 em `es-galicia`. As entradas curadas são descarregadas directamente dos URLs
-oficiais/Transitous e deduplicadas por URL com o que já veio do MDB; se a `zona`/`bbox` vier nula,
-`ler_fontes_curadas` usa a bbox aproximada do país (pronto para a tabela PL, ainda não importada).
-Sem `--nacionais` nada disto é incluído (os feeds continuam a aparecer em `grandes`); o workflow
-semanal usa `--nacionais`. Numa build completa sem `--so`/`--limite`, entradas antigas da Europa
-(fontes `mdb-*`/`tdg-*`/`ts-*`) que já não pertencem a nenhum grupo são removidas do índice e do
-disco (ex.: os antigos packs BE/CH só com feeds franceses).
+os 9 recursos actuais do CKAN `rt-oraritb` da Toscana em `it-tuscany` (substituem os `tld-69xx` 404),
+Vitrasa Vigo ODC-BY-1.0 em `es-galicia` e **134 fontes estáticas da Polónia** do config Transitous
+(67 CC0-1.0, 58 MIT e 9 CC-BY-4.0; ficam de fora `ts-pl-manikar-stronie-slaskie` por ser CC-BY-NC-SA
+e `ts-pl-oborniki-slaskie` pelo URL 404). As entradas curadas são descarregadas directamente dos URLs
+oficiais/Transitous e deduplicadas por URL com o que já veio do MDB (o feed do MDB mantém-se quando
+aplicável); se a `zona`/`bbox` vier nula (caso das PL), a zona é derivada das paragens válidas de
+`stops.txt` do próprio GTFS — com cache em `cache/packs-europa/bbox-<id>.json` e reutilização do zip
+já descarregado — e só em caso de falha de download/leitura se usa a bbox aproximada do país, com
+aviso no stderr. Cada fonte PL usa o `nome` como `subdivisao` local e `pack` vazio, ficando em packs
+por cidade/operador (`pl-rzeszow`, `pl-pks-rzeszow`, `pl-warszawa`, …); `--so` filtra antes de derivar
+zonas, pelo que `--nacionais --so pl-rzeszow` só descarrega os feeds desse grupo. Sem `--nacionais`
+nada disto é incluído (os feeds continuam a aparecer em `grandes`); o workflow semanal usa
+`--nacionais`. Numa build completa sem `--so`/`--limite`, entradas antigas da Europa (fontes
+`mdb-*`/`tdg-*`/`ts-*`) que já não pertencem a nenhum grupo são removidas do índice e do disco
+(ex.: os antigos packs BE/CH só com feeds franceses).
 
 As chaves de tempo real (`LIVE`) seguem `live_keys()` de `build_gtfs_package.py`/`RaptorLive.java`:
 variantes específicas para `stcp`, `smtuc`, `carris`, `carris-metropolitana`, `unir` e `cp`, e para
@@ -132,7 +139,7 @@ os outros continuam. O gzip é escrito com `mtime=0` (reprodutível).
 ```sh
 # todas as regiões (rede); com agregados nacionais; ou só alguns grupos / ensaio limitado:
 python3 build_packs_eu.py --nacionais
-python3 build_packs_eu.py --nacionais --so nl,be-flanders,ch,ie,de-nvbw
+python3 build_packs_eu.py --nacionais --so nl,be-flanders,ch,ie,de-nvbw,pl-rzeszow
 python3 build_packs_eu.py --limite 1 --de 20260112 --dias 27 --saida packs
 # offline, com zips <feed-id>.zip já descarregados:
 python3 build_packs_eu.py --catalogo /tmp/opencode/gtfs/catalog.csv --zips /caminho/zips --saida packs

@@ -285,6 +285,15 @@ class TestBuildPacksEu(unittest.TestCase):
         self.assertEqual(sum(1 for f in curadas if f['pack'] == 'it-tuscany'), 9)
         self.assertTrue(all(f['licenca'] == 'ODC-BY-1.0' for f in curadas
                             if f['id'] == 'es-vitrasa-vigo'))
+        pl = [f for f in curadas if f['pais'] == 'pl']
+        self.assertEqual(len(pl), 134)
+        self.assertNotIn('ts-pl-manikar-stronie-slaskie', porid)
+        self.assertNotIn('ts-pl-oborniki-slaskie', porid)
+        self.assertEqual(sum(1 for f in pl if f['licenca'] == 'CC0-1.0'), 67)
+        self.assertEqual(sum(1 for f in pl if f['licenca'] == 'MIT'), 58)
+        self.assertEqual(sum(1 for f in pl if f['licenca'] == 'CC-BY-4.0'), 9)
+        self.assertTrue(all(f['pack'] == '' and f['subdivisao'] for f in pl))
+        self.assertEqual(porid['ts-pl-rzeszow']['subdivisao'], 'Rzeszów')
         with open(eu.FONTES_CURADAS, encoding='utf-8') as f:
             texto = f.read().lower()
         for proibido in ('busone', 'api_key', 'apikey', 'by-nc', 'by-nd'):
@@ -295,7 +304,13 @@ class TestBuildPacksEu(unittest.TestCase):
         feeds, rel = eu.selecionar_feeds([], nacionais=True)
         self.assertEqual({f['id'] for f in feeds}, set(porid))
         grupos = {g['id']: g for g in eu.agrupar(feeds)}
-        self.assertEqual(set(grupos), {'nl', 'gb', 'ch', 'it-tuscany', 'es-galicia'})
+        for esperado in ('nl', 'gb', 'ch', 'it-tuscany', 'es-galicia',
+                         'pl-rzeszow', 'pl-warszawa'):
+            self.assertIn(esperado, grupos)
+        self.assertNotIn('pl', grupos)
+        grupos_pl = [g for g in grupos.values() if g['id'].startswith('pl-')]
+        self.assertEqual(len(grupos_pl), 134)
+        self.assertTrue(all(len(g['feeds']) == 1 for g in grupos_pl))
         self.assertEqual(len(grupos['gb']['feeds']), 12)
         self.assertEqual(len(grupos['ch']['feeds']), 2)
 
@@ -312,6 +327,109 @@ class TestBuildPacksEu(unittest.TestCase):
             curadas = eu.ler_fontes_curadas(caminho)
         self.assertEqual(len(curadas), 1)
         self.assertEqual(curadas[0]['zona'], eu.PAIS_BBOX['pl'])
+
+    def test_fontes_curadas_zona_derivada_das_paragens(self):
+        with tempfile.TemporaryDirectory() as d:
+            cache = os.path.join(d, 'cache')
+            zips = os.path.join(d, 'zips')
+            os.makedirs(cache)
+            os.makedirs(zips)
+            with zipfile.ZipFile(os.path.join(zips, 'ex-pl.zip'), 'w') as z:
+                z.writestr('stops.txt',
+                           'stop_id,stop_name,stop_lat,stop_lon\n'
+                           'S1,A,50.0000,20.0000\n'
+                           'S2,B,50.1000,20.2000\n'
+                           'S3,Sem lat,,20.1\n'
+                           'S4,Zero,0,0\n'
+                           'S5,Mau,abc,20.1\n')
+            caminho = os.path.join(d, 'fontes.json')
+            with open(caminho, 'w') as f:
+                json.dump([
+                    {'id': 'ex-pl', 'nome': 'Exemplo PL', 'pais': 'pl',
+                     'subdivisao': 'Exemplo', 'pack': '',
+                     'licenca': 'MIT', 'url': 'https://example.com/pl.zip',
+                     'zona': None, 'bbox': None},
+                    {'id': 'ex-outra', 'nome': 'Outra', 'pais': 'pl',
+                     'subdivisao': 'Outra', 'pack': '',
+                     'licenca': 'CC0-1.0', 'url': 'https://example.com/outra.zip',
+                     'zona': None, 'bbox': None},
+                ], f)
+            curadas = eu.ler_fontes_curadas(
+                caminho, cache=cache, zips=zips, so={'pl-exemplo'})
+            self.assertEqual([f['id'] for f in curadas], ['ex-pl'])
+            s, o, n, e = curadas[0]['zona']
+            self.assertLessEqual(s, 50.0)
+            self.assertGreaterEqual(n, 50.1)
+            self.assertLessEqual(o, 20.0)
+            self.assertGreaterEqual(e, 20.2)
+            self.assertGreater(s, 49.9)
+            self.assertLess(n, 50.2)
+            self.assertTrue(os.path.exists(os.path.join(cache, 'bbox-ex-pl.json')))
+            # a segunda leitura usa o cache da zona mesmo sem o zip
+            os.remove(os.path.join(zips, 'ex-pl.zip'))
+            curadas2 = eu.ler_fontes_curadas(caminho, cache=cache, zips=zips,
+                                             so={'pl-exemplo'})
+            self.assertEqual(curadas2[0]['zona'], curadas[0]['zona'])
+
+    def test_fontes_curadas_zona_falha_usa_pais(self):
+        with tempfile.TemporaryDirectory() as d:
+            cache = os.path.join(d, 'cache')
+            zips = os.path.join(d, 'zips')
+            os.makedirs(cache)
+            os.makedirs(zips)
+            caminho = os.path.join(d, 'fontes.json')
+            with open(caminho, 'w') as f:
+                json.dump([{
+                    'id': 'ex-falha', 'nome': 'Falha', 'pais': 'pl',
+                    'subdivisao': 'Falha', 'pack': '',
+                    'licenca': 'MIT', 'url': 'https://example.com/falha.zip',
+                    'zona': None, 'bbox': None,
+                }], f)
+            curadas = eu.ler_fontes_curadas(caminho, cache=cache, zips=zips)
+        self.assertEqual(len(curadas), 1)
+        self.assertEqual(curadas[0]['zona'], eu.PAIS_BBOX['pl'])
+
+    def test_agrupamento_pl_sem_misturar_fontes(self):
+        with tempfile.TemporaryDirectory() as d:
+            caminho = os.path.join(d, 'fontes.json')
+            with open(caminho, 'w') as f:
+                json.dump([
+                    {'id': 'pl-rz', 'nome': 'Rzeszów', 'pais': 'pl',
+                     'subdivisao': 'Rzeszów', 'pack': '', 'licenca': 'MIT',
+                     'url': 'https://example.com/rz.zip', 'zona': [50.0, 21.9, 50.2, 22.2]},
+                    {'id': 'pl-wa', 'nome': 'Warszawa', 'pais': 'pl',
+                     'subdivisao': 'Warszawa', 'pack': '', 'licenca': 'CC0-1.0',
+                     'url': 'https://example.com/wa.zip', 'zona': [52.1, 20.8, 52.3, 21.2]},
+                    {'id': 'de-b', 'nome': 'Berlin', 'pais': 'de',
+                     'subdivisao': 'Berlin', 'pack': 'de-berlin', 'licenca': 'CC0-1.0',
+                     'url': 'https://example.com/b.zip', 'zona': [52.4, 13.3, 52.6, 13.6]},
+                ], f)
+            curadas = eu.ler_fontes_curadas(caminho)
+            grupos = {g['id']: g for g in eu.agrupar(curadas)}
+        self.assertEqual(set(grupos), {'pl-rzeszow', 'pl-warszawa', 'de-berlin'})
+        self.assertEqual([f['id'] for f in grupos['pl-rzeszow']['feeds']], ['pl-rz'])
+        self.assertEqual([f['id'] for f in grupos['pl-warszawa']['feeds']], ['pl-wa'])
+        self.assertEqual(grupos['pl-rzeszow']['zona'], [50.0, 21.9, 50.2, 22.2])
+        self.assertEqual(grupos['pl-warszawa']['zona'], [52.1, 20.8, 52.3, 21.2])
+        self.assertNotEqual(grupos['pl-rzeszow']['zona'], list(eu.PAIS_BBOX['pl']))
+
+    def test_exclusao_nc_sa_e_404_curadas(self):
+        with tempfile.TemporaryDirectory() as d:
+            caminho = os.path.join(d, 'fontes.json')
+            with open(caminho, 'w') as f:
+                json.dump([
+                    {'id': 'ts-pl-manikar-stronie-slaskie', 'nome': 'Manikar',
+                     'pais': 'pl', 'pack': '', 'licenca': 'CC-BY-NC-SA-4.0',
+                     'url': 'https://example.com/nc.zip', 'zona': [50.0, 20.0, 50.5, 20.5]},
+                    {'id': 'ts-pl-oborniki-slaskie', 'nome': 'Oborniki',
+                     'pais': 'pl', 'pack': '', 'licenca': 'MIT',
+                     'url': 'https://example.com/404.zip', 'zona': [50.0, 20.0, 50.5, 20.5]},
+                    {'id': 'ts-pl-normal', 'nome': 'Normal',
+                     'pais': 'pl', 'pack': '', 'licenca': 'CC0-1.0',
+                     'url': 'https://example.com/ok.zip', 'zona': [50.0, 20.0, 50.5, 20.5]},
+                ], f)
+            curadas = eu.ler_fontes_curadas(caminho)
+        self.assertEqual([f['id'] for f in curadas], ['ts-pl-normal'])
 
     def test_seleccao_agrupamento_e_limites(self):
         rows = [
