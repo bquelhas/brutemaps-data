@@ -357,15 +357,15 @@
    51.56048,
    5.89081
   ],
-  "de": 20261228,
-  "ate": 20270124,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Brussels",
-  "bytes": 7813448,
-  "sha256": "80d8ac28a106a99771977e808cac24137d05a80d9dcb16ce47a99ac4b4b93ca4",
-  "paragens": 25172,
-  "viagens": 246052,
+  "bytes": 7787491,
+  "sha256": "62a510343d874d6e271d914fca63faa77b2945882b2e13eb7a1dcace7fa8ef03",
+  "paragens": 25162,
+  "viagens": 245532,
   "viagens_por_fonte": {
-   "mdb-3689": 246052
+   "mdb-3689": 245532
   },
   "fontes": [
    {
@@ -383,11 +383,11 @@
    50.883064,
    6.384263
   ],
-  "de": 20261228,
-  "ate": 20270124,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Brussels",
   "bytes": 4978483,
-  "sha256": "f240bacdf745bd9dbbd93939f0f2e895776120968f4dba64d3458efba3def03f",
+  "sha256": "41911a0417b1c38006c1f2297a705f590fdb738da7f54d1abf1a8bc3c98eca34",
   "paragens": 30866,
   "viagens": 87646,
   "viagens_por_fonte": {
@@ -409,11 +409,11 @@
    43.4615195,
    -3.7464004
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Madrid",
-  "bytes": 1113,
-  "sha256": "2dd44dad56d18ba4b3eff9481616b0a335ab9294716d48f469dcfb1ab254199e",
+  "bytes": 1301,
+  "sha256": "ca3e5105dcbb74cf0b669ac96890ad98458113c29188b42c2e1d923c10355cd7",
   "paragens": 3,
   "viagens": 46,
   "viagens_por_fonte": {
@@ -435,11 +435,11 @@
    61.2575124059638,
    25.229184
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Helsinki",
-  "bytes": 224552,
-  "sha256": "e99489a308cc84157307a165a734b34464d9b46105a4fd4ca76fc16d5a63d24a",
+  "bytes": 231632,
+  "sha256": "0ed574eb49684804eb106960f0129fed215b0782a237e572ad7456abda487c5f",
   "paragens": 1413,
   "viagens": 1688,
   "viagens_por_fonte": {
@@ -461,11 +461,11 @@
    61.253537771284584,
    27.364290066514044
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Helsinki",
-  "bytes": 273846,
-  "sha256": "b497c61f4479b8855345234ead7578a78b609ba7eba99cd7330a62121c0289af",
+  "bytes": 282846,
+  "sha256": "c55f50c09afbb6a69f77d3383695b05a890069cc80aef30a57bf109dab8a33c9",
   "paragens": 2175,
   "viagens": 2231,
   "viagens_por_fonte": {
@@ -493,11 +493,11 @@
    63.325670884853885,
    30.936747
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Helsinki",
-  "bytes": 202225,
-  "sha256": "5ec9e11198c19c95e51fc82ba9bd987eb906f3bcad8e65f8f710936ec215bd4a",
+  "bytes": 211449,
+  "sha256": "f12caa8e36e4f1ebdee8d94e084749ea74c0c9681f8b7a99fdeabf370df474e9",
   "paragens": 1606,
   "viagens": 2322,
   "viagens_por_fonte": {
@@ -519,11 +519,11 @@
    61.68276108059865,
    22.592131619842803
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Helsinki",
-  "bytes": 124275,
-  "sha256": "42bda9bd44aa9097eb3fed35c8d4f0709067ea0a259b49ba52e9424530d798f7",
+  "bytes": 130174,
+  "sha256": "be0434d114cb3051fb9151a769f2b88c626f579e79e8c7d3f887be211efa23ea",
   "paragens": 1079,
   "viagens": 1558,
   "viagens_por_fonte": {
@@ -545,11 +545,11 @@
    62.87187947729281,
    26.494467933578893
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Helsinki",
-  "bytes": 373507,
-  "sha256": "76989e1493d6be0c31d0bc6171dc6a0d574dc918130e85865d00b65211a8b86e",
+  "bytes": 392649,
+  "sha256": "d6966661e3d7ad3efdc34f2cf3ac273f8fb3e77493a8f1d87e3ce7a5455a289a",
   "paragens": 2206,
   "viagens": 4888,
   "viagens_por_fonte": {
@@ -571,15 +571,15 @@
    44.7386599,
    -1.1015619
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 1361,
-  "sha256": "a8a906326c7542febeac9db9af51f0d390f9c47b8d4de0aaa95dff58d7b7b93d",
+  "bytes": 2525,
+  "sha256": "aa53e781bbbf3ef46ae65902ac577efd1f8d16543d892cc7d92fd1e6cd530065",
   "paragens": 2,
-  "viagens": 258,
+  "viagens": 265,
   "viagens_por_fonte": {
-   "tdg-84043": 258
+   "tdg-84043": 265
   },
   "fontes": [
    {
@@ -597,13 +597,13 @@
    46.8371212,
    6.946672
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 8885722,
-  "sha256": "a0fc572aa3891a9b1f0edbec45bc34d94122b0c0dd37c6e758741e03f3d03162",
-  "paragens": 43749,
-  "viagens": 80357,
+  "bytes": 12580654,
+  "sha256": "7b271d2bca6abc3cba7dd9b8f72f7740fff4e362796003f812fcd3f284039304",
+  "paragens": 52487,
+  "viagens": 163428,
   "viagens_por_fonte": {
    "tdg-84136": 1066,
    "tdg-84114": 222,
@@ -615,7 +615,7 @@
    "tdg-38888": 2042,
    "tdg-81643": 22,
    "tdg-83839": 942,
-   "tdg-84032": 58,
+   "tdg-84032": 356,
    "tdg-38881": 226,
    "tdg-79861": 3756,
    "tdg-81539": 120,
@@ -623,14 +623,14 @@
    "tdg-83114": 2054,
    "tdg-81255": 193,
    "tdg-83112": 372,
-   "tdg-78904": 49503,
+   "tdg-78904": 47784,
    "tdg-83042": 587,
    "tdg-81342": 169,
    "tdg-83872": 116,
    "tdg-83716": 145,
    "tdg-79272": 272,
-   "tdg-79859": 55,
-   "tdg-84226": 99
+   "tdg-81943": 84591,
+   "tdg-79859": 55
   },
   "fontes": [
    {
@@ -754,13 +754,13 @@
     "licenca": "Etalab-2.0"
    },
    {
-    "id": "tdg-79859",
-    "nome": "Réseau urbain Saônibus",
-    "licenca": "ODbL-1.0"
+    "id": "tdg-81943",
+    "nome": "Réseau urbain TCL",
+    "licenca": "Licence-Mobilites"
    },
    {
-    "id": "tdg-84226",
-    "nome": "Réseau urbain Arche Agglo",
+    "id": "tdg-79859",
+    "nome": "Réseau urbain Saônibus",
     "licenca": "ODbL-1.0"
    }
   ]
@@ -769,21 +769,22 @@
   "ficheiro": "fr-auvergne-rhone-alpes-2.rpk.gz",
   "zona": [
    44.05056,
-   4.593658,
+   4.534344,
    46.501919,
    6.277561
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 4428345,
-  "sha256": "889a74ef376b68d5c2ed29f9343fe8d147d830a3debedd2a0b46dc759e4aad85",
-  "paragens": 21053,
-  "viagens": 92160,
+  "bytes": 4727889,
+  "sha256": "1dc9cecc51fb5ba7efc8cdd5ce9b64046281f0fc92670fb6448e92443759453f",
+  "paragens": 21152,
+  "viagens": 90042,
   "viagens_por_fonte": {
+   "tdg-84226": 99,
    "tdg-82545": 1468,
-   "tdg-83725": 84,
-   "tdg-82148": 16557,
+   "tdg-83725": 108,
+   "tdg-82148": 15259,
    "tdg-79810": 64,
    "tdg-52917": 11125,
    "tdg-79864": 22,
@@ -804,10 +805,15 @@
    "tdg-71223": 2290,
    "tdg-81244": 80,
    "tdg-81794": 1218,
-   "tdg-82272": 10723,
+   "tdg-82272": 9780,
    "tdg-80092": 402
   },
   "fontes": [
+   {
+    "id": "tdg-84226",
+    "nome": "Réseau urbain Arche Agglo",
+    "licenca": "ODbL-1.0"
+   },
    {
     "id": "tdg-82545",
     "nome": "Réseau urbain Montelibus",
@@ -943,29 +949,30 @@
    46.407436,
    7.49791
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 1765961,
-  "sha256": "bec40f5f66ae12d30535d236c1250e1cd13790db7e24c8423607a192ac1aa5bd",
-  "paragens": 8541,
-  "viagens": 35953,
+  "bytes": 1921181,
+  "sha256": "ab1098e1e9ecfec15644bcb1ad47da7f149372d8ddab89eeda2106596e11c9bd",
+  "paragens": 8821,
+  "viagens": 35573,
   "viagens_por_fonte": {
    "tdg-84277": 9,
    "tdg-83994": 2280,
-   "tdg-82137": 3582,
+   "tdg-82137": 3577,
    "tdg-84276": 12,
    "tdg-78387": 40,
    "tdg-83989": 322,
-   "tdg-80100": 8791,
+   "tdg-80100": 7067,
+   "tdg-76779": 1357,
    "tdg-83258": 195,
    "tdg-80964": 756,
    "tdg-84108": 3736,
    "tdg-82178": 4251,
-   "tdg-84135": 126,
+   "tdg-84135": 110,
    "tdg-12616": 190,
    "tdg-82682": 687,
-   "tdg-84102": 965,
+   "tdg-84102": 977,
    "tdg-83578": 369,
    "tdg-84308": 5110,
    "tdg-84247": 833,
@@ -974,7 +981,7 @@
    "tdg-83626": 1017,
    "tdg-83848": 94,
    "tdg-82663": 810,
-   "tdg-83627": 301,
+   "tdg-83627": 297,
    "tdg-83629": 415
   },
   "fontes": [
@@ -1012,6 +1019,11 @@
     "id": "tdg-80100",
     "nome": "Réseau urbain Sibra",
     "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-76779",
+    "nome": "Réseau urbain TAC Mobilité",
+    "licenca": "Etalab-2.0"
    },
    {
     "id": "tdg-83258",
@@ -1113,35 +1125,35 @@
    48.353776,
    7.117168
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 2810218,
-  "sha256": "3b181f68cf8973394740b5a56badd0d37662f06542dc5ceba8812867139b2d4c",
-  "paragens": 11742,
-  "viagens": 49976,
+  "bytes": 2971004,
+  "sha256": "c89a9d0f8aa0cb543f24509d2f1fca2857814bbba8150a9eaaed48443a49d0ba",
+  "paragens": 11736,
+  "viagens": 47237,
   "viagens_por_fonte": {
    "tdg-78934": 551,
    "tdg-79374": 3289,
-   "tdg-80590": 11098,
-   "tdg-80742": 21036,
+   "tdg-80590": 11599,
+   "tdg-80742": 18343,
    "tdg-81222": 648,
-   "tdg-81227": 1011,
+   "tdg-81227": 504,
    "tdg-81254": 494,
    "tdg-81898": 171,
    "tdg-81944": 2332,
    "tdg-82415": 80,
-   "tdg-82660": 129,
+   "tdg-82660": 99,
    "tdg-82664": 657,
    "tdg-82999": 245,
    "tdg-83383": 23,
    "tdg-83859": 18,
-   "tdg-83931": 1911,
+   "tdg-83931": 1905,
    "tdg-84072": 97,
    "tdg-84073": 226,
    "tdg-84074": 258,
    "tdg-84075": 231,
-   "tdg-84076": 171,
+   "tdg-84076": 167,
    "tdg-84077": 200,
    "tdg-84078": 728,
    "tdg-84156": 4352,
@@ -1283,27 +1295,27 @@
    48.836352,
    -2.876357
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 1455014,
-  "sha256": "87b82b86a5943d7df0e086380420cc7c4805d530fe5d68398972392bc947f5ca",
+  "bytes": 1503202,
+  "sha256": "a111c8dccb9fb1ed5fec942b460cd8a338f967b5fe95c3a24db0133c17b7f513",
   "paragens": 7753,
-  "viagens": 19200,
+  "viagens": 18384,
   "viagens_por_fonte": {
-   "tdg-81480": 101,
-   "tdg-82872": 12,
-   "tdg-43286": 8686,
+   "tdg-81480": 363,
+   "tdg-82872": 9,
+   "tdg-43286": 7268,
    "tdg-81927": 123,
    "tdg-81459": 195,
-   "tdg-81462": 2304,
+   "tdg-81462": 2303,
    "tdg-83408": 1979,
    "tdg-81476": 529,
    "tdg-82291": 428,
    "tdg-80671": 391,
    "tdg-81770": 173,
    "tdg-80611": 3471,
-   "tdg-81481": 114,
+   "tdg-81481": 458,
    "tdg-72361": 195,
    "tdg-81479": 20,
    "tdg-83300": 296,
@@ -1405,31 +1417,31 @@
    48.863939,
    0.7995406
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 3357402,
-  "sha256": "136836a218e1edc76bd706f19f20376b85bce5fc4c927db1cf1f370b80cc35bc",
-  "paragens": 13904,
-  "viagens": 93902,
+  "bytes": 3974077,
+  "sha256": "e6c0142fbd736a951e2813a8ed57227a6ab8d5719e92dd0a97a8c31fab70a5a8",
+  "paragens": 13902,
+  "viagens": 105176,
   "viagens_por_fonte": {
    "tdg-67655": 1765,
    "tdg-81464": 522,
-   "tdg-81478": 32,
-   "tdg-81461": 209,
+   "tdg-81478": 20,
+   "tdg-81461": 134,
    "tdg-82553": 2579,
    "tdg-79528": 283,
-   "tdg-81463": 1676,
-   "tdg-81486": 1676,
+   "tdg-81463": 1629,
+   "tdg-81486": 1629,
    "tdg-84235": 20,
    "tdg-79545": 485,
    "tdg-83512": 79,
-   "tdg-82555": 5130,
-   "tdg-83281": 72461,
-   "tdg-84269": 1381,
-   "tdg-84327": 1381,
+   "tdg-82555": 4297,
+   "tdg-83281": 84756,
+   "tdg-84269": 1379,
+   "tdg-84327": 1379,
    "tdg-64280": 562,
-   "tdg-80721": 3661
+   "tdg-80721": 3658
   },
   "fontes": [
    {
@@ -1527,15 +1539,15 @@
    42.70337,
    9.54854
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 63739,
-  "sha256": "2673c0390e69177f117c1581a6cbeb82fb7a6bf236f0806bb91b3a35a32f19ec",
+  "bytes": 68037,
+  "sha256": "451a7db29e831a16d724384fb42d6e1743a15b9606e959b5ac4161044ac5093f",
   "paragens": 658,
-  "viagens": 1316,
+  "viagens": 1288,
   "viagens_por_fonte": {
-   "tdg-81252": 124,
+   "tdg-81252": 96,
    "tdg-82995": 28,
    "tdg-83200": 83,
    "tdg-83836": 974,
@@ -1577,20 +1589,20 @@
    50.1384984,
    8.20103
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 6208818,
-  "sha256": "330718b4582ba11a36837604a9576eac4a642c2556628d727fb18d00888378aa",
-  "paragens": 19877,
-  "viagens": 44196,
+  "bytes": 6330473,
+  "sha256": "3f314b66b9c83ce91a5c58f329d7e467061811d0f4811567289bceda5769ebb5",
+  "paragens": 19879,
+  "viagens": 41725,
   "viagens_por_fonte": {
    "tdg-80443": 713,
-   "tdg-80594": 11618,
+   "tdg-80594": 9139,
    "tdg-80415": 159,
    "tdg-79847": 5603,
    "tdg-80457": 2642,
-   "tdg-80421": 130,
+   "tdg-80421": 134,
    "tdg-80413": 836,
    "tdg-80451": 766,
    "tdg-80477": 198,
@@ -1602,7 +1614,7 @@
    "tdg-80772": 420,
    "tdg-80425": 1167,
    "tdg-79814": 4,
-   "tdg-83635": 11882,
+   "tdg-83635": 11886,
    "tdg-84148": 381,
    "tdg-80445": 178,
    "tdg-80465": 259,
@@ -1747,15 +1759,15 @@
    49.5447723,
    8.2010298
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 4550459,
-  "sha256": "ba08fdcb4967a7b7b8a3e4905142fc9521e18edde72536797b219843e3cf04ea",
-  "paragens": 16647,
-  "viagens": 122831,
+  "bytes": 5053510,
+  "sha256": "85dc9bd91a832346e0f046a6a45ec874337e85e4ee361f60bb1226d29e42131f",
+  "paragens": 17038,
+  "viagens": 119968,
   "viagens_por_fonte": {
-   "tdg-80725": 31055,
+   "tdg-80725": 28649,
    "tdg-80423": 988,
    "tdg-83277": 80,
    "tdg-83710": 20116,
@@ -1764,7 +1776,7 @@
    "tdg-82907": 27,
    "tdg-83509": 70,
    "tdg-82413": 765,
-   "tdg-80427": 2728,
+   "tdg-80427": 2729,
    "tdg-80467": 589,
    "tdg-80453": 564,
    "tdg-80469": 477,
@@ -1774,9 +1786,10 @@
    "tdg-80479": 1711,
    "tdg-80401": 126,
    "tdg-80419": 2281,
+   "tdg-80437": 1615,
    "tdg-80439": 119,
    "tdg-80417": 1732,
-   "tdg-79220": 30485,
+   "tdg-79220": 28412,
    "tdg-80449": 1665,
    "tdg-79014": 1665
   },
@@ -1877,6 +1890,11 @@
     "licenca": "Etalab-2.0"
    },
    {
+    "id": "tdg-80437",
+    "nome": "Réseau urbain Distribus",
+    "licenca": "Etalab-2.0"
+   },
+   {
     "id": "tdg-80439",
     "nome": "Réseau urbain Pass'O",
     "licenca": "Etalab-2.0"
@@ -1908,19 +1926,21 @@
   "zona": [
    47.96073575684112,
    1.1496799693121245,
-   49.42642469147243,
-   3.5134311524937827
+   49.45933264969961,
+   3.56067
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 1268525,
-  "sha256": "e5b431516792440ea5d6561005e0f012e4b850c4cb4176fe187da762e5d05444",
-  "paragens": 1964,
-  "viagens": 23173,
+  "bytes": 47453966,
+  "sha256": "fcd664e6e825aadfdc8a9f930e6158d1f66b0a96cafe9dc1e79fb6cff4f40590",
+  "paragens": 72815,
+  "viagens": 1083361,
   "viagens_por_fonte": {
-   "tdg-67595": 23036,
-   "tdg-8201": 137
+   "tdg-67595": 25984,
+   "tdg-80921": 529056,
+   "tdg-8201": 55,
+   "tdg-84306": 528332
   },
   "fontes": [
    {
@@ -1929,9 +1949,19 @@
     "licenca": "ODbL-1.0"
    },
    {
+    "id": "tdg-80921",
+    "nome": "Réseaux urbains et interurbains d'Île-de-France Mobilités (IDFM)",
+    "licenca": "Licence-Mobilites"
+   },
+   {
     "id": "tdg-8201",
     "nome": "Réseau urbain Titus",
     "licenca": "ODbL-1.0"
+   },
+   {
+    "id": "tdg-84306",
+    "nome": "Réseaux urbains et interurbains d'Île-de-France Mobilités (IDFM)",
+    "licenca": "Licence-Mobilites"
    }
   ]
  },
@@ -1943,19 +1973,19 @@
    50.788425,
    1.784709
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 2980223,
-  "sha256": "0b6c1c3c4c6c10b1a9725296415784f7c42e20b7082eb036247deba70e36c9e0",
+  "bytes": 3257732,
+  "sha256": "bff9898a9409da213e81c51c0716eb7afe7576a2c540fc39fa24e18ecdb2baf4",
   "paragens": 13129,
-  "viagens": 68530,
+  "viagens": 68793,
   "viagens_por_fonte": {
-   "tdg-64973": 17296,
-   "tdg-79831": 6186,
+   "tdg-64973": 17429,
+   "tdg-79831": 6185,
    "tdg-80613": 3152,
    "tdg-80655": 1080,
-   "tdg-80680": 673,
+   "tdg-80680": 678,
    "tdg-81338": 5319,
    "tdg-81975": 113,
    "tdg-82094": 134,
@@ -1969,16 +1999,16 @@
    "tdg-82317": 2803,
    "tdg-82711": 145,
    "tdg-82721": 482,
-   "tdg-83642": 474,
+   "tdg-83642": 463,
    "tdg-83770": 4,
    "tdg-83775": 14,
    "tdg-83782": 138,
    "tdg-83783": 447,
    "tdg-83846": 17,
-   "tdg-83981": 94,
+   "tdg-83981": 98,
    "tdg-84037": 10279,
    "tdg-84161": 14,
-   "tdg-84182": 17035
+   "tdg-84182": 17168
   },
   "fontes": [
    {
@@ -2131,13 +2161,13 @@
    47.217964,
    0.381524
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 4237049,
-  "sha256": "d21951630516372d91f2eee072b8f54c41f6bbbe25fb2c4caa1b6211bce38390",
-  "paragens": 15228,
-  "viagens": 64566,
+  "bytes": 4709599,
+  "sha256": "112a7c8351c0c543261c4f9fa3676dd1768f914603f07a37f68bc54528f1542e",
+  "paragens": 15234,
+  "viagens": 73759,
   "viagens_por_fonte": {
    "tdg-8597": 22,
    "tdg-83416": 356,
@@ -2146,16 +2176,16 @@
    "tdg-82319": 839,
    "tdg-82350": 3848,
    "tdg-83418": 534,
-   "tdg-82155": 417,
+   "tdg-82155": 254,
    "tdg-82361": 421,
    "tdg-82367": 236,
    "tdg-83982": 20,
    "tdg-82342": 152,
    "tdg-82382": 34,
-   "tdg-82326": 333,
+   "tdg-82326": 317,
    "tdg-81557": 47,
    "tdg-82375": 1097,
-   "tdg-83024": 39743,
+   "tdg-83024": 49132,
    "tdg-10230": 54,
    "tdg-34265": 97,
    "tdg-12601": 1537,
@@ -2164,7 +2194,7 @@
    "tdg-82338": 1897,
    "tdg-82352": 2696,
    "tdg-81555": 33,
-   "tdg-82377": 223,
+   "tdg-82377": 206,
    "tdg-83631": 215
   },
   "fontes": [
@@ -2313,20 +2343,20 @@
    47.165794,
    3.100622
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 2240686,
-  "sha256": "5cb268591915d3b8ed1f3ec4bcb0360987b6f24bffc62f7a4a391b8b35227b3e",
-  "paragens": 12581,
-  "viagens": 37384,
+  "bytes": 2386551,
+  "sha256": "e79a5defbf4bf098b69472d42c756e3d5b8887d871f591a825747edf9a256019",
+  "paragens": 12580,
+  "viagens": 37108,
   "viagens_por_fonte": {
    "tdg-83632": 3360,
    "tdg-82619": 41,
-   "tdg-84279": 15,
+   "tdg-84279": 11,
    "tdg-83533": 44,
    "tdg-82346": 184,
-   "tdg-82365": 420,
+   "tdg-82365": 417,
    "tdg-82359": 991,
    "tdg-83853": 186,
    "tdg-82324": 227,
@@ -2342,7 +2372,7 @@
    "tdg-82336": 436,
    "tdg-82340": 308,
    "tdg-79992": 14,
-   "tdg-82348": 8020,
+   "tdg-82348": 7751,
    "tdg-82355": 1366,
    "tdg-82379": 125,
    "tdg-82328": 180,
@@ -2495,19 +2525,19 @@
    44.628341,
    2.331882914
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 1975231,
-  "sha256": "cde6a5888a0150f483e82795c7009fb18da15b436a88cc7f1e5766539ff46f6d",
+  "bytes": 2150356,
+  "sha256": "4c6373f39968fe1bf5a36d86c19cb6082ac1e6205afc61b4e8f580278f851fda",
   "paragens": 6807,
-  "viagens": 61938,
+  "viagens": 58155,
   "viagens_por_fonte": {
-   "tdg-83134": 3771,
+   "tdg-83134": 3688,
    "tdg-14652": 45,
    "tdg-84228": 1212,
    "tdg-84120": 1177,
-   "tdg-81678": 53048,
+   "tdg-81678": 49348,
    "tdg-84278": 565,
    "tdg-25381": 160,
    "tdg-84089": 70,
@@ -2751,29 +2781,29 @@
    48.542377,
    1.904242
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 3209225,
-  "sha256": "587071a4a576cd6e7e1150f07d2c66e383070c38808cf169413c5ed9ada9c64a",
-  "paragens": 11872,
-  "viagens": 143540,
+  "bytes": 3794043,
+  "sha256": "6dff3fd70b1d76d6f1c8b93dfc908e973f65c2fac80d7ee5aef03c1aa9e2911c",
+  "paragens": 11865,
+  "viagens": 147017,
   "viagens_por_fonte": {
    "tdg-12608": 20,
    "tdg-79151": 147,
    "tdg-79352": 1388,
    "tdg-79520": 1750,
-   "tdg-79537": 86,
+   "tdg-79537": 74,
    "tdg-80036": 8121,
    "tdg-80586": 196,
    "tdg-81018": 5355,
-   "tdg-81394": 34707,
+   "tdg-81394": 38157,
    "tdg-81421": 1191,
    "tdg-82097": 28,
-   "tdg-82641": 155,
+   "tdg-82641": 152,
    "tdg-83126": 349,
    "tdg-83762": 2014,
-   "tdg-83881": 3781,
+   "tdg-83881": 3783,
    "tdg-84024": 364,
    "tdg-84096": 1980,
    "tdg-84101": 69860,
@@ -2891,35 +2921,35 @@
    46.302572,
    7.610233
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 4563089,
-  "sha256": "0f6f28ea593352aa323e1c1443665b1843b846edd8a44cdaafe8059d53371075",
-  "paragens": 12147,
-  "viagens": 121800,
+  "bytes": 5250791,
+  "sha256": "7040351b36affdddd5a1d04b7e67f5786216ea8a45eecfb5637d7ea77cde9d52",
+  "paragens": 12432,
+  "viagens": 128476,
   "viagens_por_fonte": {
-   "tdg-82662": 1475,
+   "tdg-82662": 1474,
    "tdg-82715": 251,
-   "tdg-84115": 7541,
-   "tdg-84187": 61,
+   "tdg-84115": 7525,
+   "tdg-84187": 62,
    "tdg-84230": 164,
    "tdg-84186": 83,
    "tdg-83394": 548,
    "tdg-84237": 624,
-   "tdg-39591": 10514,
+   "tdg-39591": 9886,
    "tdg-39592": 2433,
-   "tdg-39596": 4,
-   "tdg-39597": 1673,
-   "tdg-82285": 3000,
-   "tdg-83990": 2412,
+   "tdg-39596": 37,
+   "tdg-39597": 3936,
+   "tdg-82285": 3052,
+   "tdg-83990": 2442,
    "tdg-39599": 36,
-   "tdg-39602": 14180,
-   "tdg-39601": 23562,
-   "tdg-39589": 44195,
-   "tdg-39603": 6867,
-   "tdg-39593": 257,
-   "tdg-39595": 478,
+   "tdg-39602": 14562,
+   "tdg-39601": 25208,
+   "tdg-39589": 43492,
+   "tdg-39603": 10705,
+   "tdg-39593": 295,
+   "tdg-39595": 219,
    "tdg-39594": 34,
    "tdg-39598": 1408
   },
@@ -3049,25 +3079,25 @@
    45.060241,
    7.665214
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 3787966,
-  "sha256": "18d3affd55e08ba4989a21fa098c2862a40c23ea2b19cc19f0af403b18ed54b4",
-  "paragens": 16938,
-  "viagens": 69522,
+  "bytes": 4093712,
+  "sha256": "29bd346dbcd6b121d507b68434713f0e4975f630472a0934db5c6c7cdd395ce3",
+  "paragens": 16937,
+  "viagens": 73210,
   "viagens_por_fonte": {
-   "tdg-80736": 426,
+   "tdg-80736": 354,
    "tdg-83893": 60,
-   "tdg-83789": 270,
-   "tdg-83291": 199,
+   "tdg-83789": 200,
+   "tdg-83291": 188,
    "tdg-83429": 483,
    "tdg-79560": 11178,
    "tdg-82136": 3341,
    "tdg-81547": 577,
    "tdg-83915": 108,
    "tdg-84190": 16,
-   "tdg-83448": 840,
+   "tdg-83448": 831,
    "tdg-82874": 41,
    "tdg-84251": 201,
    "tdg-84175": 47,
@@ -3077,7 +3107,7 @@
    "tdg-82604": 121,
    "tdg-79822": 582,
    "tdg-79821": 221,
-   "tdg-79420": 16840,
+   "tdg-79420": 20690,
    "tdg-83178": 29744,
    "tdg-79559": 2693
   },
@@ -3202,39 +3232,40 @@
  "gb-england": {
   "ficheiro": "gb-england.rpk.gz",
   "zona": [
-   49.968981698,
-   -5.709378024,
-   54.400341,
+   50.579072139,
+   -3.058317,
+   55.239568,
    1.7295076161481
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/London",
-  "bytes": 6608113,
-  "sha256": "c071390dab6f21142437cf85515afb0c6cf979bf19cbe58f9a40172d17d9478f",
-  "paragens": 37514,
-  "viagens": 110522,
+  "bytes": 8493818,
+  "sha256": "e298bc219ec63259c010c2ab052aa41af16ebadd64aee68cde771096b744a6dd",
+  "paragens": 52713,
+  "viagens": 119546,
   "viagens_por_fonte": {
-   "mdb-1928": 9961,
-   "mdb-1930": 2668,
-   "mdb-1932": 477,
-   "mdb-1933": 297,
-   "mdb-1934": 5033,
-   "mdb-1937": 152,
-   "mdb-1939": 43782,
+   "mdb-1928": 8206,
+   "mdb-1930": 3500,
+   "mdb-1932": 1327,
+   "mdb-1933": 3106,
+   "mdb-1935": 7921,
+   "mdb-1937": 140,
+   "mdb-1939": 31967,
    "mdb-1940": 1265,
+   "mdb-1942": 3026,
    "mdb-1943": 6487,
-   "mdb-1947": 8521,
-   "mdb-1948": 4179,
+   "mdb-1947": 11008,
    "mdb-1950": 2875,
    "mdb-1951": 2554,
    "mdb-1952": 3805,
+   "mdb-1953": 13439,
    "mdb-1954": 4447,
    "mdb-1955": 6118,
    "mdb-2907": 6418,
    "mdb-2909": 333,
    "mdb-2912": 919,
-   "mdb-2913": 231
+   "mdb-2913": 685
   },
   "fontes": [
    {
@@ -3258,8 +3289,8 @@
     "licenca": "OGL-3.0"
    },
    {
-    "id": "mdb-1934",
-    "nome": "Go Cornwall Bus",
+    "id": "mdb-1935",
+    "nome": "Go North East",
     "licenca": "OGL-3.0"
    },
    {
@@ -3278,6 +3309,11 @@
     "licenca": "OGL-3.0"
    },
    {
+    "id": "mdb-1942",
+    "nome": "Metrobus",
+    "licenca": "OGL-3.0"
+   },
+   {
     "id": "mdb-1943",
     "nome": "Morebus",
     "licenca": "OGL-3.0"
@@ -3285,11 +3321,6 @@
    {
     "id": "mdb-1947",
     "nome": "Oxford Bus",
-    "licenca": "OGL-3.0"
-   },
-   {
-    "id": "mdb-1948",
-    "nome": "Plymouth Citybus",
     "licenca": "OGL-3.0"
    },
    {
@@ -3305,6 +3336,11 @@
    {
     "id": "mdb-1952",
     "nome": "Swindon's Bus Company",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1953",
+    "nome": "Transdev Blazefield",
     "licenca": "OGL-3.0"
    },
    {
@@ -3347,23 +3383,29 @@
    57.163582,
    -1.581299
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/London",
-  "bytes": 934174,
-  "sha256": "f33e91c11133725a0949b897e662172fd8c21323ccafd6c60c2776bdfd386cd9",
-  "paragens": 6188,
-  "viagens": 14449,
+  "bytes": 1208180,
+  "sha256": "9d880711c1a5a56b435b2511c95a5864a10cce3a671050f36860f70b1a77444d",
+  "paragens": 8405,
+  "viagens": 15206,
   "viagens_por_fonte": {
    "mdb-1929": 2601,
+   "mdb-1941": 2545,
    "mdb-1957": 4184,
-   "mdb-2906": 3062,
-   "mdb-2911": 4602
+   "mdb-2906": 2594,
+   "mdb-2911": 3282
   },
   "fontes": [
    {
     "id": "mdb-1929",
     "nome": "Borders Buses",
+    "licenca": "OGL-3.0"
+   },
+   {
+    "id": "mdb-1941",
+    "nome": "McGill's Buses",
     "licenca": "OGL-3.0"
    },
    {
@@ -3386,22 +3428,28 @@
  "gb-wales": {
   "ficheiro": "gb-wales.rpk.gz",
   "zona": [
-   51.587983,
-   -2.999018,
-   51.651397,
-   -2.671295
+   51.392014789,
+   -3.330534498,
+   52.094586,
+   -2.48033
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/London",
-  "bytes": 4780,
-  "sha256": "8a3000b923e779c0c49b346be4fa3e2c8658dffe07055cc9357a92edbcb0c809",
-  "paragens": 83,
-  "viagens": 25,
+  "bytes": 458436,
+  "sha256": "732c58d803f79c559363b8a8ec67cc050bd59b48fa5e1a04880574d0d48fb9b1",
+  "paragens": 3379,
+  "viagens": 5787,
   "viagens_por_fonte": {
-   "mdb-1945": 25
+   "mdb-1931": 3970,
+   "mdb-1945": 1817
   },
   "fontes": [
+   {
+    "id": "mdb-1931",
+    "nome": "Cardiff Bus",
+    "licenca": "OGL-3.0"
+   },
    {
     "id": "mdb-1945",
     "nome": "Newport Bus",
@@ -3417,11 +3465,11 @@
    41.394241,
    15.91828435
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Rome",
-  "bytes": 5358,
-  "sha256": "b54dd45718f511e05b38cc8709edb47479cf713e6e723dca552ba62d3b6cfed4",
+  "bytes": 5850,
+  "sha256": "73b4c2799c091e84a839e1421ee4f839f3e1a6a243d32825e5de814fc21b75c0",
   "paragens": 41,
   "viagens": 114,
   "viagens_por_fonte": {
@@ -3443,11 +3491,11 @@
    43.75188,
    7.438602
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 115568,
-  "sha256": "3d137503d0353461f76f6f8e9afd5d9461d34eb1b2097262cbebc22d9c9b166d",
+  "bytes": 155354,
+  "sha256": "0704823ce2e4c604a1a7e654f1217057d0e189723873bb774ff3c4903b862928",
   "paragens": 93,
   "viagens": 9844,
   "viagens_por_fonte": {
@@ -3469,11 +3517,11 @@
    53.102805,
    18.9227700233459
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Warsaw",
-  "bytes": 290067,
-  "sha256": "84772dde9e1224ce536caf382213ae84bb512a755f1e90d8113cb15181357aa5",
+  "bytes": 334329,
+  "sha256": "fc86ea7ed94ca58cf864e1b15383633192e3550fac9bf0a169da482770a11025",
   "paragens": 908,
   "viagens": 11114,
   "viagens_por_fonte": {
@@ -3495,17 +3543,17 @@
    52.493519,
    21.463783
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Warsaw",
-  "bytes": 3710305,
-  "sha256": "d34bf9f58eaac05b7cb65152007879173a75e25397dd442793239d24675457fd",
-  "paragens": 7804,
-  "viagens": 226971,
+  "bytes": 5256407,
+  "sha256": "4abd4e4b8b7daba2ff53fa2a886bc53a3855023ab3578a2fd41070d9db648233",
+  "paragens": 7858,
+  "viagens": 253906,
   "viagens_por_fonte": {
-   "mdb-2090": 3616,
-   "mdb-2091": 628,
-   "mdb-2092": 222443,
+   "mdb-2090": 2384,
+   "mdb-2091": 507,
+   "mdb-2092": 250730,
    "mdb-3651": 286
   },
   "fontes": [
@@ -3577,11 +3625,11 @@
    54.2459,
    22.485859
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Warsaw",
-  "bytes": 124961,
-  "sha256": "ac2db9cdf5632dd14e458d3b636f715c2432e8b733f7a6f280a53139e4400b98",
+  "bytes": 144431,
+  "sha256": "fad53bc1d00172d6e465355fe2c8fc30bffbdbdf9e781c41e9c7801e0851719a",
   "paragens": 674,
   "viagens": 4751,
   "viagens_por_fonte": {
@@ -3609,15 +3657,15 @@
    53.594587,
    14.779141
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Warsaw",
-  "bytes": 596517,
-  "sha256": "6775ff43d637cea577f022d30ada71ffe57de5ad360ef2a615ed1af3a57dc562",
+  "bytes": 674417,
+  "sha256": "c0f0d98e792cdc737d1a4f3e6b90bcce03aa372707ab55828e9df20d2b83080e",
   "paragens": 1550,
-  "viagens": 22710,
+  "viagens": 22027,
   "viagens_por_fonte": {
-   "mdb-981": 22710
+   "mdb-981": 22027
   },
   "fontes": [
    {
@@ -3635,15 +3683,15 @@
    50.5668830871582,
    30.771907806396484
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Kyiv",
-  "bytes": 464199,
-  "sha256": "0e4d5733d08dfa69c9a3605942a32f0ce06a36403432a2d11213e8a66b336a6a",
-  "paragens": 1763,
-  "viagens": 26072,
+  "bytes": 582660,
+  "sha256": "61099d376fcb3e8d68c559f118060a120cdbec77da4bf75d9bb2813ebdb82356",
+  "paragens": 1800,
+  "viagens": 26685,
   "viagens_por_fonte": {
-   "mdb-3230": 26072
+   "mdb-3230": 26685
   },
   "fontes": [
    {
@@ -3661,29 +3709,29 @@
    48.933815,
    3.085756
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 5100131,
-  "sha256": "a2ca17304e6b90cfaeb2d1516e69622c249e3e554afa6a28eb57bd38d78122fe",
-  "paragens": 22303,
-  "viagens": 127614,
+  "bytes": 5486210,
+  "sha256": "ccafc932fafd75b2bfc502a76d58dfaec909b8a5c9f2ed5ad6691869db80bb15",
+  "paragens": 22308,
+  "viagens": 119065,
   "viagens_por_fonte": {
    "tdg-79576": 148,
-   "tdg-80587": 10052,
-   "tdg-80694": 14696,
+   "tdg-80587": 9113,
+   "tdg-80694": 17247,
    "tdg-82150": 64,
    "tdg-82554": 333,
    "tdg-82832": 624,
    "tdg-83326": 1374,
-   "tdg-83519": 3627,
-   "tdg-83521": 62667,
-   "tdg-83526": 2295,
-   "tdg-83528": 20,
+   "tdg-83519": 3131,
+   "tdg-83521": 57114,
+   "tdg-83526": 2288,
+   "tdg-83528": 16,
    "tdg-83529": 1137,
-   "tdg-83530": 6214,
+   "tdg-83530": 5678,
    "tdg-83531": 15,
-   "tdg-83751": 23279,
+   "tdg-83751": 19714,
    "tdg-84169": 1069
   },
   "fontes": [
@@ -3774,20 +3822,20 @@
   "zona": [
    49.138939,
    1.57011,
-   50.985678,
+   51.082111,
    2.859464
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 974004,
-  "sha256": "16c597f3ed504d280b833a1e0771ba5f2665457cfd9f2608006ef78f456be95c",
-  "paragens": 4692,
-  "viagens": 22391,
+  "bytes": 1201929,
+  "sha256": "0a262256d70afb3735997d1ba2ac5c318c718cbb354ca6f77d47cad7b59509f6",
+  "paragens": 5476,
+  "viagens": 24633,
   "viagens_por_fonte": {
    "tdg-51449": 2036,
    "tdg-83807": 6239,
-   "tdg-81074": 1572,
+   "tdg-81074": 1245,
    "tdg-81070": 185,
    "tdg-81138": 258,
    "tdg-81068": 133,
@@ -3795,10 +3843,11 @@
    "tdg-80705": 3982,
    "tdg-83987": 407,
    "tdg-83988": 407,
-   "tdg-81056": 342,
+   "tdg-82683": 2961,
+   "tdg-81056": 309,
    "tdg-81042": 233,
-   "tdg-81072": 1715,
-   "tdg-83922": 26,
+   "tdg-81072": 1330,
+   "tdg-83922": 52,
    "tdg-81034": 204,
    "tdg-83202": 179
   },
@@ -3854,6 +3903,11 @@
     "licenca": "Etalab-2.0"
    },
    {
+    "id": "tdg-82683",
+    "nome": "Réseau urbain DK'BUS",
+    "licenca": "ODbL-1.0"
+   },
+   {
     "id": "tdg-81056",
     "nome": "Réseau urbain Le Bus",
     "licenca": "Etalab-2.0"
@@ -3893,23 +3947,23 @@
    50.788235,
    4.181621
   ],
-  "de": 20261225,
-  "ate": 20270121,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Paris",
-  "bytes": 2712926,
-  "sha256": "73b6013b6bc2c1b74090e53d145c976b9570e84bb45ff70fa390ecd27ebdafc5",
-  "paragens": 11080,
-  "viagens": 60617,
+  "bytes": 3257268,
+  "sha256": "59481d438c7ca043ccc03ea1c4693e845e39f16a29113f7eeb96638d39b097c3",
+  "paragens": 12538,
+  "viagens": 67974,
   "viagens_por_fonte": {
    "tdg-81519": 30,
    "tdg-83643": 3133,
    "tdg-83372": 5457,
-   "tdg-81066": 1111,
-   "tdg-81146": 67,
+   "tdg-81066": 2304,
+   "tdg-81146": 329,
    "tdg-81158": 268,
-   "tdg-81058": 568,
-   "tdg-81054": 335,
-   "tdg-81995": 38220,
+   "tdg-81058": 448,
+   "tdg-81054": 333,
+   "tdg-81995": 37778,
    "tdg-84261": 238,
    "tdg-82689": 49,
    "tdg-79544": 5639,
@@ -3918,6 +3972,7 @@
    "tdg-80221": 322,
    "tdg-82154": 237,
    "tdg-83793": 289,
+   "tdg-84121": 6466,
    "tdg-83396": 186,
    "tdg-80707": 417,
    "tdg-84240": 2019
@@ -4009,6 +4064,11 @@
     "licenca": "Etalab-2.0"
    },
    {
+    "id": "tdg-84121",
+    "nome": "Réseau urbain Transvilles",
+    "licenca": "Etalab-2.0"
+   },
+   {
     "id": "tdg-83396",
     "nome": "Réseau urbain Arc-en-ciel - Périmètre Caudrésis-Catésis",
     "licenca": "Etalab-2.0"
@@ -4033,11 +4093,11 @@
    41.2119799,
    9.4067082
   ],
-  "de": 20261225,
-  "ate": 20270119,
+  "de": 20261229,
+  "ate": 20270124,
   "fuso": "Europe/Rome",
-  "bytes": 57864,
-  "sha256": "25cb005b6acc2916cfb29ce69c965de110d0939e6c16c238a8d8e45b2180b9a9",
+  "bytes": 60350,
+  "sha256": "e366481bad8fb0b4957179b62d85bea7b0a4fdc12dd73b4fc305cd4b5155c982",
   "paragens": 322,
   "viagens": 563,
   "viagens_por_fonte": {
@@ -4065,11 +4125,11 @@
    50.92666,
    4.513476
   ],
-  "de": 20261228,
+  "de": 20261229,
   "ate": 20270117,
   "fuso": "Europe/Brussels",
-  "bytes": 3154212,
-  "sha256": "afed3939e0fc8d7c4ec19dbeb2320b0b0e8682716a6d93f3bd030aa95e2aad87",
+  "bytes": 3154210,
+  "sha256": "71e4b3008b0da8bbec868545c97c7d0a93b9e4d2332d26b902160829e60f2e0f",
   "paragens": 2432,
   "viagens": 84436,
   "viagens_por_fonte": {
@@ -4091,11 +4151,11 @@
    39.9047096481639,
    -3.92316038449436
   ],
-  "de": 20261228,
-  "ate": 20270124,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Madrid",
-  "bytes": 275694,
-  "sha256": "e65d652dd8373241bff752163b02cfdf9420db260e581742b4b909c9d444e553",
+  "bytes": 275598,
+  "sha256": "d2e2eef0d9698d7657c3b140d26ac894c323c94f5fbf332ae8c9714de373f177",
   "paragens": 270,
   "viagens": 26653,
   "viagens_por_fonte": {
@@ -4117,11 +4177,11 @@
    39.5032811919715,
    -6.33001158304222
   ],
-  "de": 20261228,
-  "ate": 20270124,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Madrid",
-  "bytes": 115321,
-  "sha256": "7e71e9714bf6295f9518e12440e547f8f31691d65277c8ae3e783fb9afa7b22a",
+  "bytes": 115286,
+  "sha256": "3fb5e3902e0c9e0641805b9ab7fa82fe14a9ee55678f9240a52b362c80102025",
   "paragens": 236,
   "viagens": 6597,
   "viagens_por_fonte": {
@@ -4143,16 +4203,16 @@
    38.040332,
    -1.08816066520261
   ],
-  "de": 20261228,
-  "ate": 20270124,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Madrid",
-  "bytes": 107847,
-  "sha256": "f7a5cbf621d16c4cc3d3c84e799500b462a402c270d07f2d1c8a682080a0db08",
+  "bytes": 120493,
+  "sha256": "8c21468a6b7cdffbdd455c9ee5dcf24d29a01d09258c124481faf464b45d717e",
   "paragens": 246,
-  "viagens": 4646,
+  "viagens": 5004,
   "viagens_por_fonte": {
-   "mdb-2729": 4259,
-   "mdb-2828": 387
+   "mdb-2729": 4263,
+   "mdb-2828": 741
   },
   "fontes": [
    {
@@ -4164,6 +4224,4582 @@
     "id": "mdb-2828",
     "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
     "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "at-wien": {
+  "ficheiro": "at-wien.rpk.gz",
+  "zona": [
+   47.999502,
+   16.197774,
+   48.301111,
+   16.549402
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Vienna",
+  "bytes": 3019188,
+  "sha256": "0e1684b44e17189b699ea89c4975fafbb6446c1885a0ea7c193ed9ffb599e1f8",
+  "paragens": 4202,
+  "viagens": 141544,
+  "viagens_por_fonte": {
+   "at-wienerlinien": 141544
+  },
+  "fontes": [
+   {
+    "id": "at-wienerlinien",
+    "nome": "Wiener Linien + WLB (Viena/Baixa Áustria)",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "de-delfi": {
+  "ficheiro": "de-delfi.rpk.gz",
+  "zona": [
+   47.2,
+   5.8,
+   55.1,
+   15.1
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Berlin",
+  "bytes": 104443790,
+  "sha256": "d21e1383230033492b42bb174c594c67579837627b75c2d5345ea85080efbc36",
+  "paragens": 492696,
+  "viagens": 3046557,
+  "viagens_por_fonte": {
+   "mdb-3215": 3046557
+  },
+  "fontes": [
+   {
+    "id": "mdb-3215",
+    "nome": "User registration required to download",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "es-balearic-islands": {
+  "ficheiro": "es-balearic-islands.rpk.gz",
+  "zona": [
+   38.84342,
+   1.222334,
+   40.05493,
+   4.29915
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 346404,
+  "sha256": "7ade4f26a4e04a19c67151023b7646110051f4ccec4f025d915c87898ed7a335",
+  "paragens": 1164,
+  "viagens": 12012,
+  "viagens_por_fonte": {
+   "mdb-2763": 184,
+   "mdb-2766": 3412,
+   "mdb-2782": 8222,
+   "mdb-2797": 194
+  },
+  "fontes": [
+   {
+    "id": "mdb-2763",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2766",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2782",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2797",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "es-galicia": {
+  "ficheiro": "es-galicia.rpk.gz",
+  "zona": [
+   41.814354893115,
+   -9.27177144277142,
+   43.7420085769552,
+   -6.80641828530967
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 6956882,
+  "sha256": "6cd2e9d9e9c5ba3ffc932ff3b119822debc4ac76b67d3d7bc65bde518042f0f1",
+  "paragens": 28902,
+  "viagens": 125177,
+  "viagens_por_fonte": {
+   "es-vitrasa-vigo": 4525,
+   "mdb-2752": 1650,
+   "mdb-2767": 8965,
+   "mdb-2778": 74,
+   "mdb-2821": 109971
+  },
+  "fontes": [
+   {
+    "id": "es-vitrasa-vigo",
+    "nome": "Vitrasa Vigo",
+    "licenca": "ODC-BY-1.0"
+   },
+   {
+    "id": "mdb-2752",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2767",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2778",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2821",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "gb-bods-northern-ireland": {
+  "ficheiro": "gb-bods-northern-ireland.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 1649946,
+  "sha256": "cd9f5a62d4a026ee970164cb7197ad4858831c7dea9da17258a6f13bf6830f65",
+  "paragens": 13177,
+  "viagens": 16697,
+  "viagens_por_fonte": {
+   "ts-gb-northern-ireland": 16697
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-northern-ireland",
+    "nome": "Northern Ireland (NTA/Translink)",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "gb-bods-yorkshire": {
+  "ficheiro": "gb-bods-yorkshire.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 8847739,
+  "sha256": "e9b6a0e6d5bbbc759f43987cff4d1804c2f00439a73e04afcb68e4f810ccfb2b",
+  "paragens": 32138,
+  "viagens": 189443,
+  "viagens_por_fonte": {
+   "ts-gb-bods-yorkshire": 189443
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-yorkshire",
+    "nome": "BODS Yorkshire",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "ie-leinster": {
+  "ficheiro": "ie-leinster.rpk.gz",
+  "zona": [
+   51.848734,
+   -9.699159,
+   54.994101,
+   -5.936268
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 6180242,
+  "sha256": "b50b2a696d54f07283ca492be911a0a5c446dc1f5b9c8bee93fff3383ea1f026",
+  "paragens": 7003,
+  "viagens": 107326,
+  "viagens_por_fonte": {
+   "mdb-2635": 72056,
+   "mdb-2637": 2377,
+   "mdb-2638": 4971,
+   "mdb-2639": 27675,
+   "mdb-2640": 247
+  },
+  "fontes": [
+   {
+    "id": "mdb-2635",
+    "nome": "Transport for Ireland (TFI) / National Transport Authority",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "mdb-2637",
+    "nome": "Transport for Ireland (TFI) / National Transport Authority",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "mdb-2638",
+    "nome": "Transport for Ireland (TFI) / National Transport Authority",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "mdb-2639",
+    "nome": "Transport for Ireland (TFI) / National Transport Authority",
+    "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "mdb-2640",
+    "nome": "Transport for Ireland (TFI) / National Transport Authority",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "pl-bardo": {
+  "ficheiro": "pl-bardo.rpk.gz",
+  "zona": [
+   50.479563172999995,
+   16.705427037953346,
+   50.60647633000001,
+   16.82467841649426
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 18253,
+  "sha256": "523bd1fda205dc42d0f87221a642fb09f2e7acda5b977b3e9d6258430c9eedf1",
+  "paragens": 96,
+  "viagens": 526,
+  "viagens_por_fonte": {
+   "ts-pl-bardo": 526
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-bardo",
+    "nome": "Bardo",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-bytow": {
+  "ficheiro": "pl-bytow.rpk.gz",
+  "zona": [
+   54.155716020999996,
+   17.479159575005784,
+   54.18740336798564,
+   17.517538338
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 13364,
+  "sha256": "2af98d6ae18bc3edc6e86f75276991f45d57befbe1f4816866b03e1253133dc5",
+  "paragens": 54,
+  "viagens": 657,
+  "viagens_por_fonte": {
+   "ts-pl-bytow": 657
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-bytow",
+    "nome": "Bytów",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-czosnow": {
+  "ficheiro": "pl-czosnow.rpk.gz",
+  "zona": [
+   52.321737539999994,
+   20.62040272,
+   52.432376114,
+   20.784226353
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 13544,
+  "sha256": "cae727fe62a52105f2116c9ef3dd3d6d7b478908b06cc54d6c285ee9504292fd",
+  "paragens": 133,
+  "viagens": 441,
+  "viagens_por_fonte": {
+   "ts-pl-czosnow": 441
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-czosnow",
+    "nome": "Czosnów",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-gmina-tczew": {
+  "ficheiro": "pl-gmina-tczew.rpk.gz",
+  "zona": [
+   54.023852999999995,
+   18.537871,
+   54.172342,
+   18.815984
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 34757,
+  "sha256": "cad04a78273d9b20586dbf8fb8bb1e59f78cf2570a5ffaf05c71d085d9a22213",
+  "paragens": 272,
+  "viagens": 337,
+  "viagens_por_fonte": {
+   "ts-pl-gmina-tczew": 337
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-gmina-tczew",
+    "nome": "Gmina-Tczew",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-jarosaw": {
+  "ficheiro": "pl-jarosaw.rpk.gz",
+  "zona": [
+   49.996551374769005,
+   22.626951000000002,
+   50.127599000000004,
+   22.727350276825433
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 19284,
+  "sha256": "5b775073fac7fea1c1905f598d1f52e455677da7dd4874416e44066d837ffe18",
+  "paragens": 140,
+  "viagens": 414,
+  "viagens_por_fonte": {
+   "ts-pl-jarosaw": 414
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-jarosaw",
+    "nome": "Jarosław",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "pl-kolej-pleszewska": {
+  "ficheiro": "pl-kolej-pleszewska.rpk.gz",
+  "zona": [
+   51.891174199999995,
+   17.7335116,
+   51.893600000000006,
+   17.7833041
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 801,
+  "sha256": "640c10bc7ef4a7500026eb2baf507dc75bfd240da2f758da3c680d038c71f58a",
+  "paragens": 4,
+  "viagens": 26,
+  "viagens_por_fonte": {
+   "ts-pl-kolej-pleszewska": 26
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-kolej-pleszewska",
+    "nome": "Kolej-Pleszewska",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "pl-mielec": {
+  "ficheiro": "pl-mielec.rpk.gz",
+  "zona": [
+   50.216739999999994,
+   21.360680000000002,
+   50.378840000000004,
+   21.56792
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 47865,
+  "sha256": "82b404081e278d05702ce30af3101c1f5ed7371d1a94e781b757f416bab7cfde",
+  "paragens": 409,
+  "viagens": 571,
+  "viagens_por_fonte": {
+   "ts-pl-mielec": 571
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-mielec",
+    "nome": "Mielec",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-odz": {
+  "ficheiro": "pl-odz.rpk.gz",
+  "zona": [
+   51.64648,
+   19.20486,
+   51.910320000000006,
+   19.762909999999998
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 869400,
+  "sha256": "59a4c26334f29d2ed9ba116ed5ccfdb3ad717d2460dc4a9a687605c6d1bbe29f",
+  "paragens": 2332,
+  "viagens": 17814,
+  "viagens_por_fonte": {
+   "ts-pl-odz": 17814
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-odz",
+    "nome": "Łódź",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-opoczno": {
+  "ficheiro": "pl-opoczno.rpk.gz",
+  "zona": [
+   51.333524337,
+   20.195371037,
+   51.474917541,
+   20.43043821641191
+  ],
+  "de": 20261229,
+  "ate": 20270103,
+  "fuso": "Europe/Warsaw",
+  "bytes": 35142,
+  "sha256": "3d176b77ddec3217e80cd5dc9e1c282b223bb1a52e70b9cee80fbb8c6a85ba23",
+  "paragens": 309,
+  "viagens": 903,
+  "viagens_por_fonte": {
+   "ts-pl-opoczno": 903
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-opoczno",
+    "nome": "Opoczno",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-otwock": {
+  "ficheiro": "pl-otwock.rpk.gz",
+  "zona": [
+   52.091763,
+   21.045930444,
+   52.149324655,
+   21.304138
+  ],
+  "de": 20261229,
+  "ate": 20270104,
+  "fuso": "Europe/Warsaw",
+  "bytes": 15952,
+  "sha256": "cd5edde406b4e6cd396d1edf4130098a3e886b4d9786d74edb4f4f0486ec4ea6",
+  "paragens": 91,
+  "viagens": 672,
+  "viagens_por_fonte": {
+   "ts-pl-otwock": 672
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-otwock",
+    "nome": "Otwock",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-pks-nova": {
+  "ficheiro": "pl-pks-nova.rpk.gz",
+  "zona": [
+   52.365983,
+   21.573928,
+   54.376582000000006,
+   23.87234
+  ],
+  "de": 20261229,
+  "ate": 20270113,
+  "fuso": "Europe/Warsaw",
+  "bytes": 378717,
+  "sha256": "51537a43daac02b0dfa63cb6cb4e79c8dd7d2239698d74d886593f7b233f70d8",
+  "paragens": 3897,
+  "viagens": 1077,
+  "viagens_por_fonte": {
+   "ts-pl-pks-nova": 1077
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-pks-nova",
+    "nome": "PKS-Nova",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-plusbus": {
+  "ficheiro": "pl-plusbus.rpk.gz",
+  "zona": [
+   52.169266318999995,
+   20.650610684,
+   53.135340478,
+   23.135881573
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 10313,
+  "sha256": "b1b3531a605b4562adf031fa1f081eeab7c2cff980f55fe4ac20c086e66adc5a",
+  "paragens": 20,
+  "viagens": 253,
+  "viagens_por_fonte": {
+   "ts-pl-plusbus": 253
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-plusbus",
+    "nome": "Plusbus",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-polskie-koleje-linowe": {
+  "ficheiro": "pl-polskie-koleje-linowe.rpk.gz",
+  "zona": [
+   49.232457999999994,
+   19.905553,
+   49.306414000000004,
+   19.997074
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 19060,
+  "sha256": "55fa0ce48ae6360acda57f1a49b499017787282ba6c3cd0d2e07aedb546a2aac",
+  "paragens": 10,
+  "viagens": 3561,
+  "viagens_por_fonte": {
+   "ts-pl-polskie-koleje-linowe": 3561
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-polskie-koleje-linowe",
+    "nome": "Polskie-Koleje-Linowe",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-powiat-wodzisawski": {
+  "ficheiro": "pl-powiat-wodzisawski.rpk.gz",
+  "zona": [
+   49.90423,
+   18.22506,
+   50.09583000000001,
+   18.61
+  ],
+  "de": 20261229,
+  "ate": 20270105,
+  "fuso": "Europe/Warsaw",
+  "bytes": 49126,
+  "sha256": "54d58aaa08f8517c2bc31053ecb03d45971c9c4385f9060dfbff4cdd0da9da3f",
+  "paragens": 477,
+  "viagens": 997,
+  "viagens_por_fonte": {
+   "ts-pl-powiat-wodzisawski": 997
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-powiat-wodzisawski",
+    "nome": "Powiat-Wodzisławski",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-skawina": {
+  "ficheiro": "pl-skawina.rpk.gz",
+  "zona": [
+   49.90248779048389,
+   19.693173284631147,
+   49.99676206945273,
+   19.86864585519788
+  ],
+  "de": 20261229,
+  "ate": 20270112,
+  "fuso": "Europe/Warsaw",
+  "bytes": 74929,
+  "sha256": "28adca3cd6441388c862e6135a46522b4ef5b26bc8a31a675ce0f0b4111e87c1",
+  "paragens": 246,
+  "viagens": 3972,
+  "viagens_por_fonte": {
+   "ts-pl-skawina": 3972
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-skawina",
+    "nome": "Skawina",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-supsk": {
+  "ficheiro": "pl-supsk.rpk.gz",
+  "zona": [
+   54.41003,
+   16.949180000000002,
+   54.51841,
+   17.14649
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 82323,
+  "sha256": "c89c38fd6510f7ccf80a7f849d6dda57abd22db75aab47218d700627f70e8770",
+  "paragens": 356,
+  "viagens": 1924,
+  "viagens_por_fonte": {
+   "ts-pl-supsk": 1924
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-supsk",
+    "nome": "Słupsk",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-tczew": {
+  "ficheiro": "pl-tczew.rpk.gz",
+  "zona": [
+   54.061826499999995,
+   18.62799,
+   54.35512000000001,
+   18.8046909
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 100116,
+  "sha256": "e1b5e98d18c90aba5e6ce4f7e364fe3d3f075e0f173fd4343447407604b9ce03",
+  "paragens": 199,
+  "viagens": 6418,
+  "viagens_por_fonte": {
+   "ts-pl-tczew": 6418
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-tczew",
+    "nome": "Tczew",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-wojewodztwo-swietokrzyskie": {
+  "ficheiro": "pl-wojewodztwo-swietokrzyskie.rpk.gz",
+  "zona": [
+   50.26437384663774,
+   19.947379,
+   51.19451409142707,
+   21.755705409943822
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 67761,
+  "sha256": "a850c2384ac62ce0044e070804d31fbf9a543e1e707d3b8c816a0e4e7dc4fa3c",
+  "paragens": 855,
+  "viagens": 714,
+  "viagens_por_fonte": {
+   "ts-pl-wojewodztwo-swietokrzyskie": 714
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-wojewodztwo-swietokrzyskie",
+    "nome": "Województwo-świętokrzyskie",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-zamosc": {
+  "ficheiro": "pl-zamosc.rpk.gz",
+  "zona": [
+   50.62974,
+   23.08059,
+   50.927600000000005,
+   23.50816
+  ],
+  "de": 20261229,
+  "ate": 20270105,
+  "fuso": "Europe/Warsaw",
+  "bytes": 57704,
+  "sha256": "8720c8939eeaa062df81c0ea72bd6b34410d9ead8d7330363cbe4be498260f1d",
+  "paragens": 545,
+  "viagens": 1500,
+  "viagens_por_fonte": {
+   "ts-pl-zamosc": 1500
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-zamosc",
+    "nome": "Zamość",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se-blekinge-county": {
+  "ficheiro": "se-blekinge-county.rpk.gz",
+  "zona": [
+   55.339604,
+   11.971953,
+   57.710295,
+   16.36119
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 2257437,
+  "sha256": "8071530ffc3a54ab3d9264725afa6b93d4a2dba43b79d39749a8bc6e0cea9472",
+  "paragens": 8332,
+  "viagens": 42251,
+  "viagens_por_fonte": {
+   "mdb-3245": 5749,
+   "mdb-3246": 36502
+  },
+  "fontes": [
+   {
+    "id": "mdb-3245",
+    "nome": "GTFS Regional Blekingetrafiken",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3246",
+    "nome": "GTFS Regional Skånetrafiken",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se-kalmar-county": {
+  "ficheiro": "se-kalmar-county.rpk.gz",
+  "zona": [
+   55.562767,
+   12.564962,
+   59.332207,
+   18.106775
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 643431,
+  "sha256": "d8cd70eefefe82c933f70dab9163eab3d78c1740acdc7f9a40abbc5c4006c295",
+  "paragens": 4720,
+  "viagens": 5808,
+  "viagens_por_fonte": {
+   "mdb-3243": 5777,
+   "mdb-3271": 24,
+   "mdb-3272": 7
+  },
+  "fontes": [
+   {
+    "id": "mdb-3243",
+    "nome": "GTFS Regional KLT",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3271",
+    "nome": "GTFS Regional Ressel Rederi",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3272",
+    "nome": "GTFS Regional Silverlinjen",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se-vasterbotten-county": {
+  "ficheiro": "se-vasterbotten-county.rpk.gz",
+  "zona": [
+   59.329773,
+   16.894088,
+   64.768315,
+   21.258585
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 49979,
+  "sha256": "00a6fa0d72ce3f2f1700a3ecc1db6ed9cb0f0524d45435054108e659914408d4",
+  "paragens": 298,
+  "viagens": 741,
+  "viagens_por_fonte": {
+   "mdb-3276": 721,
+   "mdb-3293": 20
+  },
+  "fontes": [
+   {
+    "id": "mdb-3276",
+    "nome": "GTFS Regional Skellefteåbuss",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3293",
+    "nome": "GTFS Regional Y-Buss",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "de-nvbw": {
+  "ficheiro": "de-nvbw.rpk.gz",
+  "zona": [
+   47.2,
+   7.3,
+   49.9,
+   10.7
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Berlin",
+  "bytes": 13842549,
+  "sha256": "98e21e4ea4bfb1d5b6811041a961d4d858d33c4e9a92c9b057cf2b069a9b6e53",
+  "paragens": 57681,
+  "viagens": 212149,
+  "viagens_por_fonte": {
+   "mdb-2393": 212149
+  },
+  "fontes": [
+   {
+    "id": "mdb-2393",
+    "nome": "Aggregate feed for Baden-Württemberg",
+    "licenca": "DL-DE-BY-2.0"
+   }
+  ]
+ },
+ "es-navarre": {
+  "ficheiro": "es-navarre.rpk.gz",
+  "zona": [
+   42.7339305587465,
+   -1.70390352754862,
+   42.8584155410483,
+   -1.57347111948906
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 880051,
+  "sha256": "cf2fc39b5366f1f4ce5e8d6f3128e4ceaf570be602650c3ddd5bd87d892e0dc3",
+  "paragens": 564,
+  "viagens": 79958,
+  "viagens_por_fonte": {
+   "mdb-2719": 79958
+  },
+  "fontes": [
+   {
+    "id": "mdb-2719",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "gb-bods-east-anglia": {
+  "ficheiro": "gb-bods-east-anglia.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 2763746,
+  "sha256": "7bed448b51bf40bdb543bb9429a47c9d5826aa5d904aa05a5b42c9b8ac747c01",
+  "paragens": 13443,
+  "viagens": 54254,
+  "viagens_por_fonte": {
+   "ts-gb-bods-east-anglia": 54254
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-east-anglia",
+    "nome": "BODS East Anglia",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "gb-bods-scotland": {
+  "ficheiro": "gb-bods-scotland.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 18014495,
+  "sha256": "b8d87610ee51afe5d8a47902030a448400ee7b2b7c71cbdbcbd6f30a4c8f4e10",
+  "paragens": 38960,
+  "viagens": 312165,
+  "viagens_por_fonte": {
+   "ts-gb-bods-scotland": 312165
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-scotland",
+    "nome": "BODS Scotland",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "ie-munster": {
+  "ficheiro": "ie-munster.rpk.gz",
+  "zona": [
+   51.495115,
+   -10.27207,
+   55.002956,
+   -6.03674
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 2404372,
+  "sha256": "5fdfc73966aab0b8cd6d3547e89c76fd21f5300aa89676ff9456647d733810d0",
+  "paragens": 4914,
+  "viagens": 122300,
+  "viagens_por_fonte": {
+   "mdb-2636": 122300
+  },
+  "fontes": [
+   {
+    "id": "mdb-2636",
+    "nome": "Transport for Ireland (TFI) / National Transport Authority",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "nl": {
+  "ficheiro": "nl.rpk.gz",
+  "zona": [
+   50.7,
+   3.2,
+   53.7,
+   7.3
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Amsterdam",
+  "bytes": 19699018,
+  "sha256": "7e5b9e731fcfc66d4f0e536ea9d61256675eb536578725cdcde81ab175262276",
+  "paragens": 50073,
+  "viagens": 684875,
+  "viagens_por_fonte": {
+   "ts-nl-openov": 684877
+  },
+  "fontes": [
+   {
+    "id": "ts-nl-openov",
+    "nome": "OpenOV (Países Baixos)",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-biaystok": {
+  "ficheiro": "pl-biaystok.rpk.gz",
+  "zona": [
+   52.915422,
+   22.951953,
+   53.239552,
+   23.311495
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 379248,
+  "sha256": "a5fdbf9336b1c79bfdaea5a3ad1932af36ff4890476481698a4b83e45ceb5845",
+  "paragens": 1083,
+  "viagens": 8891,
+  "viagens_por_fonte": {
+   "ts-pl-biaystok": 8891
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-biaystok",
+    "nome": "Białystok",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-chem": {
+  "ficheiro": "pl-chem.rpk.gz",
+  "zona": [
+   51.11058,
+   23.42642,
+   51.163540000000005,
+   23.53921
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 33215,
+  "sha256": "8d9cf8e5b6804bf321ef9f209516308255801365b27ba9ea0436b526226bc8e9",
+  "paragens": 168,
+  "viagens": 636,
+  "viagens_por_fonte": {
+   "ts-pl-chem": 636
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-chem",
+    "nome": "Chełm",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-goleniow": {
+  "ficheiro": "pl-goleniow.rpk.gz",
+  "zona": [
+   53.427600999999996,
+   14.709456966727432,
+   53.65643244044088,
+   14.975435107005831
+  ],
+  "de": 20261229,
+  "ate": 20270108,
+  "fuso": "Europe/Warsaw",
+  "bytes": 18178,
+  "sha256": "486cd8d6858b9a9e2e8dd3566527e360e8447404a82e52bd8251691181a929a2",
+  "paragens": 150,
+  "viagens": 550,
+  "viagens_por_fonte": {
+   "ts-pl-goleniow": 550
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-goleniow",
+    "nome": "Goleniów",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-koleje-maopolskie-ald": {
+  "ficheiro": "pl-koleje-maopolskie-ald.rpk.gz",
+  "zona": [
+   49.05936,
+   19.20088,
+   50.321780000000004,
+   21.25404
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 487227,
+  "sha256": "6ee8a25cc4e02ae24f14cd8836c210d10ce99927fd25b65c55681d89c2278471",
+  "paragens": 4703,
+  "viagens": 2730,
+  "viagens_por_fonte": {
+   "ts-pl-koleje-maopolskie-ald": 2730
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-koleje-maopolskie-ald",
+    "nome": "Koleje-Małopolskie-ald",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-koobrzeg": {
+  "ficheiro": "pl-koobrzeg.rpk.gz",
+  "zona": [
+   54.12556,
+   15.47978,
+   54.19256,
+   15.66952
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 29253,
+  "sha256": "709a0a2b5dc47ffc1580038d3457648f37ed7e7b0153c727a107320a907f055e",
+  "paragens": 193,
+  "viagens": 451,
+  "viagens_por_fonte": {
+   "ts-pl-koobrzeg": 451
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-koobrzeg",
+    "nome": "Kołobrzeg",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-minsk-mazowiecki": {
+  "ficheiro": "pl-minsk-mazowiecki.rpk.gz",
+  "zona": [
+   52.16521899999999,
+   21.524603,
+   52.196209,
+   21.591692
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 19184,
+  "sha256": "a1f4baa79127415c6d36af9546a451818cb8cdff69b0a6046bdda8041a06b9db",
+  "paragens": 120,
+  "viagens": 249,
+  "viagens_por_fonte": {
+   "ts-pl-minsk-mazowiecki": 249
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-minsk-mazowiecki",
+    "nome": "Mińsk-Mazowiecki",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-odzka-kolej-aglomeracyjna-bus": {
+  "ficheiro": "pl-odzka-kolej-aglomeracyjna-bus.rpk.gz",
+  "zona": [
+   51.116233259999994,
+   18.864641,
+   51.989896740000006,
+   20.46480027
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 26517,
+  "sha256": "0637d8fb34678629de6c19301d1aa1205560d041a9dbe38eaf1fc808d252f19c",
+  "paragens": 374,
+  "viagens": 322,
+  "viagens_por_fonte": {
+   "ts-pl-odzka-kolej-aglomeracyjna-bus": 322
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-odzka-kolej-aglomeracyjna-bus",
+    "nome": "Łódzka-Kolej-Aglomeracyjna-bus",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "pl-pabianice": {
+  "ficheiro": "pl-pabianice.rpk.gz",
+  "zona": [
+   51.556569999999994,
+   19.29403,
+   51.6987,
+   19.49413
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 42057,
+  "sha256": "0582739f524d5c0b02f2a0ab5347ab374507213fd329e93d2eed9d7d3c76c4f6",
+  "paragens": 261,
+  "viagens": 870,
+  "viagens_por_fonte": {
+   "ts-pl-pabianice": 870
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-pabianice",
+    "nome": "Pabianice",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-pock": {
+  "ficheiro": "pl-pock.rpk.gz",
+  "zona": [
+   52.4002,
+   19.574840000000002,
+   52.73908,
+   19.91386
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 117941,
+  "sha256": "58bd91838ad440ed68a533123960c59d7f1c3581eabbc1c35f7defc64252b459",
+  "paragens": 655,
+  "viagens": 2085,
+  "viagens_por_fonte": {
+   "ts-pl-pock": 2085
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-pock",
+    "nome": "Płock",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-pruszkow": {
+  "ficheiro": "pl-pruszkow.rpk.gz",
+  "zona": [
+   52.133849,
+   20.76633,
+   52.210210000000004,
+   20.848729
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 34870,
+  "sha256": "dc39798940d22787aff8e8ad546dbf0a9f31fea5b3dba14cdcd5150575665a8f",
+  "paragens": 166,
+  "viagens": 779,
+  "viagens_por_fonte": {
+   "ts-pl-pruszkow": 779
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-pruszkow",
+    "nome": "Pruszków",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-rpk-bochnia": {
+  "ficheiro": "pl-rpk-bochnia.rpk.gz",
+  "zona": [
+   49.894262,
+   20.316045,
+   50.088886,
+   20.530905
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 24170,
+  "sha256": "1d0bb62d219e4f41091e5395de0ab450547bf67e8ba01c28f6ca5c0563baa4fd",
+  "paragens": 320,
+  "viagens": 201,
+  "viagens_por_fonte": {
+   "ts-pl-rpk-bochnia": 201
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-rpk-bochnia",
+    "nome": "RPK-Bochnia",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-sochaczew": {
+  "ficheiro": "pl-sochaczew.rpk.gz",
+  "zona": [
+   52.186623956,
+   20.192934,
+   52.324440669000005,
+   20.4625818645426
+  ],
+  "de": 20261229,
+  "ate": 20270110,
+  "fuso": "Europe/Warsaw",
+  "bytes": 41222,
+  "sha256": "39748938f925bd25f6ae0e9ecdacfc9356ff8cfb8524bf075e27e718334cf932",
+  "paragens": 143,
+  "viagens": 1779,
+  "viagens_por_fonte": {
+   "ts-pl-sochaczew": 1779
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-sochaczew",
+    "nome": "Sochaczew",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-suwaki": {
+  "ficheiro": "pl-suwaki.rpk.gz",
+  "zona": [
+   54.01640999999999,
+   22.8206,
+   54.161640000000006,
+   23.05951
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 55166,
+  "sha256": "b386e979894b047b23d8376bf2c7814f029e39897246d00d2d5f1e09a4caed13",
+  "paragens": 330,
+  "viagens": 792,
+  "viagens_por_fonte": {
+   "ts-pl-suwaki": 792
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-suwaki",
+    "nome": "Suwałki",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-tomaszow-mazowiecki": {
+  "ficheiro": "pl-tomaszow-mazowiecki.rpk.gz",
+  "zona": [
+   51.441627,
+   19.860417,
+   51.611384,
+   20.182657
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 70849,
+  "sha256": "375b064e4356ecb6b7cce4e7810a2e5a667855877111f6625859107ad1f567c8",
+  "paragens": 446,
+  "viagens": 1715,
+  "viagens_por_fonte": {
+   "ts-pl-tomaszow-mazowiecki": 1715
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-tomaszow-mazowiecki",
+    "nome": "Tomaszów-Mazowiecki",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-wolsztyn": {
+  "ficheiro": "pl-wolsztyn.rpk.gz",
+  "zona": [
+   52.081346999999994,
+   16.052724,
+   52.144967547286086,
+   16.151827447
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 10497,
+  "sha256": "2a4a68ad6f9a8674d2eea1c3ad3b85a9d25c0266584512ad6d6dc4930f41592a",
+  "paragens": 73,
+  "viagens": 282,
+  "viagens_por_fonte": {
+   "ts-pl-wolsztyn": 282
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-wolsztyn",
+    "nome": "Wolsztyn",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-zgierz": {
+  "ficheiro": "pl-zgierz.rpk.gz",
+  "zona": [
+   51.755483999999996,
+   19.272722,
+   51.962359000000006,
+   19.488857
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 114550,
+  "sha256": "d2ff0b9f77681e165f7baabd631d07d10374fd0aeea1980a26c0d9c35fb3a9b4",
+  "paragens": 298,
+  "viagens": 874,
+  "viagens_por_fonte": {
+   "ts-pl-zgierz": 874
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-zgierz",
+    "nome": "Zgierz",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "se-dalecarlia": {
+  "ficheiro": "se-dalecarlia.rpk.gz",
+  "zona": [
+   59.352754,
+   15.528333,
+   60.169338,
+   16.863343
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 347332,
+  "sha256": "8c2a3e5ad9715236ff71398dc51b11a407ffa75a72f96f134641eddf303b1d7a",
+  "paragens": 2121,
+  "viagens": 4522,
+  "viagens_por_fonte": {
+   "mdb-3251": 4522
+  },
+  "fontes": [
+   {
+    "id": "mdb-3251",
+    "nome": "GTFS Regional Västmanland",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se-kronoberg-county": {
+  "ficheiro": "se-kronoberg-county.rpk.gz",
+  "zona": [
+   56.158058,
+   12.114673,
+   57.48656,
+   16.457437
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 827440,
+  "sha256": "fec93f4b56ed87d66a73e110bcdf6866fcc92c64538d4cf5e3b478b19f5a50e6",
+  "paragens": 5505,
+  "viagens": 10275,
+  "viagens_por_fonte": {
+   "mdb-3242": 4530,
+   "mdb-3247": 5745
+  },
+  "fontes": [
+   {
+    "id": "mdb-3242",
+    "nome": "GTFS Regional Kronoberg",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3247",
+    "nome": "GTFS Regional Hallandstrafiken",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "es-andalusia": {
+  "ficheiro": "es-andalusia.rpk.gz",
+  "zona": [
+   36.953186,
+   -6.052050356808763,
+   38.0169323991046,
+   -1.6649
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 1418309,
+  "sha256": "0e279044d1a35b4873345d9610fd2c10d5b9ed30f3953f0b245f17f9bbdef6dc",
+  "paragens": 1804,
+  "viagens": 53784,
+  "viagens_por_fonte": {
+   "mdb-2713": 10380,
+   "mdb-2769": 11134,
+   "mdb-2770": 27845,
+   "mdb-2774": 71,
+   "mdb-2781": 2252,
+   "mdb-2784": 2108
+  },
+  "fontes": [
+   {
+    "id": "mdb-2713",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2769",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2770",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2774",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2781",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2784",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "es-castile-and-leon": {
+  "ficheiro": "es-castile-and-leon.rpk.gz",
+  "zona": [
+   40.0,
+   -7.00472222222222,
+   43.2602,
+   -1.6453
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 1016778,
+  "sha256": "a9b395b40868018a73d2d3daf84bd89d38855593bedae71955ce2cb4c1910ee5",
+  "paragens": 2044,
+  "viagens": 53467,
+  "viagens_por_fonte": {
+   "mdb-2730": 6194,
+   "mdb-2772": 370,
+   "mdb-2786": 22,
+   "mdb-2787": 10,
+   "mdb-2795": 6,
+   "mdb-2818": 98,
+   "mdb-2823": 44255,
+   "mdb-2824": 2512
+  },
+  "fontes": [
+   {
+    "id": "mdb-2730",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2772",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2786",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2787",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2795",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2818",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2823",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2824",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "gb-bods-east-midlands": {
+  "ficheiro": "gb-bods-east-midlands.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 7332772,
+  "sha256": "e8ff7d56dc2880b0c3d4fb4353bc1771ea60082780958af8f561fa835ecf365e",
+  "paragens": 31527,
+  "viagens": 139471,
+  "viagens_por_fonte": {
+   "ts-gb-bods-east-midlands": 139471
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-east-midlands",
+    "nome": "BODS East Midlands",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "gb-bods-south-east": {
+  "ficheiro": "gb-bods-south-east.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 15422600,
+  "sha256": "8c87d513f4adbe57fe57586f01f2d1012bec4dee877ffbe9c1fb1a24f22d5bd9",
+  "paragens": 53167,
+  "viagens": 350677,
+  "viagens_por_fonte": {
+   "ts-gb-bods-south-east": 350677
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-south-east",
+    "nome": "BODS South East",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "no-trndelag": {
+  "ficheiro": "no-trndelag.rpk.gz",
+  "zona": [
+   63.316035,
+   10.377645,
+   63.463358,
+   12.099989
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 1158,
+  "sha256": "4bcaf4db4d81b802aa6155080310bf22d84ed66b7f9316e4b5c7310578747098",
+  "paragens": 11,
+  "viagens": 17,
+  "viagens_por_fonte": {
+   "mdb-3274": 17
+  },
+  "fontes": [
+   {
+    "id": "mdb-3274",
+    "nome": "GTFS Regional SJ Norge",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-bielsk-podlaski": {
+  "ficheiro": "pl-bielsk-podlaski.rpk.gz",
+  "zona": [
+   52.744339999999994,
+   23.1183,
+   52.802330000000005,
+   23.25618
+  ],
+  "de": 20261229,
+  "ate": 20270108,
+  "fuso": "Europe/Warsaw",
+  "bytes": 8300,
+  "sha256": "0b21f85935f0919f0b119746430e2b64cc7263044af19cd2dfa8091ede85e8d2",
+  "paragens": 90,
+  "viagens": 123,
+  "viagens_por_fonte": {
+   "ts-pl-bielsk-podlaski": 123
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-bielsk-podlaski",
+    "nome": "Bielsk-Podlaski",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-ek": {
+  "ficheiro": "pl-ek.rpk.gz",
+  "zona": [
+   53.740221,
+   22.1692,
+   53.939913000000004,
+   22.485869
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 60089,
+  "sha256": "225c2acd8b75ef340e3c7750ad3c765a542823c1d72fbb011216c5bca5dbe396",
+  "paragens": 295,
+  "viagens": 2232,
+  "viagens_por_fonte": {
+   "ts-pl-ek": 2232
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-ek",
+    "nome": "Ełk",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-gorzow-wielkopolski": {
+  "ficheiro": "pl-gorzow-wielkopolski.rpk.gz",
+  "zona": [
+   52.684166999999995,
+   15.046436,
+   52.768092,
+   15.322745
+  ],
+  "de": 20261229,
+  "ate": 20270105,
+  "fuso": "Europe/Warsaw",
+  "bytes": 118728,
+  "sha256": "ccd56a7c092b6a4e621e5b9967eb46fffddd46f6258c7ede88fb3d45e3d48995",
+  "paragens": 438,
+  "viagens": 3100,
+  "viagens_por_fonte": {
+   "ts-pl-gorzow-wielkopolski": 3100
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-gorzow-wielkopolski",
+    "nome": "Gorzów-Wielkopolski",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-jeziorany": {
+  "ficheiro": "pl-jeziorany.rpk.gz",
+  "zona": [
+   53.784292863,
+   20.491354959,
+   54.059152000000005,
+   20.857897268
+  ],
+  "de": 20261229,
+  "ate": 20270108,
+  "fuso": "Europe/Warsaw",
+  "bytes": 24377,
+  "sha256": "f634031458dd12dae6c2d4f34334042b3013fd33d65b609990b45dd4e4623400",
+  "paragens": 123,
+  "viagens": 1030,
+  "viagens_por_fonte": {
+   "ts-pl-jeziorany": 1030
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-jeziorany",
+    "nome": "Jeziorany",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-koszalin": {
+  "ficheiro": "pl-koszalin.rpk.gz",
+  "zona": [
+   54.123329999999996,
+   16.07904,
+   54.27525,
+   16.28949
+  ],
+  "de": 20261229,
+  "ate": 20270110,
+  "fuso": "Europe/Warsaw",
+  "bytes": 105941,
+  "sha256": "9e2f7dd3d0c7f1f2e01334d8b9daca4f48d526291642eda85559ace37fadd1dc",
+  "paragens": 359,
+  "viagens": 3664,
+  "viagens_por_fonte": {
+   "ts-pl-koszalin": 3664
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-koszalin",
+    "nome": "Koszalin",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-lublin": {
+  "ficheiro": "pl-lublin.rpk.gz",
+  "zona": [
+   51.086369999999995,
+   22.351018,
+   51.39876,
+   22.780069
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 632349,
+  "sha256": "dc1fbdd3d964357c6e8973484a6ab06437efe338fbcd4056ae0427fb46363ae9",
+  "paragens": 1338,
+  "viagens": 14255,
+  "viagens_por_fonte": {
+   "ts-pl-lublin": 14255
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-lublin",
+    "nome": "Lublin",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-mks-jaso": {
+  "ficheiro": "pl-mks-jaso.rpk.gz",
+  "zona": [
+   49.647909999999996,
+   21.346790000000002,
+   49.850247,
+   21.6906
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 38583,
+  "sha256": "766c29092fd107b409c18f8a76cf62e0ffa71d62ca8e26bd77ce04b39047e06d",
+  "paragens": 554,
+  "viagens": 515,
+  "viagens_por_fonte": {
+   "ts-pl-mks-jaso": 515
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-mks-jaso",
+    "nome": "MKS-Jasło",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-olkusz": {
+  "ficheiro": "pl-olkusz.rpk.gz",
+  "zona": [
+   50.204724999999996,
+   19.388709,
+   50.406322,
+   19.684496
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 100750,
+  "sha256": "2ad925a3127406388e9809b1d2a6725319dd04fc791d16ba4f7e155d857a9eee",
+  "paragens": 595,
+  "viagens": 3209,
+  "viagens_por_fonte": {
+   "ts-pl-olkusz": 3209
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-olkusz",
+    "nome": "Olkusz",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-pks-opoczno": {
+  "ficheiro": "pl-pks-opoczno.rpk.gz",
+  "zona": [
+   51.19615836928486,
+   19.686014559,
+   51.54644135993607,
+   20.760326727186023
+  ],
+  "de": 20261229,
+  "ate": 20270102,
+  "fuso": "Europe/Warsaw",
+  "bytes": 64744,
+  "sha256": "5a66b24defc7345e17ae2b9e6a94466341ed8695e3d6443380b3bdfe730820aa",
+  "paragens": 738,
+  "viagens": 950,
+  "viagens_por_fonte": {
+   "ts-pl-pks-opoczno": 950
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-pks-opoczno",
+    "nome": "PKS-Opoczno",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-polbus": {
+  "ficheiro": "pl-polbus.rpk.gz",
+  "zona": [
+   50.678438750189116,
+   16.61931809,
+   51.397047130000004,
+   17.592954653
+  ],
+  "de": 20261229,
+  "ate": 20270111,
+  "fuso": "Europe/Warsaw",
+  "bytes": 66091,
+  "sha256": "1f2ef2626c99ea1390deb4aee45d36fbea20d2357edc99321ac7c12c25220e67",
+  "paragens": 516,
+  "viagens": 1800,
+  "viagens_por_fonte": {
+   "ts-pl-polbus": 1800
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-polbus",
+    "nome": "Polbus",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-powiat-minski": {
+  "ficheiro": "pl-powiat-minski.rpk.gz",
+  "zona": [
+   52.074058857,
+   21.2936,
+   52.321569590135795,
+   21.855347
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 68934,
+  "sha256": "39f23552c653ee8e0cef173e5cd12ae2a2973e81944338fdc9d73f2d84049159",
+  "paragens": 619,
+  "viagens": 2625,
+  "viagens_por_fonte": {
+   "ts-pl-powiat-minski": 2625
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-powiat-minski",
+    "nome": "Powiat-Miński",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-rybnik": {
+  "ficheiro": "pl-rybnik.rpk.gz",
+  "zona": [
+   50.00237,
+   18.388696,
+   50.198220000000006,
+   18.69395
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 113306,
+  "sha256": "97343c61ddf491ff4132b5fc912408360336c7671eabaaaf6920df773168d583",
+  "paragens": 578,
+  "viagens": 1620,
+  "viagens_por_fonte": {
+   "ts-pl-rybnik": 1620
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-rybnik",
+    "nome": "Rybnik",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-stalowa-wola": {
+  "ficheiro": "pl-stalowa-wola.rpk.gz",
+  "zona": [
+   50.4989,
+   21.88971,
+   50.64981,
+   22.20128
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 57237,
+  "sha256": "b40231ed770dc18d59218c1961ed072c5c855e7255bbe852433f3f91209df907",
+  "paragens": 327,
+  "viagens": 656,
+  "viagens_por_fonte": {
+   "ts-pl-stalowa-wola": 656
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-stalowa-wola",
+    "nome": "Stalowa-Wola",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-swiecie": {
+  "ficheiro": "pl-swiecie.rpk.gz",
+  "zona": [
+   53.348819999999996,
+   18.31149,
+   53.436800000000005,
+   18.475649999999998
+  ],
+  "de": 20261229,
+  "ate": 20270108,
+  "fuso": "Europe/Warsaw",
+  "bytes": 7133,
+  "sha256": "0df81385f11819de4d1b1988aa3eb541ddbb44be79e33d0dc726c1f8715e1768",
+  "paragens": 70,
+  "viagens": 142,
+  "viagens_por_fonte": {
+   "ts-pl-swiecie": 142
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-swiecie",
+    "nome": "Świecie",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-transportgzm": {
+  "ficheiro": "pl-transportgzm.rpk.gz",
+  "zona": [
+   49.972784999999995,
+   18.404294,
+   50.579061,
+   19.476302999999998
+  ],
+  "de": 20261229,
+  "ate": 20270101,
+  "fuso": "Europe/Warsaw",
+  "bytes": 2256332,
+  "sha256": "c5067a4934d6c17f9481fb5bfe1aa1220946e72aa6d0530de6fc7e70d19f1068",
+  "paragens": 7315,
+  "viagens": 33816,
+  "viagens_por_fonte": {
+   "ts-pl-transportgzm": 33816
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-transportgzm",
+    "nome": "TransportGZM",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-warszawa": {
+  "ficheiro": "pl-warszawa.rpk.gz",
+  "zona": [
+   51.921859,
+   20.586357,
+   52.493529,
+   21.463793
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 3136213,
+  "sha256": "06cc8cd59cf6bf3fae3b11a38786f49d501945dd4bd17ac598ac899e5aa89ad3",
+  "paragens": 6924,
+  "viagens": 74866,
+  "viagens_por_fonte": {
+   "ts-pl-warszawa": 74866
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-warszawa",
+    "nome": "Warszawa",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-wschod-express": {
+  "ficheiro": "pl-wschod-express.rpk.gz",
+  "zona": [
+   52.896316999999996,
+   22.478265760773642,
+   53.42131305234448,
+   23.45365601487208
+  ],
+  "de": 20261229,
+  "ate": 20270110,
+  "fuso": "Europe/Warsaw",
+  "bytes": 62682,
+  "sha256": "0684075456ae418d49ea50c72559a12ec7d7d9f0399f78714ac71262b70a8109",
+  "paragens": 580,
+  "viagens": 1671,
+  "viagens_por_fonte": {
+   "ts-pl-wschod-express": 1671
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-wschod-express",
+    "nome": "Wschód-Express",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-zielona-gora": {
+  "ficheiro": "pl-zielona-gora.rpk.gz",
+  "zona": [
+   51.832589999999996,
+   15.443008,
+   52.001772,
+   15.660468999999999
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 136841,
+  "sha256": "bfba02004fb9d299a0b1c35efed34378344c706d82c187f5c35e87cc6732f167",
+  "paragens": 463,
+  "viagens": 3107,
+  "viagens_por_fonte": {
+   "ts-pl-zielona-gora": 3107
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-zielona-gora",
+    "nome": "Zielona-Góra",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "se-gavleborg-county": {
+  "ficheiro": "se-gavleborg-county.rpk.gz",
+  "zona": [
+   59.847367,
+   15.155526,
+   62.391703,
+   17.641383
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 627027,
+  "sha256": "19fafc3bc6f678b8759185e13c5d08af70063954857ddb50b29517a161b04ebd",
+  "paragens": 4364,
+  "viagens": 7111,
+  "viagens_por_fonte": {
+   "mdb-3253": 7111
+  },
+  "fontes": [
+   {
+    "id": "mdb-3253",
+    "nome": "GTFS Regional X-trafik",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se-norrbotten-county": {
+  "ficheiro": "se-norrbotten-county.rpk.gz",
+  "zona": [
+   65.542782,
+   17.42143,
+   68.441507,
+   22.373999
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 116160,
+  "sha256": "f352563ee87777271913e580499adb64ba9387298d0909c6522aca06d0829b1e",
+  "paragens": 375,
+  "viagens": 1671,
+  "viagens_por_fonte": {
+   "mdb-3263": 4,
+   "mdb-3266": 1667
+  },
+  "fontes": [
+   {
+    "id": "mdb-3263",
+    "nome": "GTFS Regional Kiruna Buss",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3266",
+    "nome": "GTFS Regional Luleå Lokaltrafik",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "si-nova-gorica": {
+  "ficheiro": "si-nova-gorica.rpk.gz",
+  "zona": [
+   45.85040105,
+   13.62774143,
+   45.99992943,
+   13.79191247
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Ljubljana",
+  "bytes": 4769,
+  "sha256": "e5f6874196f4d290d6e1f5e6d90fa18fa4f50e88f7bc351d2eb322ae432608ae",
+  "paragens": 43,
+  "viagens": 23,
+  "viagens_por_fonte": {
+   "mdb-2944": 23
+  },
+  "fontes": [
+   {
+    "id": "mdb-2944",
+    "nome": "NOMAGO",
+    "licenca": "CC-BY-SA-4.0"
+   }
+  ]
+ },
+ "es-aragon": {
+  "ficheiro": "es-aragon.rpk.gz",
+  "zona": [
+   40.81158974260265,
+   -1.030301107810902,
+   41.659593,
+   -0.629477496712474
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 15979,
+  "sha256": "4511d7d01f21fb2fe06da4fa100ab5fdaab87bfaa0118a99f565ef49763f3399",
+  "paragens": 37,
+  "viagens": 42,
+  "viagens_por_fonte": {
+   "mdb-2808": 42
+  },
+  "fontes": [
+   {
+    "id": "mdb-2808",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "es-valencian-community": {
+  "ficheiro": "es-valencian-community.rpk.gz",
+  "zona": [
+   38.2799,
+   -0.61781,
+   40.0311463570511,
+   0.1127090007
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 782146,
+  "sha256": "6fecdf4422535185bc1138e8a99bfb9aa1ac55f8493e1234755e9662ecbaca75",
+  "paragens": 1141,
+  "viagens": 40808,
+  "viagens_por_fonte": {
+   "mdb-2771": 24168,
+   "mdb-2822": 5540,
+   "mdb-2829": 460,
+   "mdb-2830": 10640
+  },
+  "fontes": [
+   {
+    "id": "mdb-2771",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2822",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2829",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2830",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "gb-bods-london": {
+  "ficheiro": "gb-bods-london.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 28550802,
+  "sha256": "84d8ce888bf8edcb6de2c5911934e0db7487f28dd7b533f5b606a0467e903e54",
+  "paragens": 24216,
+  "viagens": 455200,
+  "viagens_por_fonte": {
+   "ts-gb-bods-london": 455200
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-london",
+    "nome": "BODS London",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "gb-bods-south-west": {
+  "ficheiro": "gb-bods-south-west.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 13334400,
+  "sha256": "174b3cf304db5cda58bd4f8409d997ddc157829a0c0ffde36ddfac17773c4746",
+  "paragens": 42797,
+  "viagens": 292528,
+  "viagens_por_fonte": {
+   "ts-gb-bods-south-west": 292528
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-south-west",
+    "nome": "BODS South West",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "it-liguria": {
+  "ficheiro": "it-liguria.rpk.gz",
+  "zona": [
+   41.8723701144714,
+   8.47023620292013,
+   45.6904287134975,
+   12.7111492600633
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Rome",
+  "bytes": 136040,
+  "sha256": "1561c2a93bbd1ebcd842ec6df4721e5713fc07f493554f8bac9e66871963db12",
+  "paragens": 317,
+  "viagens": 985,
+  "viagens_por_fonte": {
+   "mdb-1319": 985
+  },
+  "fontes": [
+   {
+    "id": "mdb-1319",
+    "nome": "Trenitalia",
+    "licenca": "CC-BY"
+   }
+  ]
+ },
+ "no-viken": {
+  "ficheiro": "no-viken.rpk.gz",
+  "zona": [
+   55.609187,
+   10.657334,
+   59.910956,
+   13.186646
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 3346,
+  "sha256": "ce9bfa9409803533763d0b137851cf12c7f479d4522fc72f6130ce0dadcd2922",
+  "paragens": 36,
+  "viagens": 43,
+  "viagens_por_fonte": {
+   "mdb-3289": 43
+  },
+  "fontes": [
+   {
+    "id": "mdb-3289",
+    "nome": "GTFS Regional Vy Norge",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-bielsko-biaa": {
+  "ficheiro": "pl-bielsko-biaa.rpk.gz",
+  "zona": [
+   49.751678,
+   18.969438,
+   49.936369000000006,
+   19.121652
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 255248,
+  "sha256": "81ddbc0ec4026cdc2b612fe698f2afb10f0e9d4f8eeb36eb03d434e7091cd9bc",
+  "paragens": 527,
+  "viagens": 11687,
+  "viagens_por_fonte": {
+   "ts-pl-bielsko-biaa": 11687
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-bielsko-biaa",
+    "nome": "Bielsko-Biała",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-ciechanow": {
+  "ficheiro": "pl-ciechanow.rpk.gz",
+  "zona": [
+   52.8135566,
+   20.490541903713,
+   52.940707191511,
+   20.726705060729998
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 70704,
+  "sha256": "4b8b35a8d140463fbc1fadd193f35ca94ecd3f8c88e02ef09e1bc860b7808778",
+  "paragens": 335,
+  "viagens": 3326,
+  "viagens_por_fonte": {
+   "ts-pl-ciechanow": 3326
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-ciechanow",
+    "nome": "Ciechanów",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-elblag": {
+  "ficheiro": "pl-elblag.rpk.gz",
+  "zona": [
+   54.128482,
+   19.348677000000002,
+   54.245926000000004,
+   19.58214
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 102817,
+  "sha256": "1ea3259a94a377a84061cbfc68f09120a3513cbd3a2244fd26b538433d75fd64",
+  "paragens": 380,
+  "viagens": 2521,
+  "viagens_por_fonte": {
+   "ts-pl-elblag": 2521
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-elblag",
+    "nome": "Elbląg",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-grodziskie-przewozy-autobusowe": {
+  "ficheiro": "pl-grodziskie-przewozy-autobusowe.rpk.gz",
+  "zona": [
+   51.924991999999996,
+   20.191703,
+   52.348938000000004,
+   20.944637
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 358351,
+  "sha256": "d972df8e1e782282c98c62e36898b4a591ca2df73802f06b3163f2479c3d7a6e",
+  "paragens": 1920,
+  "viagens": 5583,
+  "viagens_por_fonte": {
+   "ts-pl-grodziskie-przewozy-autobusowe": 5583
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-grodziskie-przewozy-autobusowe",
+    "nome": "Grodziskie-Przewozy-Autobusowe",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-kalisz-localbuses": {
+  "ficheiro": "pl-kalisz-localbuses.rpk.gz",
+  "zona": [
+   51.491989999999994,
+   17.76389,
+   52.23091,
+   18.52751
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 81918,
+  "sha256": "a757291a7f275c263a11791a9783fbdde2adf032819324619d4be8159449ae45",
+  "paragens": 1033,
+  "viagens": 561,
+  "viagens_por_fonte": {
+   "ts-pl-kalisz-localbuses": 561
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-kalisz-localbuses",
+    "nome": "Kalisz-LocalBuses",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-kombus-kornik": {
+  "ficheiro": "pl-kombus-kornik.rpk.gz",
+  "zona": [
+   52.168039,
+   16.981259,
+   52.313599,
+   17.281405
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 28209,
+  "sha256": "784dfbd5413bda708b13ff90603626b6e2e2b3febbb251d3e92fb518cb963046",
+  "paragens": 219,
+  "viagens": 220,
+  "viagens_por_fonte": {
+   "ts-pl-kombus-kornik": 220
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-kombus-kornik",
+    "nome": "Kombus-Kórnik",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-krasnik": {
+  "ficheiro": "pl-krasnik.rpk.gz",
+  "zona": [
+   50.87876,
+   21.989160000000002,
+   51.028110000000005,
+   22.31998
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 54297,
+  "sha256": "d84c75cd699ef0de8fbeac60a0fd815989db2ba600db19514842e74d834e9bcf",
+  "paragens": 369,
+  "viagens": 614,
+  "viagens_por_fonte": {
+   "ts-pl-krasnik": 614
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-krasnik",
+    "nome": "Kraśnik",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-mpk-wrocaw": {
+  "ficheiro": "pl-mpk-wrocaw.rpk.gz",
+  "zona": [
+   50.979730999999994,
+   16.695843,
+   51.242598,
+   17.308514
+  ],
+  "de": 20261229,
+  "ate": 20270110,
+  "fuso": "Europe/Warsaw",
+  "bytes": 1113351,
+  "sha256": "ac7d99945472376a720fcbff9ba4dab85ec29b923c98fc0f2f1132f58e367109",
+  "paragens": 2361,
+  "viagens": 23185,
+  "viagens_por_fonte": {
+   "ts-pl-mpk-wrocaw": 23185
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-mpk-wrocaw",
+    "nome": "MPK-Wrocław",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-ostroeka": {
+  "ficheiro": "pl-ostroeka.rpk.gz",
+  "zona": [
+   52.984179999999995,
+   21.52852,
+   53.12935,
+   21.69277
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 34436,
+  "sha256": "10d4f72edf91baed1ac9ef1870e79013c585bdbbdea66767a6e2fcd48d85bf4c",
+  "paragens": 239,
+  "viagens": 540,
+  "viagens_por_fonte": {
+   "ts-pl-ostroeka": 540
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-ostroeka",
+    "nome": "Ostrołęka",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-piotrkow-trybunalski": {
+  "ficheiro": "pl-piotrkow-trybunalski.rpk.gz",
+  "zona": [
+   51.371399999999994,
+   19.623627,
+   51.441050000000004,
+   19.745818
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 56779,
+  "sha256": "bdebe0620dbb2de84ed41e8ea9cce516953dbc04b1005c0a5669f0ba64cded2d",
+  "paragens": 230,
+  "viagens": 1159,
+  "viagens_por_fonte": {
+   "ts-pl-piotrkow-trybunalski": 1159
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-piotrkow-trybunalski",
+    "nome": "Piotrków-Trybunalski",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-pks-poznan": {
+  "ficheiro": "pl-pks-poznan.rpk.gz",
+  "zona": [
+   51.772912,
+   15.862454,
+   52.651643,
+   17.300542
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 138014,
+  "sha256": "44ab46dfa2149d01cf565843f4947ce9028cf2fa7db049045e660179c87df7dd",
+  "paragens": 1065,
+  "viagens": 625,
+  "viagens_por_fonte": {
+   "ts-pl-pks-poznan": 625
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-pks-poznan",
+    "nome": "PKS-Poznań",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-polinka": {
+  "ficheiro": "pl-polinka.rpk.gz",
+  "zona": [
+   51.105948,
+   17.053347,
+   51.107314,
+   17.05839
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 5313,
+  "sha256": "7a39a83ae6c91743ee88ae9de27a1c89811238ca19df3c3b16964580692b860b",
+  "paragens": 2,
+  "viagens": 540,
+  "viagens_por_fonte": {
+   "ts-pl-polinka": 540
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-polinka",
+    "nome": "Polinka",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-powiat-nowodworski": {
+  "ficheiro": "pl-powiat-nowodworski.rpk.gz",
+  "zona": [
+   52.390091129999995,
+   20.611813593,
+   52.592936801384354,
+   20.806205997
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 8778,
+  "sha256": "0469e04f3d579fcf906e59fe00e03d5cf1739cc74e4c3ba19c76c7d95369b160",
+  "paragens": 122,
+  "viagens": 216,
+  "viagens_por_fonte": {
+   "ts-pl-powiat-nowodworski": 216
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-powiat-nowodworski",
+    "nome": "Powiat-Nowodworski",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-starachowice": {
+  "ficheiro": "pl-starachowice.rpk.gz",
+  "zona": [
+   50.99932999999999,
+   21.00888,
+   51.07325,
+   21.14762
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 32589,
+  "sha256": "b476973bf4fd295cc4e289151c08655292a377f915e42ea3fd7c079a78c97a7b",
+  "paragens": 220,
+  "viagens": 474,
+  "viagens_por_fonte": {
+   "ts-pl-starachowice": 474
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-starachowice",
+    "nome": "Starachowice",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-swinoujscie": {
+  "ficheiro": "pl-swinoujscie.rpk.gz",
+  "zona": [
+   53.85118,
+   14.21629,
+   53.928560000000004,
+   14.45547
+  ],
+  "de": 20261229,
+  "ate": 20270108,
+  "fuso": "Europe/Warsaw",
+  "bytes": 39868,
+  "sha256": "ee6b0ef4ce2f3ec70775d581d85d0a994264b802af52d1efb1c1ed3cb82a4806",
+  "paragens": 215,
+  "viagens": 1021,
+  "viagens_por_fonte": {
+   "ts-pl-swinoujscie": 1021
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-swinoujscie",
+    "nome": "Świnoujście",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-zabki": {
+  "ficheiro": "pl-zabki.rpk.gz",
+  "zona": [
+   52.25302,
+   21.05002,
+   52.30897,
+   21.16106
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 18369,
+  "sha256": "22a7a456a50adb1cb9770b3bd518a534787f95ea1ba355d3e529ba6bdd9af0d7",
+  "paragens": 119,
+  "viagens": 239,
+  "viagens_por_fonte": {
+   "ts-pl-zabki": 239
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-zabki",
+    "nome": "Ząbki",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-zuawska-kolej-dojazdowa": {
+  "ficheiro": "pl-zuawska-kolej-dojazdowa.rpk.gz",
+  "zona": [
+   54.198853601587416,
+   18.950451169264372,
+   54.33454810338202,
+   19.174645962334747
+  ],
+  "de": 20261229,
+  "ate": 20270102,
+  "fuso": "Europe/Warsaw",
+  "bytes": 1211,
+  "sha256": "be13cda9a177d0b0393e39dbeab207c6f44f9a1cd359a5faf8f74b40eb089ccb",
+  "paragens": 10,
+  "viagens": 6,
+  "viagens_por_fonte": {
+   "ts-pl-zuawska-kolej-dojazdowa": 6
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-zuawska-kolej-dojazdowa",
+    "nome": "Żuławska-Kolej-Dojazdowa",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "se-gotland-county": {
+  "ficheiro": "se-gotland-county.rpk.gz",
+  "zona": [
+   57.032786,
+   16.458718,
+   59.332214,
+   19.057912
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 68279,
+  "sha256": "e69e7135c0d4356237de24ef7da7ac18db0f39b374a0934a3d525ba58e4e9288",
+  "paragens": 752,
+  "viagens": 567,
+  "viagens_por_fonte": {
+   "mdb-3244": 548,
+   "mdb-3259": 19
+  },
+  "fontes": [
+   {
+    "id": "mdb-3244",
+    "nome": "GTFS Regional Gotland",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3259",
+    "nome": "GTFS Regional Destination Gotland",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se-sodermanland-county": {
+  "ficheiro": "se-sodermanland-county.rpk.gz",
+  "zona": [
+   58.630764,
+   15.668892,
+   59.499624,
+   17.650941
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 553881,
+  "sha256": "3a5421d3acee05a34dfc1e2cb44ec920925bb1603571eb83c472d377eb330a2e",
+  "paragens": 3839,
+  "viagens": 6089,
+  "viagens_por_fonte": {
+   "mdb-3239": 6089
+  },
+  "fontes": [
+   {
+    "id": "mdb-3239",
+    "nome": "GTFS Regional Sörmlandstrafiken",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "si-upravna-enota-koper-unita-amministrativa-capodistria": {
+  "ficheiro": "si-upravna-enota-koper-unita-amministrativa-capodistria.rpk.gz",
+  "zona": [
+   45.430595,
+   13.4235935,
+   46.86001,
+   16.522087
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Ljubljana",
+  "bytes": 3912670,
+  "sha256": "aa425719204b61b5c6329be38796be4c726c0435756b524429fb5771dbb8bc8a",
+  "paragens": 9808,
+  "viagens": 18404,
+  "viagens_por_fonte": {
+   "mdb-2940": 18404
+  },
+  "fontes": [
+   {
+    "id": "mdb-2940",
+    "nome": "DUJPP",
+    "licenca": "CC-BY-SA-4.0"
+   }
+  ]
+ },
+ "ch": {
+  "ficheiro": "ch.rpk.gz",
+  "zona": [
+   45.8,
+   5.9,
+   47.9,
+   10.5
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Berlin",
+  "bytes": 23832808,
+  "sha256": "82918a254535fa35e4f5729e0e860bf61eadeeed45edb465c0b27d600602d0e9",
+  "paragens": 65561,
+  "viagens": 1621718,
+  "viagens_por_fonte": {
+   "mdb-3619": 1621718
+  },
+  "fontes": [
+   {
+    "id": "mdb-3619",
+    "nome": "Switzerland Aggregate 2027",
+    "licenca": "OD-CH"
+   }
+  ]
+ },
+ "es-asturias": {
+  "ficheiro": "es-asturias.rpk.gz",
+  "zona": [
+   42.9016387,
+   -7.1918172,
+   43.654697,
+   -4.514346
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 1209216,
+  "sha256": "8192a9a7030192c9c2f09b25a1a295447e18049842b55d6a8e6ab3508d8a0898",
+  "paragens": 6365,
+  "viagens": 20546,
+  "viagens_por_fonte": {
+   "mdb-2827": 20546
+  },
+  "fontes": [
+   {
+    "id": "mdb-2827",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "es-catalonia": {
+  "ficheiro": "es-catalonia.rpk.gz",
+  "zona": [
+   40.541542544111316,
+   0.2510721862138025,
+   42.846026270212434,
+   3.274145056772075
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 5740220,
+  "sha256": "5e26aeae648ddc7711c23f0ba4c37bcb419be39493df7a65ec9d47b3bae845df",
+  "paragens": 12625,
+  "viagens": 44904,
+  "viagens_por_fonte": {
+   "mdb-2749": 600,
+   "mdb-2750": 500,
+   "mdb-2751": 1187,
+   "mdb-2753": 2063,
+   "mdb-2754": 1718,
+   "mdb-2755": 3459,
+   "mdb-2761": 568,
+   "mdb-2764": 438,
+   "mdb-2768": 1754,
+   "mdb-2775": 718,
+   "mdb-2777": 2167,
+   "mdb-2779": 18,
+   "mdb-2796": 29714,
+   "mdb-2805": 5
+  },
+  "fontes": [
+   {
+    "id": "mdb-2749",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2750",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2751",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2753",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2754",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2755",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2761",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2764",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2768",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2775",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2777",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2779",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2796",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2805",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "gb-bods-north-east": {
+  "ficheiro": "gb-bods-north-east.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 4019283,
+  "sha256": "484c774e40ca2da6b4fd706983391f68a5ba5b955828427b4eb8ac0350b20d3e",
+  "paragens": 16122,
+  "viagens": 91335,
+  "viagens_por_fonte": {
+   "ts-gb-bods-north-east": 91335
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-north-east",
+    "nome": "BODS North East",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "gb-bods-wales": {
+  "ficheiro": "gb-bods-wales.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 5372200,
+  "sha256": "c071e8c8038e21660eab13f7ec802c3d27f9693bd6c5374a0703cd7a6287a871",
+  "paragens": 22094,
+  "viagens": 63797,
+  "viagens_por_fonte": {
+   "ts-gb-bods-wales": 63797
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-wales",
+    "nome": "BODS Wales",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "pl-aleksandrow-odzki": {
+  "ficheiro": "pl-aleksandrow-odzki.rpk.gz",
+  "zona": [
+   51.778820667,
+   19.186415798757935,
+   51.868064242,
+   19.413531216
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 16837,
+  "sha256": "48f25c3df33262ba5b6db0a192c220b9dcb77be95794ea9a714cd1862cd1523f",
+  "paragens": 152,
+  "viagens": 606,
+  "viagens_por_fonte": {
+   "ts-pl-aleksandrow-odzki": 606
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-aleksandrow-odzki",
+    "nome": "Aleksandrów-Łódzki",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-cieszyn": {
+  "ficheiro": "pl-cieszyn.rpk.gz",
+  "zona": [
+   49.728074,
+   18.57829,
+   49.838530000000006,
+   18.686619
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 23811,
+  "sha256": "a60634b34a1465878a397b584bf17596ba65f90bbe199fe621fc90d6e8298398",
+  "paragens": 169,
+  "viagens": 279,
+  "viagens_por_fonte": {
+   "ts-pl-cieszyn": 279
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-cieszyn",
+    "nome": "Cieszyn",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-gdynia": {
+  "ficheiro": "pl-gdynia.rpk.gz",
+  "zona": [
+   54.341553999999995,
+   18.2145,
+   54.632338000000004,
+   18.581538
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 420857,
+  "sha256": "38a2b5c3fb6de60cf28b64859df3b8fea8bd19b97169769356eda08e7be061cd",
+  "paragens": 1158,
+  "viagens": 9148,
+  "viagens_por_fonte": {
+   "ts-pl-gdynia": 9148
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-gdynia",
+    "nome": "Gdynia",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-gryfino": {
+  "ficheiro": "pl-gryfino.rpk.gz",
+  "zona": [
+   53.173272999999995,
+   14.463248,
+   53.382822000000004,
+   14.70486
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 19478,
+  "sha256": "f62d8347a7fe10835be9c911647e293e9e3fb6aaf9d59ef79c5afa71c5c4379e",
+  "paragens": 169,
+  "viagens": 128,
+  "viagens_por_fonte": {
+   "ts-pl-gryfino": 128
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-gryfino",
+    "nome": "Gryfino",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-kielce": {
+  "ficheiro": "pl-kielce.rpk.gz",
+  "zona": [
+   50.683774,
+   20.35925,
+   50.991479000000005,
+   20.89638
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 336753,
+  "sha256": "73fceb20c2aba8f0707d130153b7a063bac60ba212eead6ce2101edac5bec789",
+  "paragens": 1355,
+  "viagens": 6174,
+  "viagens_por_fonte": {
+   "ts-pl-kielce": 6174
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-kielce",
+    "nome": "Kielce",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-kombus-sroda-wielkopolska": {
+  "ficheiro": "pl-kombus-sroda-wielkopolska.rpk.gz",
+  "zona": [
+   52.027550999999995,
+   17.111248,
+   52.336959,
+   17.489199
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 23631,
+  "sha256": "99bea1a508262113d32d4ba478361f8066c3b6daaa055030df5abc772b3a26ff",
+  "paragens": 400,
+  "viagens": 206,
+  "viagens_por_fonte": {
+   "ts-pl-kombus-sroda-wielkopolska": 206
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-kombus-sroda-wielkopolska",
+    "nome": "Kombus-Środa-Wielkopolska",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "pl-krosno": {
+  "ficheiro": "pl-krosno.rpk.gz",
+  "zona": [
+   49.62575,
+   21.6014,
+   49.82056,
+   21.87157
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 131435,
+  "sha256": "06a7525e88a0d961d42bac32ae4205b2d2afcdaae627b0ef67aca8a2111d1761",
+  "paragens": 646,
+  "viagens": 3145,
+  "viagens_por_fonte": {
+   "ts-pl-krosno": 3145
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-krosno",
+    "nome": "Krosno",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-mawa": {
+  "ficheiro": "pl-mawa.rpk.gz",
+  "zona": [
+   53.10163571429371,
+   20.334204486,
+   53.171745353405846,
+   20.426899256
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 18121,
+  "sha256": "0307ff2553b269d27540cc59a67a6c130bf24d805ece6a59d4a0f323bc7beb7c",
+  "paragens": 128,
+  "viagens": 629,
+  "viagens_por_fonte": {
+   "ts-pl-mawa": 629
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-mawa",
+    "nome": "Mława",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-niepoomice": {
+  "ficheiro": "pl-niepoomice.rpk.gz",
+  "zona": [
+   49.972764999999995,
+   20.126745,
+   50.086734,
+   20.352601
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 25358,
+  "sha256": "33d05591f82db5541e6a21fd22d7510841c7a632f505b7922d99cd3b7557c4ef",
+  "paragens": 244,
+  "viagens": 185,
+  "viagens_por_fonte": {
+   "ts-pl-niepoomice": 185
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-niepoomice",
+    "nome": "Niepołomice",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-omianki": {
+  "ficheiro": "pl-omianki.rpk.gz",
+  "zona": [
+   52.321346199999994,
+   20.817420040000002,
+   52.3676886953283,
+   20.91067935
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 10818,
+  "sha256": "a063cffbae6de09b1720c6549e11956cec411f3b861a978e051d7b9adc96f80a",
+  "paragens": 82,
+  "viagens": 476,
+  "viagens_por_fonte": {
+   "ts-pl-omianki": 476
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-omianki",
+    "nome": "Łomianki",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-ostrowiec-swietokrzyski": {
+  "ficheiro": "pl-ostrowiec-swietokrzyski.rpk.gz",
+  "zona": [
+   50.884094999999995,
+   21.20621,
+   50.983804000000006,
+   21.54123
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 44522,
+  "sha256": "22a5e131c8a494e4bbb94a6555ab333845a92a6da4a606464dfc9074fada32a9",
+  "paragens": 374,
+  "viagens": 542,
+  "viagens_por_fonte": {
+   "ts-pl-ostrowiec-swietokrzyski": 542
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-ostrowiec-swietokrzyski",
+    "nome": "Ostrowiec-Świętokrzyski",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-pks-jarosaw": {
+  "ficheiro": "pl-pks-jarosaw.rpk.gz",
+  "zona": [
+   49.062875,
+   22.00447,
+   50.375924000000005,
+   23.399745
+  ],
+  "de": 20261229,
+  "ate": 20270120,
+  "fuso": "Europe/Warsaw",
+  "bytes": 362000,
+  "sha256": "14e754e376a00c0890ba2859f4ba7238a2bafea050e66c531a05837269a9be1b",
+  "paragens": 1340,
+  "viagens": 1052,
+  "viagens_por_fonte": {
+   "ts-pl-pks-jarosaw": 1052
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-pks-jarosaw",
+    "nome": "PKS-Jarosław",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-pks-rzeszow": {
+  "ficheiro": "pl-pks-rzeszow.rpk.gz",
+  "zona": [
+   49.79743,
+   21.695443,
+   50.355154000000006,
+   22.656579999999998
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 260967,
+  "sha256": "50ceb3ca511cec3b5d25da39495d6361de361d5409320a46d0fabbf47049e82a",
+  "paragens": 1864,
+  "viagens": 3683,
+  "viagens_por_fonte": {
+   "ts-pl-pks-rzeszow": 3683
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-pks-rzeszow",
+    "nome": "PKS-Rzeszów",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "pl-polish-trains": {
+  "ficheiro": "pl-polish-trains.rpk.gz",
+  "zona": [
+   46.46640998124,
+   11.55836291534,
+   54.886045605270006,
+   36.20336220218
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 6737356,
+  "sha256": "1e4083ef336cda649f8289325ef10346e55eec817b14ae23814711a72fbf9a8d",
+  "paragens": 6083,
+  "viagens": 18130,
+  "viagens_por_fonte": {
+   "ts-pl-polish-trains": 18130
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-polish-trains",
+    "nome": "Polish-Trains",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "pl-powiat-olecki": {
+  "ficheiro": "pl-powiat-olecki.rpk.gz",
+  "zona": [
+   53.90069798299999,
+   22.158710838,
+   54.207100042,
+   22.698736367
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 83481,
+  "sha256": "7353b94530a4fb19c4c0d8739ef4a972561fa3ebcbaea2187340ec7ad947f9bf",
+  "paragens": 512,
+  "viagens": 2369,
+  "viagens_por_fonte": {
+   "ts-pl-powiat-olecki": 2369
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-powiat-olecki",
+    "nome": "Powiat-Olecki",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-radomsko": {
+  "ficheiro": "pl-radomsko.rpk.gz",
+  "zona": [
+   51.019819999999996,
+   19.34906,
+   51.209,
+   19.557214
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 35506,
+  "sha256": "4cd99423d0b54ecf7f88d8dd74879d2266776d1fa8a8ce787cd4c01b98abdf0d",
+  "paragens": 338,
+  "viagens": 449,
+  "viagens_por_fonte": {
+   "ts-pl-radomsko": 449
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-radomsko",
+    "nome": "Radomsko",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-siedlce": {
+  "ficheiro": "pl-siedlce.rpk.gz",
+  "zona": [
+   52.06811999999999,
+   22.13315,
+   52.25912,
+   22.57244
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 89528,
+  "sha256": "7feadd31fcb44480d5b6d9fb4ed2625175d7ef73b4154266ed06dbf325aabda4",
+  "paragens": 774,
+  "viagens": 2380,
+  "viagens_por_fonte": {
+   "ts-pl-siedlce": 2380
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-siedlce",
+    "nome": "Siedlce",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-turosn-koscielna": {
+  "ficheiro": "pl-turosn-koscielna.rpk.gz",
+  "zona": [
+   52.99629702550709,
+   22.968288909,
+   53.131488891000004,
+   23.147622
+  ],
+  "de": 20261229,
+  "ate": 20270104,
+  "fuso": "Europe/Warsaw",
+  "bytes": 5440,
+  "sha256": "bd8e3f8a5c7eb96528ccd97a038864ddb4b758f8c320347d4becf018538af7c3",
+  "paragens": 60,
+  "viagens": 76,
+  "viagens_por_fonte": {
+   "ts-pl-turosn-koscielna": 76
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-turosn-koscielna",
+    "nome": "Turośń-Kościelna",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-wieliszew": {
+  "ficheiro": "pl-wieliszew.rpk.gz",
+  "zona": [
+   52.410641,
+   20.76726,
+   52.48302,
+   20.99733027857999
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 12838,
+  "sha256": "543b67081d84e40aa6b47f75ec9955dac76b10257a1a5ab91eb5801d2d1e1898",
+  "paragens": 146,
+  "viagens": 430,
+  "viagens_por_fonte": {
+   "ts-pl-wieliszew": 430
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-wieliszew",
+    "nome": "Wieliszew",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-zakopane": {
+  "ficheiro": "pl-zakopane.rpk.gz",
+  "zona": [
+   49.270148,
+   19.90585,
+   49.322617,
+   20.015501999999998
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 18608,
+  "sha256": "20a49e7dfa8f187cdcdcb073f8e984898fcd6aa474b22a7415ea5a838ee99f68",
+  "paragens": 121,
+  "viagens": 219,
+  "viagens_por_fonte": {
+   "ts-pl-zakopane": 219
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-zakopane",
+    "nome": "Zakopane",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "se-halland-county": {
+  "ficheiro": "se-halland-county.rpk.gz",
+  "zona": [
+   56.156529,
+   11.00776,
+   59.394292,
+   16.643816
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 4641062,
+  "sha256": "0cf2c2fee1839eab9c99fee2fd338ffe954ca411e2159aaf46508ce1c2b7bdd4",
+  "paragens": 20152,
+  "viagens": 82837,
+  "viagens_por_fonte": {
+   "mdb-3241": 7330,
+   "mdb-3248": 75507
+  },
+  "fontes": [
+   {
+    "id": "mdb-3241",
+    "nome": "GTFS Regional JLT",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3248",
+    "nome": "GTFS Regional Västtrafik",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se-stockholm-county": {
+  "ficheiro": "se-stockholm-county.rpk.gz",
+  "zona": [
+   58.74385,
+   16.928996,
+   60.679478,
+   19.172317
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 4114953,
+  "sha256": "bf90698e60d86936e68773357a4b7c2fcb28fadfced9d29dcf1c3c681696427a",
+  "paragens": 11646,
+  "viagens": 76494,
+  "viagens_por_fonte": {
+   "mdb-3237": 76427,
+   "mdb-3275": 9,
+   "mdb-3278": 32,
+   "mdb-3283": 26
+  },
+  "fontes": [
+   {
+    "id": "mdb-3237",
+    "nome": "GTFS Regional SL",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3275",
+    "nome": "GTFS Regional Sjöstadstrafiken (Stockholm Stad)",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3278",
+    "nome": "GTFS Regional Stavsnäs båttaxi",
+    "licenca": "CC0-1.0"
+   },
+   {
+    "id": "mdb-3283",
+    "nome": "GTFS Regional Trosabussen",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "de-baden-wurttemberg": {
+  "ficheiro": "de-baden-wurttemberg.rpk.gz",
+  "zona": [
+   47.6530827,
+   8.4010355,
+   49.445615,
+   11.5596019
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Berlin",
+  "bytes": 640563,
+  "sha256": "66fbec616e71481f942e2c5d8fc51b4b5c187c7a57d08d6792f9f67854dda5ab",
+  "paragens": 3207,
+  "viagens": 7083,
+  "viagens_por_fonte": {
+   "mdb-772": 7083
+  },
+  "fontes": [
+   {
+    "id": "mdb-772",
+    "nome": "OVA-Aalen, OVA-Bopfingen, Beck+Schubert",
+    "licenca": "DL-DE-BY-2.0"
+   }
+  ]
+ },
+ "es-autonomous-community-of-the-basque-country": {
+  "ficheiro": "es-autonomous-community-of-the-basque-country.rpk.gz",
+  "zona": [
+   42.837364,
+   -3.0750635,
+   43.4238868,
+   -1.7596544765791238
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Madrid",
+  "bytes": 2413115,
+  "sha256": "98eb2a390b9e3bd55655768a83f25c31c1bb7ce30b13b5b731699a3b2d8e7502",
+  "paragens": 3573,
+  "viagens": 72842,
+  "viagens_por_fonte": {
+   "mdb-2680": 304,
+   "mdb-2681": 18623,
+   "mdb-2682": 26135,
+   "mdb-2715": 9474,
+   "mdb-2718": 189,
+   "mdb-2724": 1012,
+   "mdb-2725": 31,
+   "mdb-2726": 833,
+   "mdb-2728": 188,
+   "mdb-2731": 4667,
+   "mdb-2732": 1228,
+   "mdb-2733": 103,
+   "mdb-2734": 43,
+   "mdb-2735": 47,
+   "mdb-2736": 659,
+   "mdb-2737": 57,
+   "mdb-2756": 1649,
+   "mdb-2757": 2527,
+   "mdb-2758": 47,
+   "mdb-2759": 293,
+   "mdb-2760": 44,
+   "mdb-2776": 4318,
+   "mdb-2788": 130,
+   "mdb-2791": 163,
+   "mdb-2793": 48,
+   "mdb-2799": 30
+  },
+  "fontes": [
+   {
+    "id": "mdb-2680",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2681",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2682",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2715",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2718",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2724",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2725",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2726",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2728",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2731",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2732",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2733",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2734",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2735",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2736",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2737",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2756",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2757",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2758",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2759",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2760",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2776",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2788",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2791",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2793",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   },
+   {
+    "id": "mdb-2799",
+    "nome": "Raw data from the Spanish National Access Point, powered by MIMTRANS (https://www.transportes.gob.es)",
+    "licenca": "LDA-MITRAMS"
+   }
+  ]
+ },
+ "gb-bods-north-west": {
+  "ficheiro": "gb-bods-north-west.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 11537342,
+  "sha256": "7b471bbe0f7b850fefd23f3e9b4a97a98d5f27cac12f5aa5f64044efe786a20b",
+  "paragens": 36719,
+  "viagens": 208754,
+  "viagens_por_fonte": {
+   "ts-gb-bods-north-west": 208754
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-north-west",
+    "nome": "BODS North West",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "gb-bods-west-midlands": {
+  "ficheiro": "gb-bods-west-midlands.rpk.gz",
+  "zona": [
+   49.8,
+   -8.7,
+   60.9,
+   2.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 10040670,
+  "sha256": "f5becfc8cbc74ea081d39ae35ed63bed3457f89c8a32b79eb083c8a76c258e4e",
+  "paragens": 30444,
+  "viagens": 299359,
+  "viagens_por_fonte": {
+   "ts-gb-bods-west-midlands": 299359
+  },
+  "fontes": [
+   {
+    "id": "ts-gb-bods-west-midlands",
+    "nome": "BODS West Midlands",
+    "licenca": "OGL-3.0"
+   }
+  ]
+ },
+ "ie": {
+  "ficheiro": "ie.rpk.gz",
+  "zona": [
+   51.45159,
+   -10.46157,
+   55.37705,
+   -5.936268
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/London",
+  "bytes": 9783813,
+  "sha256": "eff03466c0645c7bbdb7d5846163642d55dd780b4630848f6c572699bdc27676",
+  "paragens": 14176,
+  "viagens": 246985,
+  "viagens_por_fonte": {
+   "mdb-2364": 246985
+  },
+  "fontes": [
+   {
+    "id": "mdb-2364",
+    "nome": "Transport for Ireland (TFI) / National Transport Authority",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "it-tuscany": {
+  "ficheiro": "it-tuscany.rpk.gz",
+  "zona": [
+   42.2,
+   9.6,
+   44.5,
+   12.2
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Rome",
+  "bytes": 9247849,
+  "sha256": "00ce4ca0321527edc252377e706c6f2cef98364d452948ddb7411e5e960b1260",
+  "paragens": 34027,
+  "viagens": 230261,
+  "viagens_por_fonte": {
+   "it-toscana-autolinee-toscane": 224325,
+   "it-toscana-gest": 5754,
+   "it-toscana-tft": 62,
+   "it-toscana-toremar": 120
+  },
+  "fontes": [
+   {
+    "id": "it-toscana-autolinee-toscane",
+    "nome": "Autolinee Toscane (consolidado)",
+    "licenca": "CC-BY"
+   },
+   {
+    "id": "it-toscana-gest",
+    "nome": "GEST Firenze (tram)",
+    "licenca": "CC-BY"
+   },
+   {
+    "id": "it-toscana-tft",
+    "nome": "Trasporto Ferroviario Toscano (TFT)",
+    "licenca": "CC-BY"
+   },
+   {
+    "id": "it-toscana-toremar",
+    "nome": "Toremar (ferries Toscana)",
+    "licenca": "CC-BY"
+   }
+  ]
+ },
+ "pl-augustow": {
+  "ficheiro": "pl-augustow.rpk.gz",
+  "zona": [
+   53.831799999999994,
+   22.917650000000002,
+   53.862120000000004,
+   23.0426
+  ],
+  "de": 20261229,
+  "ate": 20270108,
+  "fuso": "Europe/Warsaw",
+  "bytes": 7549,
+  "sha256": "6be3e2390e47ee1987a466a43fe92cf75ccae9c08fceb46e5de2c911bc269653",
+  "paragens": 66,
+  "viagens": 144,
+  "viagens_por_fonte": {
+   "ts-pl-augustow": 144
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-augustow",
+    "nome": "Augustów",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-bydgoszcz": {
+  "ficheiro": "pl-bydgoszcz.rpk.gz",
+  "zona": [
+   52.951124547,
+   17.795337646,
+   53.323864154000006,
+   18.331743
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 497822,
+  "sha256": "b70e873a715ac5e5578e15fd1cad82d2cdcc2d8c23764e868ed1a6c845118376",
+  "paragens": 1193,
+  "viagens": 19079,
+  "viagens_por_fonte": {
+   "ts-pl-bydgoszcz": 19079
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-bydgoszcz",
+    "nome": "Bydgoszcz",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-czestochowa": {
+  "ficheiro": "pl-czestochowa.rpk.gz",
+  "zona": [
+   50.733473999999994,
+   18.961743000000002,
+   50.882878000000005,
+   19.289487
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 242989,
+  "sha256": "d7707f77e9f25761c7160274639d62137c76e83b6b3cf15b7106474335a7256f",
+  "paragens": 900,
+  "viagens": 5231,
+  "viagens_por_fonte": {
+   "ts-pl-czestochowa": 5231
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-czestochowa",
+    "nome": "Częstochowa",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-halinow": {
+  "ficheiro": "pl-halinow.rpk.gz",
+  "zona": [
+   52.19472785,
+   21.293621877,
+   52.274622257000004,
+   21.415790541
+  ],
+  "de": 20261229,
+  "ate": 20270108,
+  "fuso": "Europe/Warsaw",
+  "bytes": 13844,
+  "sha256": "6a21793d7fc48eddc53178a1b8f508e24960c68c974b7ed000ba7df6581e95d0",
+  "paragens": 151,
+  "viagens": 525,
+  "viagens_por_fonte": {
+   "ts-pl-halinow": 525
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-halinow",
+    "nome": "Halinów",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-kla-kalisz": {
+  "ficheiro": "pl-kla-kalisz.rpk.gz",
+  "zona": [
+   51.698899999999995,
+   17.9772563,
+   51.78716064,
+   18.214878979999998
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 95863,
+  "sha256": "5a5f30cdd61d4579057caa6e1735952899eb94d6a9238518a0b87027f3d42451",
+  "paragens": 386,
+  "viagens": 3070,
+  "viagens_por_fonte": {
+   "ts-pl-kla-kalisz": 3070
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-kla-kalisz",
+    "nome": "KLA-Kalisz",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-komunikacja-beskidzka": {
+  "ficheiro": "pl-komunikacja-beskidzka.rpk.gz",
+  "zona": [
+   49.664899999999996,
+   18.81141,
+   50.04482,
+   19.35383
+  ],
+  "de": 20261229,
+  "ate": 20270108,
+  "fuso": "Europe/Warsaw",
+  "bytes": 79547,
+  "sha256": "c1101aeb94d795c1ac2e00724b272b959227964e6b0bf2bcaa110fc6944fc639",
+  "paragens": 930,
+  "viagens": 1255,
+  "viagens_por_fonte": {
+   "ts-pl-komunikacja-beskidzka": 1255
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-komunikacja-beskidzka",
+    "nome": "Komunikacja-Beskidzka",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-kutno": {
+  "ficheiro": "pl-kutno.rpk.gz",
+  "zona": [
+   52.196524999999994,
+   19.2982,
+   52.262814000000006,
+   19.44388
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 37326,
+  "sha256": "421000d6dc4d8bfd2332e8463c6d0958cc1a69ce8435274a495788e3afa249d6",
+  "paragens": 225,
+  "viagens": 665,
+  "viagens_por_fonte": {
+   "ts-pl-kutno": 665
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-kutno",
+    "nome": "Kutno",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-nowy-dwor-mazowiecki": {
+  "ficheiro": "pl-nowy-dwor-mazowiecki.rpk.gz",
+  "zona": [
+   52.414025826,
+   20.666321843010767,
+   52.45180937000001,
+   20.763557303
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 17508,
+  "sha256": "792b0958fcf24f309b7eca25ae86f5a7f2894677c8ebaef97099ecc103346eda",
+  "paragens": 85,
+  "viagens": 704,
+  "viagens_por_fonte": {
+   "ts-pl-nowy-dwor-mazowiecki": 704
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-nowy-dwor-mazowiecki",
+    "nome": "Nowy-Dwór-Mazowiecki",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-oswiecim": {
+  "ficheiro": "pl-oswiecim.rpk.gz",
+  "zona": [
+   49.939949999999996,
+   19.078525,
+   50.109190000000005,
+   19.338867999999998
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 71374,
+  "sha256": "43c2a6ba8ce6727a65fd742bc1d419823926a3380425b234bee5f44adba9f301",
+  "paragens": 424,
+  "viagens": 1120,
+  "viagens_por_fonte": {
+   "ts-pl-oswiecim": 1120
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-oswiecim",
+    "nome": "Oświęcim",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-pleszew": {
+  "ficheiro": "pl-pleszew.rpk.gz",
+  "zona": [
+   51.790338043,
+   17.534813868427708,
+   51.96398819975664,
+   17.961830667
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 34380,
+  "sha256": "fd4900b36122079be54c3eb23b615beddac6137c570cc1bc7f6fc2e82af5d4b9",
+  "paragens": 411,
+  "viagens": 817,
+  "viagens_por_fonte": {
+   "ts-pl-pleszew": 817
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-pleszew",
+    "nome": "Pleszew",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-polsca-baltic-ferries": {
+  "ficheiro": "pl-polsca-baltic-ferries.rpk.gz",
+  "zona": [
+   48.9,
+   14.0,
+   55.1,
+   24.2
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 3750,
+  "sha256": "dc0bee8c6dd49f961612eb96918791ffc957618b38f153613e3733e9083a985d",
+  "paragens": 6,
+  "viagens": 297,
+  "viagens_por_fonte": {
+   "ts-pl-polsca-baltic-ferries": 297
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-polsca-baltic-ferries",
+    "nome": "POLSCA-Baltic-Ferries",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "pl-powiat-swiecki": {
+  "ficheiro": "pl-powiat-swiecki.rpk.gz",
+  "zona": [
+   53.25767999999999,
+   18.07311,
+   53.652930000000005,
+   18.73019
+  ],
+  "de": 20261229,
+  "ate": 20270108,
+  "fuso": "Europe/Warsaw",
+  "bytes": 20985,
+  "sha256": "e0e89351327fde426ae298c7e6af0c9f9d291c1b15ec0fe227f303dbadda75ac",
+  "paragens": 489,
+  "viagens": 151,
+  "viagens_por_fonte": {
+   "ts-pl-powiat-swiecki": 151
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-powiat-swiecki",
+    "nome": "Powiat-Świecki",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-radzymin": {
+  "ficheiro": "pl-radzymin.rpk.gz",
+  "zona": [
+   52.291633833999995,
+   21.05114842,
+   52.50948604279429,
+   21.266325005851083
+  ],
+  "de": 20261229,
+  "ate": 20270109,
+  "fuso": "Europe/Warsaw",
+  "bytes": 41536,
+  "sha256": "2e4b5cd38cc73fa5143e06a5a9cc05fe75f20e3161f844e7654950f370f05d24",
+  "paragens": 220,
+  "viagens": 1909,
+  "viagens_por_fonte": {
+   "ts-pl-radzymin": 1909
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-radzymin",
+    "nome": "Radzymin",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-skarzysko-kamienna": {
+  "ficheiro": "pl-skarzysko-kamienna.rpk.gz",
+  "zona": [
+   51.083335,
+   20.805481,
+   51.152909,
+   20.938353
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 33143,
+  "sha256": "58f07713e649fc407455097698565a9ad706472923fd9c29a2db6d15bf46c88b",
+  "paragens": 254,
+  "viagens": 538,
+  "viagens_por_fonte": {
+   "ts-pl-skarzysko-kamienna": 538
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-skarzysko-kamienna",
+    "nome": "Skarżysko-Kamienna",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-sulejowek": {
+  "ficheiro": "pl-sulejowek.rpk.gz",
+  "zona": [
+   52.2032579,
+   21.25717809,
+   52.25736537,
+   21.31843447
+  ],
+  "de": 20261229,
+  "ate": 20270111,
+  "fuso": "Europe/Warsaw",
+  "bytes": 11766,
+  "sha256": "9a289d19def5f3cc31943b1bdeec82cbfc7869acd6866d5e7a18218b10bab2ff",
+  "paragens": 81,
+  "viagens": 624,
+  "viagens_por_fonte": {
+   "ts-pl-sulejowek": 624
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-sulejowek",
+    "nome": "Sulejówek",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "pl-tarnow": {
+  "ficheiro": "pl-tarnow.rpk.gz",
+  "zona": [
+   49.986839999999994,
+   20.91151,
+   50.060480000000005,
+   21.04167
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 80534,
+  "sha256": "e5440c64592cd36445009d9813660a1c93f5cc5741617b83663ef0e8ff319294",
+  "paragens": 366,
+  "viagens": 1685,
+  "viagens_por_fonte": {
+   "ts-pl-tarnow": 1685
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-tarnow",
+    "nome": "Tarnów",
+    "licenca": "MIT"
+   }
+  ]
+ },
+ "pl-wocawek": {
+  "ficheiro": "pl-wocawek.rpk.gz",
+  "zona": [
+   52.55722578920739,
+   18.9550068812275,
+   52.7412173349787,
+   19.2037709219551
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Warsaw",
+  "bytes": 112479,
+  "sha256": "95dcdc64e654fd139e25d3885692f2e6094c9a361d4b27d4d53d54e050056c11",
+  "paragens": 304,
+  "viagens": 3426,
+  "viagens_por_fonte": {
+   "ts-pl-wocawek": 3426
+  },
+  "fontes": [
+   {
+    "id": "ts-pl-wocawek",
+    "nome": "Włocławek",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se": {
+  "ficheiro": "se.rpk.gz",
+  "zona": [
+   55.3,
+   10.9,
+   69.1,
+   24.3
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 11154781,
+  "sha256": "4aeb677f9b8865a47b99df3b35a039d3e3ce75fd181d122132575f17635e5b9a",
+  "paragens": 48908,
+  "viagens": 356706,
+  "viagens_por_fonte": {
+   "mdb-2661": 356706
+  },
+  "fontes": [
+   {
+    "id": "mdb-2661",
+    "nome": "GTFS Sverige 2",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se-jamtland-county": {
+  "ficheiro": "se-jamtland-county.rpk.gz",
+  "zona": [
+   61.7247,
+   14.63687,
+   64.11616,
+   19.1676
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 552221,
+  "sha256": "27a97a6410e56cf563e9c29612b1b7512a063040f3e22d57d991e7629ef622ab",
+  "paragens": 3711,
+  "viagens": 4035,
+  "viagens_por_fonte": {
+   "mdb-3254": 4035
+  },
+  "fontes": [
+   {
+    "id": "mdb-3254",
+    "nome": "GTFS Regional Din Tur - Västernorrland",
+    "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "se-uppsala-county": {
+  "ficheiro": "se-uppsala-county.rpk.gz",
+  "zona": [
+   58.898416,
+   16.552368,
+   60.686094,
+   18.698849
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Stockholm",
+  "bytes": 1126475,
+  "sha256": "2aa0f27769c159930dad84fda354dcc2dd2403b9ad23145829fee3863961ab81",
+  "paragens": 6550,
+  "viagens": 13232,
+  "viagens_por_fonte": {
+   "mdb-3238": 13232
+  },
+  "fontes": [
+   {
+    "id": "mdb-3238",
+    "nome": "GTFS Regional UL",
+    "licenca": "CC0-1.0"
    }
   ]
  }
