@@ -19,7 +19,7 @@
     "id": "ts-gb-bods-east-anglia",
     "nome": "BODS East Anglia",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-east-anglia",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_anglia/",
     "zona": [
@@ -34,7 +34,7 @@
     "id": "ts-gb-bods-east-midlands",
     "nome": "BODS East Midlands",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-east-midlands",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/east_midlands/",
     "zona": [
@@ -49,7 +49,7 @@
     "id": "ts-gb-bods-london",
     "nome": "BODS London",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-london",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/london/",
     "zona": [
@@ -64,7 +64,7 @@
     "id": "ts-gb-bods-north-east",
     "nome": "BODS North East",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-north-east",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/north_east/",
     "zona": [
@@ -79,7 +79,7 @@
     "id": "ts-gb-bods-north-west",
     "nome": "BODS North West",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-north-west",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/north_west/",
     "zona": [
@@ -94,7 +94,7 @@
     "id": "ts-gb-bods-scotland",
     "nome": "BODS Scotland",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-scotland",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/scotland/",
     "zona": [
@@ -109,7 +109,7 @@
     "id": "ts-gb-bods-south-east",
     "nome": "BODS South East",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-south-east",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/south_east/",
     "zona": [
@@ -124,7 +124,7 @@
     "id": "ts-gb-bods-south-west",
     "nome": "BODS South West",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-south-west",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/south_west/",
     "zona": [
@@ -139,7 +139,7 @@
     "id": "ts-gb-bods-wales",
     "nome": "BODS Wales",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-wales",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/wales/",
     "zona": [
@@ -154,7 +154,7 @@
     "id": "ts-gb-bods-west-midlands",
     "nome": "BODS West Midlands",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-west-midlands",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/west_midlands/",
     "zona": [
@@ -169,7 +169,7 @@
     "id": "ts-gb-bods-yorkshire",
     "nome": "BODS Yorkshire",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-yorkshire",
     "licenca": "OGL-3.0",
     "url": "https://data.bus-data.dft.gov.uk/timetable/download/gtfs-file/yorkshire/",
     "zona": [
@@ -184,7 +184,7 @@
     "id": "ts-gb-northern-ireland",
     "nome": "Northern Ireland (NTA/Translink)",
     "pais": "gb",
-    "pack": "gb",
+    "pack": "gb-bods-northern-ireland",
     "licenca": "CC-BY-4.0",
     "url": "https://www.transportforireland.ie/transitData/Data/GTFS_NI.zip",
     "zona": [

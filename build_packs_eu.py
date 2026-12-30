@@ -28,6 +28,11 @@ O índice `packs/index.json` é actualizado preservando as entradas existentes
 fonte encolha fica com o pacote anterior; os outros continuam. Numa build
 completa, entradas antigas da Europa cujas fontes já não estão em nenhum grupo
 são removidas do índice.
+
+Para dividir a build em máquinas paralelas: `--parte K/N --manifesto parte-K.json`
+constrói só a fatia K (índices k-1, k-1+N, …) e grava os ficheiros/entradas
+produzidos; `--fundir PASTA --partes N` junta os manifestos e os pacotes das N
+partes no índice, fazendo a limpeza completa das entradas antigas.
 """
 import argparse, collections, csv, datetime, gzip, hashlib, io, json, math, os, re, shutil
 import sys, time, unicodedata, urllib.error, urllib.parse, urllib.request, zipfile
@@ -47,6 +52,7 @@ _OBTIDOS_AGORA = set()   # zips já descarregados nesta execução (evita 2.º G
 FONTES_CURADAS = os.path.join(AQUI, 'fontes_nacionais.json')
 MARGEM_PAIS_GRAUS = 0.6
 MARGEM_ZONA_GRAUS = 1e-5   # inclui as paragens no limite apesar do f32 do pack
+TIMEOUT_FEED = 30          # segundos sem resposta num URL de feed antes de tentar o seguinte
 IDS_EXCLUIDOS = {
     'mdb-1172',                          # VMT Turíngia (CC-BY-ND)
     'mdb-2687', 'mdb-2695', 'mdb-2696', 'mdb-2705',  # GTT Turim (não comercial)
@@ -687,7 +693,7 @@ def obter_feed(feed, cache=CACHE, zips=None):
         for tentativa in range(2):
             try:
                 req = urllib.request.Request(url, headers=headers)
-                with urllib.request.urlopen(req, timeout=90) as r:
+                with urllib.request.urlopen(req, timeout=TIMEOUT_FEED) as r:
                     tmp = destino + '.tmp'
                     with open(tmp, 'wb') as f:
                         shutil.copyfileobj(r, f)
@@ -814,6 +820,99 @@ def imprimir_relatorio(rel, grupos):
             print(f"  {g['id']} diz {g['pais']} {g['nome'][:60]}")
 
 
+def _entrada_eu(ent):
+    """Entrada do índice gerada a partir de feeds da Europa (MDB/Transitous)."""
+    fontes = (ent or {}).get('fontes') or []
+    return bool(fontes) and all(
+        str(f.get('id', '')).startswith(('mdb-', 'tdg-', 'ts-')) for f in fontes)
+
+
+def partir_grupos(grupos, k, n):
+    """Fatia k (1..n) de uma lista de grupos: índices k-1, k-1+n, ..."""
+    if n < 1 or not 1 <= k <= n:
+        raise ValueError(f'parte inválida: {k}/{n}')
+    return [g for i, g in enumerate(grupos) if i % n == k - 1]
+
+
+def ler_manifestos(pasta):
+    """Lê os manifestos parte-*.json de uma pasta, ordenados."""
+    if not os.path.isdir(pasta):
+        raise SystemExit(f'pasta de partes inexistente: {pasta}')
+    nomes = sorted(n for n in os.listdir(pasta)
+                   if n.startswith('parte-') and n.endswith('.json'))
+    manifestos = []
+    for nome in nomes:
+        with open(os.path.join(pasta, nome), encoding='utf-8') as f:
+            m = json.load(f)
+        m['_nome'] = nome
+        manifestos.append(m)
+    return manifestos
+
+
+def fundir_partes(velho, manifestos, saida, origem, partes_esperadas=None):
+    """Funde manifestos de partes no índice/packs; devolve (novo, falhas, removidos)."""
+    if partes_esperadas is not None and len(manifestos) != partes_esperadas:
+        raise SystemExit(f'faltam manifestos: {len(manifestos)} de {partes_esperadas}')
+    if not manifestos:
+        raise SystemExit('sem manifestos para fundir')
+    ids_gerados, atualizados, ficheiros, falhas = set(), {}, [], []
+    for m in manifestos:
+        nome = m.get('_nome', '?')
+        if m.get('falhas'):
+            falhas.extend(m['falhas'])
+        for gid in m.get('grupos', []):
+            ids_gerados.add(gid)
+        for gid, ent in (m.get('atualizados') or {}).items():
+            if gid in atualizados:
+                raise SystemExit(f'grupo repetido em duas partes: {gid}')
+            atualizados[gid] = ent
+        for ficheiro in m.get('ficheiros', []):
+            ficheiros.append((nome, ficheiro))
+    for nome, ficheiro in ficheiros:
+        if not os.path.isfile(os.path.join(origem, ficheiro)):
+            raise SystemExit(f'falta ficheiro de {nome}: {ficheiro}')
+    novo = dict(velho or {})
+    removidos = []
+    for k in list(novo):
+        if k not in ids_gerados and _entrada_eu(novo[k]):
+            del novo[k]
+            removidos.append(k)
+    novo.update(atualizados)
+    os.makedirs(saida, exist_ok=True)
+    for nome, ficheiro in ficheiros:
+        tmp = os.path.join(saida, ficheiro) + '.tmp'
+        shutil.copyfile(os.path.join(origem, ficheiro), tmp)
+        os.replace(tmp, os.path.join(saida, ficheiro))
+    for k in removidos:
+        for suf in ('.rpk.gz', '.paragens.json'):
+            caminho = os.path.join(saida, k + suf)
+            if os.path.exists(caminho):
+                os.remove(caminho)
+    return novo, falhas, removidos
+
+
+def cmd_fundir(a):
+    manifestos = ler_manifestos(a.fundir)
+    indice = os.path.join(a.saida, 'index.json')
+    if os.path.exists(indice):
+        with open(indice, encoding='utf-8') as f:
+            velho = json.load(f)
+    else:
+        velho = {}
+    novo, falhas, removidos = fundir_partes(
+        velho, manifestos, a.saida, a.fundir, a.partes)
+    tmp = indice + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
+        json.dump(novo, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    os.replace(tmp, indice)
+    print(f"Fundidos {len(manifestos)} manifestos: {len(novo)} entradas no índice, "
+          f"{len(removidos)} antigas removidas" +
+          (', ' + ', '.join(removidos) if removidos else ''))
+    if falhas:
+        raise SystemExit('ficaram com o pacote anterior: ' + ', '.join(falhas))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('--catalogo', default=URL_CATALOGO, help='CSV do catálogo Mobility Database (caminho ou URL)')
@@ -823,9 +922,25 @@ def main(argv=None):
     ap.add_argument('--saida', default=os.path.join(AQUI, 'packs'))
     ap.add_argument('--dias', type=int, default=DIAS)
     ap.add_argument('--de', type=int)
+    ap.add_argument('--parte', help='só a fatia K/N dos grupos (ex.: 1/4), para construir em paralelo')
+    ap.add_argument('--manifesto', help='grava aqui o manifesto JSON da parte (para --fundir)')
+    ap.add_argument('--fundir', metavar='PASTA',
+                    help='funde manifestos parte-*.json (e os ficheiros que referem) de PASTA')
+    ap.add_argument('--partes', type=int,
+                    help='com --fundir: número de partes que têm de existir')
     ap.add_argument('--nacionais', action='store_true',
                     help='inclui agregados nacionais da allowlist e fontes curadas (NL/GB/CH/IE/SE/DE/PL/... )')
     a = ap.parse_args(argv)
+    if a.fundir:
+        return cmd_fundir(a)
+    parte = None
+    if a.parte:
+        m = re.fullmatch(r'(\d+)/(\d+)', a.parte.strip())
+        if not m:
+            ap.error('--parte tem de ser K/N (ex.: 1/4)')
+        parte = int(m.group(1)), int(m.group(2))
+        if not 1 <= parte[0] <= parte[1]:
+            ap.error('--parte tem de ser K/N com 1 <= K <= N')
     d0 = datetime.datetime.strptime(str(a.de), '%Y%m%d').date() if a.de else datetime.date.today() - datetime.timedelta(1)
     de, ate = (int((d0 + datetime.timedelta(n)).strftime('%Y%m%d')) for n in (0, a.dias))
     cache = CACHE
@@ -852,14 +967,12 @@ def main(argv=None):
         escolhidos = grupos
     if a.limite is not None:
         escolhidos = escolhidos[:max(0, a.limite)]
-    if not a.so and a.limite is None:
+    if parte:
+        escolhidos = partir_grupos(escolhidos, *parte)
+    if not a.so and a.limite is None and not parte:
         # Build completa: limpar entradas antigas da Europa que já não têm grupo
         # (ex.: packs BE/CH que só tinham feeds franceses mal rotulados no MDB).
         ids_gerados = {g['id'] for g in grupos}
-        def _entrada_eu(ent):
-            fontes = (ent or {}).get('fontes') or []
-            return bool(fontes) and all(
-                str(f.get('id', '')).startswith(('mdb-', 'tdg-', 'ts-')) for f in fontes)
         for k in list(novo):
             if k not in ids_gerados and _entrada_eu(novo[k]):
                 del novo[k]
@@ -867,11 +980,14 @@ def main(argv=None):
                     caminho = os.path.join(a.saida, k + suf)
                     if os.path.exists(caminho):
                         os.remove(caminho)
-    falhas = []
+    falhas, atualizados, ficheiros = [], {}, []
     for grupo in escolhidos:
         try:
-            novo[grupo['id']] = construir_grupo(
+            ent = construir_grupo(
                 grupo, de, ate, cache, a.saida, velho.get(grupo['id'], {}), a.zips)
+            novo[grupo['id']] = ent
+            atualizados[grupo['id']] = ent
+            ficheiros += [grupo['id'] + '.rpk.gz', grupo['id'] + '.paragens.json']
         except (SystemExit, Exception) as e:
             print(f"FALHOU {grupo['id']}: {type(e).__name__} {e}", file=sys.stderr)
             falhas.append(grupo['id'])
@@ -880,6 +996,20 @@ def main(argv=None):
         json.dump(novo, f, ensure_ascii=False, indent=1)
         f.write('\n')
     os.replace(tmp_indice, indice)
+    if a.manifesto:
+        manifesto = {
+            'parte': a.parte or '',
+            'grupos': [g['id'] for g in escolhidos],
+            'atualizados': atualizados,
+            'ficheiros': ficheiros,
+            'falhas': falhas,
+        }
+        pasta_m = os.path.dirname(os.path.abspath(a.manifesto))
+        os.makedirs(pasta_m, exist_ok=True)
+        tmp_m = a.manifesto + '.tmp'
+        with open(tmp_m, 'w', encoding='utf-8') as f:
+            json.dump(manifesto, f, ensure_ascii=False, separators=(',', ':'))
+        os.replace(tmp_m, a.manifesto)
     if falhas:
         raise SystemExit('ficaram com o pacote anterior: ' + ', '.join(falhas))
 

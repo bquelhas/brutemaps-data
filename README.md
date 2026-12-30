@@ -108,8 +108,10 @@ longitude do centro do bbox.
 os agregados da allowlist `NACIONAIS_MDB` (TFI `mdb-2364` → `ie` com CC-BY-4.0, Trafiklab
 `mdb-2661` → `se`, opentransportdata.swiss `mdb-3619` → `ch`, NVBW `mdb-2393` → `de-nvbw`,
 DELFI `mdb-3215` → `de-delfi`) e as fontes curadas em `fontes_nacionais.json` (tabela pequena, sem
-chaves): OpenOV NL CC0 → `nl`, 11 BODS regionais + NI em `gb` (National Rail fica de fora enquanto a
-licença composta RDG/RSP/NRE estiver em revisão), opentransportdata.swiss 2027 + GTFS-Flex em `ch`,
+chaves): OpenOV NL CC0 → `nl`, 11 BODS regionais + NI em packs `gb-bods-<região>` (cada região BODS tem
+centenas de MB de GTFS e juntas num só `gb` excediam a memória do runner e os 100 MiB por ficheiro do
+git; National Rail fica de fora enquanto a licença composta RDG/RSP/NRE estiver em revisão),
+opentransportdata.swiss 2027 + GTFS-Flex em `ch`,
 os 9 recursos actuais do CKAN `rt-oraritb` da Toscana em `it-tuscany` (substituem os `tld-69xx` 404),
 Vitrasa Vigo ODC-BY-1.0 em `es-galicia` e **134 fontes estáticas da Polónia** do config Transitous
 (67 CC0-1.0, 58 MIT e 9 CC-BY-4.0; ficam de fora `ts-pl-manikar-stronie-slaskie` por ser CC-BY-NC-SA
@@ -145,7 +147,12 @@ python3 build_packs_eu.py --limite 1 --de 20260112 --dias 27 --saida packs
 python3 build_packs_eu.py --catalogo /tmp/opencode/gtfs/catalog.csv --zips /caminho/zips --saida packs
 ```
 
-Actualização automática semanal: `.github/workflows/packs-eu.yml` (terça-feira, com cache dos zips em `cache/packs-europa/`).
+Actualização automática semanal: `.github/workflows/packs-eu.yml` (terça-feira, com cache dos zips em `cache/packs-europa/`). O trabalho divide a lista de grupos em 6 partes (`--parte K/6 --manifesto parte-K.json`), cada uma em máquina própria, e a etapa `fundir` junta os manifestos e os pacotes (`--fundir`, com limpeza das entradas antigas da Europa) antes de fazer commit/push. As partes podem ser reprodutíveis offline:
+
+```sh
+python3 build_packs_eu.py --nacionais --parte 1/6 --manifesto parte-1.json
+python3 build_packs_eu.py --fundir partes --partes 6
+```
 
 Testes rápidos, sem rede: `python3 -m py_compile build_packs.py build_packs_eu.py test_build_packs_eu.py`
 e `python3 test_build_packs_eu.py -v`.

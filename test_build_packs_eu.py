@@ -277,7 +277,10 @@ class TestBuildPacksEu(unittest.TestCase):
         self.assertEqual(porid['ts-nl-openov']['pack'], 'nl')
         self.assertEqual(porid['ts-ch-opentransportdata-2027']['licenca'], 'OD-CH')
         self.assertEqual(porid['ts-ch-opentransportdata-2027']['pack'], 'ch')
-        self.assertEqual(sum(1 for f in curadas if f['pack'] == 'gb'), 12)
+        gb_bods = [f for f in curadas if f['pack'].startswith('gb-bods-')]
+        self.assertEqual(len(gb_bods), 12)
+        self.assertEqual(len({f['pack'] for f in gb_bods}), 12)
+        self.assertNotIn('gb', {f['pack'] for f in curadas})
         self.assertNotIn('ts-gb-national-rail', porid)
         self.assertTrue(all(f['licenca'] == 'OGL-3.0' for f in curadas
                             if f['id'].startswith('ts-gb-bods-')))
@@ -304,14 +307,17 @@ class TestBuildPacksEu(unittest.TestCase):
         feeds, rel = eu.selecionar_feeds([], nacionais=True)
         self.assertEqual({f['id'] for f in feeds}, set(porid))
         grupos = {g['id']: g for g in eu.agrupar(feeds)}
-        for esperado in ('nl', 'gb', 'ch', 'it-tuscany', 'es-galicia',
-                         'pl-rzeszow', 'pl-warszawa'):
+        for esperado in ('nl', 'ch', 'it-tuscany', 'es-galicia',
+                         'gb-bods-london', 'gb-bods-scotland',
+                         'gb-bods-northern-ireland', 'pl-rzeszow', 'pl-warszawa'):
             self.assertIn(esperado, grupos)
         self.assertNotIn('pl', grupos)
         grupos_pl = [g for g in grupos.values() if g['id'].startswith('pl-')]
         self.assertEqual(len(grupos_pl), 134)
         self.assertTrue(all(len(g['feeds']) == 1 for g in grupos_pl))
-        self.assertEqual(len(grupos['gb']['feeds']), 12)
+        grupos_gb = [g for g in grupos.values() if g['id'].startswith('gb-bods-')]
+        self.assertEqual(len(grupos_gb), 12)
+        self.assertTrue(all(len(g['feeds']) == 1 for g in grupos_gb))
         self.assertEqual(len(grupos['ch']['feeds']), 2)
 
     def test_fontes_curadas_zona_nula_usa_pais(self):
@@ -491,6 +497,142 @@ class TestBuildPacksEu(unittest.TestCase):
         self.assertEqual([g['id'] for g in grupos], ['pt-teste-1', 'pt-teste-2'])
         self.assertTrue(all(len(g['feeds']) <= eu.MAX_FEEDS_GRUPO for g in grupos))
         self.assertEqual(sum(len(g['feeds']) for g in grupos), 31)
+
+    def test_partir_grupos_cobre_todas_as_partes(self):
+        grupos = [{'id': f'g{i}'} for i in range(10)]
+        partes = [eu.partir_grupos(grupos, k, 4) for k in (1, 2, 3, 4)]
+        ids = [g['id'] for p in partes for g in p]
+        self.assertEqual(sorted(ids), sorted(g['id'] for g in grupos))
+        self.assertEqual(len(ids), len(set(ids)))
+        for k in (1, 2, 3, 4):
+            self.assertEqual(eu.partir_grupos(grupos, k, 4), grupos[k - 1::4])
+        with self.assertRaises(ValueError):
+            eu.partir_grupos(grupos, 0, 4)
+        with self.assertRaises(ValueError):
+            eu.partir_grupos(grupos, 5, 4)
+        with self.assertRaises(ValueError):
+            eu.partir_grupos(grupos, 1, 0)
+
+    def test_fundir_partes_preserva_pt_remove_antigos_e_copia(self):
+        with tempfile.TemporaryDirectory() as d:
+            saida = os.path.join(d, 'packs')
+            origem = os.path.join(d, 'partes')
+            os.makedirs(saida)
+            os.makedirs(origem)
+            antigo_porto = {'ficheiro': 'porto.rpk.gz',
+                            'fontes': [{'id': 'stcp', 'nome': 'STCP', 'licenca': 'CC0-1.0'}]}
+            antigo_ch = {'ficheiro': 'ch-basel-city.rpk.gz',
+                         'fontes': [{'id': 'mdb-1', 'nome': 'X', 'licenca': 'CC-BY-4.0'}]}
+            antigo_nl = {'ficheiro': 'nl.rpk.gz',
+                         'fontes': [{'id': 'ts-old', 'nome': 'Old', 'licenca': 'CC0-1.0'}]}
+            velho = {'porto': antigo_porto, 'ch-basel-city': antigo_ch, 'nl': antigo_nl}
+            for k in velho:
+                with open(os.path.join(saida, k + '.rpk.gz'), 'wb') as f:
+                    f.write(b'OLD' + k.encode())
+                with open(os.path.join(saida, k + '.paragens.json'), 'wb') as f:
+                    f.write(b'{}')
+            novo_nl = {'ficheiro': 'nl.rpk.gz',
+                       'fontes': [{'id': 'ts-nl-openov', 'nome': 'OpenOV', 'licenca': 'CC0-1.0'}]}
+            novo_gb = {'ficheiro': 'gb-bods-london.rpk.gz',
+                       'fontes': [{'id': 'ts-gb-bods-london', 'nome': 'BODS London', 'licenca': 'OGL-3.0'}]}
+            with open(os.path.join(origem, 'nl.rpk.gz'), 'wb') as f:
+                f.write(b'NEWNL')
+            with open(os.path.join(origem, 'nl.paragens.json'), 'wb') as f:
+                f.write(b'[1]')
+            with open(os.path.join(origem, 'gb-bods-london.rpk.gz'), 'wb') as f:
+                f.write(b'NEWGB')
+            with open(os.path.join(origem, 'gb-bods-london.paragens.json'), 'wb') as f:
+                f.write(b'[2]')
+            m1 = {'_nome': 'parte-1.json', 'grupos': ['nl'],
+                  'atualizados': {'nl': novo_nl},
+                  'ficheiros': ['nl.rpk.gz', 'nl.paragens.json'], 'falhas': []}
+            m2 = {'_nome': 'parte-2.json', 'grupos': ['gb-bods-london'],
+                  'atualizados': {'gb-bods-london': novo_gb},
+                  'ficheiros': ['gb-bods-london.rpk.gz', 'gb-bods-london.paragens.json'],
+                  'falhas': ['fr-occitanie-2']}
+            # faltam manifestos: não pode tocar no índice nem nos ficheiros
+            with self.assertRaises(SystemExit):
+                eu.fundir_partes(velho, [m1], saida, origem, partes_esperadas=2)
+            with open(os.path.join(saida, 'nl.rpk.gz'), 'rb') as f:
+                self.assertEqual(f.read(), b'OLDnl')
+            novo, falhas, removidos = eu.fundir_partes(
+                velho, [m1, m2], saida, origem, partes_esperadas=2)
+            self.assertEqual(falhas, ['fr-occitanie-2'])
+            self.assertEqual(removidos, ['ch-basel-city'])
+            self.assertEqual(novo['porto'], antigo_porto)
+            self.assertNotIn('ch-basel-city', novo)
+            self.assertEqual(novo['nl'], novo_nl)
+            self.assertEqual(novo['gb-bods-london'], novo_gb)
+            for suf in ('.rpk.gz', '.paragens.json'):
+                self.assertFalse(os.path.exists(os.path.join(saida, 'ch-basel-city' + suf)))
+                self.assertTrue(os.path.exists(os.path.join(saida, 'porto' + suf)))
+            with open(os.path.join(saida, 'nl.rpk.gz'), 'rb') as f:
+                self.assertEqual(f.read(), b'NEWNL')
+            with open(os.path.join(saida, 'gb-bods-london.rpk.gz'), 'rb') as f:
+                self.assertEqual(f.read(), b'NEWGB')
+            with open(os.path.join(saida, 'gb-bods-london.paragens.json'), 'rb') as f:
+                self.assertEqual(f.read(), b'[2]')
+            # ficheiro em falta aborta antes de escrever
+            m3 = {'_nome': 'parte-2.json', 'grupos': ['gb-bods-london'],
+                  'atualizados': {'gb-bods-london': novo_gb},
+                  'ficheiros': ['nao-existe.rpk.gz'], 'falhas': []}
+            with self.assertRaises(SystemExit):
+                eu.fundir_partes(novo, [m1, m3], saida, origem, partes_esperadas=2)
+
+    def test_cli_parte_manifesto_e_fundir(self):
+        with tempfile.TemporaryDirectory() as d:
+            zips = os.path.join(d, 'zips')
+            saida = os.path.join(d, 'packs')
+            origem = os.path.join(d, 'partes')
+            os.makedirs(zips)
+            os.makedirs(saida)
+            os.makedirs(origem)
+            criar_gtfs(os.path.join(zips, 'mdb-1.zip'))
+            criar_gtfs(os.path.join(zips, 'mdb-2.zip'), tz='Europe/Madrid')
+            campos = sorted(linha_catalogo().keys())
+            cat = os.path.join(d, 'catalog.csv')
+            with open(cat, 'w', newline='') as f:
+                w = csv.DictWriter(f, fieldnames=campos)
+                w.writeheader()
+                for fid, cc, sub in (('mdb-1', 'PT', 'Teste'),
+                                     ('mdb-2', 'ES', 'Teste')):
+                    w.writerow(linha_catalogo(
+                        id=fid, location_country_code=cc, location_subdivision_name=sub,
+                        location_bounding_box_minimum_latitude='40.0',
+                        location_bounding_box_maximum_latitude='40.1',
+                        location_bounding_box_minimum_longitude='-8.1',
+                        location_bounding_box_maximum_longitude='-8.0'))
+            args = ['--catalogo', cat, '--zips', zips, '--saida', saida, '--de', '20260110', '--dias', '3']
+            manifestos = []
+            for k in (1, 2):
+                m = os.path.join(origem, f'parte-{k}.json')
+                eu.main(args + ['--parte', f'{k}/2', '--manifesto', m])
+                with open(m) as f:
+                    man = json.load(f)
+                self.assertEqual(len(man['grupos']), 1)
+                self.assertEqual(list(man['atualizados']), man['grupos'])
+                self.assertEqual(man['falhas'], [])
+                # simula o artefacto: manifestos e ficheiros na mesma pasta
+                for ficheiro in man['ficheiros']:
+                    with open(os.path.join(saida, ficheiro), 'rb') as fi, \
+                            open(os.path.join(origem, ficheiro), 'wb') as fo:
+                        fo.write(fi.read())
+            # índice base antigo com entrada de outro país que não é gerada
+            with open(os.path.join(saida, 'index.json')) as f:
+                idx = json.load(f)
+            idx['fr-antigo'] = {'ficheiro': 'fr-antigo.rpk.gz',
+                                'fontes': [{'id': 'tdg-1', 'nome': 'X', 'licenca': 'Etalab-2.0'}]}
+            with open(os.path.join(saida, 'index.json'), 'w') as f:
+                json.dump(idx, f)
+            with open(os.path.join(saida, 'fr-antigo.rpk.gz'), 'wb') as f:
+                f.write(b'OLD')
+            eu.main(['--fundir', origem, '--partes', '2', '--saida', saida])
+            with open(os.path.join(saida, 'index.json')) as f:
+                final = json.load(f)
+            self.assertEqual(set(final), {'pt-teste', 'es-teste'})
+            self.assertFalse(os.path.exists(os.path.join(saida, 'fr-antigo.rpk.gz')))
+            self.assertTrue(os.path.exists(os.path.join(saida, 'pt-teste.rpk.gz')))
+            self.assertTrue(os.path.exists(os.path.join(saida, 'es-teste.rpk.gz')))
 
     def test_chaves_live_keys_generico(self):
         def fnv32(texto):

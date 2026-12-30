@@ -5,24 +5,61 @@ on:
 permissions: { contents: write, pages: write }
 concurrency: { group: packs-eu }
 jobs:
+  # 6 partes em paralelo: o catálogo inteiro (~233 grupos, incluindo os feeds
+  # regionais BODS do Reino Unido e o DELFI) não cabe numa só máquina em 5 h.
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [1, 2, 3, 4, 5, 6]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      # cache dos zips/ETag da Mobility Database entre semanas (máx. 10 GB do GitHub)
+      # cache dos zips/ETag de cada parte entre semanas (máx. 10 GB do GitHub)
       - uses: actions/cache@v4
         with:
           path: cache/packs-europa
-          key: packs-europa-${{ github.run_id }}
-          restore-keys: packs-europa-
+          key: packs-europa-${{ matrix.parte }}-${{ github.run_id }}
+          restore-keys: packs-europa-${{ matrix.parte }}-
       # cada região que falhe fica com o pacote anterior; as outras publicam-se
       - id: horarios
-        run: python3 build_packs_eu.py --nacionais
+        run: python3 build_packs_eu.py --nacionais --parte ${{ matrix.parte }}/6 --manifesto parte-${{ matrix.parte }}.json
         continue-on-error: true
-      - run: |
+      - name: Preparar artefacto da parte
+        if: always()
+        run: |
+          mkdir -p artefacto
+          if [ -f "parte-${{ matrix.parte }}.json" ]; then
+            cp "parte-${{ matrix.parte }}.json" artefacto/
+            python3 -c "import json,os,shutil; m=json.load(open('parte-${{ matrix.parte }}.json', encoding='utf-8')); [shutil.copyfile(os.path.join('packs', f), os.path.join('artefacto', f)) for f in m.get('ficheiros', [])]"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: packs-parte-${{ matrix.parte }}
+          path: artefacto
+          if-no-files-found: warn
+
+  fundir:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: packs-parte-*
+          path: partes
+          merge-multiple: true
+      - id: fundir
+        run: python3 build_packs_eu.py --fundir partes --partes 6
+        continue-on-error: true
+      - name: Guardar pacotes e índice
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add packs
@@ -37,5 +74,5 @@ jobs:
         run: |
           gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true
       - name: Avisar se alguma região ficou por atualizar
-        if: steps.horarios.outcome == 'failure'
+        if: steps.fundir.outcome == 'failure'
         run: exit 1
