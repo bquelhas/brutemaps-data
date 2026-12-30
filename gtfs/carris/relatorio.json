@@ -1,0 +1,571 @@
+{
+ "feed": "carris",
+ "label": "Carris - Companhia Carris de Ferro de Lisboa, S.A.",
+ "generated_utc": "2026-12-30T12:11:04Z",
+ "threshold_m": 150.0,
+ "build_id": "osm-d6a3725a",
+ "source": {
+  "url": "https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS",
+  "file": "carris-oficial.zip",
+  "bytes": 50239090,
+  "sha256": "0accae0201c56a389c29d4ebbac6c80f02daa1f9e8c513032acfec8a56b226d7",
+  "licence": "CC-BY-4.0",
+  "feed_version": "20261230",
+  "feed_start_date": "20261230",
+  "feed_end_date": "20270114"
+ },
+ "osm": {
+  "provider": "OSRM driving (router.project-osrm.org; fallback routing.openstreetmap.de)",
+  "snapshot": "gtfs/carris/fonte/osrm-carris.json.gz",
+  "patterns_cached": 11,
+  "patterns_fetched_this_run": 0,
+  "http_requests_this_run": 0,
+  "licence": "ODbL-1.0 © OpenStreetMap contributors",
+  "notes": "pedidos OSRM com pausa >=1 s e cache por sequência de coordenadas; geometria aproximada pelas estradas, não substitui shapes oficiais",
+  "snapshot_sha256": "2fd166ce4c4d7eba8d4587298524e6677baf351fab3c602fd7fa5edb390be520"
+ },
+ "output": {
+  "file": "carris.zip",
+  "bytes": 47404531,
+  "sha256": "c550dbdb18cb3e5f3150017a8577afde906337a6c4e5977f110e85938836e6c4"
+ },
+ "attribution": {
+  "source": "Carris - Companhia Carris de Ferro de Lisboa, S.A. — CC BY 4.0",
+  "osm": "© OpenStreetMap contributors — ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+  "files": [
+   "attributions.txt",
+   "feed_info.txt"
+  ]
+ },
+ "invariants": {
+  "unchanged_files_byte_identical": true,
+  "unchanged_files": [
+   "agency.txt",
+   "calendar.txt",
+   "calendar_dates.txt",
+   "routes.txt",
+   "stops.txt"
+  ],
+  "source_files": [
+   "agency.txt",
+   "calendar.txt",
+   "calendar_dates.txt",
+   "feed_info.txt",
+   "routes.txt",
+   "shapes.txt",
+   "stop_times.txt",
+   "stops.txt",
+   "trips.txt"
+  ],
+  "added_files": [
+   "attributions.txt"
+  ],
+  "official_shapes_untouched": true,
+  "official_shapes_preserved": true,
+  "official_shape_ids_before": 301,
+  "official_shape_ids_after": 301,
+  "new_shape_ids": [
+   "osm-1083b7a974e8",
+   "osm-1f0b6cb77e55",
+   "osm-46de2189ea4f",
+   "osm-5605cc953373",
+   "osm-647cc2240907",
+   "osm-7a2f0ff60737",
+   "osm-81c0e51d6fd9",
+   "osm-838a0d027f08",
+   "osm-9331ff412c2b",
+   "osm-9575038ddd9c",
+   "osm-da9e47784ad0"
+  ],
+  "official_trip_shapes_unchanged": true,
+  "trips_equal_except_new_shapes": true,
+  "stop_times_schedule_fields_identical": true,
+  "stop_times_rows_before": 2601374,
+  "stop_times_rows_after": 2601374,
+  "stop_times_shape_dist_changed_rows": 28418,
+  "stop_times_shape_dist_changed_trips": 28418,
+  "all_referenced_shapes_exist": true,
+  "trips_with_shape_after": 92657,
+  "trips_without_shape_after": 0,
+  "official_shape_trips_after": 89756,
+  "attribution_ok": true,
+  "stop_times_shape_dist_clamped_rows": 28418,
+  "stop_times_shape_dist_clamped_trips": 28418,
+  "trips_without_shape_before": 2901,
+  "official_good_shapes_not_worsened": true,
+  "new_shapes_stops_over_150": 0,
+  "all_official_shapes_valid": true,
+  "all_new_shapes_valid": true
+ },
+ "summary": {
+  "trips_total": 92657,
+  "trips_with_shape_before": 89756,
+  "trips_with_shape_after": 92657,
+  "coverage_before_pct": 96.87,
+  "coverage_after_pct": 100.0,
+  "missing_trips_before": 2901,
+  "missing_trips_after": 0,
+  "patterns_total": 11,
+  "patterns_reused_official_shape": 0,
+  "patterns_generated_osrm": 11,
+  "patterns_failed": 0,
+  "failed_patterns": [],
+  "unique_new_shapes": 11,
+  "new_shape_points_total": 6376,
+  "shapes_before": 301,
+  "shapes_after": 312,
+  "official_shapes_kept": 301,
+  "official_shapes_checked_before": 301,
+  "official_shapes_over_150_before": 0,
+  "official_shapes_max_stop_m_before": 25.2,
+  "official_shapes_checked_after": 301,
+  "official_shapes_over_150_after": 0,
+  "official_shapes_max_stop_m_after": 25.2,
+  "new_shapes_checked": 11,
+  "new_shapes_over_150": 0,
+  "new_shapes_max_stop_m": 53.1,
+  "new_stops_over_150": 0,
+  "stops_over_threshold_total": 0,
+  "all_shapes_checked": 312,
+  "all_shapes_over_150": 0,
+  "all_shapes_max_stop_m": 53.1,
+  "all_patterns_checked": 315,
+  "all_stops_checked": 8467,
+  "stop_times_shape_dist_clamped_rows": 28418,
+  "stop_times_shape_dist_clamped_trips": 28418,
+  "lines": {
+   "746": {
+    "route_short_name": "746",
+    "route_ids": [
+     "108_0"
+    ],
+    "trips_missing_before": 1082,
+    "trips_missing_after": 0,
+    "patterns": 2,
+    "patterns_generated": 2,
+    "patterns_reused": 0,
+    "patterns_failed": 0
+   },
+   "799": {
+    "route_short_name": "799",
+    "route_ids": [
+     "120_0"
+    ],
+    "trips_missing_before": 386,
+    "trips_missing_after": 0,
+    "patterns": 2,
+    "patterns_generated": 2,
+    "patterns_reused": 0,
+    "patterns_failed": 0
+   },
+   "758": {
+    "route_short_name": "758",
+    "route_ids": [
+     "150_4"
+    ],
+    "trips_missing_before": 10,
+    "trips_missing_after": 0,
+    "patterns": 2,
+    "patterns_generated": 2,
+    "patterns_reused": 0,
+    "patterns_failed": 0
+   },
+   "783": {
+    "route_short_name": "783",
+    "route_ids": [
+     "203_0",
+     "203_2"
+    ],
+    "trips_missing_before": 1149,
+    "trips_missing_after": 0,
+    "patterns": 4,
+    "patterns_generated": 4,
+    "patterns_reused": 0,
+    "patterns_failed": 0
+   },
+   "71B": {
+    "route_short_name": "71B",
+    "route_ids": [
+     "278_0"
+    ],
+    "trips_missing_before": 274,
+    "trips_missing_after": 0,
+    "patterns": 1,
+    "patterns_generated": 1,
+    "patterns_reused": 0,
+    "patterns_failed": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "route_id": "108_0",
+   "route_short_name": "746",
+   "route_long_name": "Marquês Pombal - Estação Damaia",
+   "trips": 540,
+   "trip_id_sample": "17242_20260606_108_0_11",
+   "stops": 25,
+   "status": "generated_osrm",
+   "shape_id": "osm-647cc2240907",
+   "provider": "osrm",
+   "osm_key": "6032809d611b6a3b",
+   "points": 626,
+   "length_km": 11.42,
+   "max_stop_m": 10.4,
+   "worst_stop_id": "11006",
+   "worst_stop_name": "Portas Benfica",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "108_0",
+   "route_short_name": "746",
+   "route_long_name": "Marquês Pombal - Estação Damaia",
+   "trips": 542,
+   "trip_id_sample": "17242_20260606_108_0_10",
+   "stops": 26,
+   "status": "generated_osrm",
+   "shape_id": "osm-9575038ddd9c",
+   "provider": "osrm",
+   "osm_key": "e6a54ba77013eb26",
+   "points": 654,
+   "length_km": 11.09,
+   "max_stop_m": 12.7,
+   "worst_stop_id": "11001",
+   "worst_stop_name": "Portas Benfica",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "120_0",
+   "route_short_name": "799",
+   "route_long_name": "Colégio Militar (Metro) - Alfragide Norte",
+   "trips": 193,
+   "trip_id_sample": "51139_20260606_120_0_11",
+   "stops": 24,
+   "status": "generated_osrm",
+   "shape_id": "osm-7a2f0ff60737",
+   "provider": "osrm",
+   "osm_key": "39ac199e7cf07469",
+   "points": 551,
+   "length_km": 9.17,
+   "max_stop_m": 53.1,
+   "worst_stop_id": "10819",
+   "worst_stop_name": "Colégio Militar (Metro)",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "120_0",
+   "route_short_name": "799",
+   "route_long_name": "Colégio Militar (Metro) - Alfragide Norte",
+   "trips": 193,
+   "trip_id_sample": "51139_20260606_120_0_10",
+   "stops": 24,
+   "status": "generated_osrm",
+   "shape_id": "osm-9331ff412c2b",
+   "provider": "osrm",
+   "osm_key": "9667f488ee8bc588",
+   "points": 485,
+   "length_km": 7.19,
+   "max_stop_m": 53.1,
+   "worst_stop_id": "10819",
+   "worst_stop_name": "Colégio Militar (Metro)",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "150_4",
+   "route_short_name": "758",
+   "route_long_name": "Tarujo - R. Campolide",
+   "trips": 3,
+   "trip_id_sample": "6891_20260606_150_4_2",
+   "stops": 8,
+   "status": "generated_osrm",
+   "shape_id": "osm-5605cc953373",
+   "provider": "osrm",
+   "osm_key": "a3b469a44689ff56",
+   "points": 275,
+   "length_km": 3.99,
+   "max_stop_m": 9.6,
+   "worst_stop_id": "6120",
+   "worst_stop_name": "Campolide (Av. Cons. Fernando Sousa)",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "150_4",
+   "route_short_name": "758",
+   "route_long_name": "Tarujo - R. Campolide",
+   "trips": 7,
+   "trip_id_sample": "6891_20260606_150_4_11",
+   "stops": 8,
+   "status": "generated_osrm",
+   "shape_id": "osm-81c0e51d6fd9",
+   "provider": "osrm",
+   "osm_key": "f65e1b613d9d6ba5",
+   "points": 158,
+   "length_km": 2.28,
+   "max_stop_m": 10.6,
+   "worst_stop_id": "8509",
+   "worst_stop_name": "Av. Cons. Fernando Sousa",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "203_0",
+   "route_short_name": "783",
+   "route_long_name": "Amoreiras - Prior Velho",
+   "trips": 298,
+   "trip_id_sample": "17364_20260606_203_0_10",
+   "stops": 31,
+   "status": "generated_osrm",
+   "shape_id": "osm-da9e47784ad0",
+   "provider": "osrm",
+   "osm_key": "78ed40eb535d9916",
+   "points": 774,
+   "length_km": 12.43,
+   "max_stop_m": 11.3,
+   "worst_stop_id": "16304",
+   "worst_stop_name": "Rot. Encarnação",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "203_0",
+   "route_short_name": "783",
+   "route_long_name": "Amoreiras - Prior Velho",
+   "trips": 287,
+   "trip_id_sample": "17364_20260606_203_0_11",
+   "stops": 31,
+   "status": "generated_osrm",
+   "shape_id": "osm-46de2189ea4f",
+   "provider": "osrm",
+   "osm_key": "3f87d6754fc72463",
+   "points": 801,
+   "length_km": 13.84,
+   "max_stop_m": 13.6,
+   "worst_stop_id": "7513",
+   "worst_stop_name": "Av. Brasil (Rot. Relógio)",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "203_2",
+   "route_short_name": "783",
+   "route_long_name": "RALIS - Picoas",
+   "trips": 282,
+   "trip_id_sample": "17365_20260606_203_2_11",
+   "stops": 29,
+   "status": "generated_osrm",
+   "shape_id": "osm-838a0d027f08",
+   "provider": "osrm",
+   "osm_key": "edb91f3cf47fd0a1",
+   "points": 775,
+   "length_km": 13.06,
+   "max_stop_m": 13.6,
+   "worst_stop_id": "7513",
+   "worst_stop_name": "Av. Brasil (Rot. Relógio)",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "203_2",
+   "route_short_name": "783",
+   "route_long_name": "RALIS - Picoas",
+   "trips": 282,
+   "trip_id_sample": "17365_20260606_203_2_10",
+   "stops": 28,
+   "status": "generated_osrm",
+   "shape_id": "osm-1083b7a974e8",
+   "provider": "osrm",
+   "osm_key": "9dcad0c62e4b8e80",
+   "points": 656,
+   "length_km": 10.82,
+   "max_stop_m": 11.3,
+   "worst_stop_id": "16304",
+   "worst_stop_name": "Rot. Encarnação",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  },
+  {
+   "route_id": "278_0",
+   "route_short_name": "71B",
+   "route_long_name": "Colégio Militar (Metro) / circulação B. Boavista - B. Sta. Cruz",
+   "trips": 274,
+   "trip_id_sample": "45252_20260606_278_0_10",
+   "stops": 30,
+   "status": "generated_osrm",
+   "shape_id": "osm-1f0b6cb77e55",
+   "provider": "osrm",
+   "osm_key": "97e9acc757ddba81",
+   "points": 621,
+   "length_km": 10.68,
+   "max_stop_m": 42.3,
+   "worst_stop_id": "10811",
+   "worst_stop_name": "Colégio Militar (Metro)",
+   "stops_over_150": 0,
+   "failed_reason": ""
+  }
+ ],
+ "internal_validation": {
+  "ok": true,
+  "geometria": {
+   "threshold_m": 150.0,
+   "patterns_checked": 315,
+   "stops_checked": 8467,
+   "max_m": 53.1,
+   "over_threshold": 0,
+   "worst": {
+    "shape_id": "osm-9331ff412c2b",
+    "pattern_stops": 24
+   }
+  },
+  "contagens": {
+   "agency": 1,
+   "routes": 178,
+   "trips": 92657,
+   "stops": 2352,
+   "stop_times": 2601374,
+   "calendar": 3,
+   "calendar_dates": 284,
+   "shapes": 312,
+   "shape_pts": 145136
+  }
+ },
+ "validation": {
+  "tool": "MobilityData GTFS Validator 9.0.1",
+  "country_code": "PT",
+  "source": {
+   "errors": 3704,
+   "warnings": 2730668,
+   "infos": 92862,
+   "by_code": {
+    "trip_distance_exceeds_shape_distance": {
+     "severity": "ERROR",
+     "total": 3704
+    },
+    "big_gap_in_service": {
+     "severity": "INFO",
+     "total": 6
+    },
+    "service_window_outside_feed_period": {
+     "severity": "INFO",
+     "total": 12
+    },
+    "too_many_consecutive_stop_times_with_same_time": {
+     "severity": "INFO",
+     "total": 187
+    },
+    "unsorted_stop_times": {
+     "severity": "INFO",
+     "total": 92657
+    },
+    "duplicate_route_name": {
+     "severity": "WARNING",
+     "total": 1
+    },
+    "duplicate_trips": {
+     "severity": "WARNING",
+     "total": 8
+    },
+    "equal_shape_distance_diff_coordinates_distance_below_threshold": {
+     "severity": "WARNING",
+     "total": 3878
+    },
+    "equal_shape_distance_same_coordinates": {
+     "severity": "WARNING",
+     "total": 8002
+    },
+    "feed_expiration_date30_days": {
+     "severity": "WARNING",
+     "total": 1
+    },
+    "missing_feed_contact_email_and_url": {
+     "severity": "WARNING",
+     "total": 1
+    },
+    "missing_recommended_field": {
+     "severity": "WARNING",
+     "total": 92657
+    },
+    "missing_timepoint_value": {
+     "severity": "WARNING",
+     "total": 2601374
+    },
+    "stop_too_far_from_shape_using_user_distance": {
+     "severity": "WARNING",
+     "total": 31
+    },
+    "stops_match_shape_out_of_order": {
+     "severity": "WARNING",
+     "total": 1
+    },
+    "trip_distance_exceeds_shape_distance_below_threshold": {
+     "severity": "WARNING",
+     "total": 24714
+    }
+   }
+  },
+  "derived": {
+   "errors": 0,
+   "warnings": 2705963,
+   "infos": 92862,
+   "by_code": {
+    "big_gap_in_service": {
+     "severity": "INFO",
+     "total": 6
+    },
+    "service_window_outside_feed_period": {
+     "severity": "INFO",
+     "total": 12
+    },
+    "too_many_consecutive_stop_times_with_same_time": {
+     "severity": "INFO",
+     "total": 187
+    },
+    "unsorted_stop_times": {
+     "severity": "INFO",
+     "total": 92657
+    },
+    "duplicate_route_name": {
+     "severity": "WARNING",
+     "total": 1
+    },
+    "duplicate_trips": {
+     "severity": "WARNING",
+     "total": 8
+    },
+    "equal_shape_distance_diff_coordinates_distance_below_threshold": {
+     "severity": "WARNING",
+     "total": 3878
+    },
+    "equal_shape_distance_same_coordinates": {
+     "severity": "WARNING",
+     "total": 8002
+    },
+    "feed_expiration_date30_days": {
+     "severity": "WARNING",
+     "total": 1
+    },
+    "missing_recommended_field": {
+     "severity": "WARNING",
+     "total": 92657
+    },
+    "missing_timepoint_value": {
+     "severity": "WARNING",
+     "total": 2601374
+    },
+    "stop_too_far_from_shape_using_user_distance": {
+     "severity": "WARNING",
+     "total": 41
+    },
+    "stops_match_shape_out_of_order": {
+     "severity": "WARNING",
+     "total": 1
+    }
+   }
+  }
+ },
+ "unchanged": false
+}

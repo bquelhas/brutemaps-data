@@ -1,0 +1,36 @@
+name: GTFS Carris (derivado com traçados OSRM)
+on:
+  schedule: [{ cron: "20 4 * * 1" }]  # semanal (segunda): GTFS oficial diário + snapshot OSRM
+  workflow_dispatch: {}
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: gtfs-carris }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - name: Validador MobilityData 9.0.1
+        run: curl -fsSL -o "$RUNNER_TEMP/gtfs-validator.jar" https://github.com/MobilityData/gtfs-validator/releases/download/v9.0.1/gtfs-validator-9.0.1-cli.jar
+      - name: Actualizar feed derivado da Carris (GTFS oficial + OSRM + validação)
+        run: python3 gtfs/carris/atualizar.py --workdir "$RUNNER_TEMP/carris" --validator "$RUNNER_TEMP/gtfs-validator.jar" --validate-source --publicar
+      - name: Commit e push
+        run: |
+          git config user.name "brutemaps-data"
+          git config user.email "neo.quelhas@gmail.com"
+          git add gtfs/carris
+          git diff --cached --quiet || git commit -m "GTFS Carris: feed derivado com traçados OSRM actualizado $(date -u +%F)"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash --quiet && git push --quiet; then exit 0; fi
+            sleep 20
+          done
+          exit 1
+      - name: Reconstruir o GitHub Pages
+        if: success()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true

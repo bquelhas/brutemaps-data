@@ -132,14 +132,16 @@ do traçado), Oeste/Tejo combinado (670/308 751; 9 fora do traçado) e
 MobiViseuDãoLafões (738/257 952). Total: os 35 feeds sem shapes oficiais
 passaram a ter `shapes.txt` OSRM aproximado, 0 erros MobilityData em todos.
 
-## Traçados OSM em feeds oficiais (Metro Lisboa e Metro Porto) — 30/12/2026
+## Traçados OSM em feeds oficiais (Metro Lisboa, Metro Porto, CP e Carris) — 30/12/2026
 
 Os GTFS oficiais do **Metro de Lisboa** e do **Metro do Porto** são publicados
 como feeds derivados em `gtfs/metro-lisboa/` e `gtfs/metro-porto/`, com os
 `shapes.txt` substituídos por traçados das relações OSM (ODbL 1.0, ©
 OpenStreetMap contributors) e atribuição CC BY 4.0 do operador em
 `attributions.txt`/`feed_info.txt`. Todos os outros ficheiros (rotas, viagens,
-paragens, `stop_times`, calendários, IDs) ficam intactos.
+paragens, `stop_times`, calendários, IDs) ficam intactos. A **Carris** tem um
+derivado próprio (`gtfs/carris/`) que preserva os 301 shapes oficiais e só
+acrescenta shapes OSRM às viagens sem `shape_id`; a **CP** está em `gtfs/cp/`.
 
 - **Metro Lisboa** (`gtfs/metro-lisboa/metro-lisboa.zip`, 772 479 B, SHA-256
   `01dab8bfa265a50a3b248a1eadee739ed197a0b063bcba8d8c4344914ed7221c`):
@@ -163,6 +165,27 @@ paragens, `stop_times`, calendários, IDs) ficam intactos.
   `gtfs/cp/cp.zip` e ligado no catálogo (URL derivada, `CC-BY-4.0 + ODbL-1.0`,
   `confirmar: true` enquanto a confirmação escrita da CP não chegar); continua
   **fora de packs**. Ver `gtfs/tracados-osm/README.md`.
+- **Carris** (`gtfs/carris/carris.zip`, 47 404 531 B, SHA-256
+  `c550dbdb18cb3e5f3150017a8577afde906337a6c4e5977f110e85938836e6c4`):
+  derivado do GTFS oficial
+  (`https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS`, CC BY 4.0;
+  50 239 090 B, SHA-256 `0accae0201c56a389c29d4ebbac6c80f02daa1f9e8c513032acfec8a56b226d7`,
+  2026/2027, 92 657 viagens, 178 rotas, 2 352 paragens, 301 shapes oficiais).
+  Cobertura **89 756/92 657 (96,87 %) → 92 657/92 657 (100 %)**: as 2 901
+  viagens sem `shape_id` (71B 274, 746 1 082, 758 10, 783 1 149, 799 386; 11
+  padrões únicos) recebem 11 shapes OSRM aproximados (6 376 pontos; snapshot
+  `gtfs/carris/fonte/osrm-carris.json.gz`, OSRM `driving` com throttle e
+  cache), sem reutilização de shape oficial (nenhuma sequência exacta
+  coincidia). Os **301 shapes oficiais ficam intactos** (máx. 25,2 m, 0
+  paragens >150 m); os novos têm máx. 53,1 m e 0 >150 m. Licença derivada
+  **CC-BY-4.0 + ODbL-1.0** (atribuição em `attributions.txt`/`feed_info.txt`).
+  MobilityData 9.0.1 (`-c PT`): fonte com 3 704 erros
+  `trip_distance_exceeds_shape_distance` corrigidos por clamp mínimo de
+  `shape_dist_traveled` (28 418 linhas de `stop_times`, sem alterar horas,
+  paragens ou sequências); derivado **0 erros** (avisos herdados + 10 novos na
+  circular 71B). Workflow semanal `.github/workflows/gtfs-carris.yml`
+  (segunda, 04:20 UTC); continua **fora de packs**. Ver
+  `gtfs/carris/README.md`.
 
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
@@ -392,6 +415,14 @@ O catálogo de fontes de Portugal que a app usa em `assets/gtfs-pt.json` tem uma
   (licença `CC-BY-4.0 + ODbL-1.0`, traçados OSM e linha D mantida da fonte).
   A fonte oficial continua a ser
   `https://www.metrodoporto.pt/metrodoporto/uploads/document/file/794/google_transit.zip`.
+- **Carris:** o catálogo aponta agora para o feed derivado
+  `https://bquelhas.github.io/brutemaps-data/gtfs/carris/carris.zip`
+  (mesmos horários/paragens/calendários do oficial, 301 shapes oficiais
+  intactos, 11 shapes OSRM aproximados para as 2 901 viagens que não tinham
+  `shape_id`; licença `CC-BY-4.0 + ODbL-1.0`; sem `confirmar`, porque a fonte
+  oficial já é CC BY 4.0). A fonte oficial continua a ser
+  `https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS`; o derivado é
+  reconstruído semanalmente pelo workflow `gtfs-carris.yml`.
 
 ## Evidências (raw, PDFs e validação)
 

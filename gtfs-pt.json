@@ -76,9 +76,9 @@
   },
   {
    "id": "carris",
-   "nome": "Carris - Companhia Carris de Ferro de Lisboa, S.A.",
-   "licenca": "CC-BY-4.0",
-   "url": "https://gateway.carris.pt/gateway/gtfs/api/v2.8/GTFS",
+   "nome": "Carris - Companhia Carris de Ferro de Lisboa, S.A. — traçados © OpenStreetMap contributors (ODbL 1.0); feed derivado brutemaps-data",
+   "licenca": "CC-BY-4.0 + ODbL-1.0",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/carris/carris.zip",
    "caixa": [
     38.663,
     -9.258,

@@ -1,0 +1,12 @@
+route_id,route_short_name,route_long_name,trips,trip_id_sample,stops,status,shape_id,provider,osm_key,points,length_km,max_stop_m,worst_stop_id,worst_stop_name,stops_over_150,failed_reason
+108_0,746,Marquês Pombal - Estação Damaia,540,17242_20260606_108_0_11,25,generated_osrm,osm-647cc2240907,osrm,6032809d611b6a3b,626,11.42,10.4,11006,Portas Benfica,0,
+108_0,746,Marquês Pombal - Estação Damaia,542,17242_20260606_108_0_10,26,generated_osrm,osm-9575038ddd9c,osrm,e6a54ba77013eb26,654,11.09,12.7,11001,Portas Benfica,0,
+120_0,799,Colégio Militar (Metro) - Alfragide Norte,193,51139_20260606_120_0_11,24,generated_osrm,osm-7a2f0ff60737,osrm,39ac199e7cf07469,551,9.17,53.1,10819,Colégio Militar (Metro),0,
+120_0,799,Colégio Militar (Metro) - Alfragide Norte,193,51139_20260606_120_0_10,24,generated_osrm,osm-9331ff412c2b,osrm,9667f488ee8bc588,485,7.19,53.1,10819,Colégio Militar (Metro),0,
+150_4,758,Tarujo - R. Campolide,3,6891_20260606_150_4_2,8,generated_osrm,osm-5605cc953373,osrm,a3b469a44689ff56,275,3.99,9.6,6120,Campolide (Av. Cons. Fernando Sousa),0,
+150_4,758,Tarujo - R. Campolide,7,6891_20260606_150_4_11,8,generated_osrm,osm-81c0e51d6fd9,osrm,f65e1b613d9d6ba5,158,2.28,10.6,8509,Av. Cons. Fernando Sousa,0,
+203_0,783,Amoreiras - Prior Velho,298,17364_20260606_203_0_10,31,generated_osrm,osm-da9e47784ad0,osrm,78ed40eb535d9916,774,12.43,11.3,16304,Rot. Encarnação,0,
+203_0,783,Amoreiras - Prior Velho,287,17364_20260606_203_0_11,31,generated_osrm,osm-46de2189ea4f,osrm,3f87d6754fc72463,801,13.84,13.6,7513,Av. Brasil (Rot. Relógio),0,
+203_2,783,RALIS - Picoas,282,17365_20260606_203_2_11,29,generated_osrm,osm-838a0d027f08,osrm,edb91f3cf47fd0a1,775,13.06,13.6,7513,Av. Brasil (Rot. Relógio),0,
+203_2,783,RALIS - Picoas,282,17365_20260606_203_2_10,28,generated_osrm,osm-1083b7a974e8,osrm,9dcad0c62e4b8e80,656,10.82,11.3,16304,Rot. Encarnação,0,
+278_0,71B,Colégio Militar (Metro) / circulação B. Boavista - B. Sta. Cruz,274,45252_20260606_278_0_10,30,generated_osrm,osm-1f0b6cb77e55,osrm,97e9acc757ddba81,621,10.68,42.3,10811,Colégio Militar (Metro),0,

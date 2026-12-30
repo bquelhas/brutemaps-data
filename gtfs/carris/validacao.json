@@ -1,0 +1,134 @@
+{
+ "tool": "MobilityData GTFS Validator 9.0.1",
+ "country_code": "PT",
+ "source": {
+  "errors": 3704,
+  "warnings": 2730668,
+  "infos": 92862,
+  "by_code": {
+   "trip_distance_exceeds_shape_distance": {
+    "severity": "ERROR",
+    "total": 3704
+   },
+   "big_gap_in_service": {
+    "severity": "INFO",
+    "total": 6
+   },
+   "service_window_outside_feed_period": {
+    "severity": "INFO",
+    "total": 12
+   },
+   "too_many_consecutive_stop_times_with_same_time": {
+    "severity": "INFO",
+    "total": 187
+   },
+   "unsorted_stop_times": {
+    "severity": "INFO",
+    "total": 92657
+   },
+   "duplicate_route_name": {
+    "severity": "WARNING",
+    "total": 1
+   },
+   "duplicate_trips": {
+    "severity": "WARNING",
+    "total": 8
+   },
+   "equal_shape_distance_diff_coordinates_distance_below_threshold": {
+    "severity": "WARNING",
+    "total": 3878
+   },
+   "equal_shape_distance_same_coordinates": {
+    "severity": "WARNING",
+    "total": 8002
+   },
+   "feed_expiration_date30_days": {
+    "severity": "WARNING",
+    "total": 1
+   },
+   "missing_feed_contact_email_and_url": {
+    "severity": "WARNING",
+    "total": 1
+   },
+   "missing_recommended_field": {
+    "severity": "WARNING",
+    "total": 92657
+   },
+   "missing_timepoint_value": {
+    "severity": "WARNING",
+    "total": 2601374
+   },
+   "stop_too_far_from_shape_using_user_distance": {
+    "severity": "WARNING",
+    "total": 31
+   },
+   "stops_match_shape_out_of_order": {
+    "severity": "WARNING",
+    "total": 1
+   },
+   "trip_distance_exceeds_shape_distance_below_threshold": {
+    "severity": "WARNING",
+    "total": 24714
+   }
+  }
+ },
+ "derived": {
+  "errors": 0,
+  "warnings": 2705963,
+  "infos": 92862,
+  "by_code": {
+   "big_gap_in_service": {
+    "severity": "INFO",
+    "total": 6
+   },
+   "service_window_outside_feed_period": {
+    "severity": "INFO",
+    "total": 12
+   },
+   "too_many_consecutive_stop_times_with_same_time": {
+    "severity": "INFO",
+    "total": 187
+   },
+   "unsorted_stop_times": {
+    "severity": "INFO",
+    "total": 92657
+   },
+   "duplicate_route_name": {
+    "severity": "WARNING",
+    "total": 1
+   },
+   "duplicate_trips": {
+    "severity": "WARNING",
+    "total": 8
+   },
+   "equal_shape_distance_diff_coordinates_distance_below_threshold": {
+    "severity": "WARNING",
+    "total": 3878
+   },
+   "equal_shape_distance_same_coordinates": {
+    "severity": "WARNING",
+    "total": 8002
+   },
+   "feed_expiration_date30_days": {
+    "severity": "WARNING",
+    "total": 1
+   },
+   "missing_recommended_field": {
+    "severity": "WARNING",
+    "total": 92657
+   },
+   "missing_timepoint_value": {
+    "severity": "WARNING",
+    "total": 2601374
+   },
+   "stop_too_far_from_shape_using_user_distance": {
+    "severity": "WARNING",
+    "total": 41
+   },
+   "stops_match_shape_out_of_order": {
+    "severity": "WARNING",
+    "total": 1
+   }
+  }
+ }
+}

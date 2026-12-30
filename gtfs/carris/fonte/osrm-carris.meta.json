@@ -1,0 +1,30 @@
+{
+ "feed": "carris",
+ "schema": 1,
+ "profile": "driving",
+ "provider": "OSRM (router.project-osrm.org; fallback routing.openstreetmap.de)",
+ "urls": [
+  "https://router.project-osrm.org/route/v1/driving/",
+  "https://routing.openstreetmap.de/routed-car/route/v1/driving/"
+ ],
+ "licence": "ODbL-1.0 © OpenStreetMap contributors",
+ "coverage": "Lisboa — sequências de paragens das viagens sem shape_id da Carris",
+ "snapshot": "osm-carris.json.gz",
+ "snapshot_sha256": "2fd166ce4c4d7eba8d4587298524e6677baf351fab3c602fd7fa5edb390be520",
+ "patterns": 11,
+ "keys": [
+  "39ac199e7cf07469",
+  "3f87d6754fc72463",
+  "6032809d611b6a3b",
+  "78ed40eb535d9916",
+  "9667f488ee8bc588",
+  "97e9acc757ddba81",
+  "9dcad0c62e4b8e80",
+  "a3b469a44689ff56",
+  "e6a54ba77013eb26",
+  "edb91f3cf47fd0a1",
+  "f65e1b613d9d6ba5"
+ ],
+ "updated_utc": "2026-12-30T12:00:00Z",
+ "notes": "Pedidos OSRM driving com pausa >=1 s por pedido; cache por coordenadas (5 casas decimais) evita repetir pedidos; geometria aproximada pelas estradas."
+}
