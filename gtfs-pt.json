@@ -884,6 +884,30 @@
     40.4294,
     -7.6957
    ]
+  },
+  {
+   "id": "barraqueiro-oeste-interurbano",
+   "nome": "Barraqueiro Oeste — carreiras interurbanas (pessoal não oficial; PDFs 2026; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/barraqueiro-oeste-interurbano/barraqueiro-oeste-interurbano.zip",
+   "caixa": [
+    38.759187,
+    -9.419161,
+    39.259444,
+    -9.043058
+   ]
+  },
+  {
+   "id": "boa-viagem-interurbano",
+   "nome": "Boa Viagem — carreiras interurbanas e escolares (pessoal não oficial; PDFs 2026 incl. raster 8/87 OCR; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/boa-viagem-interurbano/boa-viagem-interurbano.zip",
+   "caixa": [
+    38.7592,
+    -9.266203,
+    39.155063,
+    -8.950466
+   ]
   }
  ]
 }

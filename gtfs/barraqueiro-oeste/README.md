@@ -1,4 +1,9 @@
-# Barraqueiro Oeste — sem feed completo (verificação 30/12/2026)
+# Barraqueiro Oeste — verificação 30/12/2026 (interurbano convertido em `../barraqueiro-oeste-interurbano/`)
+
+**Estado atual:** as carreiras interurbanas (48 rotas, 578 viagens, 0 erros MobilityData)
+foram convertidas a partir dos PDFs em **`../barraqueiro-oeste-interurbano/`** (recolha
+pessoal não oficial, sem licença aberta declarada). O TUT já estava em `../oeste-urbanas/`.
+A nota abaixo mantém a verificação original das fontes e o pedido de licença.
 
 A **Barraqueiro Oeste, Lda.** (`https://barraqueiro-oeste.pt/`) opera as carreiras
 interurbanas e escolares de Torres Vedras e o **TUT — Transportes Urbanos de Torres

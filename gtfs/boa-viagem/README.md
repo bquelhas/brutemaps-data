@@ -1,4 +1,9 @@
-# Boa Viagem — sem feed interurbano completo (verificação 30/12/2026)
+# Boa Viagem — verificação 30/12/2026 (interurbano convertido em `../boa-viagem-interurbano/`)
+
+**Estado atual:** as 33 carreiras interurbanas/raster (746 viagens, 0 erros MobilityData;
+inclui OCR das linhas 8 e 87) foram convertidas em **`../boa-viagem-interurbano/`** (recolha
+pessoal não oficial, sem licença aberta declarada). As linhas urbanas 9 e 65 já estavam em
+`../oeste-urbanas/`. A nota abaixo mantém a verificação original das fontes e o pedido de licença.
 
 A **Boa Viagem, Lda.** (`https://boa-viagem.pt/`, contactos `boa.viagem@rodest.pt`,
 263 730 500/530) opera carreiras urbanas, interurbanas e escolares em Alenquer,
