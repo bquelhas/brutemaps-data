@@ -7,7 +7,8 @@ publicados pela CIM Alto Minho em
 Melgaço (<https://www.cm-melgaco.pt/viver/areas-de-atividade/centro-coord-de-transportes/>).
 
 - **Data de recolha:** 2026-12-29 (complemento a 2026-12-30: 2 linhas de Arcos de
-  Valdevez completadas com as páginas oficiais de horários da AVIC).
+  Valdevez completadas com as páginas oficiais de horários da AVIC; 3 linhas escolares
+  de Viana revistas sem fonte oficial completa para os regressos).
 - **Âmbito convertido:** rede inter-regional/intermunicipal da CIM (16 linhas) +
   **todos os concelhos com PDFs na CIM**: Caminha (3), Arcos de Valdevez (13 de 13 PDFs),
   Monção (9), Paredes de Coura (5), Ponte da Barca (7), Ponte de Lima (23), Valença (6),
@@ -28,7 +29,7 @@ Melgaço (<https://www.cm-melgaco.pt/viver/areas-de-atividade/centro-coord-de-tr
 | `pdf/` | 101 PDFs da CIM + `melgaco__Horarios-operadores-CCT.pdf` (portal municipal) |
 | `raw/transportes-publicos.html`, `raw/linhas-*.html` | Páginas-fonte da CIM (11 subpáginas, incluindo Melgaço sem PDFs) |
 | `raw/avic/` | Páginas públicas de horários da AVIC para `Arcos de Valdevez – Giela – Sabadim` e `Arcos de Valdevez – Prozelo – Sabadim` (paragens intermédias e horas de chegada), `schedules.json` e HTML de evidência (recolha 2026-12-30) |
-| `raw/viana_escolas_verificacao.md` | Reverificação (2026-12-30) dos 3 PDFs escolares de Viana do Castelo: só têm `Saídas Escola` sem destino/paragens/chegada |
+| `raw/viana_escolas_verificacao.md` | Reverificação (2026-12-30) das 3 linhas escolares de Viana (VCT_05/06/07): PDFs CIM v02/v01, plano municipal 2021/2022, aviso do AEB 2026/2027, AVIC, Auto Viação do Minho e TuViana; só `Saídas Escola` sem destino/paragens/chegada |
 | `raw/melgaco/` | Página e manifesto do portal de Melgaço (PDF das carreiras + imagem) |
 | `raw/manifest.json` | URLs, etiquetas, data de recolha, páginas, camada de texto/OCR dos 101 PDFs da CIM |
 | `raw/classification.csv` / `.json` | Classificação dos 101 PDFs da CIM (concelho, linha, sentidos/dias, estado, notas) |
@@ -259,11 +260,24 @@ municipal de Ponte de Lima.
 | VCT_14 | Portela de Susã – Viana do Castelo | Auto Viação do Minho, Lda. | v01 2025-10-20 | 8 |
 
 VCT_05, VCT_06 e VCT_07 (escolas): convertidas as viagens de ida para a escola; os PDFs
-atuais (versão 02, 2026-03-16) indicam apenas horas de “Saídas Escola” sem
-destino/paragens/horas de chegada, pelo que essas viagens de regresso continuam sem
-modelação. Reverificado a 2026-12-30 na página da CIM e no catálogo da AVIC (que não
-publica estas três linhas escolares); transcrição literal em
-`raw/viana_escolas_verificacao.md`.
+atuais da CIM (versão 02, 2026-03-16) indicam apenas horas de “Saídas Escola” por dia
+semana, sem destino/paragens/horas de chegada. Reverificado a 2026-12-30 na página da
+CIM (versão 02 inalterada; os PDFs antigos versão 01, 2025-10-20, de Barroselas e
+Castelo do Neiva também só tinham `Saídas Escola`), no catálogo da AVIC (não publica
+estas linhas), no site da Auto Viação do Minho (`avminho.pt`: só lista as suas 10
+carreiras, sem estas três linhas escolares), em `transportesviana.pt` (o bundle JS só
+tem a rede urbana TuViana, linhas 1/2/4/6–14, sem estas linhas) e no aviso de
+transportes escolares do Agrupamento de Escolas de Barroselas para 2026/2027
+(2026-09-10). O plano municipal de transportes escolares 2021/2022 (anexos da CM Viana,
+`file/3644`) tem quadros antigos com “Saídas da Escola” e “voltas completas” sem horas
+de chegada e com horários diferentes dos atuais; o plano de 2026/2027 não foi publicado
+(não transcrito na ata da CM de 2026-10-27, arquivado). O aviso do AEB 2026/2027 só dá
+horas de saída da escola (13:40, 17:10 exceto 4.ª feira, 18:05 exceto 4.ª feira), sem
+destino/paragens/chegada, e diverge do PDF da CIM (18:40 às 2.ª/3.ª/5.ª feira e 17:10
+exceto 4.ª feira); as horas de ida do aviso também diferem pontualmente do PDF da CIM
+(ex.: Alvas 07:40 vs 07:15; Mujães 08:05 vs 08:00). Sem destino/paragens/horas de
+chegada oficiais atuais para os regressos, essas viagens continuam sem modelação (não se
+inventam horários). Transcrição literal e fontes em `raw/viana_escolas_verificacao.md`.
 
 #### Vila Nova de Cerveira (3 linhas)
 
@@ -337,7 +351,7 @@ Municipais (registadas em `scripts/transcribe_municipal.py`):
 - **PDL_04 Estorãos**: a paragem `Escola Arcozelo` tem marca `b)` “vai à escola de
   Arcozelo apenas em período escolar”; a condição não foi modelada em separado (a
   paragem aparece em todas as viagens `a)`).
-- **VCT_05/06/07**: viagens “Saídas Escola” não modeladas (ver acima).
+- **VCT_05/06/07**: viagens “Saídas Escola” não modeladas por falta de destino/paragens/horas de chegada nas fontes oficiais atuais (ver acima).
 - **Arcos**: 2 PDFs sem paragens/hora de chegada não convertidos (ver acima).
 - **Valença/Gondelim**: legenda `c)` de 15 em 15 dias fora do período escolar
   aproximada a todas as quartas-feiras de julho/agosto.
@@ -370,8 +384,11 @@ Municipais (registadas em `scripts/transcribe_municipal.py`):
 ## Limitações e o que falta
 
 1. **3 escolas de Viana** (VCT_05/06/07): viagens de regresso (“Saídas Escola”) não
-   convertidas por falta de destino/paragens/horas de chegada; PDFs atuais revistos a
-   2026-12-30 (`raw/viana_escolas_verificacao.md`).
+   convertidas por falta de destino/paragens/horas de chegada nas fontes oficiais atuais.
+   Revistos a 2026-12-30 os PDFs CIM v02/v01, o plano municipal 2021/2022 (antigo e só
+   com partidas), o aviso do AEB 2026/2027 (só partidas, diverge da CIM), a AVIC,
+   `avminho.pt` e `transportesviana.pt` (TuViana); nenhum publica o regresso detalhado
+   atual (`raw/viana_escolas_verificacao.md`).
 2. **Arcos de Valdevez (Giela–Sabadim, Prozelo–Sabadim):** completadas com a AVIC, mas
    os PDFs da CIM continuam a indicar a volta às 17:15; a AVIC indica 17:10 (adotado) e
    as paragens intermédias/chegadas vêm só da página da AVIC, não dos PDFs da CIM.
