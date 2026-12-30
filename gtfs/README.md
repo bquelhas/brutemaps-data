@@ -56,6 +56,9 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | Vale do Ave — Lamego (Verdinho + linhas municipais; 17 linhas, API oficial Eleven + PDFs; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/lamego/lamego.zip | 30 dez 2026 – 31 dez 2027* |
 | Transdev — Beiras e Serra da Estrela (50 carreiras regionais, PDFs oficiais; recolha pessoal, coordenadas aproximadas) | https://bquelhas.github.io/brutemaps-data/gtfs/transdev-bse/transdev-bse.zip | 30 dez 2026 – 31 dez 2027* |
 | Transdev — Douro (44 carreiras regionais, PDFs oficiais; recolha pessoal, coordenadas aproximadas) | https://bquelhas.github.io/brutemaps-data/gtfs/transdev-douro/transdev-douro.zip | 30 dez 2026 – 31 dez 2027* |
+| MobiViseuDãoLafões — VDL Mobilidade (167 linhas; 167 PDFs oficiais + API de paragens; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/mobi-viseu-dl/mobi-viseu-dl.zip | 30 dez 2026 – 31 dez 2027* |
+| Mobicab — Castelo Branco (21 linhas urbanas/interurbanas; PDFs oficiais + API; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/mobicab/mobicab.zip | 30 dez 2026 – 31 dez 2027* |
+| Transdev Interior — Beira Baixa (19 linhas regulares; PDFs oficiais; recolha pessoal; exclui Boom Festival 1052) | https://bquelhas.github.io/brutemaps-data/gtfs/transdev-beira-baixa/transdev-beira-baixa.zip | 30 dez 2026 – 31 dez 2027* |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
 
@@ -130,6 +133,47 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 - **Vale do Ave — Lamego (30 dez 2026):** recolha pessoal e não oficial da API pública Eleven (`lam.elevensystems.pt/api`) + 17 PDFs oficiais (Verdinho 1–5 + municipais 101–112): **17 rotas, 237 viagens, 463 paragens, 6 602 stop_times, 87 shapes**; 0 erros MobilityData 9.0.1. Serviços A/E/FE/Sábado/Domingo-feriados reconstruídos por dias representativos da API; calendário escolar aproximado; PDFs em `gtfs/lamego/raw/pdf/`. Sem licença aberta declarada.
 - **Transdev — Beiras e Serra da Estrela (30 dez 2026):** recolha pessoal e não oficial dos 50 PDFs de `transdev.pt/horarios/beiras-serra-estrela` (pdftotext bbox-layout): **50 rotas, 237 viagens, 579 paragens, 3 014 stop_times**; 0 erros MobilityData (sem `shapes.txt`, coordenadas OSM/GeoNames/interpoladas, 13 avisos de viagem rápida sobretudo na 1309). Calendário escolar/feriados aproximado; códigos E/FE/A/XA/XJA/mercados documentados; validade assumida até 2027-12-31. Sem licença aberta declarada; `gtfs/transdev-bse/`.
 - **Transdev — Douro (30 dez 2026):** recolha pessoal e não oficial dos 44 PDFs de `transdev.pt/horarios/douro`: **44 rotas, 277 viagens, 412 paragens, 2 833 stop_times**; 0 erros MobilityData (sem `shapes.txt`; coordenadas OSM/GeoNames/interpoladas; sem avisos de viagem rápida). Cobre só a Transdev Interior; faltam Rodonorte/Santos/Alfandeguense (403 Cloudflare no motor myinfo), Auto Viação do Tâmega (API vazia), União de Sátão & Aguiar da Beira, Carrazeda–Vila Flor e urbanos do Peso da Régua; Lamego está no feed `lamego`. Total CIM Douro convertido: 61 linhas. Sem licença aberta declarada; `gtfs/transdev-douro/`.
+- **MobiViseuDãoLafões — VDL Mobilidade / CIM Viseu Dão Lafões (30 dez 2026):** recolha
+  pessoal e não oficial dos **167 PDFs** oficiais do índice
+  `https://vdl.elevensystems.pt/api/cms/Schedules/Career` (edição de 21/09/2026) + API
+  pública de paragens/rotas `https://vdl.elevensystems.pt/api/{stops,routes}`:
+  **167 rotas, 1 089 viagens, 2 712 paragens, 33 791 stop_times**; `Europe/Lisbon`;
+  0 erros MobilityData 9.0.1 (avisos de `shapes.txt` em falta, 3 pares de paragens
+  próximas e cobertura escolar só a partir de 04/01/2027; info de intervalos letivos).
+  Calendários escolares oficiais (Despacho n.º 8368/2024, alteração 10430/2026) com
+  códigos `A-*`/`E-*`/`FE-*`/`EIMP-*`/`EPAR-*`/`AGO-3`/`XAGO-U`/`MAGB` (mercado
+  quinzenal de Aguiar da Beira aproximado, ciclo de 14 dias ancorado a 04/01/2027);
+  sem serviço aos domingos (os PDFs só publicam `A-S` sábados); feriados nacionais
+  excluídos; 1 paragem (`Canas de Senhorim - Piscinas`) vem do OSM (nó `12959827801`)
+  por faltar na API. O "GTFS oficial diário" referido pela PAROU não foi localizado em
+  nenhum URL público (site/CMS/API/CIMVDL/NAP/Transitous/MDB/Transitland). Sem
+  `shapes.txt`/tarifários; sem licença aberta declarada. Scripts/raw/validação em
+  `gtfs/mobi-viseu-dl/`.
+- **Mobicab — Castelo Branco (30 dez 2026):** recolha pessoal e não oficial dos **21
+  PDFs** de `mocab.pt/horarios/` (linhas 1–6 e 101–114 `v.20250715`; linha 7
+  `v.20261130`) + API pública `https://mcb.elevensystems.pt/api/{stops,routes}`:
+  **21 rotas, 327 viagens, 353 paragens, 9 385 stop_times**; 0 erros MobilityData 9.0.1
+  (avisos de `shapes.txt` em falta e cobertura escolar só a partir de 04/01/2027).
+  Códigos `A`/`PE`/`FPE`/`I`/`V`/`V1`/`V2`/`V1/V2` e etiquetas de dia por bloco;
+  `Dias Mercado` assumido como feira semanal de Castelo Branco (segundas) nas linhas
+  106/107/112/113/114 e mercado mensal de Sarzedas (2.º sábado) na 105; `Domingos ou 2ª
+  se feriado` na 104; 3 paragens do Terminal Rodoviário (cais A/B/C) vêm do OSM,
+  `R. Eugenia Martins` é alias de `R. Eugenia Lima` e `ZI - Rua R` é coordenada
+  estimada (documentado no `stop_desc`). Sem `shapes.txt`/tarifários; sem licença
+  aberta declarada; `gtfs/mobicab/`.
+- **Transdev Interior — Beira Baixa / CIM Beira Baixa (30 dez 2026):** recolha pessoal e
+  não oficial dos **19 PDFs regulares** de `transdev.pt/horarios/beira-baixa` (linhas
+  1007–1205; a linha sazonal 1052 Boom Festival ficou fora):
+  **19 rotas, 103 viagens, 240 paragens, 1 513 stop_times**; 0 erros MobilityData 9.0.1
+  (avisos: `shapes.txt` em falta, 117 nomes em maiúsculas, 51 pares de paragens
+  próximas — variantes `(X)` —, 6+2 `fast_travel_*` e cobertura escolar só a partir de
+  04/01/2027). Códigos E/FE/4E/5E/46E/2345E/2346E/2356E/246E/5FE/35/5/2356/52UE/MFE
+  (Proença-a-Nova: mercado 2.ª quinta-feira e `52UE` segundas + última quinta; linha 1176
+  domingos); corrigida a hora 19:43→18:43 em `CARVALHAL` na 1109; 49 paragens com
+  coordenadas aproximadas/interpoladas documentadas em `stop_desc` (STePP 2024, API
+  Mobicab, OSM, Nominatim e interpolação). Rede flexível MOBBI da CIMBB documentada em
+  `gtfs/beira-baixa-flexivel/README.md` (sem feed: serviço a pedido, sem horários
+  estáticos públicos). Sem licença aberta declarada; `gtfs/transdev-beira-baixa/`.
 - **SMAT Portalegre:** recolha pessoal e não oficial dos PDFs atuais (OCR/transcrição verificada), 10 linhas, 43 paragens, 92 viagens; 0 erros MobilityData.
 - **Rodoviária do Alentejo:** 3 linhas atuais extraídas de PDFs (8902 Évora–Setúbal, 8205 Arraiolos–Évora, 8975 Cabrela–Vendas Novas), 0 erros; linhas antigas e complexas pendentes.
 - **Oeste/Tejo — Rápidas:** feed parcial com RDO Rápida Verde/Azul/Rosa + RodoLezíria Laranja/Vermelha (5 linhas, 220 viagens); 0 erros. Substituído pelas redes completas abaixo.

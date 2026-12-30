@@ -764,6 +764,42 @@
     41.2769,
     -7.0555
    ]
+  },
+  {
+   "id": "mobi-viseu-dl",
+   "nome": "MobiViseuDãoLafões — VDL Mobilidade (CIM Viseu Dão Lafões)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/mobi-viseu-dl/mobi-viseu-dl.zip",
+   "caixa": [
+    40.3462,
+    -8.3283,
+    41.0208,
+    -7.3908
+   ]
+  },
+  {
+   "id": "mobicab",
+   "nome": "Mobicab — Castelo Branco",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/mobicab/mobicab.zip",
+   "caixa": [
+    39.6813,
+    -7.7399,
+    40.0598,
+    -7.2961
+   ]
+  },
+  {
+   "id": "transdev-beira-baixa",
+   "nome": "Transdev Interior — Beira Baixa (CIM Beira Baixa)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/transdev-beira-baixa/transdev-beira-baixa.zip",
+   "caixa": [
+    39.616,
+    -8.0965,
+    40.2746,
+    -6.8793
+   ]
   }
  ]
 }
