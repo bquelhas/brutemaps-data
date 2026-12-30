@@ -1,7 +1,16 @@
 # Corvo e ferries — estado e fontes (30/12/2026)
 
-Documento informativo (sem feed novo nesta pasta). Verifica o Corvo e os ferries
-relevantes em falta no catálogo, com fontes, eventual GTFS e termos.
+Documento informativo. Verifica o Corvo e os ferries relevantes no catálogo, com fontes,
+eventual GTFS e termos.
+
+**Integração (decisão do autor, 30/12/2026):** os três operadores relevantes em falta
+foram integrados como feeds GTFS **pessoais/experimentais, não oficiais**, com aviso
+claro, atribuição aos operadores e sem logótipos nem sugestão de parceria:
+`gtfs/atlanticoline/` (Atlânticoline), `gtfs/atlantic-ferries/` (Setúbal–Tróia) e
+`gtfs/porto-santo-line/` (Funchal–Porto Santo). A Transtejo/Soflusa já está no catálogo.
+Nenhum tem licença aberta declarada; os termos da Atlânticoline são restritivos (ver
+abaixo) e o respectivo feed fica como recolha pessoal/experimental por decisão do autor.
+Se algum operador pedir a remoção, o feed é retirado.
 
 ## Corvo — não tem autocarro regular
 - **Não existe transporte público colectivo regular de autocarros no Corvo.** A
@@ -52,9 +61,13 @@ relevantes em falta no catálogo, com fontes, eventual GTFS e termos.
   (<https://www.atlanticoline.pt/termos-e-condicoes/>) dizem que os materiais/informação
   do site estão sujeitos a direitos de autor e que **não é concedida licença para
   reprodução, cópia, distribuição ou modificação sem autorização prévia por escrito**.
-  Por isso **não se converte/publica** um feed a partir do site/booking sem autorização.
-  Contacto: +351 292 242 000, <https://www.atlanticoline.pt/contactos/> — pedir GTFS
-  oficial e/ou autorização escrita.
+  Por isso um GTFS a partir do site/booking **exigiria autorização prévia por escrito**.
+  Por decisão do autor, foi ainda assim integrado um feed **pessoal/experimental**
+  em `gtfs/atlanticoline/` (horários públicos de 30 dez 2026 a 31 mai 2027, extraídos
+  da consulta pública do site de reservas; termos restritivos documentados no README
+  do feed, sem logótipos/parceria, atribuição à Atlânticoline e remoção se o operador
+  pedir). Contacto: +351 292 242 000, <https://www.atlanticoline.pt/contactos/> — pedir
+  GTFS oficial e/ou autorização escrita.
 
 ## Outros ferries relevantes
 - **Atlantic Ferries (Setúbal–Tróia):** duas linhas (ferry de viaturas/passageiros e
@@ -62,11 +75,16 @@ relevantes em falta no catálogo, com fontes, eventual GTFS e termos.
   intermédia/alta 2026) em <https://www.atlanticferries.pt/horarios-e-tarifas>; contactos
   geral@atlanticferries.pt / +351 265 235 101. O PAROU diz que usa «dados abertos (GTFS)»
   do operador, mas **não foi encontrada URL pública de GTFS nem licença/termos de
-  reutilização** no site da Atlantic Ferries em 30/12/2026; fica documentado, sem feed.
+  reutilização** no site da Atlantic Ferries em 30/12/2026. Integrado como feed pessoal
+  em `gtfs/atlantic-ferries/` com os PDFs de 2026; os horários de 2027 ainda não estavam
+  publicados em 30/12/2026, pelo que o feed cobre só 2026 (sem inventar 2027).
 - **Porto Santo Line (Funchal–Porto Santo):** navio *Lobo Marinho*; horários publicados
   mês a mês em <https://reservasc.portosantoline.pt/pt/horarios/> (não é grelha fixa
   semanal; manutenção anual prevista a partir de 4 jan 2027, última viagem 3 jan 2027,
-  regresso previsto ~6 semanas depois). **Sem API/GTFS público encontrado**; não incluído.
+  regresso previsto ~6 semanas depois; fevereiro de 2027 não publicado). **Sem API/GTFS
+  público encontrado**; integrado como feed pessoal em `gtfs/porto-santo-line/` a partir
+  das tabelas mensais oficiais (dez 2026, jan 2027 só dias 1–3 e mar–dez 2027; chegada
+  aproximada +2h15 pela FAQ oficial).
 - **Aveiro / Ria:** a linha fluvial 13 já está nos feeds `aveirobus`/`cira` (não é um
   ferry urbano separado).
 - **Transtejo/Soflusa:** ver acima (já no catálogo).

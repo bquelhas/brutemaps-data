@@ -85,6 +85,9 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | TUMG — Marinha Grande (linhas 1–16/5-6, 7-8, 14V, 14N, 16N, N; recolha pessoal dos PDFs oficiais, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/tumg/tumg.zip | 30 dez 2026 – 31 dez 2027* (14V/N/14N/16N só Verão 2027, janela assumida 29 jun–31 ago) |
 | Pinhel — «Siga o Falcão» (5 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal do PDF oficial; paragens a pedido e circuito do comboio fora; sem licença aberta) | https://bquelhas.github.io/brutemaps-data/gtfs/pinhel-siga-o-falcao/pinhel-siga-o-falcao.zip | 30 dez 2026 – 31 dez 2027* |
 | Trancoso — «Trancoso-SIM» (7 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal do PDF oficial 2026; paragens a pedido e circuito de Vila Franca das Naves fora; sem licença aberta) | https://bquelhas.github.io/brutemaps-data/gtfs/trancoso-sim/trancoso-sim.zip | 30 dez 2026 – 31 dez 2027* |
+| Atlantic Ferries — Setúbal/Tróia (ferry 24 h e catamarã; PDFs oficiais 2026; recolha pessoal não oficial; horários 2027 por publicar; sem licença aberta) | https://bquelhas.github.io/brutemaps-data/gtfs/atlantic-ferries/atlantic-ferries.zip | 1 jan – 31 dez 2026* |
+| Porto Santo Line — Funchal/Porto Santo (Lobo Marinho; tabelas mensais oficiais; recolha pessoal não oficial; fev 2027 manutenção; sem licença aberta) | https://bquelhas.github.io/brutemaps-data/gtfs/porto-santo-line/porto-santo-line.zip | 30 dez 2026 – 31 dez 2027* |
+| Atlânticoline — Açores (ferries inter-ilhas; recolha pessoal experimental não oficial; termos restritivos — ver README; horários publicados até 31 mai 2027; sem licença aberta) | https://bquelhas.github.io/brutemaps-data/gtfs/atlanticoline/atlanticoline.zip | 30 dez 2026 – 31 mai 2027* |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
 
@@ -381,6 +384,42 @@ acrescenta shapes OSRM às viagens sem `shape_id`; a **CP** está em `gtfs/cp/`.
   Vila Franca das Naves–Trancoso ficaram fora e estão listados no README; várias
   coordenadas urbanas/rurais aproximadas; sem licença aberta declarada;
   `gtfs/trancoso-sim/`.
+- **Porto Santo Line — Funchal ↔ Porto Santo (Lobo Marinho, 30 dez 2026):** recolha
+  pessoal e não oficial das tabelas mensais oficiais de
+  <https://reservasc.portosantoline.pt/pt/horarios/> (dez 2026, jan 2027 só dias 1–3,
+  mar–dez 2027; fevereiro de 2027 não publicado — manutenção do navio): **2 rotas,
+  11 viagens GTFS (padrões horários), 2 paragens, 22 stop_times, 640 travessias datadas
+  em 291 dias**, `Atlantic/Madeira`; 0 erros MobilityData 9.0.1 (`-c PT`; avisos
+  `missing_bike_allowance` 11, `mixed_case_recommended_field` 2 e info
+  `big_gap_in_service` 14). Chegada aproximada partida + 2h15 (duração oficial da FAQ);
+  shapes em linha reta; sem licença aberta declarada; `gtfs/porto-santo-line/`.
+- **Atlantic Ferries — Setúbal ↔ Tróia (30 dez 2026):** recolha pessoal e não oficial
+  dos PDFs sazonais oficiais de 2026 (ferries baixa/intermédia/alta e catamarãs
+  baixa/alta; transcrição validada pela posição dos caracteres no PDF):
+  **4 rotas (ferry e catamarã em cada sentido), 398 viagens GTFS (padrões horários),
+  4 paragens, 796 stop_times, 30 894 travessias datadas em 365 dias**, `Europe/Lisbon`;
+  0 erros MobilityData 9.0.1 (`-c PT`; avisos `expired_calendar` 6,
+  `feed_expiration_date7_days` 1, `trip_coverage_not_active_for_next7_days` 1,
+  `missing_bike_allowance` 398; info `big_gap_in_service` 2). Feriados nacionais de 2026
+  usam a coluna «6.ª feira, fins de semana e feriados»; partidas depois da meia-noite
+  modeladas como `24:xx`–`28:xx`; chegadas aproximadas com os tempos médios oficiais
+  (25 min ferry, 15 min catamarã); terminais distintos de ferries e catamarãs (OSM);
+  horários de 2027 ainda não publicados em 30/12/2026, pelo que o feed cobre só 2026;
+  sem licença aberta declarada; `gtfs/atlantic-ferries/`.
+- **Atlânticoline — Açores (ferries inter-ilhas, 30 dez 2026):** recolha pessoal e
+  **experimental**, não oficial, da consulta pública de horários
+  <https://booking.atlanticoline.pt/pt/horarios/> (50 ligações dirigidas × 153 dias,
+  2026-12-30 a 2027-05-31, período publicado): **6 rotas ativas (Triângulo + Linha
+  Rosa), 44 viagens GTFS (padrões horários), 6 paragens, 88 stop_times, 2 690
+  travessias datadas**, `Atlantic/Azores`; 0 erros MobilityData 9.0.1 (`-c PT`;
+  avisos `missing_bike_allowance` 44, `mixed_case_recommended_field` 6,
+  `trip_coverage_not_active_for_next7_days` 1). **Termos restritivos:** os Termos de
+  Utilização da Atlânticoline exigem autorização prévia por escrito para
+  reprodução/cópia/distribuição; o feed é experimental/pessoal por decisão do autor,
+  sem logótipos/parceria, atribuição à operadora e será retirado se o operador o pedir
+  (ver `gtfs/atlanticoline/README.md` e `gtfs/ferries/README.md`). Ligações sazonais
+  de verão e junho de 2027 não estavam publicados e ficaram fora; shapes em linha reta;
+  sem licença aberta declarada.
 - **Urbanos/flexíveis da Beira Interior sem feed (30 dez 2026):** Fundão (só Mobiflex.BSE
   a pedido) e restantes concelhos sem rede urbana própria identificada estão
   documentados com fontes, contactos e rascunho de pedido em
@@ -436,7 +475,7 @@ Os feeds expiram a 31 mar 2027 de propósito (melhor nada do que horários errad
 ## Catálogo online
 O catálogo de fontes de Portugal que a app usa em `assets/gtfs-pt.json` tem uma cópia online em [`gtfs-pt.json`](../gtfs-pt.json). A app lê essa cópia (cache de 6 h em `filesDir`) e só recorre ao asset se não houver rede; para acrescentar uma rede, basta actualizar o `gtfs-pt.json` daqui sem nova APK.
 
-- **Transtejo/Soflusa:** entrada com `url` do plano ativo do **TML GO Hub** (`Y4FLB` / `YYS70`, CC BY 4.0); o URL do object storage mudou de *token* (o anterior devolvia 404) e foi actualizado a 30 dez 2026; validado com MobilityData 9.0.1: 0 erros. O ficheiro oficial `api.transtejo.pt/files/GTFS.zip` não é usável (certificado TLS inválido para o hostname) e não declara licença. Ver `gtfs/ferries/README.md` (Corvo, Atlânticoline e outros ferries).
+- **Transtejo/Soflusa:** entrada com `url` do plano ativo do **TML GO Hub** (`Y4FLB` / `YYS70`, CC BY 4.0); o URL do object storage mudou de *token* (o anterior devolvia 404) e foi actualizado a 30 dez 2026; validado com MobilityData 9.0.1: 0 erros. O ficheiro oficial `api.transtejo.pt/files/GTFS.zip` não é usável (certificado TLS inválido para o hostname) e não declara licença. Ver `gtfs/ferries/README.md` (Corvo, Atlânticoline, Atlantic Ferries e Porto Santo Line).
 - **Metro de Lisboa:** o catálogo aponta agora para o feed derivado
   `https://bquelhas.github.io/brutemaps-data/gtfs/metro-lisboa/metro-lisboa.zip`
   (mesmos horários/paragens/calendários do oficial, com traçados OSM; licença

@@ -1113,6 +1113,42 @@
     39.34382,
     -8.675358
    ]
+  },
+  {
+   "id": "atlanticoline",
+   "nome": "Atlânticoline — Açores (ferries inter-ilhas; recolha pessoal experimental não oficial; termos restritivos — ver README; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/atlanticoline/atlanticoline.zip",
+   "caixa": [
+    38.531311,
+    -31.168389,
+    39.671909,
+    -27.052464
+   ]
+  },
+  {
+   "id": "atlantic-ferries",
+   "nome": "Atlantic Ferries — Setúbal/Tróia (ferry e catamarã; horários públicos 2026; recolha pessoal não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/atlantic-ferries/atlantic-ferries.zip",
+   "caixa": [
+    38.467326,
+    -8.900965,
+    38.521419,
+    -8.86307
+   ]
+  },
+  {
+   "id": "porto-santo-line",
+   "nome": "Porto Santo Line — Funchal/Porto Santo (Lobo Marinho; horários mensais; recolha pessoal não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/porto-santo-line/porto-santo-line.zip",
+   "caixa": [
+    32.641388,
+    -16.916663,
+    33.05895,
+    -16.311419
+   ]
   }
  ]
 }
