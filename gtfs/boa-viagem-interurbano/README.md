@@ -1,5 +1,6 @@
 # Boa Viagem — carreiras interurbanas (recolha pessoal não oficial, 30/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 202 sequências únicas de paragens e atribuído em `trips.txt`: 202 shapes, 47172 pontos, 746 viagens; Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stops_too_close` (5)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 **Aviso:** feed **pessoal e não oficial**, construído por transcrição dos PDFs atuais
 publicados pela Boa Viagem, Lda. em `https://boa-viagem.pt/horarios-em-pdf/` (consulta e
 recolha em 30/12/2026). Não é produzido, validado nem endossado pela Boa Viagem, pela

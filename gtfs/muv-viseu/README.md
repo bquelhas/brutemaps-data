@@ -1,5 +1,6 @@
 # GTFS pessoal não oficial — MUV Viseu (24 linhas, operador Berrelhas)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`/`routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 153 sequências únicas de paragens e atribuído em `trips.txt`: 153 shapes, 53893 pontos, 489 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `missing_feed_contact_email_and_url` (1), `mixed_case_recommended_field` (433)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 Compilação pessoal, **não oficial**, de um feed GTFS do transporte urbano/concelhio do
 MUV — Mobilidade Urbana de Viseu, construída a partir dos horários oficiais em vigor
 desde **1 de dezembro de 2026** (recolha em **29 de dezembro de 2026**).
@@ -177,7 +178,7 @@ Avisos/informações (não bloqueantes):
   - **L4-II**: só dias úteis (9 viagens); o PDF não apresenta sábados/domingos.
   - **C1/C2**: o fim de semana foi separado em Sábados (17 viagens) e Domingos/Feriados
     (11 viagens) com base na legenda A/B da versão reduzida.
-  - **Sem `shapes.txt`**: as geometrias de `pathDirection0` da API são antigas e não
+  - **Shapes OSRM aproximados**: as geometrias de `pathDirection0` da API são antigas e não
     foram usadas; o feed é só de paragens/horários.
   - **Sem tarifas** (`fares.txt`): o tarifário oficial foi descarregado mas não
     convertido.

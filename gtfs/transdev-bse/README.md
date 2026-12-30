@@ -1,5 +1,6 @@
 # GTFS pessoal (não oficial) — Transdev/ALSA Beiras e Serra da Estrela (carreiras regionais)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 172 sequências únicas de paragens e atribuído em `trips.txt`: 172 shapes, 84396 pontos, 237 viagens; 24 paragens aproximadas a mais de 300 m do traçado não foram inseridas (daí `stop_too_far_from_shape`). Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `duplicate_trips` (1), `fast_travel_between_consecutive_stops` (13), `fast_travel_between_far_stops` (6), `missing_feed_contact_email_and_url` (1), `missing_recommended_field` (50), `mixed_case_recommended_field` (328), `stop_too_far_from_shape` (22), `stops_too_close` (112), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 Recolha pessoal e **não oficial** feita em **30 de dezembro de 2026** a partir dos
 **50 horários PDF oficiais** publicados pela Transdev em
 <https://www.transdev.pt/horarios/beiras-serra-estrela> (região Beiras e Serra da

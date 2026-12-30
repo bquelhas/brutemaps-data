@@ -106,6 +106,10 @@ Lote 3 (30 dez 2026): Rodoviária do Alentejo — Alentejo Central restantes
 (105 shapes, 22 592 pts), MobiCab (102/31 847) e Transdev Beira Baixa
 (80/41 399; 32 paragens aproximadas fora do traçado).
 
+Lote 4 (30 dez 2026): Transdev Beiras e Serra da Estrela (172 shapes,
+84 396 pts; 24 paragens aproximadas fora do traçado), Boa Viagem interurbano
+(202/47 172) e MUV Viseu (153/53 893).
+
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
   `https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/plans`) — dados do GO com licença CC BY 4.0
