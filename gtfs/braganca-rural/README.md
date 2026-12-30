@@ -10,8 +10,10 @@ R1–R7 e R9–R14** e a linha **LI (Zona Industrial Baçal)** — 14 linhas no 
 cada uma com as duas sequências de plataforma (`line 11` ida e `line 12` volta).
 A rede interurbana/regional da CIM Terras de Trás-os-Montes continua no feed
 oficial `cim-terras-tras-os-montes`. As **12 linhas municipais concessionadas
-Rodonorte / Inter 2000** não estão aqui: não foi encontrada fonte oficial atual
-verificável — ver `PEDIDO-CONCESSIONADAS.md` e limitações abaixo.
+Rodonorte / Inter 2000** não estão aqui: as 7 da Rodonorte estão em
+`gtfs/braganca-concessionadas/`; as 4 da Inter 2000 não têm horário atual
+público verificável (STePP/NAP só têm dados históricos de 2015/2023) — ver
+`PEDIDO-CONCESSIONADAS.md` e limitações abaixo.
 
 ## Fontes e método
 
@@ -94,10 +96,14 @@ de serviço modelada começa a 4 jan 2027). Contagens: 14 rotas, 321 paragens,
 4. **R8** ausente da plataforma. As **12 linhas concessionadas Rodonorte/Inter
    2000**: as **7 da Rodonorte** (C_3003/3004/3005/3007/3008/3010/3030) estão
    agora no feed irmão `gtfs/braganca-concessionadas/` (páginas atuais do
-   myinfo/Rodonorte, 30/12/2026, 0 erros); as **5 restantes (4 da Inter 2000 +
-   linhas de 2020 não confirmadas)** continuam sem fonte atual — ver
-   `PEDIDO-CONCESSIONADAS.md`; o PDF oficial Rodonorte de 2020 está
-   desatualizado e o da Inter 2000 desapareceu do site municipal (404).
+   myinfo/Rodonorte, 30/12/2026, 0 erros); as **4 da Inter 2000**
+   (Pereiros–Rossas, Pinela–Izeda, Lanção–Sortes, Freixedelo–Izeda) e as
+   linhas de 2020 não confirmadas continuam sem **horário atual** — ver
+   `PEDIDO-CONCESSIONADAS.md`. O STePP público (IMT) tem as 4 rotas e paragens
+   oficiais, mas só horários de **2015** (`anofrequencia=2015`) e o NAP só tem
+   um snapshot de 2023; as atas da CM de 2026 só preveem serviço em dias
+   escolares. O PDF oficial Rodonorte de 2020 está desatualizado; o documento
+   8719 da CM é o horário STUB R7 (não há PDF Inter 2000 arquivado).
 5. Sem tempo real, tarifas, acessibilidade, `block_id` ou bilhética.
 6. Paragens repetidas na mesma sequência (quando existem na fonte) são mantidas
    como sequências distintas, tal como na plataforma.

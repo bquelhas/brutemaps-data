@@ -28,13 +28,26 @@ licença aberta**: uso pessoal apenas; confirme autorização antes de redistrib
 - O feed complementa `../braganca-rural/` (STUB rural R1–R7, R9–R14, LI),
   `../braganca/` (STUB urbano U1–U3) e `../cim-terras-tras-os-montes/` (rede
   interurbana CIM TTM); não duplica essas redes.
-- **Inter 2000 — 4 linhas ainda em falta:** Pinela–Izeda, Freixedelo–Izeda,
-  Lanção–Sortes e Pereiros–Rossas; o site `inter2000.pt` está em construção e não
-  há PDF/GTFS atual verificável. A notícia da CM Bragança de 13/11/2026 confirma
-  as 12 linhas concessionadas (Rodonorte + Inter 2000), mas só designa 9; as 3
+- **Inter 2000 — 4 linhas ainda em falta:** Pinela–Izeda (alv. 7277),
+  Freixedelo–Izeda (alv. 7805), Lanção–Sortes (alv. 6750) e Pereiros–Rossas
+  (alv. 6752). A CM Bragança (atas de 23/01/2026 e 13/11/2026) e o STePP
+  público confirmam as 4 carreiras, mas **não há horário atual (2026/2027)
+  público**: a camada pública do STePP só tem `route_schedule` de **2015**
+  (24 registos, `anofrequencia=2015`) e a ficha NAP ID 69 é um snapshot de
+  2023; o modelo atual (atas de 2026) só prevê serviço em dias escolares, com
+  as férias escolares asseguradas por carreiras intermunicipais CIM TTM. O
+  site `inter2000.pt` está em construção e o site francês só publica a linha
+  internacional Paris–Portugal. **Os horários de 2015 não foram convertidos
+  nem usados como atuais.** A notícia da CM Bragança de 13/11/2026 confirma as
+  12 linhas concessionadas (Rodonorte + Inter 2000), mas só designa 9; as 3
   restantes (eventuais C_3006 Dine, C_3009 Miranda do Douro, C_3013 Vinhais/Penso
   do lote de 2020) não constam da lista myinfo de dez/2026 e não foram incluídas.
-  Detalhe e pedido em `../braganca-rural/PEDIDO-CONCESSIONADAS.md`.
+  Detalhe, fontes, contactos e pedido em
+  `../braganca-rural/PEDIDO-CONCESSIONADAS.md`. A STePP/NAP pública tem as
+  paragens, coordenadas e geometria oficiais das 4 rotas (operador STePP 123;
+  rotas 23845 Pereiros–Rossas, 23843 Pinela–Izeda, 23844 Lanção–Sortes,
+  23842 Freixedelo–Izeda), que poderão ser reutilizadas quando chegarem os
+  horários atuais.
 
 ## 2. Método e calendários
 
@@ -72,9 +85,12 @@ java -jar /tmp/opencode/gtfs-validator.jar -i braganca-concessionadas.zip \
 - **Sem licença aberta declarada**; uso pessoal apenas. Se a Câmara/Rodonorte
   pedir, retirar o feed.
 - Todas as 14 páginas (base/volta) são capturas atuais de 30/12/2026 (sem
-  fallback de arquivo). A Inter 2000 continua sem fonte atual (site em construção); pedido em
-  `../braganca-rural/PEDIDO-CONCESSIONADAS.md` (CM Bragança, Rodonorte, Inter
-  2000: `inter2000@sapo.pt`, 273 323 741).
+  fallback de arquivo). A Inter 2000 continua sem fonte atual: STePP público
+  apenas com horários de 2015 e NAP apenas com snapshot de 2023 (ver
+  `../braganca-rural/PEDIDO-CONCESSIONADAS.md`, com fontes, contactos e pedido
+  à CM Bragança / Inter 2000 / IMT-STePP). Contactos atuais: Inter 2000 —
+  `inter2000@sapo.pt`, 273 323 741 / 273 333 702 (Av. João da Cruz 158, Loja 3,
+  5300-178 Bragança); CM Bragança — 273 304 200 / `cmb@cm-braganca.pt`.
 - Calendário escolar aproximado; `FC`/feiras e serviços especiais de Bragança não
   modelados; horários locais/municipais fora do myinfo podem existir.
 
