@@ -326,3 +326,14 @@ O catálogo de fontes de Portugal que a app usa em `assets/gtfs-pt.json` tem uma
 
 - **Transtejo/Soflusa:** entrada passou a ter `url` do plano ativo do **TML GO Hub** (`Y4FLB` / `YYS70`, CC BY 4.0, confirmado a 30 dez 2026); o ficheiro oficial `api.transtejo.pt/files/GTFS.zip` não é usável (certificado TLS inválido para o hostname) e não declara licença.
 - **Metro de Lisboa:** o URL oficial `https://www.metrolisboa.pt/google_transit/googleTransit.zip` está correto e atual (versão 23.04.01, válida até 31 jul 2027), mas o servidor devolve **403 a `curl` sem User-Agent de browser** (e 405 a `HEAD`); com User-Agent de browser ou o da app (`brute-maps/…`) funciona (206/200). O recurso do dados.gov.pt (`gtfs-do-metropolitano-de-lisboa`, CC BY 4.0) ainda é a versão anterior 23.04.00 (termina a 31 dez 2026), por isso mantém-se o URL oficial e documenta-se a necessidade de User-Agent de browser — não é preciso browser real.
+
+## Evidências (raw, PDFs e validação)
+
+Para manter o repositório e o GitHub Pages abaixo de 1 GB, as pastas `gtfs/*/raw/`,
+`gtfs/*/validation/` e `gtfs/*/pdf/` (PDFs originais, HTML, OCR, relatórios MobilityData) foram
+retiradas do `main` em 30 dez 2026 e guardadas no repositório privado
+[`bquelhas/brutemaps-data-evidencias`](https://github.com/bquelhas/brutemaps-data-evidencias)
+(estrutura `gtfs/<feed>/raw|validation`). Os `scripts/`, `README.md` e os zips GTFS continuam
+aqui. Excepção: os `raw_*.json`/`rede_itineraries.json` da Rede Expressos e o `raw_gipsyy`
+ficam no `main` porque o `atualizar_mensal.py` precisa deles para as actualizações mensais.
+Novos feeds devem guardar as evidências nesse repositório privado (ou arquivo externo), não no `main`.

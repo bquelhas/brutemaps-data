@@ -13,3 +13,8 @@ gtfs/*/out/
 gtfs/beja/raw/beja/site_index.js
 
 cache/packs-europa/
+
+# Evidências pesadas (raw/PDFs/validação) ficam no repo privado brutemaps-data-evidencias
+gtfs/*/raw/
+gtfs/*/validation/
+gtfs/*/pdf/
