@@ -124,12 +124,26 @@ def relation_matches(feed, r):
     return False
 
 
+# Cada feed usa o seu snapshot versionado em fonte/ (metro-lisboa e metro-porto
+# partilham osm-relacoes-metro; cp usa osm-relacoes-cp). Assim `--feeds
+# metro-lisboa,metro-porto,cp --refresh-osm` continua a actualizar os dois
+# snapshots canónicos em vez de criar um ficheiro combinado duplicado.
+SNAPSHOT_STEM = {
+    "metro-lisboa": "osm-relacoes-metro",
+    "metro-porto": "osm-relacoes-metro",
+    "cp": "osm-relacoes-cp",
+}
+
+
+def snapshot_stem_for(feed_id):
+    return SNAPSHOT_STEM.get(feed_id, "osm-relacoes-" + feed_id)
+
+
 def snapshot_stem(feed_ids):
-    if set(feed_ids) <= {"metro-lisboa", "metro-porto"} and feed_ids:
-        return "osm-relacoes-metro"
-    if feed_ids == ["cp"]:
-        return "osm-relacoes-cp"
-    return "osm-relacoes-" + "-".join(feed_ids)
+    stems = {snapshot_stem_for(fid) for fid in feed_ids}
+    if len(stems) == 1:
+        return next(iter(stems))
+    return "osm-relacoes-" + "-".join(sorted(f.split("osm-relacoes-", 1)[-1] for f in stems))
 
 
 def refresh_osm(workdir, feed_ids):
@@ -142,39 +156,46 @@ def refresh_osm(workdir, feed_ids):
         raise SystemExit("extract_osm.py falhou")
     with gzip.open(all_json, "rt", encoding="utf-8") as f:
         rels = json.load(f)
-    sel = [x for x in rels if any(relation_matches(fid, x) for fid in feed_ids)]
-    stem = snapshot_stem(feed_ids)
-    snap = workdir / "osm" / f"{stem}.json.gz"
-    data = json.dumps(sel, ensure_ascii=False, separators=(",", ":")).encode()
-    with open(snap, "wb") as raw:
-        with gzip.GzipFile(fileobj=raw, mode="wb", compresslevel=9, mtime=0) as f:
-            f.write(data)
-    filtro = "; ".join(
-        {
-            "metro-lisboa": "route=subway (Metropolitano de Lisboa)",
-            "metro-porto": "route=light_rail (Metropolitano do Porto/ViaPorto/Metro do Porto)",
-            "cp": "route=train (Comboios de Portugal/CP Urbanos/Regional/Longo Curso)",
-        }.get(fid, fid)
-        for fid in feed_ids
-    )
-    meta = {
-        "pbf": {
-            "file": "portugal-latest.osm.pbf",
-            "url": PBF_URL,
-            "bytes": pbf.stat().st_size,
-            "sha256": sha256_file(pbf),
-            "date": datetime.fromtimestamp(pbf.stat().st_mtime, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        },
-        "extracted_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "filtro": filtro,
-        "relacoes": len(sel),
-        "ids": [x["id"] for x in sel],
-        "licenca": "ODbL-1.0 © OpenStreetMap contributors",
+    pbf_meta = {
+        "file": "portugal-latest.osm.pbf",
+        "url": PBF_URL,
+        "bytes": pbf.stat().st_size,
+        "sha256": sha256_file(pbf),
+        "date": datetime.fromtimestamp(pbf.stat().st_mtime, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
-    meta_path = workdir / "osm" / f"{stem}.meta.json"
-    meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    log(f"OSM: {len(sel)} relações ({snap.stat().st_size} B) do PBF {meta['pbf']['bytes']} B sha256={meta['pbf']['sha256'][:16]}…")
-    return snap, meta, meta_path
+    grupos = {}
+    for fid in feed_ids:
+        grupos.setdefault(snapshot_stem_for(fid), []).append(fid)
+    saida = {}
+    for stem, fids in grupos.items():
+        sel = [x for x in rels if any(relation_matches(fid, x) for fid in fids)]
+        snap = workdir / "osm" / f"{stem}.json.gz"
+        data = json.dumps(sel, ensure_ascii=False, separators=(",", ":")).encode()
+        with open(snap, "wb") as raw:
+            with gzip.GzipFile(fileobj=raw, mode="wb", compresslevel=9, mtime=0) as f:
+                f.write(data)
+        filtro = "; ".join(
+            {
+                "metro-lisboa": "route=subway (Metropolitano de Lisboa)",
+                "metro-porto": "route=light_rail (Metropolitano do Porto/ViaPorto/Metro do Porto)",
+                "cp": "route=train (Comboios de Portugal/CP Urbanos/Regional/Longo Curso)",
+            }.get(fid, fid)
+            for fid in fids
+        )
+        meta = {
+            "pbf": pbf_meta,
+            "extracted_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "filtro": filtro,
+            "relacoes": len(sel),
+            "ids": [x["id"] for x in sel],
+            "licenca": "ODbL-1.0 © OpenStreetMap contributors",
+        }
+        meta_path = workdir / "osm" / f"{stem}.meta.json"
+        meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        log(f"OSM {stem}: {len(sel)} relações ({snap.stat().st_size} B) do PBF "
+            f"{pbf_meta['bytes']} B sha256={pbf_meta['sha256'][:16]}…")
+        saida[stem] = (snap, meta, meta_path)
+    return saida
 
 
 def trips_count(zip_path):
@@ -222,29 +243,44 @@ def main():
         if fid not in FEEDS:
             raise SystemExit(f"feed desconhecido: {fid}")
 
-    # 1. snapshot OSM
-    stem = snapshot_stem(feed_ids)
-    fonte_snap = FONTE_DIR / f"{stem}.json.gz"
-    fonte_meta = FONTE_DIR / f"{stem}.meta.json"
-    if args.refresh_osm:
-        snap, meta, meta_path = refresh_osm(workdir, feed_ids)
-    else:
-        snap = Path(args.osm_json) if args.osm_json else fonte_snap
-        meta_path = Path(args.osm_meta) if args.osm_meta else (fonte_meta if not args.osm_json else None)
+    # 1. snapshots OSM (um por grupo: metro-lisboa/metro-porto e cp)
+    refreshes = refresh_osm(workdir, feed_ids) if args.refresh_osm else {}
+    snaps = {}
+    for fid in feed_ids:
+        stem = snapshot_stem_for(fid)
+        fonte_snap = FONTE_DIR / f"{stem}.json.gz"
+        fonte_meta = FONTE_DIR / f"{stem}.meta.json"
+        if args.refresh_osm:
+            snap, meta, meta_path = refreshes[stem]
+        elif args.osm_json:
+            snap = Path(args.osm_json)
+            meta_path = Path(args.osm_meta) if args.osm_meta else None
+            if not snap.exists():
+                raise SystemExit(f"snapshot OSM em falta: {snap}")
+            if meta_path and meta_path.exists():
+                meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            else:
+                meta = {"pbf": {"sha256": "", "bytes": 0, "date": "", "file": ""}, "extracted_utc": ""}
+        else:
+            snap = fonte_snap
+            if not snap.exists():
+                raise SystemExit(f"snapshot OSM em falta: {snap} (correr com --refresh-osm ou ver README)")
+            if fonte_meta.exists():
+                meta = json.loads(fonte_meta.read_text(encoding="utf-8"))
+            else:
+                meta = {"pbf": {"sha256": "", "bytes": 0, "date": "", "file": ""}, "extracted_utc": ""}
         if not snap.exists():
             raise SystemExit(f"snapshot OSM em falta: {snap} (correr com --refresh-osm ou ver README)")
-        if meta_path and meta_path.exists():
-            meta = json.loads(meta_path.read_text(encoding="utf-8"))
-        else:
-            meta = {"pbf": {"sha256": "", "bytes": 0, "date": "", "file": ""}, "extracted_utc": ""}
-    pbf = meta.get("pbf", {})
-    log(f"OSM snapshot {snap} ({snap.stat().st_size} B) sha256={sha256_file(snap)}")
+        snaps[fid] = (stem, snap, meta)
+        log(f"OSM snapshot {stem} para {fid} ({snap.stat().st_size} B) sha256={sha256_file(snap)}")
 
     # 2. gerar e validar cada feed em staging
     results = {}
     out_dir = workdir / "out"
     out_dir.mkdir(parents=True, exist_ok=True)
     for fid in feed_ids:
+        stem, snap, meta = snaps[fid]
+        pbf = meta.get("pbf", {})
         cfg = FEEDS[fid]
         src = workdir / "feeds" / cfg["file"]
         if not (args.reuse_feeds and src.exists() and src.stat().st_size > 0):
@@ -313,17 +349,20 @@ def main():
             else:
                 log(f"{fid}: sem alterações (zip idêntico ao publicado)")
 
-    # 4. publicar snapshot novo (só depois de todos os feeds validados)
+    # 4. publicar snapshots novos (só depois de todos os feeds validados)
     if args.publicar and args.refresh_osm:
-        new_snap_bytes = snap.read_bytes()
-        old_snap_bytes = fonte_snap.read_bytes() if fonte_snap.exists() else None
-        if new_snap_bytes != old_snap_bytes:
-            fonte_snap.parent.mkdir(parents=True, exist_ok=True)
-            fonte_snap.write_bytes(new_snap_bytes)
-            fonte_meta.write_text(meta_path.read_text(encoding="utf-8"), encoding="utf-8")
-            log(f"snapshot OSM actualizado em {fonte_snap}")
-        else:
-            log("snapshot OSM sem alterações")
+        for stem, (snap, meta, meta_path) in refreshes.items():
+            fonte_snap = FONTE_DIR / f"{stem}.json.gz"
+            fonte_meta = FONTE_DIR / f"{stem}.meta.json"
+            new_snap_bytes = snap.read_bytes()
+            old_snap_bytes = fonte_snap.read_bytes() if fonte_snap.exists() else None
+            if new_snap_bytes != old_snap_bytes:
+                fonte_snap.parent.mkdir(parents=True, exist_ok=True)
+                fonte_snap.write_bytes(new_snap_bytes)
+                fonte_meta.write_text(meta_path.read_text(encoding="utf-8"), encoding="utf-8")
+                log(f"snapshot OSM actualizado em {fonte_snap}")
+            else:
+                log(f"snapshot OSM sem alterações em {fonte_snap}")
     log(json.dumps(results, ensure_ascii=False))
 
 

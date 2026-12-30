@@ -2,7 +2,8 @@ name: Linhas por quadrícula
 on:
   schedule: [{ cron: "0 3 * * 1" }]
   workflow_dispatch: {}
-permissions: { contents: write }
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: cells }
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,9 +14,21 @@ jobs:
         with: { python-version: "3.12" }
       - run: python build_cells.py
         env: { BUDGET_S: "18000" }
-      - run: |
+      - name: Commit e push
+        run: |
           git config user.name "brutemaps-data"
           git config user.email "neo.quelhas@gmail.com"
           git add cells
           git commit -m "Linhas atualizadas $(date -u +%F)" || echo "nada novo"
-          git push
+          # o build demora horas e outros workflows publicam entretanto (packs, boards):
+          # rebase antes do push, como nos restantes workflows (28 dez: push recusado)
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash --quiet && git push --quiet; then exit 0; fi
+            sleep $((i * 20))
+          done
+          exit 1
+      - name: Reconstruir o GitHub Pages
+        if: success()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" -H "Accept: application/vnd.github+json" || true
