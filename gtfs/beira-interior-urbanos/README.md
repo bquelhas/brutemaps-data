@@ -5,7 +5,10 @@ Ver também a camada informativa central de transporte flexível em
 
 Estado verificado a **30/12/2026**. Esta pasta **não tem zip nem feed**: documenta as
 redes urbanas/flexíveis da região que **não** têm horários regulares públicos
-suficientes para um GTFS estático, e prepara os pedidos a fazer.
+suficientes para um GTFS estático, e prepara os pedidos a fazer. (O Pinhel
+«Siga o Falcão» — 5 circuitos regulares — foi agora publicado em separado em
+`gtfs/pinhel-siga-o-falcao/`; o Trancoso-SIM 2026 tem PDF com horários
+regulares + paragens a pedido e fica como próximo candidato.)
 
 ## Redes urbanas publicadas (pastas próprias)
 
@@ -16,6 +19,7 @@ suficientes para um GTFS estático, e prepara os pedidos a fazer.
 | Gouveia (Estrelinha, 1 circuito) | `gtfs/gouveia-estrelinha/` | publicado (pessoal, não oficial, 0 erros) |
 | Peso da Régua (TUPR, Linha Verde/Vermelha) | `gtfs/regua-tupr/` | publicado (pessoal, não oficial, 0 erros) |
 | Covilhã (Covilhã Mobilidade) | `gtfs/covilha-mobilidade/` | já publicado anteriormente |
+| Pinhel (Siga o Falcão — 5 circuitos regulares de 2.ª a 6.ª) | `gtfs/pinhel-siga-o-falcao/` | publicado (pessoal, não oficial, 0 erros; paragens a pedido e comboio fora) |
 
 Cobertura regional associada já existente: `transdev-bse` (50 carreiras regionais
 das Beiras e Serra da Estrela), `transdev-beira-baixa` (19 linhas CIM Beira Baixa),
@@ -51,38 +55,55 @@ das Beiras e Serra da Estrela), `transdev-beira-baixa` (19 linhas CIM Beira Baix
 
 ### Trancoso — «Trancoso-SIM» (transporte público flexível / a pedido)
 
-- **Fontes:** <https://www.cm-trancoso.pt/municipio/transportes-trancoso-sim>;
-  PDF «Horários Trancoso-SIM 2023-2024»
-  <https://cm-trancoso.pt/wp-content/uploads/2024/04/Horarios-Trancoso-Sim-2023-2024.pdf>;
-  Diagnóstico Social de Trancoso 2024 (classifica-o como transporte público
-  flexível, com percurso específico por dia da semana).
-- **O que existe:** serviço municipal flexível, com tarifa 0,50 € (centro urbano) /
-  1 € (restantes percursos); o modo de agendamento só está disponível para os
-  percursos a pedido, através dos telefones **271 829 120** (Câmara Municipal) e
-  **271 813 259** (Central de Camionagem). As carreiras regionais de Trancoso
-  (4008, 4015–4019, 4021, 4032, 4051, 4055, 4103; várias Trancoso-SIM) estão na
-  Transdev / `transdev-bse`.
-- **Não convertido:** horários/percurso dependem de reserva e não há dados
-  estáticos por paragem publicados em formato reutilizável.
-- **Contactos:** `geral@cm-trancoso.pt`, tel. 271 829 120; Câmara Municipal,
-  Praça do Município, 6420-107 Trancoso.
+- **Fontes (reverificado 30/12/2026):** <https://www.cm-trancoso.pt/municipio/transportes-trancoso-sim>;
+  **PDF novo «Horários Trancoso-SIM 2026»**
+  <https://www.cm-trancoso.pt/wp-content/uploads/2026/06/horarios-transp-Trancoso-Sim-2026.pdf>
+  (15 páginas em imagem; SHA-256 `9b61c4455a62f5ca41c37ef38b8369c93b6569dd7aa11ea03cb5bd49b337a973`;
+  substitui o PDF 2023-2024 referido antes); Diagnóstico Social de Trancoso 2024
+  (classifica-o como transporte público flexível, com percurso específico por
+  dia da semana).
+- **O que existe:** serviço municipal com tarifa 0,50 € (centro urbano) /
+  1 € (restantes percursos). O PDF de 2026 tem **horários regulares por
+  circuito/dia** (ANEXO III Sebadelhe–Trancoso, Segundas; Guilheiro–Trancoso,
+  Terças; Aldeia Nova–Trancoso, Terças; Póvoa do Concelho–Trancoso, Quartas;
+  Ribeira do Freixo–Trancoso, Quintas; Vilares–Trancoso, Sextas; Vale do
+  Cavalo–Trancoso, Sextas «Mercado em Trancoso»), com paragens regulares e
+  algumas assinaladas **«(a pedido)»**. A página esclarece que «o modo de
+  agendamento apenas está disponível para os percursos a pedido», através dos
+  telefones **271 829 120** (Câmara Municipal) e **271 813 259** (Central de
+  Camionagem). As carreiras regionais de Trancoso (4008, 4015–4019, 4021, 4032,
+  4051, 4055, 4103; várias Trancoso-SIM) estão na Transdev / `transdev-bse`.
+- **Não convertido nesta passagem:** o PDF é um scan de 15 páginas e mistura
+  paragens regulares com paragens «a pedido»; precisa de transcrição/revisão
+  manual antes de publicar como feed pessoal (próximo candidato). Não há GTFS
+  nem GTFS-Flex oficial.
+- **Contactos:** `geral@cm-trancoso.pt`, tel. 271 829 120; Trancoso, Praça do
+  Município, 6420-107 Trancoso; Transdev Interior 232 319 100 (271 812 189 é
+  fax).
 
 ### Pinhel — «Siga o Falcão» (circuitos semanais + transporte a pedido)
 
 - **Fontes:** <https://www.cm-pinhel.pt/viver-pinhel/siga-falcao>;
-  PDFs <https://www.cm-pinhel.pt/wp-content/uploads/2019/09/Circuitos-Semanais.pdf>
-  e <https://www.cm-pinhel.pt/wp-content/uploads/2026/10/Pinhel-Vila-Franca-Comboio.pdf>
-  (ligação a Vila Franca das Naves, 2026).
-- **O que existe:** cinco circuitos (um por dia útil) que ligam as localidades à
-  sede do concelho, a 0,50 € por viagem, com uma componente de **transporte a
-  pedido** ativada só quando há reserva. As reservas para Vila Franca das Naves /
-  Pinhel devem ser feitas até às 12:00 de sexta-feira (Vila Franca das Naves /
-  Pinhel) e até às 12:00 de domingo (Pinhel / Vila Franca das Naves); sem reservas
-  o transporte não é efetuado.
-- **Não convertido:** horários só em PDF/imagem e serviço condicionado a reserva;
-  não há GTFS nem dados por paragem.
-- **Contactos:** `cm-pinhel@cm-pinhel.pt`, tel. 271 410 000 / 271 410 115;
-  Município de Pinhel.
+  PDF dos circuitos regulares <https://www.cm-pinhel.pt/wp-content/uploads/2019/09/Circuitos-Semanais.pdf>
+  (SHA-256 `2e9787ae86e8afc0b89fa8f6e42c5be6298965af6623f61cf79c1669aba054e1`)
+  e PDF da ligação a Vila Franca das Naves/Comboio
+  <https://www.cm-pinhel.pt/wp-content/uploads/2026/10/Pinhel-Vila-Franca-Comboio.pdf>
+  (out/2026; SHA-256 `051cb409b3aad40508446f714bf4a85b3a787cd8696320dd1e090cc25a359bbb`).
+- **O que existe:** cinco circuitos regulares (um por dia útil) que ligam as
+  localidades à sede do concelho, a 0,50 € por viagem; algumas localidades
+  marcadas no PDF com «olho» são **a pedido** (Cidadelhe, Quinta Nova, João
+  Durão, Espedrada, Argomil, Carvalhal de Gouveias, Arco, Roque, Vendada,
+  Freixinho, Granja e Salgueiral), assim como o circuito do comboio (sexta e
+  domingo; reserva até às 12:00 de sexta-feira para Vila Franca das Naves→Pinhel
+  e até às 12:00 de domingo para Pinhel→Vila Franca das Naves; sem reservas não
+  se realiza).
+- **Convertido:** publicado em **`gtfs/pinhel-siga-o-falcao/`** (recolha pessoal
+  não oficial, 5 rotas, 10 viagens, 62 paragens regulares, 134 `stop_times`,
+  shapes OSRM aproximados, MobilityData 9.0.1 `-c PT` **0 erros**). As paragens
+  a pedido e o circuito do comboio ficaram de fora e estão listados no README do
+  feed; confirmar a actualidade do PDF de 2019 com o município.
+- **Contactos:** `cm-pinhel@cm-pinhel.pt`, tel. 271 410 000 / 271 410 115 /
+  **914 844 112** (reservas); Município de Pinhel.
 
 ### Outros municípios da CIM Beiras e Serra da Estrela / CIM Douro
 
@@ -121,10 +142,13 @@ Douro** (<https://www.cimdouro.pt/>), **Município do Fundão**
 >    operadores/linhas urbanas se existirem.
 > 2. **Trancoso-SIM:** GTFS-Flex (ou GTFS estático dos percursos regulares, se os
 >    houver) com paragens, horários e calendário do serviço a pedido e regras de
->    reserva; confirmação dos circuitos semanais regulares vs. a pedido.
-> 3. **Siga o Falcão (Pinhel):** GTFS-Flex ou ficheiro de dados com os cinco
->    circuitos semanais, paragens/localidades, horários (incluindo a ligação a Vila
->    Franca das Naves) e condições de reserva.
+>    reserva; confirmação dos circuitos semanais regulares vs. a pedido (o PDF
+>    2026 está publicado, mas é scan e falta confirmar vias/datas e paragens a
+>    pedido).
+> 3. **Siga o Falcão (Pinhel):** GTFS-Flex oficial das paragens a pedido e do
+>    circuito Vila Franca das Naves/Comboio (os 5 circuitos regulares já estão
+>    no feed pessoal `gtfs/pinhel-siga-o-falcao/`); confirmação da actualidade do
+>    PDF de 2019 e licença aberta.
 > 4. **CIM BSE / CIM Douro / Transdev / Rodonorte:** GTFS oficial (ou indicam URL
 >    pública) das redes regionais das Beiras e Serra da Estrela e do Douro, e
 >    coeficientes de exploração/paragens; licença aberta (CC BY / ODbL) compatível
