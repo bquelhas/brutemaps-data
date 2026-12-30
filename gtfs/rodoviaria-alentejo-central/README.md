@@ -150,6 +150,14 @@ java -jar /tmp/opencode/gtfs-validator.jar -i out/rodoviaria-alentejo-central.zi
 
 ## 5. Lacunas restantes (fontes identificadas a pedir/converter)
 
+> **Atualização 30/12/2026:** as 17 linhas listadas abaixo foram entretanto
+> convertidas no feed irmão `gtfs/rodoviaria-alentejo-central-restantes`
+> (17 rotas, 99 paragens, 402 viagens, 2 033 stop_times, 0 erros MobilityData).
+> Mourão é servido pela linha 8902 Amareleja–Évora (incluída nesse feed) e os
+> urbanos de Vendas Novas passaram ao serviço municipal “Mais Perto” (3 linhas,
+> PDF 2025), substituindo o PDF de 2022; detalhes no README desse feed.
+
+
 PDFs atuais de linhas do Alentejo Central já descarregados e arquivados em
 `raw/alentejo/pdf/`, mas **não convertidos** nesta passagem (tabelas com múltiplas
 colunas por dia da semana/horas parciais ou menor prioridade):

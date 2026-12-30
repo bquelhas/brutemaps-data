@@ -800,6 +800,18 @@
     40.2746,
     -6.8793
    ]
+  },
+  {
+   "id": "rodoviaria-alentejo-central-restantes",
+   "nome": "Rodoviária do Alentejo — Alentejo Central (restantes)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/rodoviaria-alentejo-central-restantes/rodoviaria-alentejo-central-restantes.zip",
+   "caixa": [
+    38.2099,
+    -8.504,
+    39.1716,
+    -7.1607
+   ]
   }
  ]
 }
