@@ -55,8 +55,9 @@ Lisboa, SMTUC e TUB não entram em pacotes públicos sem confirmação; o catál
 continua com a URL oficial da CP e `confirmar: true`). Para activar:
 
 1. obter confirmação escrita da CP (CC BY 4.0 + traçados OSM ODbL 1.0);
-2. correr `python3 gtfs/tracados-osm/atualizar.py --feeds cp --validator ... --publicar`
-   (criar `gtfs/cp/` e rever avisos/relatório);
+2. correr `python3 gtfs/tracados-osm/atualizar.py --feeds cp --refresh-osm --validator ... --publicar`
+   (ou usar o snapshot CP preparado no branch local `gtfs/cp-tracados-osm`,
+   `fonte/osm-relacoes-cp.json.gz`); criar `gtfs/cp/` e rever avisos/relatório;
 3. apontar a entrada `cp` de `gtfs-pt.json` para
    `https://bquelhas.github.io/brutemaps-data/gtfs/cp/cp.zip`, actualizar
    `licenca`/atribuição e retirar `confirmar` quando o autor o decidir;
