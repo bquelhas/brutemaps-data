@@ -16,7 +16,10 @@ O que já é automático no GitHub Actions (não precisa deste script):
 
 Uso:
   python3 atualizar_mensal.py --seco          # só relatório (validade + RT), sem recolher nem publicar
-  python3 atualizar_mensal.py                 # actualização completa + publicar
+  python3 atualizar_mensal.py                 # actualização Rede Expressos + Gipsyy + publicar
+  python3 atualizar_mensal.py --api           # actualiza feeds API (TAA, AVEROMAR, TRIMBAL, Trevo, Terceira, Faial, Beja, TUViana)
+  python3 atualizar_mensal.py --api --so taa  # só um feed API
+  python3 atualizar_mensal.py --pdf-check     # verifica fontes PDF/OCR e avisa (nunca publica feeds PDF)
   python3 atualizar_mensal.py --sem-publicar  # constrói/valida localmente, sem git push
   python3 atualizar_mensal.py --so rede-expressos
 
@@ -38,15 +41,17 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 GTFS = AQUI / 'gtfs'
-CACHE = Path.home() / '.cache' / 'brutemaps'
-STATE = Path.home() / '.local' / 'state' / 'brutemaps'
+CACHE = Path(os.environ.get('BRUTEMAPS_CACHE_DIR', Path.home() / '.cache' / 'brutemaps'))
+STATE = Path(os.environ.get('BRUTEMAPS_STATE_DIR', Path.home() / '.local' / 'state' / 'brutemaps'))
 LOG = STATE / 'transportes-mensal.log'
+PDF_STATE = STATE / 'pdf-check.json'
 VALIDATOR = CACHE / 'gtfs-validator.jar'
 UA = {'User-Agent': 'brutemaps-data/atualizar-mensal'}
 MESES = ('jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez')
@@ -69,8 +74,78 @@ def correr(cmd, cwd=None, env=None, timeout=None):
 
 
 def formatar_data_pt(iso):
-    d = datetime.date.fromisoformat(iso)
+    if isinstance(iso, datetime.date):
+        d = iso
+    else:
+        d = parse_data(iso)
     return f'{d.day} {MESES[d.month - 1]} {d.year}'
+
+
+def parse_data(valor):
+    """Aceita YYYYMMDD, YYYY-MM-DD ou datetime ISO; devolve datetime.date ou None."""
+    if valor is None:
+        return None
+    if isinstance(valor, datetime.datetime):
+        return valor.date()
+    if isinstance(valor, datetime.date):
+        return valor
+    s = str(valor).strip()
+    if not s:
+        return None
+    if len(s) >= 10 and s[4] == '-' and s[7] == '-':
+        try:
+            return datetime.date.fromisoformat(s[:10])
+        except ValueError:
+            return None
+    if len(s) == 8 and s.isdigit():
+        try:
+            return datetime.date(int(s[:4]), int(s[4:6]), int(s[6:8]))
+        except ValueError:
+            return None
+    return None
+
+
+def iso_de_data_gtfs(valor):
+    d = parse_data(valor)
+    return d.isoformat() if d else None
+
+
+def janela_do_zip(zip_path):
+    """(n_viagens, inicio, fim) com inicio/fim em datetime.date (ou None)."""
+    n, ini, fim = datas_do_zip(zip_path)
+    return n, parse_data(ini), parse_data(fim)
+
+
+def estado_validade(fim, hoje, aviso_dias=45):
+    """('expirado'|'a-expirar'|'ok'|'sem-data', dias_restantes)."""
+    if not fim:
+        return 'sem-data', None
+    dias = (fim - hoje).days
+    if dias < 0:
+        return 'expirado', dias
+    if dias <= aviso_dias:
+        return 'a-expirar', dias
+    return 'ok', dias
+
+
+def viagens_colapsaram(prev_n, novo_n, queda_max=0.5):
+    """True se as viagens caíram mais do que queda_max face ao zip anterior."""
+    if not prev_n:
+        return False
+    if novo_n <= 0:
+        return True
+    return novo_n < prev_n * (1.0 - queda_max)
+
+
+def conteudo_zip_hash(zip_path):
+    """SHA-256 do conteúdo lógico do zip (ignora datas/timestamps dos membros)."""
+    h = hashlib.sha256()
+    with zipfile.ZipFile(zip_path) as z:
+        for nome in sorted(z.namelist()):
+            h.update(nome.encode('utf-8'))
+            h.update(b'\0')
+            h.update(hashlib.sha256(z.read(nome)).digest())
+    return h.hexdigest()
 
 
 def datas_do_zip(zip_path):
@@ -154,8 +229,8 @@ def copiar_mais_recente(origem, destino):
         shutil.copy2(origem, destino)
 
 
-def verificar_fontes():
-    """Relatório de validade dos feeds/packs e dos endpoints RT."""
+def verificar_fontes(pdf_resultados=None):
+    """Relatório de validade dos feeds/packs, endpoints RT e (opcional) fontes PDF."""
     hoje = datetime.date.today()
     linhas = [f'# Relatório mensal de transportes — {hoje.isoformat()}', '']
     # 1. Feeds GTFS locais
@@ -224,6 +299,23 @@ def verificar_fontes():
     except Exception as e:
         linhas.append(f'Não li rt.json: {e}')
     linhas.append('')
+    if pdf_resultados is not None:
+        linhas += ['## Fontes PDF/OCR (--pdf-check — apenas aviso, sem publicação automática)', '']
+        for r in pdf_resultados:
+            partes = [f"**{r.get('id')}** ({r.get('nome', '')})"]
+            ev = r.get('validade')
+            if ev:
+                partes.append(ev)
+            if r.get('baseline'):
+                partes.append('baseline inicial criado')
+            if r.get('mudancas'):
+                partes.append('ALTERADO: ' + '; '.join(r['mudancas'][:6]))
+            if r.get('erros'):
+                partes.append('falhas de consulta: ' + '; '.join(r['erros'][:4]))
+            if not r.get('mudancas') and not r.get('erros'):
+                partes.append('sem alterações nas fontes')
+            linhas.append('- ' + ' — '.join(partes))
+        linhas.append('')
     texto = '\n'.join(linhas)
     STATE.mkdir(parents=True, exist_ok=True)
     rel = STATE / f'relatorio-transportes-{hoje:%Y-%m}.md'
@@ -334,7 +426,7 @@ def actualizar_rede_expressos(args, hoje):
         erros, avisos, codigos = validar(zpath)
         novo_n, _, _ = datas_do_zip(zpath)
         log(f'Rede Expressos: validação {erros} erros, {avisos} avisos, {novo_n} viagens (antes {prev_n})')
-        if erros or (prev_n and novo_n < prev_n * 0.7):
+        if erros or viagens_colapsaram(prev_n, novo_n, 0.3):
             raise RuntimeError(f'validação/colapso: {erros} erros, {novo_n} vs {prev_n} viagens')
     except Exception as e:
         if backup and backup.exists():
@@ -412,7 +504,7 @@ def actualizar_gipsyy(args, hoje):
         erros, avisos, codigos = validar(zpath)
         novo_n, _, _ = datas_do_zip(zpath)
         log(f'Gipsyy: validação {erros} erros, {avisos} avisos, {novo_n} viagens (antes {prev_n})')
-        if erros or (prev_n and novo_n < prev_n * 0.5):
+        if erros or viagens_colapsaram(prev_n, novo_n, 0.5):
             raise RuntimeError(f'validação/colapso: {erros} erros, {novo_n} vs {prev_n} viagens')
     except Exception as e:
         if backup and backup.exists():
@@ -423,15 +515,509 @@ def actualizar_gipsyy(args, hoje):
             'erros': erros, 'avisos': avisos}
 
 
+FEEDS_API = {
+    'taa': {
+        'nome': 'TAA — Alto Alentejo', 'pasta': 'taa', 'zip': 'taa.zip',
+        'tipo': 'optmove', 'prov': 'TAA',
+    },
+    'averomar': {
+        'nome': 'AVEROMAR — Alentejo Litoral', 'pasta': 'averomar', 'zip': 'averomar.zip',
+        'tipo': 'optmove', 'prov': 'AVEROMAR',
+    },
+    'trimbal-aba': {
+        'nome': 'TRIMBAL / ABA — Baixo Alentejo', 'pasta': 'trimbal-aba', 'zip': 'trimbal-aba.zip',
+        'tipo': 'optmove', 'prov': 'TRIMBAL',
+    },
+    'trevo-evora': {
+        'nome': 'Trevo — Évora', 'pasta': 'trevo-evora', 'zip': 'trevo-evora.zip',
+        'tipo': 'trevo',
+    },
+    'terceira': {
+        'nome': 'Terceira (Açores)', 'pasta': 'terceira', 'zip': 'terceira.zip',
+        'tipo': 'ubirider', 'island': 'terceira',
+    },
+    'faial': {
+        'nome': 'Faial (Açores)', 'pasta': 'faial', 'zip': 'faial.zip',
+        'tipo': 'ubirider', 'island': 'faial',
+    },
+    'beja': {
+        'nome': 'Urbanas de Beja', 'pasta': 'beja', 'zip': 'beja.zip',
+        'tipo': 'beja',
+    },
+    'tuviana': {
+        'nome': 'TUViana (Viana do Castelo)', 'pasta': 'tuviana', 'zip': 'tuviana.zip',
+        'tipo': 'tuviana',
+    },
+}
+ALIASES_API = {
+    'trimbal': 'trimbal-aba',
+    'trevo': 'trevo-evora',
+}
+FEEDS_API_ORDEM = ['taa', 'averomar', 'trimbal-aba', 'trevo-evora', 'terceira', 'faial', 'beja', 'tuviana']
+
+
+def normalizar_id_api(nome):
+    nome = nome.strip().lower()
+    return ALIASES_API.get(nome, nome)
+
+
+def _copiar_scripts(origem, destino):
+    shutil.copytree(origem, destino, ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
+
+
+def _datas_trevo(hoje):
+    d = hoje
+    while d.weekday() >= 5:
+        d += datetime.timedelta(days=1)
+    sabado = hoje + datetime.timedelta(days=(5 - hoje.weekday()) % 7)
+    domingo = sabado + datetime.timedelta(days=1)
+    return sorted({d.isoformat(), sabado.isoformat(), domingo.isoformat()})
+
+
+def montar_merged_trevo(raw_dir):
+    """Agrega network.json, route-*.json e sched-*.json no merged.json que gerar_trevo.py lê."""
+    raw_dir = Path(raw_dir)
+    net = json.load(open(raw_dir / 'network.json', encoding='utf-8'))
+    merged_details = {}
+    all_cals, exc_dates, exc_ids = {}, {}, {}
+    for r in net.get('routes', []):
+        rid = r['id']
+        cand = raw_dir / f'route-{rid}.json'
+        if not cand.exists():
+            cand = raw_dir / f'route_{rid}.json'
+        det = json.load(open(cand, encoding='utf-8'))
+        patterns = {}
+        for pid, p in det.get('patterns', {}).get('entities', {}).items():
+            ent = dict(p)
+            cals, sched, ex_d, ex_i = {}, {}, {}, {}
+            ficheiros = []
+            for pat in (f'sched-{rid}-{pid}-*.json', f'sched_{rid}_{pid}_*.json'):
+                ficheiros += sorted(raw_dir.glob(pat))
+            for fp in ficheiros:
+                try:
+                    sd = json.load(open(fp, encoding='utf-8'))
+                except Exception:
+                    continue
+                for cid, c in (sd.get('calendars') or {}).items():
+                    cals[cid] = c
+                ex = sd.get('exceptions') or {}
+                ex_d.update(ex.get('dates') or {})
+                ex_i.update(ex.get('ids') or {})
+                for cid, rows in (sd.get('schedules') or {}).items():
+                    if cid not in sched or (rows and not sched[cid]):
+                        sched[cid] = rows
+            ent['schedules'] = sched
+            ent['calendars'] = cals
+            ent['exceptions'] = {'dates': ex_d, 'ids': ex_i}
+            patterns[pid] = ent
+            all_cals.update(cals)
+            exc_dates.update(ex_d)
+            exc_ids.update(ex_i)
+        merged_details[str(rid)] = {'route': r, 'details': det, 'patterns': patterns}
+    merged = {
+        'routes': net.get('routes', []),
+        'stops': net.get('stops', []),
+        'details': merged_details,
+        'calendars': all_cals,
+        'exceptions': {'dates': exc_dates, 'ids': exc_ids},
+    }
+    json.dump(merged, open(raw_dir / 'merged.json', 'w', encoding='utf-8'), ensure_ascii=False)
+    return merged
+
+
+def _estagiar_optmove(work, cfg, hoje):
+    _copiar_scripts(GTFS / cfg['pasta'] / 'scripts', work / 'scripts')
+    correr([sys.executable, 'scripts/fetch_optmove.py', cfg['prov']], cwd=work)
+    prov = cfg['prov']
+    codigo = (
+        'import os, sys\n'
+        'sys.path.insert(0, os.path.join(os.getcwd(), "scripts"))\n'
+        'import build_gtfs as B\n'
+        'prov = sys.argv[1]\n'
+        'feed = B.build_optmove(prov)\n'
+        'info = B.PROVIDERS[prov]\n'
+        'titulo = "Recolha pessoal não oficial — " + prov + " (horários públicos de " + info["url"] + ")"\n'
+        'files = B.files_for(feed, titulo, info["url"], "2026-12-29-recolha-pessoal-nao-oficial")\n'
+        'os.makedirs("out", exist_ok=True)\n'
+        'zp = os.path.join("out", prov.lower() + "-gtfs-2026-12-29.zip")\n'
+        'B.zip_feed(zp, files)\n'
+    )
+    correr([sys.executable, '-c', codigo, prov], cwd=work)
+    return work / 'out' / f'{prov.lower()}-gtfs-2026-12-29.zip'
+
+
+def _estagiar_trevo(work, cfg, hoje):
+    (work / 'scripts').mkdir(parents=True, exist_ok=True)
+    fetch_src = GTFS / 'taa' / 'scripts' / 'fetch_trevo.py'
+    shutil.copy2(fetch_src, work / 'scripts' / 'fetch_trevo.py')
+    script = work / 'scripts' / 'fetch_trevo.py'
+    texto = script.read_text(encoding='utf-8')
+    datas = _datas_trevo(hoje)
+    texto2 = re.sub(r'for date in \[[^\]]*\]:', 'for date in ' + json.dumps(datas) + ':', texto, count=1)
+    if texto2 != texto:
+        script.write_text(texto2, encoding='utf-8')
+    correr([sys.executable, 'scripts/fetch_trevo.py'], cwd=work)
+    raw_dir = work / 'raw' / 'trevo'
+    montar_merged_trevo(raw_dir)
+    shutil.copy2(GTFS / cfg['pasta'] / 'gerar_trevo.py', work / 'gerar_trevo.py')
+    (work / 'out').mkdir(exist_ok=True)
+    out_zip = work / 'out' / 'trevo-evora.zip'
+    correr([sys.executable, 'gerar_trevo.py', str(raw_dir), str(out_zip)], cwd=work)
+    return out_zip
+
+
+def _estagiar_ubirider(work, cfg, hoje):
+    _copiar_scripts(GTFS / cfg['pasta'] / 'scripts', work / 'scripts')
+    fetch = work / 'scripts' / 'fetch_ubirider.py'
+    texto = fetch.read_text(encoding='utf-8')
+    texto2 = texto.replace("'2026-12-29'", f"'{hoje.isoformat()}'")
+    if texto2 != texto:
+        fetch.write_text(texto2, encoding='utf-8')
+    codigo_fetch = (
+        'import sys\n'
+        'sys.path.insert(0, "scripts")\n'
+        'import fetch_ubirider as F\n'
+        'isl = sys.argv[1]\n'
+        'F.ISLANDS = {isl: F.ISLANDS[isl]}\n'
+        'F.main()\n'
+    )
+    correr([sys.executable, '-c', codigo_fetch, cfg['island']], cwd=work)
+    codigo_build = (
+        'import sys\n'
+        'sys.path.insert(0, "scripts")\n'
+        'import build_ubirider as B\n'
+        'isl = sys.argv[1]\n'
+        'B.build(isl, B.CONFIG[isl])\n'
+    )
+    correr([sys.executable, '-c', codigo_build, cfg['island']], cwd=work)
+    return work / 'out' / f"{cfg['island']}.zip"
+
+
+def _estagiar_beja(work, cfg, hoje):
+    _copiar_scripts(GTFS / 'beja' / 'scripts', work / 'scripts')
+    if (GTFS / 'beja' / 'data').is_dir():
+        shutil.copytree(GTFS / 'beja' / 'data', work / 'data')
+    correr([sys.executable, 'scripts/fetch_beja_sources.py'], cwd=work)
+    correr([sys.executable, 'scripts/build_beja_gtfs.py'], cwd=work)
+    return work / 'beja.zip'
+
+
+def _estagiar_tuviana(work, cfg, hoje):
+    _copiar_scripts(GTFS / 'tuviana' / 'scripts', work / 'scripts')
+    correr([sys.executable, 'scripts/fetch_tuviana_sources.py'], cwd=work)
+    correr([sys.executable, 'scripts/build_tuviana_gtfs.py'], cwd=work)
+    return work / 'tuviana.zip'
+
+
+ESTAGIADORES_API = {
+    'optmove': _estagiar_optmove,
+    'trevo': _estagiar_trevo,
+    'ubirider': _estagiar_ubirider,
+    'beja': _estagiar_beja,
+    'tuviana': _estagiar_tuviana,
+}
+
+
+def actualizar_api_feed(feed_id, args, hoje, validar_fn=None):
+    cfg = FEEDS_API[feed_id]
+    pasta = GTFS / cfg['pasta']
+    zpath = pasta / cfg['zip']
+    if not pasta.is_dir():
+        log(f"{cfg['nome']}: pasta em falta; ignorado")
+        return None
+    prev_n, _, _ = datas_do_zip(zpath) if zpath.exists() else (0, None, None)
+    estadoador = ESTAGIADORES_API[cfg['tipo']]
+    log(f"{cfg['nome']}: recolher e construir em diretório temporário")
+    with tempfile.TemporaryDirectory(prefix='api_' + feed_id.replace('-', '_') + '_') as tmp:
+        work = Path(tmp)
+        try:
+            staged = estadoador(work, cfg, hoje)
+            if not staged.is_file():
+                raise RuntimeError(f'zip não gerado ({staged.name})')
+            erros, avisos, _ = (validar_fn or validar)(staged)
+            novo_n, _, _ = datas_do_zip(staged)
+            log(f"{cfg['nome']}: validação {erros} erros, {avisos} avisos, {novo_n} viagens (antes {prev_n})")
+            if erros:
+                raise RuntimeError(f'validação: {erros} erros')
+            if novo_n <= 0:
+                raise RuntimeError('zip sem viagens')
+            if viagens_colapsaram(prev_n, novo_n, 0.5):
+                raise RuntimeError(f'colapso de viagens: {novo_n} vs {prev_n} (queda >50%)')
+            if zpath.exists() and conteudo_zip_hash(staged) == conteudo_zip_hash(zpath):
+                log(f"{cfg['nome']}: dados iguais ao zip publicado; sem alterações")
+                return None
+            tmp_zip = zpath.with_name(zpath.name + '.tmp')
+            shutil.copy2(staged, tmp_zip)
+            os.replace(tmp_zip, zpath)
+            novo_n, ini, fim = datas_do_zip(zpath)
+            ini_iso, fim_iso = iso_de_data_gtfs(ini), iso_de_data_gtfs(fim)
+            log(f"{cfg['nome']}: zip actualizado ({ini_iso}..{fim_iso}, {novo_n} viagens)")
+            return {'id': feed_id, 'inicio': ini_iso, 'fim': fim_iso, 'viagens': novo_n,
+                    'erros': erros, 'avisos': avisos}
+        except Exception as e:
+            log(f"{cfg['nome']}: falhou ({e}); fica o zip anterior")
+            return None
+
+
+FEEDS_PDF = {
+    'aveirobus': {
+        'nome': 'AveiroBus (PDF/OCR)',
+        'corpo': ['https://aveirobus.pt/circuito-urbano', 'https://aveirobus.pt/transporte-fluvial'],
+        'cabecalhos': [f'https://aveirobus.pt/media/{i}/download'
+                       for i in (6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21)],
+    },
+    'cim-alto-minho': {
+        'nome': 'CIM Alto Minho (PDF/OCR)',
+        'corpo': ['https://www.cim-altominho.pt/pt/transportes-publicos/'],
+        'manifesto': 'cim-alto-minho/raw/manifest.json', 'manifesto_tipo': 'cim',
+    },
+    'azoresbus': {
+        'nome': 'AzoresBus (PDF)',
+        'corpo': ['https://azb.elevensystems.pt/api/cms/Schedules/Career'],
+        'manifesto': 'azoresbus/raw/career.json', 'manifesto_tipo': 'career',
+    },
+    'pico': {
+        'nome': 'Pico (PDF/OCR)',
+        'corpo': ['https://pico.elevensystems.pt/api/cms/Schedules/Career'],
+        'cabecalhos': ['https://downloads.utcpico.pt/schedules/Linha_1.pdf',
+                       'https://downloads.utcpico.pt/schedules/Linha_2.pdf'],
+    },
+    'graciosa': {
+        'nome': 'Graciosa (imagens/OCR)',
+        'corpo': ['https://www.etcigraciosa.com/servi%C3%A7os-services'],
+    },
+    'flores': {
+        'nome': 'Flores (PDF)',
+        'corpo': ['https://utc.pt/horario-flores/'],
+        'cabecalhos': ['https://utc.pt/wp-content/uploads/2021/10/Hor%C3%A1rio-Ilha-das-Flores.pdf'],
+    },
+    'santa-maria': {
+        'nome': 'Santa Maria (PDF/OCR)',
+        'corpo': ['https://tsm.elevensystems.pt/publicapi/cms/Schedules/Career',
+                  'https://transportesdesantamaria.com/Schedule'],
+    },
+    'smat-portalegre': {
+        'nome': 'SMAT Portalegre (PDF/OCR)',
+        'corpo': ['https://www.cm-portalegre.pt/municipes/servicos-municipalizados/transportes/horarios/'],
+    },
+    'rodoviaria-alentejo': {
+        'nome': 'Rodoviária do Alentejo (PDF)',
+        'corpo': ['https://www.rodalentejo.pt/html/servicos.asp'],
+    },
+    'rodoviaria-alentejo-restantes': {
+        'nome': 'Rodoviária do Alentejo — restantes (PDF)',
+        'corpo': ['https://www.rodalentejo.pt/html/servicos.asp'],
+    },
+    'oeste-tejo-rapidas': {
+        'nome': 'Oeste/Tejo — Rápidas (PDF)',
+        'corpo': ['https://rodoviariadooeste.pt/', 'https://rodoleziria.pt/'],
+    },
+}
+
+
+def fontes_pdf_para(feed_id, cfg):
+    """Mapa url -> 'corpo' (hash do conteúdo) ou 'cabecalhos' (HEAD/ETag/tamanho)."""
+    fontes = {}
+    for url in cfg.get('corpo', []):
+        fontes[url] = 'corpo'
+    for url in cfg.get('cabecalhos', []):
+        fontes[url] = 'cabecalhos'
+    manifest = cfg.get('manifesto')
+    if manifest:
+        p = AQUI / 'gtfs' / manifest
+        try:
+            d = json.load(open(p, encoding='utf-8'))
+            tipo = cfg.get('manifesto_tipo')
+            if tipo == 'cim':
+                for u in d.get('pages', []):
+                    fontes.setdefault(u, 'corpo')
+                for item in d.get('pdfs', []):
+                    u = item.get('url') if isinstance(item, dict) else item
+                    if u:
+                        fontes.setdefault(u, 'cabecalhos')
+            elif tipo == 'career':
+                for item in d if isinstance(d, list) else []:
+                    u = item.get('fileName') or item.get('url') if isinstance(item, dict) else None
+                    if u:
+                        fontes.setdefault(u, 'cabecalhos')
+        except Exception:
+            pass
+    return fontes
+
+
+def _assinatura_fonte(meta):
+    if not isinstance(meta, dict):
+        return ()
+    vals = []
+    for campo in ('sha256', 'etag', 'last_modified', 'content_length'):
+        v = meta.get(campo)
+        if v not in (None, ''):
+            vals.append((campo, str(v)))
+    return tuple(vals)
+
+
+def diferencas_pdf(anterior, actual):
+    """Lista de alterações entre dois mapas url -> metadados (snapshots do --pdf-check)."""
+    ant = anterior or {}
+    act = actual or {}
+    mudancas = []
+    for url in sorted(set(act) - set(ant)):
+        if not (isinstance(act[url], dict) and act[url].get('erro')):
+            mudancas.append(f'nova fonte: {url}')
+    for url in sorted(set(ant) - set(act)):
+        mudancas.append(f'fonte removida: {url}')
+    for url in sorted(set(ant) & set(act)):
+        a, b = ant[url], act[url]
+        if not isinstance(a, dict) or not isinstance(b, dict):
+            if a != b:
+                mudancas.append(f'{url}: metadados mudaram')
+            continue
+        if a.get('erro') or b.get('erro'):
+            continue
+        if a.get('status') and b.get('status') and a.get('status') != b.get('status'):
+            mudancas.append(f'{url}: estado HTTP {a.get("status")} -> {b.get("status")}')
+        sa, sb = _assinatura_fonte(a), _assinatura_fonte(b)
+        if sa and sb and sa != sb:
+            campos = [c for c in ('sha256', 'etag', 'last_modified', 'content_length')
+                      if a.get(c) != b.get(c)]
+            mudancas.append(f'{url}: mudou ({", ".join(campos) or "assinatura"})')
+    return mudancas
+
+
+def _probe_pdf_url(url, metodo, timeout=20):
+    """Consulta uma fonte PDF/HTML sem OCR: hash de corpo pequeno ou cabeçalhos HTTP."""
+    headers = dict(UA)
+    if metodo == 'cabecalhos':
+        req = urllib.request.Request(url, headers=headers, method='HEAD')
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                h = {k.lower(): v for k, v in r.headers.items()}
+                meta = {'status': getattr(r, 'status', 200)}
+                if h.get('etag'):
+                    meta['etag'] = h['etag']
+                if h.get('last-modified'):
+                    meta['last_modified'] = h['last-modified']
+                if h.get('content-length'):
+                    meta['content_length'] = h['content-length']
+                return meta
+        except urllib.error.HTTPError as e:
+            if e.code not in (403, 405, 501):
+                raise
+        headers['Range'] = 'bytes=0-1023'
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        h = {k.lower(): v for k, v in r.headers.items()}
+        meta = {'status': getattr(r, 'status', 200)}
+        if h.get('etag'):
+            meta['etag'] = h['etag']
+        if h.get('last-modified'):
+            meta['last_modified'] = h['last-modified']
+        if h.get('content-length'):
+            meta['content_length'] = h['content-length']
+        corpo = r.read(2 * 1024 * 1024)
+        meta['sha256'] = hashlib.sha256(corpo).hexdigest()
+        if 'content_length' not in meta:
+            meta['content_length'] = len(corpo)
+        return meta
+
+
+def carregar_estado_pdf(state_path=None):
+    p = Path(state_path) if state_path else PDF_STATE
+    try:
+        return json.load(open(p, encoding='utf-8'))
+    except Exception:
+        return {'feeds': {}}
+
+
+def guardar_estado_pdf(estado, state_path=None):
+    p = Path(state_path) if state_path else PDF_STATE
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(estado, ensure_ascii=False, indent=1, sort_keys=True), encoding='utf-8')
+
+
+def verificar_pdfs(hoje=None, fetcher=None, state_path=None, atualizar_estado=True, somente=None):
+    """Verifica fontes PDF/OCR e validade dos zips; nunca altera nem publica feeds."""
+    hoje = hoje or datetime.date.today()
+    fetcher = fetcher or _probe_pdf_url
+    estado = carregar_estado_pdf(state_path)
+    feeds_estado = estado.setdefault('feeds', {})
+    resultados = []
+    for feed_id, cfg in FEEDS_PDF.items():
+        if somente and feed_id not in somente:
+            continue
+        fontes = fontes_pdf_para(feed_id, cfg)
+        actual, erros = {}, []
+        for url, metodo in fontes.items():
+            try:
+                meta = fetcher(url, metodo)
+                actual[url] = meta if isinstance(meta, dict) else {'status': None}
+            except Exception as e:
+                msg = str(e)[:120]
+                actual[url] = {'erro': msg}
+                erros.append(f'{url}: {msg}')
+        anterior = feeds_estado.get(feed_id) or {}
+        fontes_ant = anterior.get('fontes')
+        baseline = not fontes_ant
+        mudancas = [] if baseline else diferencas_pdf(fontes_ant, actual)
+        zpath = GTFS / feed_id / f'{feed_id}.zip'
+        validade = 'sem zip local'
+        fim_data = None
+        if zpath.is_file():
+            n, _, fim_data = janela_do_zip(zpath)
+            estado_val, dias = estado_validade(fim_data, hoje, 45)
+            if estado_val == 'expirado':
+                validade = f'zip EXPIRADO em {fim_data.isoformat()} ({n} viagens)'
+            elif estado_val == 'a-expirar':
+                validade = f'zip expira em {dias} dias ({fim_data.isoformat()}, {n} viagens)'
+            elif fim_data:
+                validade = f'zip válido até {fim_data.isoformat()} ({n} viagens)'
+        resultados.append({
+            'id': feed_id, 'nome': cfg['nome'], 'mudancas': mudancas,
+            'baseline': baseline, 'erros': erros, 'validade': validade,
+            'fim': fim_data, 'fontes_verificadas': len(fontes),
+        })
+        if atualizar_estado:
+            ant_fontes = anterior.get('fontes') or {}
+            novas = {}
+            for url, meta in actual.items():
+                if isinstance(meta, dict) and not meta.get('erro'):
+                    novas[url] = meta
+                elif url in ant_fontes:
+                    novas[url] = ant_fontes[url]
+            feeds_estado[feed_id] = {
+                'verificado_em': hoje.isoformat(),
+                'fontes': novas,
+                'erros': erros,
+                'validade': fim_data.isoformat() if fim_data else None,
+            }
+    if atualizar_estado:
+        estado['actualizado_em'] = hoje.isoformat()
+        guardar_estado_pdf(estado, state_path)
+    for r in resultados:
+        if r['mudancas']:
+            log(f"PDF {r['id']}: ALTERADO — " + '; '.join(r['mudancas'][:5]))
+        elif r['erros']:
+            log(f"PDF {r['id']}: falhas de consulta ({len(r['erros'])}); validade: {r['validade']}")
+        else:
+            log(f"PDF {r['id']}: sem alterações; validade: {r['validade']}")
+    return resultados
+
+
 def actualizar_readme(feeds):
     p = AQUI / 'gtfs' / 'README.md'
     if not p.exists():
         return False
     s = p.read_text(encoding='utf-8')
     original = s
-    for nome, prefixo in [('rede-expressos', 'Rede Expressos'), ('gipsyy', 'Gipsyy')]:
+    mapa = [
+        ('rede-expressos', 'Rede Expressos'), ('gipsyy', 'Gipsyy'),
+        ('taa', 'TAA'), ('averomar', 'AVEROMAR'), ('trimbal-aba', 'TRIMBAL'),
+        ('trevo-evora', 'Trevo'), ('terceira', 'Terceira'), ('faial', 'Faial'),
+        ('beja', 'Urbanas de Beja'), ('tuviana', 'TUViana'),
+    ]
+    for nome, prefixo in mapa:
         f = next((x for x in feeds if x['id'] == nome), None)
-        if not f:
+        if not f or not f.get('inicio') or not f.get('fim'):
             continue
         novo = f"{formatar_data_pt(f['inicio'])} – {formatar_data_pt(f['fim'])}"
         linhas = s.splitlines(keepends=True)
@@ -511,10 +1097,12 @@ def publicar(feeds):
         f"{f['id']} {f['inicio']}..{f['fim']}" for f in feeds), caminhos)
     publicar_paginas()
     # boards das redes que tenham board
+    boards_com_feed = {'rede-expressos', 'taa', 'averomar', 'trimbal-aba', 'trevo-evora',
+                       'terceira', 'faial', 'beja', 'tuviana'}
     boards = []
     for f in feeds:
-        if f['id'] == 'rede-expressos':
-            boards.append('rede-expressos')
+        if f['id'] in boards_com_feed and f['id'] not in boards:
+            boards.append(f['id'])
     if boards:
         for b in boards:
             esperar_url(f'{b}/{b}.zip')
@@ -535,33 +1123,54 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--seco', action='store_true', help='só relatório de validade/RT, sem recolher nem publicar')
     ap.add_argument('--sem-publicar', action='store_true', help='constrói e valida localmente, sem git push')
-    ap.add_argument('--so', default='', help='ids separados por vírgula (rede-expressos, gipsyy)')
+    ap.add_argument('--api', action='store_true',
+                    help='actualizar feeds API (TAA, AVEROMAR, TRIMBAL, Trevo, Terceira, Faial, Beja, TUViana); usar --so para filtrar')
+    ap.add_argument('--pdf-check', action='store_true',
+                    help='verificar fontes PDF/OCR (apenas aviso; nunca substitui/publica feeds PDF)')
+    ap.add_argument('--so', default='',
+                    help='ids separados por vírgula (rede-expressos, gipsyy, taa, averomar, trimbal-aba, trevo-evora, terceira, faial, beja, tuviana)')
     ap.add_argument('--dias', type=int, default=60, help='dias à frente a recolher (omissão 60)')
     args = ap.parse_args()
     STATE.mkdir(parents=True, exist_ok=True)
     CACHE.mkdir(parents=True, exist_ok=True)
     log(f'=== início (dry={args.seco}) ===')
-    if not args.seco:
+    so_pdf = args.pdf_check and not args.api and not args.seco
+    if not args.seco and not args.sem_publicar and not so_pdf:
         # actualizar o clone antes de mexer
         git(['pull', '--rebase', '--autostash', '--quiet', 'origin', 'main'])
-    rel, avisos = verificar_fontes()
+    pdf_resultados = None
+    hoje = datetime.date.today()
+    escolhidos = {normalizar_id_api(x) for x in args.so.split(',') if x.strip()}
+    if args.pdf_check:
+        pdf_resultados = verificar_pdfs(hoje=hoje, atualizar_estado=not args.seco,
+                                        somente=escolhidos or None)
+    rel, avisos = verificar_fontes(pdf_resultados=pdf_resultados)
     feeds = []
-    if not args.seco:
-        hoje = datetime.date.today()
-        escolhidos = {x.strip() for x in args.so.split(',') if x.strip()}
-        if not escolhidos or 'rede-expressos' in escolhidos:
-            r = actualizar_rede_expressos(args, hoje)
-            if r:
-                feeds.append(r)
-        if not escolhidos or 'gipsyy' in escolhidos:
-            r = actualizar_gipsyy(args, hoje)
-            if r:
-                feeds.append(r)
+    if not args.seco and not so_pdf:
+        if args.api:
+            ids_api = [i for i in FEEDS_API_ORDEM if not escolhidos or i in escolhidos]
+            for feed_id in ids_api:
+                r = actualizar_api_feed(feed_id, args, hoje)
+                if r:
+                    feeds.append(r)
+        else:
+            if not escolhidos or 'rede-expressos' in escolhidos:
+                r = actualizar_rede_expressos(args, hoje)
+                if r:
+                    feeds.append(r)
+            if not escolhidos or 'gipsyy' in escolhidos:
+                r = actualizar_gipsyy(args, hoje)
+                if r:
+                    feeds.append(r)
         if feeds and not args.sem_publicar:
             publicar(feeds)
         elif feeds:
             log('Sem publicar (--sem-publicar): ' + ', '.join(f['id'] for f in feeds))
     resumo = ('OK: ' + ', '.join(f"{f['id']} {f['viagens']} viagens" for f in feeds)) if feeds else 'Sem alterações'
+    if pdf_resultados is not None:
+        n_alt = sum(1 for r in pdf_resultados if r.get('mudancas'))
+        n_err = sum(1 for r in pdf_resultados if r.get('erros'))
+        resumo += f'; PDF alterados: {n_alt}, falhas: {n_err}'
     resumo += f'; feeds a expirar: {avisos}; relatório: {rel}'
     log(resumo)
     notificar(resumo)

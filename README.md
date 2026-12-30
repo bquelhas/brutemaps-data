@@ -152,3 +152,42 @@ e `python3 test_build_packs_eu.py -v`.
 
 ## Tempo real (`rt.json`)
 Catálogo online de endpoints GTFS-RT abertos para a app (`rt.json`): por fonte `id, nome, pais, bbox [sul,oeste,norte,este], url, url_updates, url_alerts, licenca, modo`. A app guarda uma cópia em cache (6 h) e usa o asset de recurso; só endpoints públicos, sem chaves.
+
+## Actualização mensal de transportes (`atualizar_mensal.py`)
+
+Script local (complemento dos workflows diários/semanais do GitHub Actions) que recolhe,
+constrói, valida com o MobilityData GTFS Validator 9.0.1 e publica em `main` apenas os
+feeds cujo conteúdo lógico mudou. Qualquer feed com erros de validação ou cuja contagem de
+viagens caia mais de 50 % face ao zip publicado fica com a versão anterior.
+
+```sh
+python3 atualizar_mensal.py --seco             # só relatório de validade/RT (não altera ficheiros do repo)
+python3 atualizar_mensal.py                    # Rede Expressos + Gipsyy (por omissão), publica o que mudar
+python3 atualizar_mensal.py --api              # feeds API: TAA, AVEROMAR, TRIMBAL/ABA, Trevo, Terceira, Faial, Beja, TUViana
+python3 atualizar_mensal.py --api --sem-publicar --so faial   # constrói/valida localmente um feed, sem git push
+python3 atualizar_mensal.py --so rede-expressos # filtra os feeds (também aceita trimbal, trevo como atalhos)
+python3 atualizar_mensal.py --pdf-check        # verifica fontes PDF/OCR e avisa alterações/expiração
+python3 atualizar_mensal.py --dias 90          # alarga a janela de recolha Rede Expressos/Gipsyy
+```
+
+- **`--api`:** corre em diretório temporário os scripts existentes de cada pasta
+  (`gtfs/taa`, `gtfs/averomar`, `gtfs/trimbal-aba`, `gtfs/trevo-evora`, `gtfs/terceira`,
+  `gtfs/faial`, `gtfs/beja`, `gtfs/tuviana`), mapeia `raw/`/`out/`/zip final de cada feed,
+  valida o zip gerado e só substitui o zip publicado se tiver 0 erros, viagens > 0 e sem
+  colapso > 50 %. Compara o conteúdo lógico (não timestamps do zip) para não fazer commits
+  quando os dados são iguais. Actualiza a tabela de validade em `gtfs/README.md` e os boards
+  das redes que tenham board (TAA, AVEROMAR, TRIMBAL, Trevo, Terceira, Faial, Beja, TUViana).
+- **`--pdf-check`:** consulta (sem OCR nem download pesado) as páginas/índices/manifestos e
+  cabeçalhos HTTP das fontes dos feeds PDF/OCR (AveiroBus, CIM Alto Minho, AzoresBus, Pico,
+  Graciosa, Flores, Santa Maria, SMAT Portalegre, Rodoviária do Alentejo e restantes,
+  Oeste/Tejo Rápidas), compara com `~/.local/state/brutemaps/pdf-check.json` e avisa no
+  relatório se os hashes/URLs/ETags mudaram ou se o zip expirou. **Nunca substitui nem
+  publica automaticamente feeds PDF/OCR** — mudanças nesses feeds exigem revisão humana.
+  Combinado com `--seco`, não actualiza o estado guardado.
+- **`--seco`:** gera o relatório mensal em `~/.local/state/brutemaps/relatorio-transportes-AAAA-MM.md`
+  sem alterar os feeds do repositório.
+- **`--sem-publicar`:** executa a recolha/build/validação localmente (incluindo `--api`) sem
+  `git pull`/commit/push.
+
+Testes sem rede: `python3 -m py_compile atualizar_mensal.py test_atualizar_mensal.py` e
+`python3 -m unittest -v test_atualizar_mensal.py`.

@@ -133,6 +133,8 @@ Validador da MobilityData 8.0.1: Metro Mondego sem avisos; metroBus do Porto com
 (`stops_match_shape_out_of_order` nas pontas: o traçado do OSM dá a volta às rotundas de Casa da Música e Império).
 
 ## Atualizar
+Actualização mensal local: `python3 atualizar_mensal.py --api` (TAA, AVEROMAR, TRIMBAL/ABA, Trevo, Terceira, Faial, Beja, TUViana — valida e só publica o que mudar) e `python3 atualizar_mensal.py --pdf-check` (avisa alterações/expiração das fontes PDF/OCR, sem publicar; ver secção na raiz do repositório).
+
 Os feeds expiram a 31 mar 2027 de propósito (melhor nada do que horários errados). Quando os horários mudam:
 - Metro Mondego: o site bloqueia pedidos fora de um browser; extrair o texto dos PDFs (com a posição de cada
   célula) para `metro-mondego/fonte/horarios-<data>.json`, mudar `SRC`/`START`/`END` em `build.py` e correr.
