@@ -91,12 +91,12 @@ shapes oficiais; paragens com coordenadas aproximadas podem criar desvios/espig�
 `stops_too_close` ou avisos de estilo herdados da fonte). Não usar onde exista
 geometria oficial.
 
-Lote 1 (30 dez 2026): AveiroBus (49 shapes, 8 283 pts; Linha 13 fluvial em linha
-recta), Oeste/Tejo — Rápidas RDO/RodoLezíria (28/16 562), Flores (21/8 515),
-Pico (16/4 864), Rodoviária do Alentejo (16/3 835), Graciosa (14/2 950),
-São Jorge (10/4 363), Santa Maria (9/6 361), Seia VAIeVEM (6/3 459),
-Vendas Novas Mais Perto (6/686), Gouveia Estrelinha (4/2 400) e Peso da Régua
-TUPR (2/501).
+Lote 1 (30 dez 2026): AveiroBus (49 shapes, 8 237 pts; Linha 13 fluvial em linha
+recta), Oeste/Tejo — Rápidas RDO/RodoLezíria (28/16 536), Flores (21/8 482),
+Pico (16/4 848), Rodoviária do Alentejo (16/3 819), Graciosa (14/2 936),
+São Jorge (10/4 353), Santa Maria (9/6 347), Seia VAIeVEM (6/3 449),
+Vendas Novas Mais Perto (6/680), Gouveia Estrelinha (4/2 396) e Peso da Régua
+TUPR (2/499).
 
 Lote 2 (30 dez 2026): Oeste urbanas (61 shapes, 15 616 pts), Rodoviária do
 Alentejo — Alentejo Central restantes (51/8 474), Alentejo Central (50/7 738),

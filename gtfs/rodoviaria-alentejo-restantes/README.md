@@ -1,6 +1,6 @@
 # Alentejo e Oeste — recolha pessoal não oficial de horários (29/12/2026)
 
-> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 51 sequências únicas de paragens e atribuído em `trips.txt`: 51 shapes, 8474 pontos, 145 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 51 sequências únicas de paragens e atribuído em `trips.txt`: 51 shapes, 8424 pontos, 145 viagens; 0 fallbacks OSRM. 4 paragens aproximadas a mais de 300 m do traçado não foram inseridas (daí `stop_too_far_from_shape`). Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stop_too_far_from_shape` (4), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 
 **Aviso:** esta pasta contém uma **recolha pessoal, não oficial e não publicada** de
 informação pública ao passageiro (horários, paragens, percursos) de operadores

@@ -1,6 +1,6 @@
 # Alentejo e Oeste — recolha pessoal não oficial de horários (29/12/2026)
 
-> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 28 sequências únicas de paragens e atribuído em `trips.txt`: 28 shapes, 16562 pontos, 220 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `fast_travel_between_consecutive_stops` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 28 sequências únicas de paragens e atribuído em `trips.txt`: 28 shapes, 16536 pontos, 220 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `fast_travel_between_consecutive_stops` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 
 > **Nota (30/12/2026):** este feed parcial das 5 Rápidas foi substituído pelas
 > redes completas `rdo-oeste/`, `rodoleziria/` e `oeste-tejo/`, que incluem estas

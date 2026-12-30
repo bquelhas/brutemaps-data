@@ -225,10 +225,29 @@ def geometry_from_response(resp):
 
 
 def dist2(a, b):
-    # graus; suficiente para escolher o vértice mais próximo à escala local
+    # graus → m² (escala local)
     dy = (a[0] - b[0]) * 111320.0
     dx = (a[1] - b[1]) * 111320.0 * math.cos(math.radians((a[0] + b[0]) / 2))
     return dx * dx + dy * dy
+
+
+MAX_STOP_OFFSET = 300.0  # m: paragens mais longe que isto do traçado não são inseridas (evita espigões)
+
+
+def project_segment(stop, a, b):
+    """Distância (m) e parâmetro t∈[0,1] da projecção de stop no segmento a-b."""
+    coslat = math.cos(math.radians((a[0] + stop[0]) / 2))
+    ax = a[1] * 111320.0 * coslat
+    ay = a[0] * 111320.0
+    bx = b[1] * 111320.0 * coslat
+    by = b[0] * 111320.0
+    sx = stop[1] * 111320.0 * coslat
+    sy = stop[0] * 111320.0
+    dx, dy = bx - ax, by - ay
+    den = dx * dx + dy * dy
+    t = 0.0 if den < 1e-9 else max(0.0, min(1.0, ((sx - ax) * dx + (sy - ay) * dy) / den))
+    px, py = ax + t * dx, ay + t * dy
+    return math.hypot(sx - px, sy - py), t
 
 
 def simplify(pts, tol=0.00004):
@@ -266,33 +285,49 @@ def simplify(pts, tol=0.00004):
     return [p for p, k in zip(pts, keep) if k]
 
 
-def insert_stops(geom, coords):
-    """Insere cada coordenada exacta de paragem no vértice mais próximo, em ordem."""
-    inserts = defaultdict(list)
+def insert_stops(geom, coords, stats=None):
+    """Projecta cada paragem no traçado (segmentos, em ordem) e insere a sua coordenada
+    exacta no ponto projectado. Paragens a mais de MAX_STOP_OFFSET m não são inseridas
+    (evita espigões de coordenadas aproximadas; o validador pode avisar
+    stop_too_far_from_shape). Devolve (pontos, nº de paragens não inseridas)."""
+    inserts = defaultdict(list)  # segmento -> [(t, ordem, stop)]
     cursor = 0
     n = len(geom)
+    skipped = 0
     for k, stop in enumerate(coords):
-        best_i, best_d = cursor, float("inf")
-        for i in range(cursor, n):
-            d = dist2(geom[i], stop)
-            if d < best_d:
-                best_d, best_i = d, i
-        cursor = best_i
-        # se a paragem está praticamente no vértice, não duplica
-        if best_d > 1e-12:
-            inserts[best_i].append((k, stop))
+        best = None  # (dist, seg, t)
+        for i in range(cursor, n - 1):
+            d, t = project_segment(stop, geom[i], geom[i + 1])
+            if best is None or d < best[0]:
+                best = (d, i, t)
+        if best is None:
+            continue
+        min_d = best[0]
+        if min_d > MAX_STOP_OFFSET:
+            skipped += 1
+            continue
+        # escolhe o primeiro segmento (no sentido do percurso) próximo o suficiente:
+        # evita saltar para a passagem de volta num percurso de ida e volta
+        tol = min(min_d + 8.0, MAX_STOP_OFFSET)
+        chosen = best
+        for i in range(cursor, n - 1):
+            d, t = project_segment(stop, geom[i], geom[i + 1])
+            if d <= tol:
+                chosen = (d, i, t)
+                break
+        _, seg, t = chosen
+        inserts[seg].append((t, k, stop))
+        cursor = seg
     out = []
     for i, p in enumerate(geom):
-        for _, s in sorted(inserts.get(i, ())):
-            if not out or (abs(out[-1][0] - s[0]) > 1e-7 or abs(out[-1][1] - s[1]) > 1e-7):
-                out.append(s)
         if not out or (abs(out[-1][0] - p[0]) > 1e-7 or abs(out[-1][1] - p[1]) > 1e-7):
             out.append(p)
-    # garante primeira e última paragem exactas
-    if not out or (abs(out[0][0] - coords[0][0]) > 1e-7 or abs(out[0][1] - coords[0][1]) > 1e-7):
-        out.insert(0, coords[0])
-    if abs(out[-1][0] - coords[-1][0]) > 1e-7 or abs(out[-1][1] - coords[-1][1]) > 1e-7:
-        out.append(coords[-1])
+        if i < n - 1:
+            for t, _, s in sorted(inserts.get(i, ())):
+                if not out or (abs(out[-1][0] - s[0]) > 1e-7 or abs(out[-1][1] - s[1]) > 1e-7):
+                    out.append(s)
+    if stats is not None:
+        stats["skipped_stops"] = stats.get("skipped_stops", 0) + skipped
     return out
 
 
@@ -388,6 +423,7 @@ def cmd_build(args, feed_dir):
     trip_shape = {}
     total_pts = 0
     fallbacks = {}
+    stats = {"skipped_stops": 0}
     for p in pats:
         pts = None
         if p["water"]:
@@ -400,7 +436,7 @@ def cmd_build(args, feed_dir):
                     resp = json.loads(cp.read_text())
                     geom = geometry_from_response(resp)
                     if geom:
-                        pts = insert_stops(simplify(geom), p["coords"])
+                        pts = insert_stops(simplify(geom), p["coords"], stats)
                 except Exception:
                     pts = None
             if pts is None:
@@ -445,7 +481,8 @@ def cmd_build(args, feed_dir):
     elif (raw_dir / "failures.json").exists():
         (raw_dir / "failures.json").unlink()
     print(f"{feed_dir.name}: {len(pats)} shapes, {total_pts} pontos, {len(fallbacks)} fallbacks "
-          f"({sum(1 for v in fallbacks.values() if 'ferry' in v)} ferry), {len(trip_shape)} viagens", flush=True)
+          f"({sum(1 for v in fallbacks.values() if 'ferry' in v)} ferry), {len(trip_shape)} viagens, "
+          f"{stats['skipped_stops']} paragens longe do traçado não inseridas", flush=True)
 
 
 def main():

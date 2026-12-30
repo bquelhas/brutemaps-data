@@ -1,6 +1,6 @@
 # Rumo à Natureza — São Jorge (Açores) — GTFS pessoal não oficial
 
-> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 10 sequências únicas de paragens e atribuído em `trips.txt`: 10 shapes, 4363 pontos, 14 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: nenhum). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 10 sequências únicas de paragens e atribuído em `trips.txt`: 10 shapes, 4353 pontos, 14 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: nenhum). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 
 Recolha pessoal e não oficial dos 5 horários em imagem publicados em
 <https://rumoanatureza.pt/carreiras-2/> (verificados a **30/12/2026**; imagens

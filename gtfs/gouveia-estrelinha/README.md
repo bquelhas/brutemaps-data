@@ -1,6 +1,6 @@
 # Gouveia — Transporte Urbano «Estrelinha» — recolha pessoal não oficial
 
-> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 4 sequências únicas de paragens e atribuído em `trips.txt`: 4 shapes, 2400 pontos, 11 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stop_has_too_many_matches_for_shape` (6), `stops_too_close` (2)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 4 sequências únicas de paragens e atribuído em `trips.txt`: 4 shapes, 2396 pontos, 11 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stop_has_too_many_matches_for_shape` (4), `stops_too_close` (2)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 
 **Aviso:** feed **pessoal, não oficial**, construído por transcrição do desdobrável
 oficial do Município de Gouveia. Não é produzido nem endossado pelo Município de

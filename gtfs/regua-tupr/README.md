@@ -1,6 +1,6 @@
 # Peso da Régua — TUPR (Linha Verde e Linha Vermelha) — recolha pessoal não oficial
 
-> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 2 sequências únicas de paragens e atribuído em `trips.txt`: 2 shapes, 501 pontos, 44 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `mixed_case_recommended_field` (102), `same_name_and_description_for_stop` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 2 sequências únicas de paragens e atribuído em `trips.txt`: 2 shapes, 499 pontos, 44 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `mixed_case_recommended_field` (102), `same_name_and_description_for_stop` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 
 **Aviso:** feed **pessoal, não oficial**, construído a partir do PDF e mapas oficiais
 do Município de Peso da Régua e da API pública Eleven Systems do portal de

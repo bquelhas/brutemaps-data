@@ -1,6 +1,6 @@
 # Vendas Novas — «Mais Perto» (linhas A/B/C) — recolha pessoal não oficial
 
-> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 6 sequências únicas de paragens e atribuído em `trips.txt`: 6 shapes, 686 pontos, 24 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `route_long_name_contains_short_name` (3), `stops_too_close` (13)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 6 sequências únicas de paragens e atribuído em `trips.txt`: 6 shapes, 680 pontos, 24 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `route_long_name_contains_short_name` (3), `stops_too_close` (13)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 
 **Aviso:** feed **pessoal, não oficial**, construído por transcrição do PDF
 municipal de horários. Não é produzido nem endossado pelo Município de Vendas Novas,

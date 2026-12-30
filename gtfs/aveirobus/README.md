@@ -1,6 +1,6 @@
 # AveiroBus — GTFS pessoal **não oficial** (recolha de 29/12/2026)
 
-> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 49 sequências únicas de paragens e atribuído em `trips.txt`: 49 shapes, 8283 pontos, 507 viagens; 0 fallbacks OSRM. A Linha 13 fluvial (route_type=4) usa linha recta entre paragens. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `missing_bike_allowance` (52), `stops_too_close` (59)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 49 sequências únicas de paragens e atribuído em `trips.txt`: 49 shapes, 8237 pontos, 507 viagens; 0 fallbacks OSRM. A Linha 13 fluvial (route_type=4) usa linha recta entre paragens. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `missing_bike_allowance` (52), `stops_too_close` (59)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 
 **Aviso importante:** este feed é uma **recolha pessoal, não oficial e não afiliada** da
 informação pública ao passageiro publicada em [aveirobus.pt](https://aveirobus.pt). Não é

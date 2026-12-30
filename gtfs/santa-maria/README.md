@@ -1,6 +1,6 @@
 # GTFS pessoais — outras ilhas dos Açores (não oficial)
 
-> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 9 sequências únicas de paragens e atribuído em `trips.txt`: 9 shapes, 6361 pontos, 52 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `mixed_case_recommended_field` (59), `stops_too_close` (140)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 9 sequências únicas de paragens e atribuído em `trips.txt`: 9 shapes, 6347 pontos, 52 viagens; 0 fallbacks OSRM. 5 paragens aproximadas a mais de 300 m do traçado não foram inseridas (daí `stop_too_far_from_shape`). Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `mixed_case_recommended_field` (59), `stop_too_far_from_shape` (8), `stops_match_shape_out_of_order` (2), `stops_too_close` (140)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 
 Feeds GTFS **pessoais e não oficiais** para os transportes públicos regulares das ilhas dos
 Açores **excepto São Miguel** (cuja rede AzoresBus já tem feed próprio e não foi duplicada):
