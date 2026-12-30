@@ -458,7 +458,8 @@ Validador da MobilityData 8.0.1: Metro Mondego sem avisos; metroBus do Porto com
 (`stops_match_shape_out_of_order` nas pontas: o traçado do OSM dá a volta às rotundas de Casa da Música e Império).
 
 ## Atualizar
-Actualização mensal local: `python3 atualizar_mensal.py --api` (TAA, AVEROMAR, TRIMBAL/ABA, Trevo, Terceira, Faial, Beja, TUViana — valida e só publica o que mudar) e `python3 atualizar_mensal.py --pdf-check` (avisa alterações/expiração das fontes PDF/OCR, sem publicar; ver secção na raiz do repositório).
+Actualização mensal local: `python3 atualizar_mensal.py --tudo` (ou `./atualizar.sh`) — Rede Expressos, Gipsyy, feeds API estruturados (TAA, AVEROMAR, TRIMBAL/ABA, TPAC, Trevo, Terceira, Faial, Beja, TUViana), `--pdf-check` (avisa alterações/expiração das fontes PDF/OCR, sem publicar) e relatório de validade/workflows. Ver a tabela «o que actualiza sozinho vs revisão local» na raiz do repositório (`README.md`).
+No GitHub Actions: `gtfs-gohub.yml` (diário, 23 feeds regionais/GO Hub/Algarve), `gtfs-tracados-osm.yml` (semanal, Metro Lisboa/Metro Porto/CP), `gtfs-unir.yml` (semanal, UNIR), `gtfs-carris.yml` (semanal, Carris derivado), `boards.yml` (diário) e `packs.yml`/`packs-eu.yml` (semanal).
 
 Os feeds expiram a 31 mar 2027 de propósito (melhor nada do que horários errados). Quando os horários mudam:
 - Metro Mondego: o site bloqueia pedidos fora de um browser; extrair o texto dos PDFs (com a posição de cada

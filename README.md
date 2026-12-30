@@ -208,16 +208,17 @@ quando o autor quiser antecipar o relatório (`--seco` é leve e não mexe no re
 
 ### Local (PC) vs GitHub Actions — quem actualiza o quê
 
-| Onde | O que actualiza | Comando/workflow | Cadência |
+| Onde | O que actualiza | Comando/workflow | Cadência (UTC) |
 |---|---|---|---|
 | **Local (timer)** | Rede Expressos, Gipsyy, feeds API estruturados (TAA, AVEROMAR, TRIMBAL/ABA, TPAC, Trevo, Terceira, Faial, Beja, TUViana), monitores `--pdf-check`, relatório de validade/workflows | `atualizar_mensal.py --tudo` / `atualizar.sh` | mensal (dia 1 03:00) |
-| **GitHub Actions** | Painéis de paragens | `boards.yml` | diário |
-| **GitHub Actions** | GTFS regionais GO Hub + feeds existentes (Flaviamobil, RMTejo II, SIT Coimbra, Tâmega e Sousa, CIRA, SMTUC, CIMRL, Mobilis, Pombus, Loulé, **Algarve TRENMO/Drive — VAMUS + 6 urbanos**, CIM TTM, Cávado 1/2, Guimabus, Barcelos, Famalicão) | `gtfs-gohub.yml` | diário |
-| **GitHub Actions** | UNIR (AMP) | `gtfs-unir.yml` | semanal (2.ª) |
-| **GitHub Actions** | Traçados OSM derivados (Metro Lisboa, Metro Porto, CP) | `gtfs-tracados-osm.yml` | semanal (2.ª) |
-| **GitHub Actions** | Carris derivado com traçados OSRM | `gtfs-carris.yml` | semanal (2.ª) |
-| **GitHub Actions** | Packs por cidade e por região da Europa | `packs.yml`, `packs-eu.yml` | semanal (2.ª/3.ª) |
-| **GitHub Actions** | Quadrículas, locais/R2, pré-construídos (Metrobus/Teleférico) | `cells.yml`, `places.yml`, `prebuilt.yml` | semanal / mensal |
+| **GitHub Actions** | Painéis de paragens das 84 redes (`build_boards.py`; zonas Andante com 3 tentativas) | `boards.yml` | diário 02:00 |
+| **GitHub Actions** | GTFS regionais GO Hub + feeds existentes — 23 redes: Flaviamobil, RMTejo II, SIT Coimbra, Tâmega e Sousa, CIRA, SMTUC, CIMRL, Mobilis, Pombus, Loulé, **Algarve TRENMO/Drive — VAMUS + 6 urbanos**, CIM TTM, Cávado 1/2, Guimabus, Barcelos, Famalicão | `gtfs-gohub.yml` | diário 04:45 |
+| **GitHub Actions** | Traçados OSM derivados (Metro Lisboa, Metro Porto, CP; PBF Geofabrik fresco + GTFS oficiais, MobilityData 0 erros, snapshots `osm-relacoes-metro` e `osm-relacoes-cp`) | `gtfs-tracados-osm.yml` | semanal (2.ª) 03:45 |
+| **GitHub Actions** | UNIR (AMP; planos TML GO Hub + UT6) | `gtfs-unir.yml` | semanal (2.ª) 04:15 |
+| **GitHub Actions** | Carris derivado com traçados OSRM (fonte oficial + derivado validados; 0 erros) | `gtfs-carris.yml` | semanal (2.ª) 04:20 |
+| **GitHub Actions** | Packs de Portugal — 9 zonas: Porto, Lisboa, Coimbra, Aveiro, Tâmega e Sousa, Alto Tâmega (`E7QUK`), Médio Tejo, Trás-os-Montes, Madeira; Minho fora até haver feeds 2027; CP, Metro Lisboa, SMTUC e TUB fora dos packs; falha numa zona mantém o pacote anterior | `packs.yml` | semanal (2.ª) 05:15 |
+| **GitHub Actions** | Packs da Europa (6 partes em paralelo + fusão; cache em `cache/packs-europa`; região que falha mantém o pacote anterior e o fim do workflow fica vermelho como aviso) | `packs-eu.yml` | semanal (3.ª) 05:00 |
+| **GitHub Actions** | Quadrículas OSM (metro/suburbano), AllThePlaces+Overture→R2, boards pré-construídos (Metrobus M1/Teleférico de Gaia; janela até 31 dez do ano seguinte) | `cells.yml` (2.ª 03:00, até 5 h), `places.yml` (2.ª 04:00), `prebuilt.yml` (dia 1 04:00) | semanal / mensal |
 | **Manual (pessoa/IA)** | Feeds PDF/OCR/Drive com transcrição, `--pdf-check` só avisa; CIM Douro Rodonorte/Bragança concessionadas (myinfo atrás de Cloudflare), Oeste urbanas, Rocaldas, etc.; actualização do catálogo/boards/licenças | scripts determinísticos nas pastas (`gtfs/<id>/scripts/`) | quando a fonte muda |
 
 Decisão sobre scripts determinísticos já existentes: **TUMG** (PDFs `tumg.pt`), **CIM do
@@ -226,6 +227,33 @@ monitorizados no `--pdf-check`; TUMG/CIM Ave continuam a exigir revisão/ajuste 
 janela (2027) quando a fonte mudar; Algarve já é actualizado diariamente no GitHub Actions
 (`gtfs-gohub.yml`). **Traçados OSM** e **Carris** já correm nos workflows semanais; o
 script local não os duplica.
+
+Auditoria dos workflows (30 dez 2026): `boards.yml` mantém as 84 redes e uma falha de
+rede/zona fica com o anterior; `packs.yml` testado manualmente a 30 dez rebuildou as 9
+zonas PT sem falhas (índice com 213 entradas, Minho ausente); `gtfs-tracados-osm.yml` e
+`gtfs-carris.yml` testados a 30 dez terminaram verdes com 0 erros MobilityData e sem
+alterar zips (idênticos aos publicados). `cells.yml` foi corrigido para fazer
+`pull --rebase` antes do push (o build de horas chocava com outros workflows; falhou a 28
+dez) e para disparar o build do GitHub Pages; `prebuilt.yml` corrigiu o ano na mensagem de
+commit. Nota: `packs-eu.yml` termina vermelho quando alguma região fica com o pacote
+anterior (ex.: feeds polacos expirados), mas já publicou os restantes e o relatório diz
+quais falharam — é um aviso, não perda dos dados.
+
+**Revisão local prioritária (30 dez 2026):**
+- **Expira a 31 dez 2026:** `metro-porto` (o feed oficial ainda só tem calendário até
+  2026-12-31), `atlantic-ferries` (PDFs sazonais 2026; falta rever 2027) e os 5 feeds do
+  **Minho** (`barcelos`, `cim-cavado-1`, `cim-cavado-2`, `famalicao`, `guimabus`; sem
+  GTFS 2027 no Minho Access Point, já fora dos packs). O `gtfs-gohub.yml` diário e o
+  `boards.yml` diário não rebentam, mas estas redes deixam de ter serviço/entram em falta
+  quando a fonte publicar 2027 — actualizar URLs em `build_boards.py` e
+  `gtfs/gohub/build.py` e reconstruir.
+- **`smtuc`** expira a 30 jan 2027, mas é renovado diariamente pelo `gtfs-gohub.yml`
+  (fonte oficial muda); verificar se o operador publica antes.
+- **PDF/OCR e recolhas não oficiais** (AveiroBus, CIM Alto Minho, Açores, Alentejo,
+  Oeste/Tejo, TUMG, Pinhel, Trancoso-SIM, Douro, ferries, etc.) só têm `--pdf-check` /
+  relatório de validade; mudanças de PDF/layout exigem revisão humana.
+- **Fim de 2027:** vários scripts usam janela fixa até 2027-12-31; em 2028 renovar
+  calendários/feriados com o relatório e o `--pdf-check` como aviso.
 
 ### `--api` (feeds API/estruturados)
 

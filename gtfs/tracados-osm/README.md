@@ -31,10 +31,11 @@ atribuições e `feed_info.txt` actualizado.
 |---|---|
 | `gerar_tracados_osm.py` | gerador canónico (`--feed metro-lisboa|metro-porto|cp`): lê o zip oficial + relações OSM (`--osm-json`), detecta shapes maus, casa/corta/valida, escreve zip determinístico e relatórios JSON/CSV por shape. |
 | `extract_osm.py` | extrai do PBF da Geofabrik as relações de rota (pyosmium, 3 passagens); `--pbf`/`--out`. |
-| `atualizar.py` | actualização prática do Metro Lisboa e Metro Porto (descarrega GTFS oficiais, usa o snapshot ou `--refresh-osm` para PBF fresco, valida com `validar.py` e, opcionalmente, MobilityData, e publica `gtfs/<feed>/`). |
+| `atualizar.py` | actualização prática do Metro Lisboa, Metro Porto e CP (descarrega GTFS oficiais, usa os snapshots `osm-relacoes-metro`/`osm-relacoes-cp` ou `--refresh-osm` para PBF fresco, valida com `validar.py` e, opcionalmente, MobilityData, e publica `gtfs/<feed>/`). `--feeds metro-lisboa,metro-porto,cp --refresh-osm` mantém os dois snapshots canónicos (não cria ficheiro combinado). |
 | `validar.py` | validação interna sem Java (estrutura, IDs, calendários, atribuição ODbL+CC BY e distância paragens→shape ≤150 m). |
 | `fonte/osm-relacoes-metro.json.gz` | snapshot das 28 relações OSM de metro (Lisboa + Porto) extraído do PBF Geofabrik de 30/12/2026 (432 326 794 B, SHA-256 `e202b6d76d0f689db15cc0df95f7069a065bb18ac7da1ef3befb6d34e1c0624e`). |
-| `fonte/osm-relacoes-metro.meta.json` | proveniência do snapshot (URL, bytes, SHA-256, data, IDs, licença ODbL). |
+| `fonte/osm-relacoes-cp.json.gz` | snapshot das 175 relações OSM de comboio da CP do mesmo PBF (2 144 338 B). |
+| `fonte/osm-relacoes-*.meta.json` | proveniência de cada snapshot (URL, bytes, SHA-256, data, IDs, licença ODbL). |
 
 Feeds publicados: `../metro-lisboa/`, `../metro-porto/` e `../cp/` (activado pelo autor a 30/12/2026; confirmação escrita da CP ainda pendente; fora de packs).
 
