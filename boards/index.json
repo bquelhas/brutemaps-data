@@ -541,6 +541,39 @@
    ]
   },
   {
+   "id": "ribatejana-verde",
+   "name": "Ribatejana Verde — Lezíria do Tejo (Magos Bus e carreiras 901–942; recolha pessoal não oficial; sem licença aberta declarada)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.7078,
+    -9.1564,
+    39.2411,
+    -8.1655
+   ]
+  },
+  {
+   "id": "cim-douro-rodonorte",
+   "name": "CIM Douro — linhas restantes do grupo Rodonorte (28 linhas; recolha pessoal não oficial; sem licença aberta declarada)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    41.0566,
+    -7.7876,
+    41.4357,
+    -6.736
+   ]
+  },
+  {
+   "id": "braganca-concessionadas",
+   "name": "Bragança — linhas concessionadas Rodonorte (C_3003–C_3030; recolha pessoal não oficial)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    41.5683,
+    -6.9222,
+    41.9153,
+    -6.5662
+   ]
+  },
+  {
    "id": "rodoviaria-alentejo-central",
    "name": "Rodoviária do Alentejo — Alentejo Central",
    "licence": "recolha pessoal (não oficial)",

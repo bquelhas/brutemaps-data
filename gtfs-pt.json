@@ -933,6 +933,42 @@
     39.2976,
     -7.1608
    ]
+  },
+  {
+   "id": "ribatejana-verde",
+   "nome": "Ribatejana Verde — Lezíria do Tejo (Magos Bus e carreiras 901–942; recolha pessoal não oficial; PDFs Nov 2026; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/ribatejana-verde/ribatejana-verde.zip",
+   "caixa": [
+    38.707751,
+    -9.156403,
+    39.241053,
+    -8.165467
+   ]
+  },
+  {
+   "id": "cim-douro-rodonorte",
+   "nome": "CIM Douro — linhas restantes do grupo Rodonorte (28 linhas; recolha pessoal não oficial; myinfo dez 2026; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/cim-douro-rodonorte/cim-douro-rodonorte.zip",
+   "caixa": [
+    41.05665,
+    -7.787582,
+    41.435728,
+    -6.736038
+   ]
+  },
+  {
+   "id": "braganca-concessionadas",
+   "nome": "Bragança — linhas concessionadas Rodonorte (C_3003–C_3030; recolha pessoal não oficial; Inter 2000 em falta; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/braganca-concessionadas/braganca-concessionadas.zip",
+   "caixa": [
+    41.568324,
+    -6.922153,
+    41.915265,
+    -6.56617
+   ]
   }
  ]
 }

@@ -1,8 +1,15 @@
 # Pedido de dados — 12 linhas concessionadas Rodonorte / Inter 2000 (concelho de Bragança)
 
-Estado em **30/12/2026**: as 12 linhas municipais concessionadas do concelho de
-Bragança **não têm horários atuais publicados em formato aberto** num canal
-oficial verificável:
+Estado em **30/12/2026**: das 12 linhas municipais concessionadas do concelho de
+Bragança, **7 da Rodonorte foram agora convertidas** no feed pessoal não oficial
+`../braganca-concessionadas/braganca-concessionadas.zip` (C_3003 Zoio, C_3004
+Quintanilha, C_3005 Guadramil, C_3007 Calvelhe, C_3008 Izeda, C_3010 Veigas,
+C_3030 Freixedelo; páginas atuais do myinfo/Rodonorte, obtidas em 30/12/2026;
+0 erros MobilityData). **As restantes 5 (incluindo as 4 da Inter 2000) continuam
+sem fonte atual verificável**:
+
+As restantes linhas (nomeadamente as 4 da Inter 2000) **não têm horários atuais
+publicados em formato aberto** num canal oficial verificável:
 
 - A notícia oficial da Câmara Municipal de Bragança de 13/11/2026
   (`cm-braganca.pt/transparencia/comunicacao/noticias/arquivo/noticia/braganca-alarga-transportes-publicos-gratuitos-e-garante-igualdade-de-acesso-ao-servico-entre-aldeias`)
@@ -65,9 +72,19 @@ concessionadas do concelho de Bragança — Rodonorte e Inter 2000
 >
 > Com os melhores cumprimentos.
 
+## O que já foi publicado (30/12/2026)
+
+- **Rodonorte (7 linhas):** `gtfs/braganca-concessionadas/braganca-concessionadas.zip`
+  (ver README e `raw/` dessa pasta). As 4 linhas da Inter 2000 (Pinela–Izeda,
+  Freixedelo–Izeda, Lanção–Sortes, Pereiros–Rossas) continuam pendentes; o site
+  `inter2000.pt` está em construção e não foi localizado PDF/horário atual.
+- **Restantes linhas do lote de 2020:** C_3006 Dine, C_3009 Miranda do Douro e
+  C_3013 Vinhais/Penso não constam da lista atual do myinfo/Rodonorte (dez 2026)
+  e não foram incluídas; confirmar se ainda existem e quem as opera.
+
 ## Ficheiros a anexar/guardar quando a resposta chegar
 
 - PDFs ou GTFS oficiais recebidos em `raw/concessionadas/`
 - Atualizar `SOURCES.md` com data, remetente e SHA-256
-- Só então criar `gtfs/braganca-interurbano` (ou `braganca-concessionadas`) com
-  validação MobilityData `-c PT` 0 erros.
+- Só então completar `gtfs/braganca-concessionadas/` com as linhas da Inter 2000
+  (e eventuais C_3006/C_3009/C_3013) com validação MobilityData `-c PT` 0 erros.

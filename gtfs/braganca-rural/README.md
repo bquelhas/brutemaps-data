@@ -91,9 +91,12 @@ de serviço modelada começa a 4 jan 2027). Contagens: 14 rotas, 321 paragens,
    horários atuais vêm da plataforma de 2026).
 3. **Feriados:** feriados nacionais excluídos por regra oficial; feriados
    municipais de Bragança e alterações especiais não confirmados na plataforma.
-4. **R8** ausente da plataforma; **12 linhas concessionadas Rodonorte/Inter
-   2000** não convertidas — fontes atuais só a pedido/impressas (ver
-   `PEDIDO-CONCESSIONADAS.md`); o PDF oficial Rodonorte de 2020 está
+4. **R8** ausente da plataforma. As **12 linhas concessionadas Rodonorte/Inter
+   2000**: as **7 da Rodonorte** (C_3003/3004/3005/3007/3008/3010/3030) estão
+   agora no feed irmão `gtfs/braganca-concessionadas/` (páginas atuais do
+   myinfo/Rodonorte, 30/12/2026, 0 erros); as **5 restantes (4 da Inter 2000 +
+   linhas de 2020 não confirmadas)** continuam sem fonte atual — ver
+   `PEDIDO-CONCESSIONADAS.md`; o PDF oficial Rodonorte de 2020 está
    desatualizado e o da Inter 2000 desapareceu do site municipal (404).
 5. Sem tempo real, tarifas, acessibilidade, `block_id` ou bilhética.
 6. Paragens repetidas na mesma sequência (quando existem na fonte) são mantidas
