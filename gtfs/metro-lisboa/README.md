@@ -4,6 +4,8 @@
 `https://bquelhas.github.io/brutemaps-data/gtfs/metro-lisboa/metro-lisboa.zip`
 e servido no catálogo `gtfs-pt.json` (entrada `metro-lisboa`; mantém-se
 `confirmar: true` enquanto não houver confirmação escrita do operador).
+A 30 dez 2026 o autor decidiu incluí-lo no pack `lisboa` (atribuição OSM e
+licença `CC-BY-4.0 + ODbL-1.0`).
 
 - **Fonte oficial:** `https://www.metrolisboa.pt/google_transit/googleTransit.zip`
   (precisa de User-Agent de browser; versão `23.04.01`, válida até 31 jul 2027).

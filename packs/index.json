@@ -10,15 +10,16 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 2349903,
-  "sha256": "812ce160d28200bfaa30a32ea97b43730369c86c0b8966f71e8b9b2fd4916ac9",
-  "paragens": 12683,
-  "viagens": 22333,
+  "bytes": 2451263,
+  "sha256": "24ed6be1a2aeca698f3e12c97eeeb634304a6e3024d39ee1d4005a8ec9e5ba9d",
+  "paragens": 12885,
+  "viagens": 22792,
   "viagens_por_fonte": {
    "stcp": 5599,
    "metro-porto": 2941,
    "metrobus-porto": 274,
-   "unir": 13519
+   "unir": 13519,
+   "cp": 459
   },
   "fontes": [
    {
@@ -40,6 +41,11 @@
     "id": "unir",
     "nome": "Transportes Metropolitanos do Porto (UNIR)",
     "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -54,10 +60,10 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 6904160,
-  "sha256": "bae1521df92ce16ab8a2cf09537d67ed30ef563b3ed160956e567778ac3c34d9",
-  "paragens": 16154,
-  "viagens": 235241,
+  "bytes": 7199310,
+  "sha256": "6fe75bdf574facd7ecad5b04f161a57bab95cd341e24aa56a6bbb30c7b913c6a",
+  "paragens": 16420,
+  "viagens": 238779,
   "viagens_por_fonte": {
    "carris": 53272,
    "carris-metropolitana": 168348,
@@ -65,7 +71,9 @@
    "mts": 2067,
    "mobicascais": 8755,
    "transtejo-soflusa": 938,
-   "tcb-barreiro": 1601
+   "tcb-barreiro": 1601,
+   "cp": 985,
+   "metro-lisboa": 2553
   },
   "fontes": [
    {
@@ -102,6 +110,16 @@
     "id": "tcb-barreiro",
     "nome": "Serviços Municipalizados de Transportes Colectivos do Barreiro",
     "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
+   },
+   {
+    "id": "metro-lisboa",
+    "nome": "Metropolitano de Lisboa, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0); feed derivado brutemaps-data",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -116,13 +134,15 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 720003,
-  "sha256": "07545a00303cc9e8d8b74b8cd03733499bdd3438c9ec0cb48e6af9eacff3b00c",
-  "paragens": 5555,
-  "viagens": 3894,
+  "bytes": 1167372,
+  "sha256": "c8e2c6d04538fb1ba44ec51a1c6fb3dc17364e188d95caf64e3daeaa75f3a4c5",
+  "paragens": 7245,
+  "viagens": 10301,
   "viagens_por_fonte": {
    "metro-mondego": 2029,
-   "sit-coimbra": 1865
+   "sit-coimbra": 1865,
+   "cp": 332,
+   "smtuc": 6075
   },
   "fontes": [
    {
@@ -134,6 +154,16 @@
     "id": "sit-coimbra",
     "nome": "Busway Coimbra, S.A. / CIM Região de Coimbra",
     "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
+   },
+   {
+    "id": "smtuc",
+    "nome": "SMTUC — Serviços Municipalizados de Transportes Urbanos de Coimbra (feed oficial gtfs.smtuc.pt / API estática; licença não especificada)",
+    "licenca": "licença não especificada (feed oficial)"
    }
   ]
  },
@@ -148,18 +178,24 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 367415,
-  "sha256": "47e066df78cee7ab7842fa1885f23a4fedb77b162a047159673759fc0dbc49bb",
-  "paragens": 2417,
-  "viagens": 841,
+  "bytes": 475563,
+  "sha256": "a9e332703c8eddffb8d9aa284c64d8ab9dd91f2f4415ce6ef683d6fdb2fa65dc",
+  "paragens": 2620,
+  "viagens": 1241,
   "viagens_por_fonte": {
-   "cira-aveiro": 841
+   "cira-aveiro": 841,
+   "cp": 400
   },
   "fontes": [
    {
     "id": "cira-aveiro",
     "nome": "Busway CIRAVEIRO, S.A. / CIM Região de Aveiro",
     "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -174,18 +210,24 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 738619,
-  "sha256": "d9b44a996370a6eb0e2f5eb65daa1d8ecb841af64a6409ffb4e1451dfd723eda",
-  "paragens": 6472,
-  "viagens": 1848,
+  "bytes": 845286,
+  "sha256": "ad74c574d7eb854464526d06a6d5004c7e6e2988a1570ba017fcabce1a68155e",
+  "paragens": 6696,
+  "viagens": 2355,
   "viagens_por_fonte": {
-   "tamega-sousa": 1848
+   "tamega-sousa": 1848,
+   "cp": 507
   },
   "fontes": [
    {
     "id": "tamega-sousa",
     "nome": "CIM Tâmega e Sousa / Município de Lousada (Transdev, Expressdiagram, Etapas Remotas, Rota da Razão)",
     "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -200,18 +242,24 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 72218,
-  "sha256": "fa5ed1f497aa275a129328dd0fa51fe28530ca9fde862d2c969ad6c7de143b97",
-  "paragens": 633,
-  "viagens": 415,
+  "bytes": 80280,
+  "sha256": "e9285f1481be521986ddefe776dca2098119fa7c8f29d2f9df13919c6d63d808",
+  "paragens": 657,
+  "viagens": 449,
   "viagens_por_fonte": {
-   "flaviamobil": 415
+   "flaviamobil": 415,
+   "cp": 34
   },
   "fontes": [
    {
     "id": "flaviamobil",
     "nome": "Autoridade de Transportes da CIM do Alto Tâmega e Barroso / Flaviamobil",
     "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -226,18 +274,24 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 524624,
-  "sha256": "06123d2450851e28e376e21a8fa9b37ff7de5d490a7b2e76e4ccea162f1f1598",
-  "paragens": 4966,
-  "viagens": 1080,
+  "bytes": 609856,
+  "sha256": "69923fe5ecd759668c8468427beff0eb954a2313275432961e8b569df69babf5",
+  "paragens": 5134,
+  "viagens": 1217,
   "viagens_por_fonte": {
-   "rmtejo-ii": 1080
+   "rmtejo-ii": 1080,
+   "cp": 137
   },
   "fontes": [
    {
     "id": "rmtejo-ii",
     "nome": "CIM Médio Tejo / TML GO Hub",
     "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -252,18 +306,24 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 231699,
-  "sha256": "b0b7ee175eaa6219245a6a6fcffcf28685905853bb8b36a637a6091aafa0a5d7",
-  "paragens": 663,
-  "viagens": 442,
+  "bytes": 236400,
+  "sha256": "69a2785bbe764b4178d9523f827fa77ad9979ecce2a8e0bbd16e4c7ba5b1151a",
+  "paragens": 674,
+  "viagens": 450,
   "viagens_por_fonte": {
-   "cim-terras-tras-os-montes": 442
+   "cim-terras-tras-os-montes": 442,
+   "cp": 8
   },
   "fontes": [
    {
     "id": "cim-terras-tras-os-montes",
     "nome": "CIM Terras de Trás-os-Montes",
     "licenca": "CC-BY-SA-4.0"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -8764,10 +8824,10 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 506361,
-  "sha256": "ef567005ac4a901b47f551203a5e36375c29bf20e7c66ca214403aa55027fd46",
-  "paragens": 4333,
-  "viagens": 4561,
+  "bytes": 529014,
+  "sha256": "78ea7a0344fb106da290ef7a6796d6a4818dc7d3c072594e604d847f6f91db5f",
+  "paragens": 4378,
+  "viagens": 4611,
   "viagens_por_fonte": {
    "vamus": 1308,
    "algarve-a-onda": 614,
@@ -8776,7 +8836,8 @@
    "algarve-giro-albufeira": 611,
    "algarve-proximo-faro": 745,
    "algarve-sobe-e-desce": 28,
-   "loule": 239
+   "loule": 239,
+   "cp": 50
   },
   "fontes": [
    {
@@ -8818,6 +8879,11 @@
     "id": "loule",
     "nome": "Apanha-me! — Loulé (urbano)",
     "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -8832,10 +8898,10 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 548839,
-  "sha256": "64c8696da2830a470ead583f63f07cd7d313db4cc8c463d14900832ca95f455e",
-  "paragens": 3128,
-  "viagens": 2954,
+  "bytes": 679602,
+  "sha256": "f5dc448957fe4e3fa6000465a143444abc11dae30fc23d091914815efdd316ba",
+  "paragens": 3338,
+  "viagens": 3330,
   "viagens_por_fonte": {
    "taa": 336,
    "averomar": 468,
@@ -8848,7 +8914,8 @@
    "rodoviaria-alentejo-central-restantes": 388,
    "tpac": 468,
    "vendas-novas-mais-perto": 24,
-   "atlantic-ferries": 76
+   "atlantic-ferries": 76,
+   "cp": 376
   },
   "fontes": [
    {
@@ -8910,6 +8977,11 @@
     "id": "atlantic-ferries",
     "nome": "Atlantic Ferries — Setúbal/Tróia (ferry e catamarã; horários públicos 2026; recolha pessoal não oficial; sem licença aberta declarada)",
     "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -8924,10 +8996,10 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 874986,
-  "sha256": "14c5c14297936de2782d5f9a998b33d250dc7b14ddb180371564b5d7d53e5cf4",
-  "paragens": 5462,
-  "viagens": 2872,
+  "bytes": 924761,
+  "sha256": "5b736a842af2fb8c2f617532781e211ebf6c4ced461954c4f51565849f393815",
+  "paragens": 5564,
+  "viagens": 2937,
   "viagens_por_fonte": {
    "transdev-bse": 215,
    "transdev-beira-baixa": 101,
@@ -8939,7 +9011,8 @@
    "mobi-viseu-dl": 1070,
    "muv-viseu": 489,
    "pinhel-siga-o-falcao": 10,
-   "trancoso-sim": 14
+   "trancoso-sim": 14,
+   "cp": 65
   },
   "fontes": [
    {
@@ -8996,6 +9069,11 @@
     "id": "trancoso-sim",
     "nome": "Trancoso — «Trancoso-SIM» (7 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal não oficial do PDF oficial 2026; paragens a pedido e circuito de Vila Franca das Naves fora; sem licença aberta declarada)",
     "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -9010,16 +9088,17 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 218792,
-  "sha256": "b74607b32bc209a5c1eeb4ee82d831113d57b12366aba282ad05cec96cd5e965",
-  "paragens": 1281,
-  "viagens": 720,
+  "bytes": 248548,
+  "sha256": "4b7001fa04aaed0ec8636870971e648fa1522a47c260b7a3e360f5d2417fc85c",
+  "paragens": 1362,
+  "viagens": 889,
   "viagens_por_fonte": {
    "transdev-douro": 274,
    "cim-douro-rodonorte": 128,
    "cim-douro-restantes": 38,
    "lamego": 236,
-   "regua-tupr": 44
+   "regua-tupr": 44,
+   "cp": 169
   },
   "fontes": [
    {
@@ -9046,6 +9125,11 @@
     "id": "regua-tupr",
     "nome": "Peso da Régua — TUPR (Linhas Verde e Vermelha)",
     "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -9060,10 +9144,10 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 847566,
-  "sha256": "bc5c3965424c96dd42b8f0b0aec24d168eada038d3c845a3ee6656271c96f110",
-  "paragens": 1969,
-  "viagens": 3674,
+  "bytes": 1015253,
+  "sha256": "0d32a6143a17b38c6018594b2e7e26e724ced867d5730634ee713c1b8f4dbdbb",
+  "paragens": 2230,
+  "viagens": 4736,
   "viagens_por_fonte": {
    "rdo-oeste": 972,
    "rodoleziria": 507,
@@ -9071,7 +9155,8 @@
    "barraqueiro-oeste-interurbano": 575,
    "boa-viagem-interurbano": 746,
    "tejo-restantes": 166,
-   "ribatejana-verde": 328
+   "ribatejana-verde": 328,
+   "cp": 1062
   },
   "fontes": [
    {
@@ -9108,6 +9193,11 @@
     "id": "ribatejana-verde",
     "nome": "Ribatejana Verde — Lezíria do Tejo (Magos Bus e carreiras 901–942; recolha pessoal não oficial; PDFs Nov 2026; sem licença aberta declarada)",
     "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -9122,14 +9212,15 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 44210,
-  "sha256": "7581d217578d8b0e1cea895f7ca3b0322956d843b5fa2b8b23bc8696ee46b05d",
-  "paragens": 468,
-  "viagens": 305,
+  "bytes": 49115,
+  "sha256": "1aefda133be8d0fb6c99e00155229b02c093d65f0a4d9bd01824ff16c1c67b1f",
+  "paragens": 479,
+  "viagens": 313,
   "viagens_por_fonte": {
    "braganca": 42,
    "braganca-rural": 217,
-   "braganca-concessionadas": 46
+   "braganca-concessionadas": 46,
+   "cp": 8
   },
   "fontes": [
    {
@@ -9146,6 +9237,11 @@
     "id": "braganca-concessionadas",
     "nome": "Bragança — linhas concessionadas Rodonorte (C_3003–C_3030; recolha pessoal não oficial; Inter 2000 em falta; sem licença aberta declarada)",
     "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  },
@@ -9220,6 +9316,64 @@
     "id": "atlanticoline",
     "nome": "Atlânticoline — Açores (ferries inter-ilhas; recolha pessoal experimental não oficial; termos restritivos — ver README; sem licença aberta declarada)",
     "licenca": "recolha pessoal experimental (não oficial; termos restritivos)"
+   }
+  ]
+ },
+ "braga": {
+  "ficheiro": "braga.rpk.gz",
+  "zona": [
+   41.45,
+   -8.55,
+   41.65,
+   -8.3
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Lisbon",
+  "bytes": 445810,
+  "sha256": "4bc1f855d15694df209e0e3d0d10a86511dcd2e4cb5bff7297d80af31dfd045c",
+  "paragens": 1959,
+  "viagens": 3890,
+  "viagens_por_fonte": {
+   "tub-braga": 3794,
+   "cp": 96
+  },
+  "fontes": [
+   {
+    "id": "tub-braga",
+    "nome": "Transportes Urbanos de Braga, Empresa Municipal — feed oficial TUB (licença não especificada)",
+    "licenca": "licença não especificada (feed oficial)"
+   },
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
+   }
+  ]
+ },
+ "cp": {
+  "ficheiro": "cp.rpk.gz",
+  "zona": [
+   36.8,
+   -9.7,
+   42.3,
+   -6.0
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Lisbon",
+  "bytes": 257629,
+  "sha256": "56b9ac44fd355e5650c34a2d139ec4df6da8d203b046bbce56f6e001ca551375",
+  "paragens": 457,
+  "viagens": 1707,
+  "viagens_por_fonte": {
+   "cp": 1707
+  },
+  "fontes": [
+   {
+    "id": "cp",
+    "nome": "CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    }
   ]
  }

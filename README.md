@@ -69,9 +69,18 @@ Os dados são dos operadores; aqui só mudam de formato. Alto Tâmega: Flaviamob
 plano 2027 `E7QUK`, **CC BY 4.0**); Lisboa inclui Carris, Carris Metropolitana, Fertagus, MTS,
 Mobicascais, Transtejo/Soflusa (plano activo do TML GO Hub) e TCB Barreiro.
 
+**CP, Metro de Lisboa, SMTUC e TUB (decisão do autor, 30 dez 2026):** todos os packs de Portugal
+continental incluem o **CP** derivado (`gtfs/cp/cp.zip`, **CC BY 4.0 + ODbL 1.0**, traçados
+© OpenStreetMap contributors); há ainda o pack nacional `cp` (zona 36.8–42.3 N, -9.7–-6.0 E) para
+viagens interzonais, tentado depois das zonas locais. Lisboa inclui o **Metro de Lisboa** derivado
+(`gtfs/metro-lisboa/metro-lisboa.zip`, **CC BY 4.0 + ODbL 1.0**, traçados OSM), Coimbra inclui o
+**SMTUC** (`gtfs/smtuc/smtuc.zip`, feed oficial, licença não especificada) e o novo pack **Braga**
+inclui o **TUB** (`https://www.tub.pt/developer/gtfs/feed/tub.zip`, feed oficial, licença não
+especificada) e o CP. Madeira e Açores não levam CP (0 viagens lá).
+
 Zonas: Porto, Lisboa, Coimbra, Aveiro, Tâmega e Sousa, Alto Tâmega, Médio Tejo, Trás-os-Montes, Madeira
 (com Porto Santo Line), Algarve (VAMUS + 6 urbanos e Loulé), Alentejo, Beira Interior, Douro, Oeste,
-Bragança e Açores (redes das ilhas + Atlânticoline).
+Bragança, Braga (TUB), Açores (redes das ilhas + Atlânticoline) e `cp` (nacional continental).
 **Minho:** retirado dos packs a 30 dez 2026 — o Minho Access Point ainda só tem feeds de 2026
 (Cávado L1/L2, Guimabus, Barcelos e Famalicão terminam a 31 dez 2026) e o CIM do Ave só tem o
 feed de recurso 2027 em `gtfs/cim-ave` (fora dos packs até haver GTFS oficial 2027). Até lá a app
@@ -79,8 +88,10 @@ usa o GTFS directo do catálogo (`gtfs-pt.json`) para essa zona; o pack volta qu
 2027 válidos. Reconstrução manual de uma zona com `--so <cidade>` (os outros packs ficam intactos).
 
 `packs/<cidade>.paragens.json` traz só as paragens (`[nome, lat, lon, 1 se não for só autocarro]`), para o mapa.
-CP, Metro de Lisboa, SMTUC e TUB ficam de fora enquanto não houver autorização escrita. Uma zona que falhe não
-trava as outras. Cada entrada do `index.json` inclui também `fuso` (`Europe/Lisbon` / `Atlantic/Madeira`).
+CP, Metro de Lisboa, SMTUC e TUB entraram nos packs por decisão do autor (30 dez 2026), mantendo a
+atribuição e as licenças de cada fonte no `index.json` (SMTUC/TUB: feed oficial com licença não
+especificada). Uma zona que falhe não trava as outras; um feed que falhe isola a sua zona e mantém o
+pacote anterior. Cada entrada do `index.json` inclui também `fuso` (`Europe/Lisbon` / `Atlantic/Madeira`).
 
 ## Horários por região da Europa (`packs/`, `build_packs_eu.py`)
 `build_packs_eu.py` lê o catálogo da Mobility Database (`feeds_v2.csv`) e gera os mesmos pacotes
@@ -219,7 +230,7 @@ quando o autor quiser antecipar o relatório (`--seco` é leve e não mexe no re
 | **GitHub Actions** | Traçados OSM derivados (Metro Lisboa, Metro Porto, CP; PBF Geofabrik fresco + GTFS oficiais, MobilityData 0 erros, snapshots `osm-relacoes-metro` e `osm-relacoes-cp`) | `gtfs-tracados-osm.yml` | semanal (2.ª) 03:45 |
 | **GitHub Actions** | UNIR (AMP; planos TML GO Hub + UT6) | `gtfs-unir.yml` | semanal (2.ª) 04:15 |
 | **GitHub Actions** | Carris derivado com traçados OSRM (fonte oficial + derivado validados; 0 erros) | `gtfs-carris.yml` | semanal (2.ª) 04:20 |
-| **GitHub Actions** | Packs de Portugal — 16 zonas: Porto, Lisboa, Coimbra, Aveiro, Tâmega e Sousa, Alto Tâmega (`E7QUK`), Médio Tejo, Trás-os-Montes, Madeira (+ Porto Santo Line), Algarve, Alentejo, Beira Interior, Douro, Oeste, Bragança e Açores; Minho fora até haver feeds 2027; CP, Metro Lisboa, SMTUC e TUB fora dos packs; falha numa zona mantém o pacote anterior | `packs.yml` | semanal (2.ª) 05:15 |
+| **GitHub Actions** | Packs de Portugal — 18 packs: Porto, Lisboa, Coimbra, Aveiro, Tâmega e Sousa, Alto Tâmega (`E7QUK`), Médio Tejo, Trás-os-Montes, Madeira (+ Porto Santo Line), Algarve, Alentejo, Beira Interior, Douro, Oeste, Bragança, Braga (TUB), Açores e `cp` nacional; CP nos packs continentais; Lisboa com Metro Lisboa e Coimbra com SMTUC (decisão do autor, 30 dez 2026); Minho fora até haver feeds 2027; falha numa zona mantém o pacote anterior | `packs.yml` | semanal (2.ª) 05:15 |
 | **GitHub Actions** | Packs da Europa (6 partes em paralelo + fusão; cache em `cache/packs-europa`; região que falha mantém o pacote anterior e o fim do workflow fica vermelho como aviso) | `packs-eu.yml` | semanal (3.ª) 05:00 |
 | **GitHub Actions** | Quadrículas OSM (metro/suburbano), AllThePlaces+Overture→R2, boards pré-construídos (Metrobus M1/Teleférico de Gaia; janela até 31 dez do ano seguinte) | `cells.yml` (2.ª 03:00, até 5 h), `places.yml` (2.ª 04:00), `prebuilt.yml` (dia 1 04:00) | semanal / mensal |
 | **Manual (pessoa/IA)** | Feeds PDF/OCR/Drive com transcrição, `--pdf-check` só avisa; CIM Douro Rodonorte/Bragança concessionadas (myinfo atrás de Cloudflare), Oeste urbanas, Rocaldas, etc.; actualização do catálogo/boards/licenças | scripts determinísticos nas pastas (`gtfs/<id>/scripts/`) | quando a fonte muda |
@@ -233,7 +244,8 @@ script local não os duplica.
 
 Auditoria dos workflows (30 dez 2026): `boards.yml` mantém as 84 redes e uma falha de
 rede/zona fica com o anterior; `packs.yml` testado manualmente a 30 dez rebuildou as 9
-zonas PT sem falhas (índice com 213 entradas, Minho ausente); `gtfs-tracados-osm.yml` e
+zonas PT sem falhas (índice com 213 entradas, Minho ausente) e, com CP/Metro Lisboa/SMTUC/TUB,
+reconstruiu 16 packs (índice com 222 entradas: novos `cp` e `braga`); `gtfs-tracados-osm.yml` e
 `gtfs-carris.yml` testados a 30 dez terminaram verdes com 0 erros MobilityData e sem
 alterar zips (idênticos aos publicados). `cells.yml` foi corrigido para fazer
 `pull --rebase` antes do push (o build de horas chocava com outros workflows; falhou a 28

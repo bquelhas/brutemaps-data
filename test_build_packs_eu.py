@@ -634,6 +634,36 @@ class TestBuildPacksEu(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(saida, 'pt-teste.rpk.gz')))
             self.assertTrue(os.path.exists(os.path.join(saida, 'es-teste.rpk.gz')))
 
+    def test_config_packs_pt_cp_metro_smtuc_tub(self):
+        continente = {'porto', 'lisboa', 'coimbra', 'aveiro', 'tamega-sousa',
+                      'alto-tamega', 'medio-tejo', 'tras-os-montes', 'algarve',
+                      'alentejo', 'beira-interior', 'douro', 'oeste', 'braganca',
+                      'braga'}
+        for cidade, c in bp.CIDADES.items():
+            ids = [f[0] for f in c['fontes']]
+            self.assertEqual(len(ids), len(set(ids)), cidade)
+            tem_cp = 'cp' in ids
+            self.assertEqual(tem_cp, cidade in continente or cidade == 'cp', cidade)
+        cp = bp.CIDADES['cp']
+        self.assertEqual(cp['zona'], (36.8, -9.7, 42.3, -6.0))
+        self.assertEqual(cp['fontes'], [bp.FONTE_CP])
+        self.assertEqual(bp.FONTE_CP, (
+            'cp', 'CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)',
+            'CC-BY-4.0 + ODbL-1.0', 'gtfs/cp/cp.zip'))
+        lisboa = {f[0]: f for f in bp.CIDADES['lisboa']['fontes']}
+        self.assertEqual(lisboa['metro-lisboa'][3], 'gtfs/metro-lisboa/metro-lisboa.zip')
+        self.assertIn('OpenStreetMap', lisboa['metro-lisboa'][1])
+        self.assertIn('ODbL', lisboa['metro-lisboa'][2])
+        coimbra = {f[0]: f for f in bp.CIDADES['coimbra']['fontes']}
+        self.assertEqual(coimbra['smtuc'][3], 'gtfs/smtuc/smtuc.zip')
+        braga = bp.CIDADES['braga']
+        self.assertEqual(braga['zona'], (41.45, -8.55, 41.65, -8.3))
+        tub = {f[0]: f for f in braga['fontes']}['tub-braga']
+        self.assertEqual(tub[3], 'https://www.tub.pt/developer/gtfs/feed/tub.zip')
+        self.assertIn('tub-braga', {f[0] for f in braga['fontes']})
+        self.assertNotIn('cp', {f[0] for f in bp.CIDADES['madeira']['fontes']})
+        self.assertNotIn('cp', {f[0] for f in bp.CIDADES['acores']['fontes']})
+
     def test_chaves_live_keys_generico(self):
         def fnv32(texto):
             h = 0x811c9dc5

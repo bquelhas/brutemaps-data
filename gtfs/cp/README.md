@@ -5,7 +5,9 @@
 catálogo `gtfs-pt.json` (nome com atribuição OSM, licença `CC-BY-4.0 + ODbL-1.0`).
 O autor decidiu activar já o feed; a confirmação escrita da CP (CC BY 4.0 dos
 horários + ODbL 1.0 dos traçados OSM) continua pendente e por isso a entrada
-mantém `"confirmar": true`; **CP não entra em packs** (regra mantida).
+mantém `"confirmar": true`. A 30 dez 2026 o autor decidiu **incluir o CP nos packs
+públicos** (fonte derivada nos packs continentais e pack nacional `cp`), mantendo
+a atribuição OSM e a licença mista.
 
 - **Fonte oficial:** `https://publico.cp.pt/gtfs/gtfs.zip` (ZIP de 354 007 B,
   SHA-256 `1d4ea8157178a99faf109910d9e383f724a456c461189f769f998946b46caa25`,
@@ -47,7 +49,9 @@ mantém `"confirmar": true`; **CP não entra em packs** (regra mantida).
 
 1. **Confirmação escrita da CP** para o feed derivado (CC BY 4.0 dos horários +
    ODbL 1.0 dos traçados OSM) — a entrada do catálogo mantém `confirmar: true`.
-2. **Packs:** CP continua fora dos packs até confirmação escrita explícita.
+2. **Packs:** CP entrou por decisão do autor (30 dez 2026) nos packs de Portugal
+   continental (`porto`…`braganca` e `braga`) e no pack nacional `cp`; Madeira e
+   Açores ficam sem CP (0 viagens lá).
 3. Actualização semanal: `.github/workflows/gtfs-tracados-osm.yml` inclui
    `cp` em `--feeds` (snapshot `osm-relacoes-cp.json.gz` versionado).
 

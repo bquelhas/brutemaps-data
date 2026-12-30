@@ -235,7 +235,8 @@ acrescenta shapes OSRM às viagens sem `shape_id`; a **CP** está em `gtfs/cp/`.
   User-Agent de browser). O plano `ABV6S` do GO perde os serviços de dias especiais (ex.: 25 dez
   2026), por isso usa-se o da Busway (1 899 viagens vs 881 no GO). O build remove tarifários com
   `destination_id` inexistente.
-- **SMTUC:** portal oficial <https://gtfs.smtuc.pt/> → endpoint estático <https://gtfs-api.smtuc.pt/api/static/> (GTFS estático, sem `calendar.txt`; versão `Ep230_Prg2@202612161032`, 16 dez 2026 – 30 jan 2027). O dataset dados.gov.pt ficou pela versão de 17 nov 2026 (terminava a 30 dez 2026). Licença não especificada; no Transitous usa-se `mdb-2851`.
+- **SMTUC:** portal oficial <https://gtfs.smtuc.pt/> → endpoint estático <https://gtfs-api.smtuc.pt/api/static/> (GTFS estático, sem `calendar.txt`; versão `Ep230_Prg2@202612161032`, 16 dez 2026 – 30 jan 2027). O dataset dados.gov.pt ficou pela versão de 17 nov 2026 (terminava a 30 dez 2026). Licença não especificada; no Transitous usa-se `mdb-2851`. Incluído no pack `coimbra` por decisão do autor (30 dez 2026).
+- **TUB (Braga):** feed oficial <https://www.tub.pt/developer/gtfs/feed/tub.zip> (1 842 053 B, SHA-256 `3b522a538546e1ea52747036581742fa3ce537ea23d70f34d6c7c4d7def5b39b`, calendário até 31 mar 2027); licença não especificada. Incluído no pack `braga` por decisão do autor (30 dez 2026); `build_packs.py` volta a descarregar do URL oficial.
 - **Minho (5 feeds):** recursos das versões mais recentes no **Minho Access Point** (CC-BY 4.0);
   o build limpa parent_stations inexistentes (Guimabus `GUI466`), inteiros em float e tarifários.
   O **CIM do Ave** ficou fora do catálogo entre 29 e 30 dez 2026: o último feed oficial

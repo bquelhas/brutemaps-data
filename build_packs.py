@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Horários de uma cidade num só ficheiro (`packs/<cidade>.rpk.gz`), para calcular viagens de
-transportes no próprio aparelho, sem servidor. Só GTFS com licença aberta (CP, Metro de Lisboa,
-SMTUC e TUB só entram com autorização escrita). `<cidade>.paragens.json` = as paragens para o mapa. Só Python padrão.
+transportes no próprio aparelho, sem servidor. Usa GTFS abertos e recolhas regionais/experimentais
+com a respectiva atribuição/licença; CP, Metro de Lisboa, SMTUC e TUB entraram nos packs por
+decisão do autor (30 dez 2026). Se uma fonte falhar ou isolar uma zona, fica o pacote anterior.
+`<cidade>.paragens.json` = as paragens para o mapa. Só Python padrão.
 
   python3 build_packs.py [--de AAAAMMDD] [--dias N] [--zips PASTA] [--saida PASTA]
 
@@ -12,6 +14,10 @@ import argparse, csv, datetime, gzip, hashlib, io, json, math, os, re, struct, s
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+# CP derivado (horários CC-BY-4.0 + traçados OSM ODbL-1.0): entra em todos os packs de Portugal
+# continental e num pack nacional próprio (`cp`), por decisão do autor (30 dez 2026). Madeira e
+# Açores ficam sem CP (0 viagens lá).
+FONTE_CP = ('cp', 'CP — Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0)', 'CC-BY-4.0 + ODbL-1.0', 'gtfs/cp/cp.zip')
 CIDADES = {
     'porto': {
         'zona': (40.95, -8.80, 41.42, -8.30),  # sul, oeste, norte, este
@@ -20,6 +26,7 @@ CIDADES = {
             ('metro-porto', 'Metro do Porto, S.A. — traçados © OpenStreetMap contributors (ODbL 1.0); feed derivado brutemaps-data', 'CC-BY-4.0 + ODbL-1.0', 'gtfs/metro-porto/metro-porto.zip'),
             ('metrobus-porto', 'Metro do Porto; traçado © OpenStreetMap contributors', 'ODbL-1.0', 'gtfs/metrobus-porto/metrobus-porto.zip'),
             ('unir', 'Transportes Metropolitanos do Porto (UNIR)', 'CC-BY-4.0', 'gtfs/unir/unir.zip'),
+            FONTE_CP,
         ],
     },
     'lisboa': {
@@ -32,6 +39,8 @@ CIDADES = {
             ('mobicascais', 'Cascais Próxima, E.M., S.A.', 'CC-BY-4.0', 'https://drive.usercontent.google.com/u/0/uc?id=13ucYiAJRtu-gXsLa02qKJrGOgDjbnUWX&export=download'),
             ('transtejo-soflusa', 'Transtejo / Soflusa (TTSL)', 'CC-BY-4.0', 'gohub:Y4FLB/YYS70'),
             ('tcb-barreiro', 'Serviços Municipalizados de Transportes Colectivos do Barreiro', 'CC-BY-4.0', 'https://backend.tcbarreiro.pt/download-gtfs'),
+            FONTE_CP,
+            ('metro-lisboa', 'Metropolitano de Lisboa, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0); feed derivado brutemaps-data', 'CC-BY-4.0 + ODbL-1.0', 'gtfs/metro-lisboa/metro-lisboa.zip'),
         ],
     },
     # Minho: os 4 feeds do Minho Access Point (Cávado L1/L2, Guimabus, Barcelos,
@@ -54,18 +63,22 @@ CIDADES = {
         'fontes': [
             ('metro-mondego', 'Metro Mondego, S.A.; AGIT (fonte oficial); feed limpo próprio', 'ODbL-1.0', 'gtfs/metro-mondego/metro-mondego.zip'),
             ('sit-coimbra', 'Busway Coimbra, S.A. / CIM Região de Coimbra', 'CC-BY-4.0', 'https://gtfs.itbusway.eu/GTFS_SIT_Metropolitano.zip'),
+            FONTE_CP,
+            ('smtuc', 'SMTUC — Serviços Municipalizados de Transportes Urbanos de Coimbra (feed oficial gtfs.smtuc.pt / API estática; licença não especificada)', 'licença não especificada (feed oficial)', 'gtfs/smtuc/smtuc.zip'),
         ],
     },
     'aveiro': {
         'zona': (40.14, -8.86, 41.05, -8.16),
         'fontes': [
             ('cira-aveiro', 'Busway CIRAVEIRO, S.A. / CIM Região de Aveiro', 'CC-BY-4.0', 'https://gtfs.itbusway.eu/GTFS_CIRA.zip'),
+            FONTE_CP,
         ],
     },
     'tamega-sousa': {
         'zona': (40.92, -8.62, 41.52, -7.73),
         'fontes': [
             ('tamega-sousa', 'CIM Tâmega e Sousa / Município de Lousada (Transdev, Expressdiagram, Etapas Remotas, Rota da Razão)', 'CC-BY-4.0', 'gtfs/tamega-sousa/tamega-sousa.zip'),
+            FONTE_CP,
         ],
     },
     'alto-tamega': {
@@ -75,12 +88,14 @@ CIDADES = {
             # E7QUK: plano 2027 (calendário 1 jan–31 dez 2027); o GO ainda o marca
             # is_active=false mas já tem operation_gtfs_normalized_url.
             ('flaviamobil', 'Autoridade de Transportes da CIM do Alto Tâmega e Barroso / Flaviamobil', 'CC-BY-4.0', 'gohub:QCY2N/E7QUK'),
+            FONTE_CP,
         ],
     },
     'medio-tejo': {
         'zona': (39.23, -9.08, 40.02, -7.82),
         'fontes': [
             ('rmtejo-ii', 'CIM Médio Tejo / TML GO Hub', 'CC-BY-4.0', 'gohub:Y4FLB/DHDVR'),
+            FONTE_CP,
         ],
     },
     'tras-os-montes': {
@@ -88,6 +103,7 @@ CIDADES = {
         'zona': (41.08, -7.76, 41.98, -6.21),
         'fontes': [
             ('cim-terras-tras-os-montes', 'CIM Terras de Trás-os-Montes', 'CC-BY-SA-4.0', 'https://transporte-regular.cim-ttm.pt/MobilityHub.Api/api/Gtfs'),
+            FONTE_CP,
         ],
     },
     'algarve': {
@@ -101,6 +117,7 @@ CIDADES = {
             ('algarve-proximo-faro', 'Próximo — Faro (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)', 'experimental não oficial (licença desconhecida)', 'gtfs/algarve-proximo-faro/algarve-proximo-faro.zip'),
             ('algarve-sobe-e-desce', 'Sobe e Desce — Tavira (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)', 'experimental não oficial (licença desconhecida)', 'gtfs/algarve-sobe-e-desce/algarve-sobe-e-desce.zip'),
             ('loule', 'Apanha-me! — Loulé (urbano)', 'CC-BY-4.0', 'gtfs/loule/loule.zip'),
+            FONTE_CP,
         ],
     },
     'alentejo': {
@@ -118,6 +135,7 @@ CIDADES = {
             ('tpac', 'TPAC — Transportes do Alentejo Central (TAC – Transportes do Alentejo Central, S.A.)', 'recolha pessoal (não oficial)', 'gtfs/tpac/tpac.zip'),
             ('vendas-novas-mais-perto', 'Vendas Novas — «Mais Perto» (linhas A/B/C)', 'recolha pessoal (não oficial)', 'gtfs/vendas-novas-mais-perto/vendas-novas-mais-perto.zip'),
             ('atlantic-ferries', 'Atlantic Ferries — Setúbal/Tróia (ferry e catamarã; horários públicos 2026; recolha pessoal não oficial; sem licença aberta declarada)', 'recolha pessoal (não oficial)', 'gtfs/atlantic-ferries/atlantic-ferries.zip'),
+            FONTE_CP,
         ],
     },
     'beira-interior': {
@@ -134,6 +152,7 @@ CIDADES = {
             ('muv-viseu', 'MUV Viseu', 'recolha pessoal (não oficial)', 'gtfs/muv-viseu/muv-viseu.zip'),
             ('pinhel-siga-o-falcao', 'Pinhel — «Siga o Falcão» (5 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal não oficial do PDF oficial; paragens a pedido e circuito do comboio fora; sem licença aberta declarada)', 'recolha pessoal (não oficial)', 'gtfs/pinhel-siga-o-falcao/pinhel-siga-o-falcao.zip'),
             ('trancoso-sim', 'Trancoso — «Trancoso-SIM» (7 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal não oficial do PDF oficial 2026; paragens a pedido e circuito de Vila Franca das Naves fora; sem licença aberta declarada)', 'recolha pessoal (não oficial)', 'gtfs/trancoso-sim/trancoso-sim.zip'),
+            FONTE_CP,
         ],
     },
     'douro': {
@@ -144,6 +163,7 @@ CIDADES = {
             ('cim-douro-restantes', 'CIM Douro — Transdev SIM Armamar e Moimenta (18 rotas; recolha pessoal não oficial; AVT em falta; sem licença aberta declarada)', 'recolha pessoal (não oficial)', 'gtfs/cim-douro-restantes/cim-douro-restantes.zip'),
             ('lamego', 'Vale do Ave — Lamego (Verdinho + linhas municipais)', 'recolha pessoal (não oficial)', 'gtfs/lamego/lamego.zip'),
             ('regua-tupr', 'Peso da Régua — TUPR (Linhas Verde e Vermelha)', 'recolha pessoal (não oficial)', 'gtfs/regua-tupr/regua-tupr.zip'),
+            FONTE_CP,
         ],
     },
     'oeste': {
@@ -156,6 +176,7 @@ CIDADES = {
             ('boa-viagem-interurbano', 'Boa Viagem — carreiras interurbanas e escolares (pessoal não oficial; PDFs 2026 incl. raster 8/87 OCR; sem licença aberta declarada)', 'recolha pessoal (não oficial)', 'gtfs/boa-viagem-interurbano/boa-viagem-interurbano.zip'),
             ('tejo-restantes', 'Lezíria do Tejo — lacunas urbanas/RT (Scalabus Santarém, TUC Cartaxo, RodoLezíria Azambuja–Rio Maior; recolha pessoal não oficial; sem licença aberta declarada)', 'recolha pessoal (não oficial)', 'gtfs/tejo-restantes/tejo-restantes.zip'),
             ('ribatejana-verde', 'Ribatejana Verde — Lezíria do Tejo (Magos Bus e carreiras 901–942; recolha pessoal não oficial; PDFs Nov 2026; sem licença aberta declarada)', 'recolha pessoal (não oficial)', 'gtfs/ribatejana-verde/ribatejana-verde.zip'),
+            FONTE_CP,
         ],
     },
     'braganca': {
@@ -165,7 +186,19 @@ CIDADES = {
             ('braganca', 'STUB — Bragança (urbano)', 'recolha pessoal (não oficial)', 'gtfs/braganca/braganca.zip'),
             ('braganca-rural', 'STUB — Bragança (rural e industrial)', 'recolha pessoal (não oficial)', 'gtfs/braganca-rural/braganca-rural.zip'),
             ('braganca-concessionadas', 'Bragança — linhas concessionadas Rodonorte (C_3003–C_3030; recolha pessoal não oficial; Inter 2000 em falta; sem licença aberta declarada)', 'recolha pessoal (não oficial)', 'gtfs/braganca-concessionadas/braganca-concessionadas.zip'),
+            FONTE_CP,
         ],
+    },
+    'braga': {
+        'zona': (41.45, -8.55, 41.65, -8.3),
+        'fontes': [
+            ('tub-braga', 'Transportes Urbanos de Braga, Empresa Municipal — feed oficial TUB (licença não especificada)', 'licença não especificada (feed oficial)', 'https://www.tub.pt/developer/gtfs/feed/tub.zip'),
+            FONTE_CP,
+        ],
+    },
+    'cp': {
+        'zona': (36.8, -9.7, 42.3, -6.0),
+        'fontes': [FONTE_CP],
     },
     'acores': {
         'zona': (36.9, -31.3, 39.8, -24.9),
