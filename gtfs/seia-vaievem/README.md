@@ -1,5 +1,7 @@
 # Seia — VAIeVEM (circuitos urbanos) — recolha pessoal não oficial
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 6 sequências únicas de paragens e atribuído em `trips.txt`: 6 shapes, 3459 pontos, 26 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stop_has_too_many_matches_for_shape` (2), `stops_too_close` (1), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 **Aviso:** feed **pessoal, não oficial**, construído por transcrição das imagens
 oficiais de horário do Município de Seia. Não é produzido nem endossado pelo
 Município de Seia ou pelo operador. **Não foi encontrada licença aberta declarada** —
@@ -18,7 +20,7 @@ confirme autorização antes de redistribuir/publicar.
 ## Resultado
 
 **2 rotas, 26 viagens, 47 paragens, 775 `stop_times`**, 1 agência, 2 códigos de
-serviço (`WD` e `SCHOOL`, com 79 exceções em `calendar_dates.txt`). Sem `shapes.txt`.
+serviço (`WD` e `SCHOOL`, com 79 exceções em `calendar_dates.txt`). Shapes OSRM aproximados em `shapes.txt` (ver nota no início).
 
 | Rota | Circuito | Viagens | Dias |
 |---|---|---:|---|
@@ -53,7 +55,7 @@ serviço (`WD` e `SCHOOL`, com 79 exceções em `calendar_dates.txt`). Sem `shap
   `stops_too_close` (1) e `trip_coverage_not_active_for_next7_days` (1 — o circuito
   escolar só recomeça a 04/01/2027); INFO `big_gap_in_service` (2, férias
   escolares) e `trip_headsign_matches_intermediate_stop` (4).
-- Sem `shapes.txt`.
+- Shapes OSRM aproximados em `shapes.txt` (ver nota no início).
 
 ## Limitações
 

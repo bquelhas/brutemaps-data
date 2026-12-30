@@ -1,5 +1,7 @@
 # Alentejo e Oeste — recolha pessoal não oficial de horários (29/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 28 sequências únicas de paragens e atribuído em `trips.txt`: 28 shapes, 16562 pontos, 220 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `fast_travel_between_consecutive_stops` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 > **Nota (30/12/2026):** este feed parcial das 5 Rápidas foi substituído pelas
 > redes completas `rdo-oeste/`, `rodoleziria/` e `oeste-tejo/`, que incluem estas
 > linhas com horários do motor Bitcliq. Mantém-se apenas por compatibilidade.
@@ -390,7 +392,7 @@ Avisos principais (todos **não** são erros):
 2. **Calendário escolar 2027/2028** aproximado (set–dez 2027) e calendários
    escolares específicos de cada operador podem variar; as notas de exceção mais
    complexas estão assinaladas acima.
-3. **Sem `shapes.txt`** e **sem preços** (apenas horários/paragens/percursos).
+3. **Shapes OSRM aproximados** e **sem preços** (apenas horários/paragens/percursos).
 4. **O que ficou por converter na 2.ª fase:** redes completas RDO/RT/RMTejo II/
    RodoLezíria/Barraqueiro Oeste via motor Bitcliq (só Rápidas convertidas;
    continuar exigiria enumerar milhares de pares O/D e `t=i`, lento/sujeito a

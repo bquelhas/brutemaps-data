@@ -1,5 +1,7 @@
 # Gouveia — Transporte Urbano «Estrelinha» — recolha pessoal não oficial
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 4 sequências únicas de paragens e atribuído em `trips.txt`: 4 shapes, 2400 pontos, 11 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stop_has_too_many_matches_for_shape` (6), `stops_too_close` (2)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 **Aviso:** feed **pessoal, não oficial**, construído por transcrição do desdobrável
 oficial do Município de Gouveia. Não é produzido nem endossado pelo Município de
 Gouveia ou pelo operador Marques, Lda. **Não foi encontrada licença aberta
@@ -19,7 +21,7 @@ declarada** — confirme autorização antes de redistribuir/publicar.
 
 **1 rota circular («Estrelinha»), 11 viagens, 52 paragens, 546 `stop_times`**,
 1 agência, 1 `service_id` (`WD`), 8 exceções em `calendar_dates.txt` (feriados
-nacionais). Sem `shapes.txt`.
+nacionais). Shapes OSRM aproximados em `shapes.txt` (ver nota no início).
 
 - **11 partidas** da Central de Camionagem: 07:45, 09:00, 10:00, 11:00, 12:00,
   13:00, 14:00, 15:00, 16:00, 17:00 e 18:00; chegada 08:37–18:52.
@@ -44,7 +46,7 @@ nacionais). Sem `shapes.txt`.
   Urbanização Polins, Rua Miguel Torga, Rua da Cardia, Cabeço de Maria).
 - Avisos do validador (não bloqueantes): `missing_recommended_file` (sem shapes) e
   `stops_too_close` (2).
-- Sem `shapes.txt`.
+- Shapes OSRM aproximados em `shapes.txt` (ver nota no início).
 
 ## Limitações
 

@@ -71,6 +71,33 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
 
+## Shapes OSRM aproximados (30/12/2026)
+
+Os feeds GTFS sem `shapes.txt` oficiais recebem shapes **aproximados** gerados com
+OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`; um pedido de
+cada vez com pausa ~1 s, cache em `raw/osrm_*.json` na pasta de cada feed):
+para cada sequência única de paragens pede-se o traçado rodoviário, simplifica-se a
+~4 m, inserem-se as coordenadas exactas das paragens para o shape as tocar e
+atribui-se `shape_id` em `trips.txt`; o resto do zip (IDs, calendários e demais
+ficheiros) fica intacto e o zip é determinístico. Script por feed:
+`add_shapes_osrm.py`. Fallbacks para linha recta (registados em `raw/failures.json`):
+linhas fluviais `route_type=4` e padrões sem resposta OSRM válida. Validação
+MobilityData 9.0.1 (`-c PT`): **0 erros** em todos.
+
+Limitações: são traçados rodoviários aproximados (snapping OSRM), não substituem
+shapes oficiais; paragens com coordenadas aproximadas podem criar desvios/espigões
+(avisos `stop_too_far_from_shape` evitados por inserção das paragens; podem surgir
+`stop_has_too_many_matches_for_shape`, `fast_travel_between_consecutive_stops`,
+`stops_too_close` ou avisos de estilo herdados da fonte). Não usar onde exista
+geometria oficial.
+
+Lote 1 (30 dez 2026): AveiroBus (49 shapes, 8 283 pts; Linha 13 fluvial em linha
+recta), Oeste/Tejo — Rápidas RDO/RodoLezíria (28/16 562), Flores (21/8 515),
+Pico (16/4 864), Rodoviária do Alentejo (16/3 835), Graciosa (14/2 950),
+São Jorge (10/4 363), Santa Maria (9/6 361), Seia VAIeVEM (6/3 459),
+Vendas Novas Mais Perto (6/686), Gouveia Estrelinha (4/2 400) e Peso da Régua
+TUPR (2/501).
+
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
   `https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/plans`) — dados do GO com licença CC BY 4.0

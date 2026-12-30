@@ -1,5 +1,7 @@
 # Peso da Régua — TUPR (Linha Verde e Linha Vermelha) — recolha pessoal não oficial
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 2 sequências únicas de paragens e atribuído em `trips.txt`: 2 shapes, 501 pontos, 44 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `mixed_case_recommended_field` (102), `same_name_and_description_for_stop` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 **Aviso:** feed **pessoal, não oficial**, construído a partir do PDF e mapas oficiais
 do Município de Peso da Régua e da API pública Eleven Systems do portal de
 acompanhamento TUPR. Não é produzido nem endossado pelo Município do Peso da Régua,
@@ -20,7 +22,7 @@ licença aberta declarada** — confirme autorização antes de redistribuir/pub
 
 **2 rotas circulares, 44 viagens, 63 paragens, 1 584 `stop_times`**, 1 agência,
 2 códigos de serviço (`WEEKDAY` e `SATURDAY`; sem exceções em `calendar_dates.txt`).
-Sem `shapes.txt`.
+Shapes OSRM aproximados em `shapes.txt` (ver nota no início).
 
 | Linha | Nome | Viagens |
 |---|---|---:|
@@ -43,7 +45,7 @@ Sem `shapes.txt`.
 - Avisos do validador (não bloqueantes): `missing_recommended_file` (sem shapes),
   `mixed_case_recommended_field` (102; nomes em maiúsculas) e
   `same_name_and_description_for_stop` (1).
-- Sem `shapes.txt`.
+- Shapes OSRM aproximados em `shapes.txt` (ver nota no início).
 
 ## Limitações
 

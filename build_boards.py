@@ -212,7 +212,7 @@ def encode(points):
 
 
 def simplify(pts, tol=0.00004):
-    """Douglas-Peucker (~4 m), iterativo."""
+    """Douglas-Peucker (~4 m), iterativo (circuitos fechados: início == fim)."""
     if len(pts) < 3:
         return pts
     keep = [False] * len(pts); keep[0] = keep[-1] = True
@@ -221,7 +221,17 @@ def simplify(pts, tol=0.00004):
         a, b = stack.pop()
         (y1, x1), (y2, x2) = pts[a], pts[b]
         dx, dy = x2 - x1, y2 - y1
-        n = math.hypot(dx, dy) or 1e-12
+        if dx * dx + dy * dy < 1e-18:
+            best, idx = 0, -1
+            for i in range(a + 1, b):
+                d = math.hypot(pts[i][1] - x1, pts[i][0] - y1)
+                if d > best:
+                    best, idx = d, i
+            if best > tol and idx >= 0:
+                keep[idx] = True
+                stack += [(a, idx), (idx, b)]
+            continue
+        n = math.hypot(dx, dy)
         best, idx = 0, -1
         for i in range(a + 1, b):
             y, x = pts[i]

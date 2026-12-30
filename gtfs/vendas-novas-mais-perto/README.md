@@ -1,5 +1,7 @@
 # Vendas Novas — «Mais Perto» (linhas A/B/C) — recolha pessoal não oficial
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 6 sequências únicas de paragens e atribuído em `trips.txt`: 6 shapes, 686 pontos, 24 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `route_long_name_contains_short_name` (3), `stops_too_close` (13)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 **Aviso:** feed **pessoal, não oficial**, construído por transcrição do PDF
 municipal de horários. Não é produzido nem endossado pelo Município de Vendas Novas,
 pela Rodoviária do Alentejo ou por autoridades de transporte. Os horários e o PDF
@@ -30,7 +32,7 @@ declarada** — confirme autorização antes de redistribuir/publicar.
 
 **Contagens GTFS:** 1 agência, **62 paragens**, **3 rotas**, **24 viagens**,
 **464 stop_times**, 1 `service_id` (`WD`), 8 exceções em `calendar_dates.txt`.
-Sem `shapes.txt`.
+Shapes OSRM aproximados em `shapes.txt` (ver nota no início).
 
 ### Calendário
 

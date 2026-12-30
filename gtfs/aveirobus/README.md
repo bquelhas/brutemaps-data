@@ -1,5 +1,7 @@
 # AveiroBus — GTFS pessoal **não oficial** (recolha de 29/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 49 sequências únicas de paragens e atribuído em `trips.txt`: 49 shapes, 8283 pontos, 507 viagens; 0 fallbacks OSRM. A Linha 13 fluvial (route_type=4) usa linha recta entre paragens. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `missing_bike_allowance` (52), `stops_too_close` (59)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 **Aviso importante:** este feed é uma **recolha pessoal, não oficial e não afiliada** da
 informação pública ao passageiro publicada em [aveirobus.pt](https://aveirobus.pt). Não é
 produzido, validado nem endossado pela AveiroBus, Transdev ou Câmara Municipal de Aveiro.
@@ -169,7 +171,7 @@ Resultado (relatório em `out/validation_report.json` / `.html`): **0 erros**.
    está em `out/diagram_stops_ocr.txt`/`out/diagram/`, mas não foi usado para inventar
    horários nem coordenadas. Assim, o número de paragens do feed (170) é menor que o número
    total de paragens físicas dos diagramas.
-2. **Sem `shapes.txt`** (opcional).
+2. **Shapes OSRM aproximados** (opcional).
 3. **Calendário escolar aproximado** (ver acima); feriados municipais além de Aveiro (12/05) podem
    variar, nomeadamente Ílhavo/Forte da Barra na Linha 13.
 4. **Sem data de fim oficial** nos PDFs; a validade até 31/12/2027 é uma decisão de modelação.
