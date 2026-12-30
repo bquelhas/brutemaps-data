@@ -1,5 +1,6 @@
 # Rodoviária do Alentejo — Alentejo Central (linhas restantes) — recolha pessoal não oficial (29–30/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`/`routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 105 sequências únicas de paragens e atribuído em `trips.txt`: 105 shapes, 22592 pontos, 402 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `duplicate_trips` (3), `stops_too_close` (5), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 **Aviso:** feed **pessoal, não oficial**, construído por transcrição dos PDFs atuais
 publicados em `rodalentejo.pt/XlsHtml/<Código>.pdf`. Não é produzido nem endossado
 pela Rodoviária do Alentejo, CIMAC ou autoridades de transporte. Os PDFs e horários
@@ -123,7 +124,7 @@ declarada**: confirme autorização antes de redistribuir/publicar.
   repetem o mesmo percurso em dias diferentes; isso gera 1 aviso
   `duplicate_trips` (não é erro). **8933** tem 2 pares de colunas com horários
   idênticos em dias diferentes, também sinalizados como `duplicate_trips`.
-- **Sem `shapes.txt`** e sem preços.
+- **Shapes OSRM aproximados** e sem preços.
 
 ## 4. Validação
 

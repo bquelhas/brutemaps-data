@@ -1,5 +1,6 @@
 # Transdev Interior — Beira Baixa (CIMBB) — GTFS pessoal **não oficial** (recolha de 30/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 80 sequências únicas de paragens e atribuído em `trips.txt`: 80 shapes, 41399 pontos, 103 viagens; 0 fallbacks OSRM. 32 paragens aproximadas a mais de 300 m do traçado não foram inseridas (daí `stop_too_far_from_shape`). Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `fast_travel_between_consecutive_stops` (6), `fast_travel_between_far_stops` (2), `mixed_case_recommended_field` (117), `stop_too_far_from_shape` (39), `stops_too_close` (51), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 **Aviso importante:** este feed é uma **recolha pessoal, não oficial e não afiliada** da
 informação pública ao passageiro da Transdev Interior, SA / Beira Baixa. Não é produzido,
 validado nem endossado pela Transdev, pela CIM Beira Baixa ou pelos municípios. A

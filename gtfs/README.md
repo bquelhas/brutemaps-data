@@ -85,11 +85,11 @@ linhas fluviais `route_type=4` e padrões sem resposta OSRM válida. Validação
 MobilityData 9.0.1 (`-c PT`): **0 erros** em todos.
 
 Limitações: são traçados rodoviários aproximados (snapping OSRM), não substituem
-shapes oficiais; paragens com coordenadas aproximadas podem criar desvios/espigões
-(avisos `stop_too_far_from_shape` evitados por inserção das paragens; podem surgir
-`stop_has_too_many_matches_for_shape`, `fast_travel_between_consecutive_stops`,
-`stops_too_close` ou avisos de estilo herdados da fonte). Não usar onde exista
-geometria oficial.
+shapes oficiais; paragens com coordenadas aproximadas a mais de 300 m do traçado
+não são inseridas (evita espigões; geram aviso `stop_too_far_from_shape`, documentado
+por feed); podem também surgir `stop_has_too_many_matches_for_shape`,
+`fast_travel_between_consecutive_stops`, `stops_too_close` ou avisos de estilo
+herdados da fonte. Não usar onde exista geometria oficial.
 
 Lote 1 (30 dez 2026): AveiroBus (49 shapes, 8 237 pts; Linha 13 fluvial em linha
 recta), Oeste/Tejo — Rápidas RDO/RodoLezíria (28/16 536), Flores (21/8 482),
@@ -98,9 +98,13 @@ São Jorge (10/4 353), Santa Maria (9/6 347), Seia VAIeVEM (6/3 449),
 Vendas Novas Mais Perto (6/680), Gouveia Estrelinha (4/2 396) e Peso da Régua
 TUPR (2/499).
 
-Lote 2 (30 dez 2026): Oeste urbanas (61 shapes, 15 616 pts), Rodoviária do
-Alentejo — Alentejo Central restantes (51/8 474), Alentejo Central (50/7 738),
-Guarda STUG (43/6 049) e SMAT Portalegre (28/7 588). e TUViana (66/16 317).
+Lote 2 (30 dez 2026): Oeste urbanas (61 shapes, 15 553 pts), Rodoviária do
+Alentejo — Alentejo Central restantes (51/8 424), Alentejo Central (50/7 691),
+Guarda STUG (43/6 044), SMAT Portalegre (28/7 559) e TUViana (66/16 250).
+
+Lote 3 (30 dez 2026): Rodoviária do Alentejo — Alentejo Central restantes
+(105 shapes, 22 592 pts), MobiCab (102/31 847) e Transdev Beira Baixa
+(80/41 399; 32 paragens aproximadas fora do traçado).
 
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,

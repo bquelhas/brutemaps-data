@@ -1,5 +1,6 @@
 # Mobicab — Castelo Branco (Rodonorte) — GTFS pessoal **não oficial** (recolha de 30/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 102 sequências únicas de paragens e atribuído em `trips.txt`: 102 shapes, 31847 pontos, 327 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 **Aviso importante:** este feed é uma **recolha pessoal, não oficial e não afiliada** da
 informação pública ao passageiro da Mobicab / Rodonorte Castelo Branco. Não é produzido,
 validado nem endossado pela Mobicab, Rodonorte ou Município de Castelo Branco. A
