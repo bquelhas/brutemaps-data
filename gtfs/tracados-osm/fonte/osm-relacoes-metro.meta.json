@@ -1,0 +1,43 @@
+{
+ "pbf": {
+  "file": "portugal-latest.osm.pbf",
+  "url": "https://download.geofabrik.de/europe/portugal-latest.osm.pbf",
+  "bytes": 432326794,
+  "sha256": "e202b6d76d0f689db15cc0df95f7069a065bb18ac7da1ef3befb6d34e1c0624e",
+  "date": "2026-12-30T11:17:41Z"
+ },
+ "extracted_utc": "2026-12-30T11:21:21Z",
+ "filtro": "route=subway (Metropolitano de Lisboa) + route=light_rail (Metropolitano do Porto/ViaPorto/Metro do Porto)",
+ "relacoes": 28,
+ "ids": [
+  370761,
+  371021,
+  371080,
+  371084,
+  1710380,
+  2124143,
+  2174525,
+  2465891,
+  2567504,
+  2904254,
+  5750428,
+  6063096,
+  6063236,
+  6064750,
+  6064924,
+  6065644,
+  7734159,
+  7734160,
+  7734161,
+  7734162,
+  15866972,
+  15866973,
+  15866974,
+  15866975,
+  22790760,
+  22790761,
+  22790762,
+  22790763
+ ],
+ "licenca": "ODbL-1.0 © OpenStreetMap contributors"
+}

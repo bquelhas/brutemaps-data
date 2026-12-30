@@ -132,6 +132,37 @@ do traçado), Oeste/Tejo combinado (670/308 751; 9 fora do traçado) e
 MobiViseuDãoLafões (738/257 952). Total: os 35 feeds sem shapes oficiais
 passaram a ter `shapes.txt` OSRM aproximado, 0 erros MobilityData em todos.
 
+## Traçados OSM em feeds oficiais (Metro Lisboa e Metro Porto) — 30/12/2026
+
+Os GTFS oficiais do **Metro de Lisboa** e do **Metro do Porto** são publicados
+como feeds derivados em `gtfs/metro-lisboa/` e `gtfs/metro-porto/`, com os
+`shapes.txt` substituídos por traçados das relações OSM (ODbL 1.0, ©
+OpenStreetMap contributors) e atribuição CC BY 4.0 do operador em
+`attributions.txt`/`feed_info.txt`. Todos os outros ficheiros (rotas, viagens,
+paragens, `stop_times`, calendários, IDs) ficam intactos.
+
+- **Metro Lisboa** (`gtfs/metro-lisboa/metro-lisboa.zip`, 772 479 B, SHA-256
+  `01dab8bfa265a50a3b248a1eadee739ed197a0b063bcba8d8c4344914ed7221c`):
+  36/36 shapes substituídos (eram retas entre estações; 380 → 8 087 pontos;
+  máximo 113,1 m em Marquês de Pombal; 0 paragens >150 m).
+- **Metro Porto** (`gtfs/metro-porto/metro-porto.zip`, 414 066 B, SHA-256
+  `91bb8009c2158ac46feaf476d996fac08c0aa934a6b813dd05b04d58ce24dff6`):
+  10/12 shapes substituídos (A, B, C, E, F; 366 → 5 878 pontos; máximo 45,5 m);
+  **linha D mantida** da fonte (shape bom, 0,3 m).
+- **Validação MobilityData 9.0.1 (`-c PT`): 0 erros** em ambos os derivados;
+  avisos herdados da fonte e 18 avisos novos de paragens a 100–113 m do traçado
+  no Metro Lisboa (documentados em `gtfs/metro-lisboa/README.md` e
+  `gtfs/metro-porto/README.md`; estatísticas por shape em `relatorio.json`/`.csv`).
+- **Actualização:** `gtfs/tracados-osm/atualizar.py` (usa o snapshot
+  `gtfs/tracados-osm/fonte/osm-relacoes-metro.json.gz`; `--refresh-osm`
+  reextrai o PBF fresco da Geofabrik; `--validator JAR` corre MobilityData e
+  só publica com 0 erros). Workflow semanal
+  `.github/workflows/gtfs-tracados-osm.yml` (segunda, 03:45 UTC).
+- **CP:** o gerador já produz o derivado completo (259/259 padrões, incluindo a
+  costura Aveiro→Leça do Balio; 0 erros MobilityData), mas **não está publicado
+  nem no catálogo** enquanto não houver confirmação escrita da CP (regra do
+  autor). Preparação e passos de activação em `gtfs/tracados-osm/README.md`.
+
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
   `https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/plans`) — dados do GO com licença CC BY 4.0
@@ -344,7 +375,22 @@ Os feeds expiram a 31 mar 2027 de propósito (melhor nada do que horários errad
 O catálogo de fontes de Portugal que a app usa em `assets/gtfs-pt.json` tem uma cópia online em [`gtfs-pt.json`](../gtfs-pt.json). A app lê essa cópia (cache de 6 h em `filesDir`) e só recorre ao asset se não houver rede; para acrescentar uma rede, basta actualizar o `gtfs-pt.json` daqui sem nova APK.
 
 - **Transtejo/Soflusa:** entrada com `url` do plano ativo do **TML GO Hub** (`Y4FLB` / `YYS70`, CC BY 4.0); o URL do object storage mudou de *token* (o anterior devolvia 404) e foi actualizado a 30 dez 2026; validado com MobilityData 9.0.1: 0 erros. O ficheiro oficial `api.transtejo.pt/files/GTFS.zip` não é usável (certificado TLS inválido para o hostname) e não declara licença. Ver `gtfs/ferries/README.md` (Corvo, Atlânticoline e outros ferries).
-- **Metro de Lisboa:** o URL oficial `https://www.metrolisboa.pt/google_transit/googleTransit.zip` está correto e atual (versão 23.04.01, válida até 31 jul 2027), mas o servidor devolve **403 a `curl` sem User-Agent de browser** (e 405 a `HEAD`); com User-Agent de browser ou o da app (`brute-maps/…`) funciona (206/200). O recurso do dados.gov.pt (`gtfs-do-metropolitano-de-lisboa`, CC BY 4.0) ainda é a versão anterior 23.04.00 (termina a 31 dez 2026), por isso mantém-se o URL oficial e documenta-se a necessidade de User-Agent de browser — não é preciso browser real.
+- **Metro de Lisboa:** o catálogo aponta agora para o feed derivado
+  `https://bquelhas.github.io/brutemaps-data/gtfs/metro-lisboa/metro-lisboa.zip`
+  (mesmos horários/paragens/calendários do oficial, com traçados OSM; licença
+  `CC-BY-4.0 + ODbL-1.0`; mantém `confirmar: true`). A fonte oficial
+  `https://www.metrolisboa.pt/google_transit/googleTransit.zip` está correta e
+  atual (versão 23.04.01, válida até 31 jul 2027), mas devolve **403 a `curl`
+  sem User-Agent de browser** (e 405 a `HEAD`); com User-Agent de browser ou o
+  da app (`brute-maps/…`) funciona (206/200). O recurso do dados.gov.pt
+  (`gtfs-do-metropolitano-de-lisboa`, CC BY 4.0) ainda é a versão anterior
+  23.04.00 (termina a 31 dez 2026). O derivado é reconstruído pelo workflow
+  `gtfs-tracados-osm.yml` a partir do URL oficial (com User-Agent de browser).
+- **Metro do Porto:** o catálogo aponta agora para o feed derivado
+  `https://bquelhas.github.io/brutemaps-data/gtfs/metro-porto/metro-porto.zip`
+  (licença `CC-BY-4.0 + ODbL-1.0`, traçados OSM e linha D mantida da fonte).
+  A fonte oficial continua a ser
+  `https://www.metrodoporto.pt/metrodoporto/uploads/document/file/794/google_transit.zip`.
 
 ## Evidências (raw, PDFs e validação)
 

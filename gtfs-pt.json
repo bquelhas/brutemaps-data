@@ -15,9 +15,9 @@
   },
   {
    "id": "metro-porto",
-   "nome": "Metro do Porto, S.A.",
-   "licenca": "CC-BY-4.0",
-   "url": "https://www.metrodoporto.pt/metrodoporto/uploads/document/file/794/google_transit.zip",
+   "nome": "Metro do Porto, S.A. — traçados © OpenStreetMap contributors (ODbL 1.0); feed derivado brutemaps-data",
+   "licenca": "CC-BY-4.0 + ODbL-1.0",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/metro-porto/metro-porto.zip",
    "caixa": [
     41.094,
     -8.763,
@@ -100,9 +100,9 @@
   },
   {
    "id": "metro-lisboa",
-   "nome": "Metropolitano de Lisboa, E.P.E.",
-   "licenca": "CC-BY-4.0",
-   "url": "https://www.metrolisboa.pt/google_transit/googleTransit.zip",
+   "nome": "Metropolitano de Lisboa, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0); feed derivado brutemaps-data",
+   "licenca": "CC-BY-4.0 + ODbL-1.0",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/metro-lisboa/metro-lisboa.zip",
    "confirmar": true,
    "caixa": [
     38.701,
