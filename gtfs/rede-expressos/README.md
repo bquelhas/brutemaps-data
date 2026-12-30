@@ -36,7 +36,8 @@ passa nas paragens/terminais/intermédias).
 
 - `routes.json` — a fonte das rotas: par de paragens, IDs do site (`Rel3`…), nomes, raw e shape;
 - `raw_<direção>.json` — respostas da pesquisa por dia (93 dias: 29 dez 2026 a 31 mar 2027);
-- `rede_itineraries.json` — `one-way-itinerary` (paragens/horas por troço, quando existem);
+- `rede_itineraries.json` — `one-way-itinerary` (paragens/horas por troço; só a janela actual
+  29 dez 2026–31 mar 2027);
 - `osrm_<direção>.json` — geometria OSRM para `shapes.txt`;
 - `stop_coords.json` — cache Nominatim das paragens;
 - `build_gtfs.py` — gera `rede-expressos.zip` a partir de `routes.json`;
