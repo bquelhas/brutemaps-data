@@ -1127,6 +1127,8 @@ def main():
                     help='actualizar feeds API (TAA, AVEROMAR, TRIMBAL, Trevo, Terceira, Faial, Beja, TUViana); usar --so para filtrar')
     ap.add_argument('--pdf-check', action='store_true',
                     help='verificar fontes PDF/OCR (apenas aviso; nunca substitui/publica feeds PDF)')
+    ap.add_argument('--tudo', action='store_true',
+                    help='correr o padrão (Rede Expressos + Gipsyy), --api e --pdf-check')
     ap.add_argument('--so', default='',
                     help='ids separados por vírgula (rede-expressos, gipsyy, taa, averomar, trimbal-aba, trevo-evora, terceira, faial, beja, tuviana)')
     ap.add_argument('--dias', type=int, default=60, help='dias à frente a recolher (omissão 60)')
@@ -1134,6 +1136,9 @@ def main():
     STATE.mkdir(parents=True, exist_ok=True)
     CACHE.mkdir(parents=True, exist_ok=True)
     log(f'=== início (dry={args.seco}) ===')
+    if args.tudo:
+        args.api = True
+        args.pdf_check = True
     so_pdf = args.pdf_check and not args.api and not args.seco
     if not args.seco and not args.sem_publicar and not so_pdf:
         # actualizar o clone antes de mexer
@@ -1147,19 +1152,19 @@ def main():
     rel, avisos = verificar_fontes(pdf_resultados=pdf_resultados)
     feeds = []
     if not args.seco and not so_pdf:
-        if args.api:
-            ids_api = [i for i in FEEDS_API_ORDEM if not escolhidos or i in escolhidos]
-            for feed_id in ids_api:
-                r = actualizar_api_feed(feed_id, args, hoje)
-                if r:
-                    feeds.append(r)
-        else:
+        if not args.api or args.tudo:
             if not escolhidos or 'rede-expressos' in escolhidos:
                 r = actualizar_rede_expressos(args, hoje)
                 if r:
                     feeds.append(r)
             if not escolhidos or 'gipsyy' in escolhidos:
                 r = actualizar_gipsyy(args, hoje)
+                if r:
+                    feeds.append(r)
+        if args.api:
+            ids_api = [i for i in FEEDS_API_ORDEM if not escolhidos or i in escolhidos]
+            for feed_id in ids_api:
+                r = actualizar_api_feed(feed_id, args, hoje)
                 if r:
                     feeds.append(r)
         if feeds and not args.sem_publicar:
