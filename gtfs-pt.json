@@ -969,6 +969,18 @@
     41.915265,
     -6.56617
    ]
+  },
+  {
+   "id": "tumg",
+   "nome": "TUMG — Marinha Grande (linhas 1–16/5-6, 7-8, 14V, 14N, 16N e N; recolha pessoal não oficial dos PDFs oficiais; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/tumg/tumg.zip",
+   "caixa": [
+    39.697642,
+    -9.030455,
+    39.879774,
+    -8.88767
+   ]
   }
  ]
 }

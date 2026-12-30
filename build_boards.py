@@ -173,6 +173,8 @@ NETWORKS = [
          url="https://bquelhas.github.io/brutemaps-data/gtfs/gouveia-estrelinha/gouveia-estrelinha.zip", trips=True),
     dict(id="seia-vaievem", name="Seia — VAIeVEM (circuitos urbanos)", licence="recolha pessoal (não oficial)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/seia-vaievem/seia-vaievem.zip", trips=True),
+    dict(id="tumg", name="TUMG — Marinha Grande (linhas 1–16/5-6, 7-8, 14V, 14N, 16N, N)", licence="recolha pessoal (não oficial)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/tumg/tumg.zip", trips=True),
     # Rede Expressos: GTFS pessoal publicado em gtfs/rede-expressos (10 pares entre 8 cidades).
     dict(id="rede-expressos", name="Rede Expressos", licence="recolha pessoal (site Rede Expressos)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip",

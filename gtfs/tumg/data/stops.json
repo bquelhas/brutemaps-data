@@ -1,0 +1,2118 @@
+{
+ "stops": [
+  {
+   "stop_id": "009b",
+   "stop_name": "Rua Cabeços da Garcia",
+   "stop_lat": 39.773304,
+   "stop_lon": -8.926565,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "09pd",
+   "stop_name": "Rua Joaquim Silva Couceiro",
+   "stop_lat": 39.741209,
+   "stop_lon": -8.94402,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "0dum",
+   "stop_name": "Rua dos Foscadores",
+   "stop_lat": 39.754733,
+   "stop_lon": -8.900046,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "0pax",
+   "stop_name": "Rua Hélder Luciano Roldão",
+   "stop_lat": 39.74557,
+   "stop_lon": -8.92745,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "0ter",
+   "stop_name": "Rua Central 2",
+   "stop_lat": 39.772323,
+   "stop_lon": -8.934187,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "10xc",
+   "stop_name": "Início da Rua da Fé/Pedra de Cima",
+   "stop_lat": 39.741595,
+   "stop_lon": -8.95081,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "1afu",
+   "stop_name": "Pinus Park",
+   "stop_lat": 39.746639,
+   "stop_lon": -8.898709,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "1o6z",
+   "stop_name": "N242 – Rotunda do Mourão",
+   "stop_lat": 39.863417,
+   "stop_lon": -8.936386,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "1o77",
+   "stop_name": "Rua da Escola Fonte Santa",
+   "stop_lat": 39.73491,
+   "stop_lon": -8.95598,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "1shj",
+   "stop_name": "Rua 25 de abril (Cemitério)",
+   "stop_lat": 39.867124,
+   "stop_lon": -8.929754,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "1zjc",
+   "stop_name": "Rua Dom João Pereira Venâncio 2",
+   "stop_lat": 39.754145,
+   "stop_lon": -8.928416,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "216v",
+   "stop_name": "Avenida dos Pescadores: Arte Xávega",
+   "stop_lat": 39.874735,
+   "stop_lon": -8.971947,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "21n8",
+   "stop_name": "Rua Aprendiz de Vidreiro",
+   "stop_lat": 39.748953,
+   "stop_lon": -8.917466,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "291j",
+   "stop_name": "Rua Principal / Rua do Pinhal Manso",
+   "stop_lat": 39.810724,
+   "stop_lon": -8.904375,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "2auf",
+   "stop_name": "Rua das Andorinhas",
+   "stop_lat": 39.739325,
+   "stop_lon": -8.91827,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "2bzj",
+   "stop_name": "Rua Dr. Manuel António da Costa",
+   "stop_lat": 39.869146,
+   "stop_lon": -8.945198,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "2e1z",
+   "stop_name": "Cruz. Rua da Fonte Santa / Rua Casal das Raposas",
+   "stop_lat": 39.875561,
+   "stop_lon": -8.936295,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "2gb1",
+   "stop_name": "Rua da Charnequinha/Rua 10 de Junho",
+   "stop_lat": 39.703003,
+   "stop_lon": -8.949699,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "2n3p",
+   "stop_name": "Rua Principal / Rua Cova do Lobo",
+   "stop_lat": 39.79808,
+   "stop_lon": -8.922011,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "2x1i",
+   "stop_name": "Est. S. Pedro de Moel 2",
+   "stop_lat": 39.746257,
+   "stop_lon": -8.943352,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "31rg",
+   "stop_name": "Zona Industrial - Rua da Alemanha 1",
+   "stop_lat": 39.722021,
+   "stop_lon": -8.929498,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "31xo",
+   "stop_name": "Rua 52/Manilharte",
+   "stop_lat": 39.761725,
+   "stop_lon": -8.905145,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "3abt",
+   "stop_name": "Estrada do Pero Neto",
+   "stop_lat": 39.753757,
+   "stop_lon": -8.896864,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "3eda",
+   "stop_name": "Rua Manuel Dinis Parreira (Rotunda Continente)",
+   "stop_lat": 39.869475,
+   "stop_lon": -8.939601,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "3n1r",
+   "stop_name": "Rua João Fresco/Pedra de Baixo",
+   "stop_lat": 39.742546,
+   "stop_lon": -8.953789,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "3nn4",
+   "stop_name": "Largo da Capela",
+   "stop_lat": 39.773779,
+   "stop_lon": -8.88767,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "3s4t",
+   "stop_name": "Rua 52 / Escola EB1 Trutas",
+   "stop_lat": 39.759223,
+   "stop_lon": -8.906072,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "3u9l",
+   "stop_name": "Rua da Indústria (Böllinghaus)",
+   "stop_lat": 39.871663,
+   "stop_lon": -8.937907,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "3zgu",
+   "stop_name": "Rua 10 de junho 1",
+   "stop_lat": 39.73268,
+   "stop_lon": -8.91396,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "43q1",
+   "stop_name": "Cruzamento Rua João Fresco C/Rua das Rosas",
+   "stop_lat": 39.740404,
+   "stop_lon": -8.958607,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "480d",
+   "stop_name": "Rua da Boavista - Esc. Pinhal do Rei",
+   "stop_lat": 39.7589,
+   "stop_lon": -8.924241,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "4838",
+   "stop_name": "Largo do Luzeirão",
+   "stop_lat": 39.752446,
+   "stop_lon": -8.933385,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "4fp4",
+   "stop_name": "Rua das Rosas da Pedra de Baixo 1",
+   "stop_lat": 39.7404,
+   "stop_lon": -8.961377,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "4hdl",
+   "stop_name": "Rua da Boavista - Esc. Pinhal do Rei",
+   "stop_lat": 39.759118,
+   "stop_lon": -8.924678,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "4jvr",
+   "stop_name": "Zona Industrial - Rua de França",
+   "stop_lat": 39.718299,
+   "stop_lon": -8.932604,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "4qip",
+   "stop_name": "Rua 1º de Dezembro (Escola)",
+   "stop_lat": 39.699729,
+   "stop_lon": -8.942005,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "4vbe",
+   "stop_name": "Cruz. Rua Fonte dos Fidalgos / Rua Casal dos Lobos",
+   "stop_lat": 39.876503,
+   "stop_lon": -8.931808,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "51b8",
+   "stop_name": "Rua José Alves Junior 1",
+   "stop_lat": 39.741693,
+   "stop_lon": -8.901078,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "52sh",
+   "stop_name": "Rua Florista Gravadores",
+   "stop_lat": 39.750263,
+   "stop_lon": -8.920075,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "5560",
+   "stop_name": "Escola EB1 da Amieira",
+   "stop_lat": 39.771726,
+   "stop_lon": -8.892136,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "5fkx",
+   "stop_name": "Estádio Municipal",
+   "stop_lat": 39.736611,
+   "stop_lon": -8.932459,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "5h3s",
+   "stop_name": "Rotunda Posto de Turismo de São Pedro Moel",
+   "stop_lat": 39.758083,
+   "stop_lon": -9.029649,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "5hx3",
+   "stop_name": "Rua Sporting Clube Marinhense",
+   "stop_lat": 39.744572,
+   "stop_lon": -8.915229,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "5j9o",
+   "stop_name": "Rotunda Camarnal",
+   "stop_lat": 39.738389,
+   "stop_lon": -8.944723,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "5t3q",
+   "stop_name": "Rua 52 / Escola EB1 Trutas",
+   "stop_lat": 39.759247,
+   "stop_lon": -8.905958,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "5umj",
+   "stop_name": "Rua Fonte dos Fidalgos",
+   "stop_lat": 39.878995,
+   "stop_lon": -8.932215,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "5xhq",
+   "stop_name": "Rua das Andorinhas",
+   "stop_lat": 39.739024,
+   "stop_lon": -8.91758,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "6j8a",
+   "stop_name": "Est. S. Pedro Moel / Zona Comercial",
+   "stop_lat": 39.747331,
+   "stop_lon": -8.937683,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "6qpo",
+   "stop_name": "Rua Sporting Clube Marinhense",
+   "stop_lat": 39.744424,
+   "stop_lon": -8.915131,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "6t27",
+   "stop_name": "Jardim Infância Pedrulheira",
+   "stop_lat": 39.73707,
+   "stop_lon": -8.914633,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "6u81",
+   "stop_name": "Rua Infante D. Henrique",
+   "stop_lat": 39.747658,
+   "stop_lon": -8.93506,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "6wmv",
+   "stop_name": "Rua Dom João Pereira Venâncio 2",
+   "stop_lat": 39.75428,
+   "stop_lon": -8.928295,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "6x47",
+   "stop_name": "Rua Gago Coutinho e Sacadura Cabral",
+   "stop_lat": 39.874066,
+   "stop_lon": -8.931947,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "79i7",
+   "stop_name": "Rua Pires de Campos",
+   "stop_lat": 39.869542,
+   "stop_lon": -8.92931,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "7fdc",
+   "stop_name": "Rua dos Francos (Cruz. Rua dos Cordeiros)",
+   "stop_lat": 39.773564,
+   "stop_lon": -8.888249,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "7gd4",
+   "stop_name": "Rua da Boavista - Jardim de Infância",
+   "stop_lat": 39.760512,
+   "stop_lon": -8.926213,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "7j7b",
+   "stop_name": "Av. Liberdade / Esc. Guilherme Stephens",
+   "stop_lat": 39.743633,
+   "stop_lon": -8.930784,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "7l84",
+   "stop_name": "Rua Aprendiz de Vidreiro",
+   "stop_lat": 39.749108,
+   "stop_lon": -8.917321,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "7mme",
+   "stop_name": "Rua António Maria da Silva",
+   "stop_lat": 39.730379,
+   "stop_lon": -8.917707,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "7n4r",
+   "stop_name": "Av. José Gregório / Zona Comercial",
+   "stop_lat": 39.756299,
+   "stop_lon": -8.932266,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "7nwz",
+   "stop_name": "Estrada dos Guilhermes 1",
+   "stop_lat": 39.729989,
+   "stop_lon": -8.930308,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "81az",
+   "stop_name": "Rua da Charnequinha/Rua Adriano M. Alexandre",
+   "stop_lat": 39.703808,
+   "stop_lon": -8.946183,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "81bh",
+   "stop_name": "Rua dos Carreirinhos 1",
+   "stop_lat": 39.730318,
+   "stop_lon": -8.926287,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "8cbt",
+   "stop_name": "Rua 52/Manilharte",
+   "stop_lat": 39.762001,
+   "stop_lon": -8.905288,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "8ckk",
+   "stop_name": "Rua de Leiria - (Intermarché)",
+   "stop_lat": 39.869114,
+   "stop_lon": -8.91722,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "8czf",
+   "stop_name": "Rua da Juventude 2",
+   "stop_lat": 39.73232,
+   "stop_lon": -8.91684,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "8gh2",
+   "stop_name": "Rua Dr. Manuel António da Costa",
+   "stop_lat": 39.867878,
+   "stop_lon": -8.942223,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "8toz",
+   "stop_name": "Rua das Portas Verdes / Atrium",
+   "stop_lat": 39.747002,
+   "stop_lon": -8.936744,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "9jdf",
+   "stop_name": "Av. 1º de Maio / Universidade",
+   "stop_lat": 39.740406,
+   "stop_lon": -8.926397,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "9mm0",
+   "stop_name": "Estrada da Nazaré/Zona Comercial",
+   "stop_lat": 39.739094,
+   "stop_lon": -8.934286,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "9o66",
+   "stop_name": "Cruz. Rua da Lagoa / Rua Dr. António Luis Gomes",
+   "stop_lat": 39.874627,
+   "stop_lon": -8.969209,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "9p4u",
+   "stop_name": "Rua da Escola Velha",
+   "stop_lat": 39.744267,
+   "stop_lon": -8.890448,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "9qnb",
+   "stop_name": "Rua Fernando Pessoa (Escola Nery Capucho)",
+   "stop_lat": 39.744156,
+   "stop_lon": -8.919531,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "9rpj",
+   "stop_name": "Rua Central / Escola da Garcia",
+   "stop_lat": 39.780983,
+   "stop_lon": -8.931134,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "9so6",
+   "stop_name": "Av. Victor Gallo",
+   "stop_lat": 39.748868,
+   "stop_lon": -8.924946,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "9yn9",
+   "stop_name": "Rua de Leiria – IDV",
+   "stop_lat": 39.868676,
+   "stop_lon": -8.91512,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "TUMG_PC",
+   "stop_name": "Parque da Cerca",
+   "stop_lat": 39.747743,
+   "stop_lon": -8.935154,
+   "coord_source": "aprox.: substitui paragem Rua Infante D. Henrique do GTFS TUMG 2025, junto ao limite sul do Parque da Cerca (OSM boundingbox 39.74774..39.75125, -8.93666..-8.93420); média das duas paragens antigas na mesma rua (12 m)"
+  },
+  {
+   "stop_id": "TUMG_RP",
+   "stop_name": "Est. S. Pedro Moel - Restaurante Paris",
+   "stop_lat": 39.746074,
+   "stop_lon": -8.943586,
+   "coord_source": "OSM/Nominatim: Residencial Paris (restaurante), Estrada de São Pedro de Moel, Marinha Grande (aprox. à paragem; GTFS TUMG 2025 tinha Est. S. Pedro de Moel 1/2 a ~50-270 m)"
+  },
+  {
+   "stop_id": "a13v",
+   "stop_name": "Av. Engº Arala Pinto / Campos de Ténis",
+   "stop_lat": 39.741125,
+   "stop_lon": -8.933103,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "a211",
+   "stop_name": "Rua dos Foscadores",
+   "stop_lat": 39.75483,
+   "stop_lon": -8.899585,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "a4v6",
+   "stop_name": "Rua da Azinheira 1",
+   "stop_lat": 39.768195,
+   "stop_lon": -8.928489,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "a9es",
+   "stop_name": "Rua Dom João Pereira Venâncio 1",
+   "stop_lat": 39.751679,
+   "stop_lon": -8.927582,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "af7n",
+   "stop_name": "Rua Jornal da Mª Grande",
+   "stop_lat": 39.747252,
+   "stop_lon": -8.912405,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "afdm",
+   "stop_name": "Rua das Campainhas (Escola Nery Capucho)",
+   "stop_lat": 39.743014,
+   "stop_lon": -8.919145,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "akiq",
+   "stop_name": "Rua das Rosas Silvestres",
+   "stop_lat": 39.737794,
+   "stop_lon": -8.910408,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "aocw",
+   "stop_name": "Rua José Alves Junior 2",
+   "stop_lat": 39.740562,
+   "stop_lon": -8.904757,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "axxt",
+   "stop_name": "Rua do Mercado",
+   "stop_lat": 39.86331,
+   "stop_lon": -8.93106,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "b03e",
+   "stop_name": "Rua Central 2",
+   "stop_lat": 39.771257,
+   "stop_lon": -8.933845,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "b1hi",
+   "stop_name": "Rua Nova do Moinho de Cima",
+   "stop_lat": 39.74325,
+   "stop_lon": -8.895635,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "b7cg",
+   "stop_name": "Rua Central 3",
+   "stop_lat": 39.7673,
+   "stop_lon": -8.934164,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "b7ek",
+   "stop_name": "Rua 10 de junho 1",
+   "stop_lat": 39.732881,
+   "stop_lon": -8.913994,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "bdx5",
+   "stop_name": "Rua 52/Manilharte",
+   "stop_lat": 39.761713,
+   "stop_lon": -8.905245,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "bf38",
+   "stop_name": "Rua 1.º de Dezembro (Capela)",
+   "stop_lat": 39.703148,
+   "stop_lon": -8.944654,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "bp7x",
+   "stop_name": "Rua do Alto Douro",
+   "stop_lat": 39.75805,
+   "stop_lon": -8.903273,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "bquf",
+   "stop_name": "Rua Vila Real de Santo António",
+   "stop_lat": 39.74348,
+   "stop_lon": -8.917568,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "bvvd",
+   "stop_name": "Rua Casal d’Anja (Posto Médico)",
+   "stop_lat": 39.871502,
+   "stop_lon": -8.930795,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "by79",
+   "stop_name": "Cemitério Casal Galego",
+   "stop_lat": 39.765887,
+   "stop_lon": -8.916347,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ca54",
+   "stop_name": "Rua José Moreira (Escola)",
+   "stop_lat": 39.863364,
+   "stop_lon": -8.934464,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "cn0y",
+   "stop_name": "Rua do Mar (cruzamento com a Rua Lobos do Mar)",
+   "stop_lat": 39.872658,
+   "stop_lon": -8.971832,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "d03j",
+   "stop_name": "Rua da Indústria (junto à antiga fábrica de limas)",
+   "stop_lat": 39.879774,
+   "stop_lon": -8.93529,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "d0kx",
+   "stop_name": "Rua Augusto Costa 1",
+   "stop_lat": 39.73475,
+   "stop_lon": -8.911549,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "d1ip",
+   "stop_name": "Escola EB1 da Amieira",
+   "stop_lat": 39.771895,
+   "stop_lon": -8.892118,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "d8kf",
+   "stop_name": "N242 – Paralela à Rua João Gouveia Pedrosa",
+   "stop_lat": 39.862896,
+   "stop_lon": -8.936831,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "da7o",
+   "stop_name": "Rua Central / Travessa dos Carregueiros",
+   "stop_lat": 39.789179,
+   "stop_lon": -8.926482,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "dah7",
+   "stop_name": "Rua Santo António Platina",
+   "stop_lat": 39.864098,
+   "stop_lon": -8.937718,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "did2",
+   "stop_name": "Avenida dos Pescadores: Posto de Turismo da Praia",
+   "stop_lat": 39.873364,
+   "stop_lon": -8.96723,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "dkrc",
+   "stop_name": "Estrada dos Guilhermes 3",
+   "stop_lat": 39.72045,
+   "stop_lon": -8.92588,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "e1be",
+   "stop_name": "Rua Augusto Torneira",
+   "stop_lat": 39.740781,
+   "stop_lon": -8.941585,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "e262",
+   "stop_name": "Rua do Alto Douro",
+   "stop_lat": 39.757203,
+   "stop_lon": -8.903424,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "eb1m",
+   "stop_name": "Rotunda Camarnal",
+   "stop_lat": 39.738192,
+   "stop_lon": -8.944477,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "edst",
+   "stop_name": "Av. Victor Gallo 2",
+   "stop_lat": 39.749276,
+   "stop_lon": -8.920005,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ekl5",
+   "stop_name": "Rua das Portas Verdes / Atrium",
+   "stop_lat": 39.746881,
+   "stop_lon": -8.936542,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "enir",
+   "stop_name": "Rua Pires de Campos (Bombeiros)",
+   "stop_lat": 39.869176,
+   "stop_lon": -8.929696,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "eoh7",
+   "stop_name": "Estrada da Nazaré / Zona Comercial",
+   "stop_lat": 39.73928,
+   "stop_lon": -8.934044,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "eptq",
+   "stop_name": "Rua Helder Luciano Roldão",
+   "stop_lat": 39.745435,
+   "stop_lon": -8.927432,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "eqb4",
+   "stop_name": "Av. Liberdade / Zona Comercial",
+   "stop_lat": 39.745469,
+   "stop_lon": -8.931214,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "es61",
+   "stop_name": "Rua João Fresco/Pedra de Baixo",
+   "stop_lat": 39.742408,
+   "stop_lon": -8.95422,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "eurs",
+   "stop_name": "Rua 25 de Abril",
+   "stop_lat": 39.750531,
+   "stop_lon": -8.926608,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "f06z",
+   "stop_name": "Rua dos Fundadores (Estrada da Maceira)",
+   "stop_lat": 39.727593,
+   "stop_lon": -8.914496,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "f51p",
+   "stop_name": "Rua dos Vidreiros",
+   "stop_lat": 39.86827,
+   "stop_lon": -8.931734,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "f7fx",
+   "stop_name": "Rua do Progresso",
+   "stop_lat": 39.729247,
+   "stop_lon": -8.916715,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "f9zz",
+   "stop_name": "Rua 42 - 2",
+   "stop_lat": 39.757193,
+   "stop_lon": -8.908739,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "fanr",
+   "stop_name": "Largo do Rossio (Capela)",
+   "stop_lat": 39.783563,
+   "stop_lon": -8.929849,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "fcdm",
+   "stop_name": "Rua Augusto Costa 1",
+   "stop_lat": 39.734583,
+   "stop_lon": -8.911496,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "fplq",
+   "stop_name": "Est. S. Pedro Moel 2",
+   "stop_lat": 39.746171,
+   "stop_lon": -8.943003,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "fqfa",
+   "stop_name": "Rua Joaquim Silva Couceiro",
+   "stop_lat": 39.741349,
+   "stop_lon": -8.943961,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "fxk7",
+   "stop_name": "Rua da Escola Fonte Santa",
+   "stop_lat": 39.73507,
+   "stop_lon": -8.956055,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "g2j5",
+   "stop_name": "Est. S. Pedro Moel 1",
+   "stop_lat": 39.746401,
+   "stop_lon": -8.940844,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "g2vo",
+   "stop_name": "Rua Manilharte 2",
+   "stop_lat": 39.7601,
+   "stop_lon": -8.903498,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "gc6d",
+   "stop_name": "Rua da Juventude 2",
+   "stop_lat": 39.732292,
+   "stop_lon": -8.917617,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ge14",
+   "stop_name": "Rua da Paz",
+   "stop_lat": 39.728334,
+   "stop_lon": -8.916685,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "gevw",
+   "stop_name": "Largo da Igreja Pilado",
+   "stop_lat": 39.805874,
+   "stop_lon": -8.913618,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "gmmn",
+   "stop_name": "Câmara",
+   "stop_lat": 39.749683,
+   "stop_lon": -8.933138,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "gric",
+   "stop_name": "Rua dos Carreirinhos 2",
+   "stop_lat": 39.730681,
+   "stop_lon": -8.929179,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "gsbr",
+   "stop_name": "Rua das Portas Verdes / Turismo",
+   "stop_lat": 39.744313,
+   "stop_lon": -8.936057,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "gtaj",
+   "stop_name": "Estrada do Pero Neto / Área Industrial",
+   "stop_lat": 39.749808,
+   "stop_lon": -8.901724,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "guh3",
+   "stop_name": "Largo do Relveiro",
+   "stop_lat": 39.766437,
+   "stop_lon": -8.925336,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "gwna",
+   "stop_name": "Rua Principal / Lavadouro",
+   "stop_lat": 39.809376,
+   "stop_lon": -8.906348,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "gyfv",
+   "stop_name": "Rua das Rosas da Pedra de Baixo 2",
+   "stop_lat": 39.737793,
+   "stop_lon": -8.955685,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "gysp",
+   "stop_name": "Est. S. Pedro Moel / Zona Comercial",
+   "stop_lat": 39.747241,
+   "stop_lon": -8.937848,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "h8ge",
+   "stop_name": "Largo da República",
+   "stop_lat": 39.869333,
+   "stop_lon": -8.933888,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "hb8q",
+   "stop_name": "Rua de Oeiras",
+   "stop_lat": 39.746075,
+   "stop_lon": -8.918533,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "hhuq",
+   "stop_name": "Rua da Boavista (Capela da Praia)",
+   "stop_lat": 39.873267,
+   "stop_lon": -8.969242,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "hoiy",
+   "stop_name": "Rua Augusto Torneira",
+   "stop_lat": 39.740806,
+   "stop_lon": -8.941476,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "hrha",
+   "stop_name": "Rua Florista Gravadores",
+   "stop_lat": 39.750406,
+   "stop_lon": -8.920315,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "htqa",
+   "stop_name": "Rua Fontenay-Sous-Bois (Lar Santa Casa)",
+   "stop_lat": 39.746749,
+   "stop_lon": -8.920851,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "hw13",
+   "stop_name": "Zona Industrial - Rua da Alemanha 3",
+   "stop_lat": 39.717904,
+   "stop_lon": -8.927739,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "hwyy",
+   "stop_name": "Cruzamento E.N. 242 / Estrada Pero Neto",
+   "stop_lat": 39.747935,
+   "stop_lon": -8.903529,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "hxxv",
+   "stop_name": "Rua Principal do Boco (Amado, Lopes e Filho Lda.)",
+   "stop_lat": 39.868699,
+   "stop_lon": -8.907723,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "hz1x",
+   "stop_name": "Rua Indústria de Plásticos",
+   "stop_lat": 39.742629,
+   "stop_lon": -8.942285,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ia13",
+   "stop_name": "Avenida do Farol (Parque Campismo)",
+   "stop_lat": 39.765212,
+   "stop_lon": -9.030306,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "iadc",
+   "stop_name": "Rua da Boavista - Jardim de Infância",
+   "stop_lat": 39.76039,
+   "stop_lon": -8.925975,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ibeb",
+   "stop_name": "Rua Marquês de Pombal",
+   "stop_lat": 39.750629,
+   "stop_lon": -8.930116,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ibh2",
+   "stop_name": "Escola de Picassinos",
+   "stop_lat": 39.731295,
+   "stop_lon": -8.914296,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ie3n",
+   "stop_name": "Rua do Bico da Garcia",
+   "stop_lat": 39.777422,
+   "stop_lon": -8.928212,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ieep",
+   "stop_name": "Rua Cravos de Abril / Museu",
+   "stop_lat": 39.756458,
+   "stop_lon": -8.922625,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ijm6",
+   "stop_name": "Rua 42 - 1",
+   "stop_lat": 39.756365,
+   "stop_lon": -8.912969,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ip73",
+   "stop_name": "Rua Principal / Cruzamento Casal dos Claros",
+   "stop_lat": 39.803301,
+   "stop_lon": -8.915724,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ipq1",
+   "stop_name": "Estrada dos Guilhermes 2",
+   "stop_lat": 39.724855,
+   "stop_lon": -8.927758,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "iuci",
+   "stop_name": "Rua do Lavadouro",
+   "stop_lat": 39.697642,
+   "stop_lon": -8.943226,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "izsf",
+   "stop_name": "Av. Liberdade / Zona Comercial",
+   "stop_lat": 39.745661,
+   "stop_lon": -8.931469,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "j9vk",
+   "stop_name": "Estrada de Picassinos 1",
+   "stop_lat": 39.741573,
+   "stop_lon": -8.89627,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "jk1a",
+   "stop_name": "Rua dos Carreirinhos 1",
+   "stop_lat": 39.730475,
+   "stop_lon": -8.926914,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "jlbf",
+   "stop_name": "Avenida do Farol (Praia Velha)",
+   "stop_lat": 39.77383,
+   "stop_lon": -9.02277,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "jpzm",
+   "stop_name": "Estação da CP",
+   "stop_lat": 39.737004,
+   "stop_lon": -8.926149,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "jsrl",
+   "stop_name": "Estrada da Praia (Cruz. ER349/Rua do Forninho)",
+   "stop_lat": 39.869981,
+   "stop_lon": -8.94412,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "jy7j",
+   "stop_name": "Cruzamento da Rua da Indústria Metalúrgica",
+   "stop_lat": 39.746315,
+   "stop_lon": -8.900246,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "k2hp",
+   "stop_name": "Rua Dr. Álvaro Cunhal",
+   "stop_lat": 39.754839,
+   "stop_lon": -8.920022,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "k85x",
+   "stop_name": "Rua do Brasil",
+   "stop_lat": 39.737647,
+   "stop_lon": -8.940055,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "kjgt",
+   "stop_name": "Zona Industrial - Rua da Alemanha 2",
+   "stop_lat": 39.718999,
+   "stop_lon": -8.928211,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "kt8h",
+   "stop_name": "Estrada de Picassinos 2",
+   "stop_lat": 39.743199,
+   "stop_lon": -8.892311,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "kug0",
+   "stop_name": "Rua 10 de junho 2",
+   "stop_lat": 39.735474,
+   "stop_lon": -8.917034,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "kvn9",
+   "stop_name": "Largo Casal dos Ossos",
+   "stop_lat": 39.742689,
+   "stop_lon": -8.923893,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "kyzq",
+   "stop_name": "Rua das Rosas da Pedra de Cima",
+   "stop_lat": 39.744053,
+   "stop_lon": -8.946925,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "l337",
+   "stop_name": "Rua Manilharte",
+   "stop_lat": 39.760066,
+   "stop_lon": -8.903565,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "l42y",
+   "stop_name": "Rua Principal / Rua Cova do Lobo",
+   "stop_lat": 39.798064,
+   "stop_lon": -8.922231,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "la2d",
+   "stop_name": "Av. José Gregório / Zona Comercial",
+   "stop_lat": 39.755757,
+   "stop_lon": -8.932433,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "laga",
+   "stop_name": "Rua Central 1",
+   "stop_lat": 39.777658,
+   "stop_lon": -8.932511,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "lbxv",
+   "stop_name": "Rua do Rego",
+   "stop_lat": 39.781522,
+   "stop_lon": -8.92652,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "lcjr",
+   "stop_name": "Rua de Leiria",
+   "stop_lat": 39.869475,
+   "stop_lon": -8.923309,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "li3k",
+   "stop_name": "Parque E.N. 242",
+   "stop_lat": 39.746862,
+   "stop_lon": -8.897685,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "li8w",
+   "stop_name": "Rua 25 de Abril",
+   "stop_lat": 39.750478,
+   "stop_lon": -8.925926,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ljey",
+   "stop_name": "Rua da Esperança",
+   "stop_lat": 39.757368,
+   "stop_lon": -8.923403,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "lm68",
+   "stop_name": "Rua Principal / Cruzamento Casal dos Claros",
+   "stop_lat": 39.803242,
+   "stop_lon": -8.915923,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "lo5s",
+   "stop_name": "Rotunda do P.M.E.",
+   "stop_lat": 39.756883,
+   "stop_lon": -8.927012,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "lo6k",
+   "stop_name": "Rua das Figueiras",
+   "stop_lat": 39.763582,
+   "stop_lon": -8.927242,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "lqzf",
+   "stop_name": "Rotunda do Vidraceiro",
+   "stop_lat": 39.735075,
+   "stop_lon": -8.932539,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "lu39",
+   "stop_name": "Rua Infante D. Henrique",
+   "stop_lat": 39.747828,
+   "stop_lon": -8.935247,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "lvcn",
+   "stop_name": "Jardim Infância Pedrulheira",
+   "stop_lat": 39.73706,
+   "stop_lon": -8.914431,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "lvtp",
+   "stop_name": "Largo Casal dos Ossos",
+   "stop_lat": 39.742775,
+   "stop_lon": -8.923743,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "m1ls",
+   "stop_name": "Rua 1º de Dezembro (Clube D. Moitense)",
+   "stop_lat": 39.701156,
+   "stop_lon": -8.942958,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "m2qb",
+   "stop_name": "Rua Fontenay-Sous-Bois (Lar Santa Casa)",
+   "stop_lat": 39.746637,
+   "stop_lon": -8.920414,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "mdd2",
+   "stop_name": "Rua Nova",
+   "stop_lat": 39.742279,
+   "stop_lon": -8.920692,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "mhxa",
+   "stop_name": "Est. S. Pedro de Moel 1",
+   "stop_lat": 39.746538,
+   "stop_lon": -8.940717,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "mp15",
+   "stop_name": "Rua 9 de Abril",
+   "stop_lat": 39.747856,
+   "stop_lon": -8.930827,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "mpvw",
+   "stop_name": "Av. José Gregório",
+   "stop_lat": 39.761613,
+   "stop_lon": -8.933333,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "n3gy",
+   "stop_name": "Rua Soc. Benificienc. e Recreio 1º. Jan.",
+   "stop_lat": 39.739123,
+   "stop_lon": -8.941573,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "n95v",
+   "stop_name": "Rua Catarina Eufémia",
+   "stop_lat": 39.736113,
+   "stop_lon": -8.938375,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "n9is",
+   "stop_name": "Rua 10 de junho 2",
+   "stop_lat": 39.735514,
+   "stop_lon": -8.917283,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "n9xy",
+   "stop_name": "Av. José Gregório (Cruzes)",
+   "stop_lat": 39.758553,
+   "stop_lon": -8.932361,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "nb79",
+   "stop_name": "Escola Calazans Duarte",
+   "stop_lat": 39.742099,
+   "stop_lon": -8.934714,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ndc2",
+   "stop_name": "Rua Principal / Lavadouro",
+   "stop_lat": 39.809325,
+   "stop_lon": -8.906521,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ndiq",
+   "stop_name": "Rua da Paz",
+   "stop_lat": 39.728266,
+   "stop_lon": -8.916655,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "need",
+   "stop_name": "Rua Dom João Pereira Venâncio 1",
+   "stop_lat": 39.751602,
+   "stop_lon": -8.927662,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "nm58",
+   "stop_name": "Rua João Ferreira Gândara",
+   "stop_lat": 39.737679,
+   "stop_lon": -8.92452,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "noi9",
+   "stop_name": "Rua Jornal da Mª Grande",
+   "stop_lat": 39.747475,
+   "stop_lon": -8.912428,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "nqto",
+   "stop_name": "Rua da Zona Industrial",
+   "stop_lat": 39.700042,
+   "stop_lon": -8.950913,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ocei",
+   "stop_name": "Esc. da Amieirinha",
+   "stop_lat": 39.732682,
+   "stop_lon": -8.936202,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "oh75",
+   "stop_name": "Rua Dr. Franklin Vieira Dias",
+   "stop_lat": 39.865458,
+   "stop_lon": -8.939162,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ojod",
+   "stop_name": "Rua das Figueiras",
+   "stop_lat": 39.763433,
+   "stop_lon": -8.927504,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "omz2",
+   "stop_name": "Rua Casal d’Anja",
+   "stop_lat": 39.87392,
+   "stop_lon": -8.927207,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "orb4",
+   "stop_name": "Rotunda Fonte Santa/Camarnal",
+   "stop_lat": 39.733469,
+   "stop_lon": -8.953896,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "orvp",
+   "stop_name": "Rua de Angola",
+   "stop_lat": 39.742604,
+   "stop_lon": -8.94144,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ovrx",
+   "stop_name": "Largo do Rossio (Capela)",
+   "stop_lat": 39.783292,
+   "stop_lon": -8.930461,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "owsd",
+   "stop_name": "Av. Engº Arala Pinto / Centro de Saúde",
+   "stop_lat": 39.741549,
+   "stop_lon": -8.931424,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "p0tj",
+   "stop_name": "Zona Industrial - Rua da Finlândia",
+   "stop_lat": 39.720405,
+   "stop_lon": -8.933123,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "p1qs",
+   "stop_name": "Avenida do Farol (Praia Velha)",
+   "stop_lat": 39.773924,
+   "stop_lon": -9.022865,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "p68d",
+   "stop_name": "Rua Principal",
+   "stop_lat": 39.800642,
+   "stop_lon": -8.918988,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "p7gc",
+   "stop_name": "Rua do Progresso",
+   "stop_lat": 39.729547,
+   "stop_lon": -8.916859,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "p97n",
+   "stop_name": "Rua das Rosas da Pedra de Cima",
+   "stop_lat": 39.744055,
+   "stop_lon": -8.947254,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "pc3o",
+   "stop_name": "Av. Engº Arala Pinto / Centro de Saúde",
+   "stop_lat": 39.741667,
+   "stop_lon": -8.931228,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "pf7j",
+   "stop_name": "Av. Victor Gallo 1",
+   "stop_lat": 39.748785,
+   "stop_lon": -8.92467,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "pmac",
+   "stop_name": "Rua Principal",
+   "stop_lat": 39.800866,
+   "stop_lon": -8.918527,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ps28",
+   "stop_name": "Rua do Lavadouro/Travessa Padre Franklin",
+   "stop_lat": 39.701826,
+   "stop_lon": -8.945603,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "q45r",
+   "stop_name": "Largo da Igreja Pilado",
+   "stop_lat": 39.80607,
+   "stop_lon": -8.913292,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "q8dl",
+   "stop_name": "Rua de Leiria - Repsol",
+   "stop_lat": 39.867804,
+   "stop_lon": -8.911239,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "q9fd",
+   "stop_name": "Av. José Gregório (Cruzes)",
+   "stop_lat": 39.758541,
+   "stop_lon": -8.932213,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "qaev",
+   "stop_name": "Rotunda do P.M.E.",
+   "stop_lat": 39.756999,
+   "stop_lon": -8.927087,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "qbn0",
+   "stop_name": "Bairro do Camarnal",
+   "stop_lat": 39.739931,
+   "stop_lon": -8.944563,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "qjmm",
+   "stop_name": "Rua da Juventude 1",
+   "stop_lat": 39.73324,
+   "stop_lon": -8.918275,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "qlwi",
+   "stop_name": "Rua da Indústria (Cruz./Rua Casal das Raposas)",
+   "stop_lat": 39.875027,
+   "stop_lon": -8.937884,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "qw2a",
+   "stop_name": "Rua das Cavadas",
+   "stop_lat": 39.740206,
+   "stop_lon": -8.903578,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "qyuq",
+   "stop_name": "Escola da Comeira",
+   "stop_lat": 39.730295,
+   "stop_lon": -8.921962,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "r641",
+   "stop_name": "Rua Casal d’Anja (Cruzamento junto à Associação)",
+   "stop_lat": 39.877933,
+   "stop_lon": -8.923166,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "r6wr",
+   "stop_name": "Zona Industrial - Rua de Portugal",
+   "stop_lat": 39.723599,
+   "stop_lon": -8.928759,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "rcgi",
+   "stop_name": "Segurança Social",
+   "stop_lat": 39.751327,
+   "stop_lon": -8.929376,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "rhkk",
+   "stop_name": "Rua da Juventude 1",
+   "stop_lat": 39.73398,
+   "stop_lon": -8.91779,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "rjp6",
+   "stop_name": "Rua Augusto Costa 2",
+   "stop_lat": 39.738524,
+   "stop_lon": -8.909232,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "rn8h",
+   "stop_name": "Rua das Rosas Silvestres",
+   "stop_lat": 39.737607,
+   "stop_lon": -8.91006,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "rnwj",
+   "stop_name": "Estrada do Pero Neto / Área Industrial",
+   "stop_lat": 39.749992,
+   "stop_lon": -8.901435,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "rzvv",
+   "stop_name": "Rua Central / Escola da Garcia",
+   "stop_lat": 39.780949,
+   "stop_lon": -8.931256,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "s6le",
+   "stop_name": "Rua Álvaro Ferreira da Silva",
+   "stop_lat": 39.754593,
+   "stop_lon": -8.920174,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "s6y2",
+   "stop_name": "Av. José Gregório",
+   "stop_lat": 39.761556,
+   "stop_lon": -8.933469,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "sc0r",
+   "stop_name": "Rua da Foz",
+   "stop_lat": 39.875155,
+   "stop_lon": -8.966894,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "sc6y",
+   "stop_name": "Rua Fernando Pessoa (Escola Nery Capucho)",
+   "stop_lat": 39.744001,
+   "stop_lon": -8.919707,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ss4d",
+   "stop_name": "Estrada dos Guilhermes 1",
+   "stop_lat": 39.728573,
+   "stop_lon": -8.929516,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "stcx",
+   "stop_name": "Avenida do Farol (Parque Campismo)",
+   "stop_lat": 39.765305,
+   "stop_lon": -9.030455,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "t1h3",
+   "stop_name": "Av. Engº Arala Pinto / Zona Comercial",
+   "stop_lat": 39.742231,
+   "stop_lon": -8.928302,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "t1jv",
+   "stop_name": "Rua das Rosas da Pedra de Baixo 2",
+   "stop_lat": 39.737638,
+   "stop_lon": -8.955657,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "t3y0",
+   "stop_name": "Av. Liberdade / Esc. Guilherme Stephens",
+   "stop_lat": 39.743562,
+   "stop_lon": -8.930606,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "tk37",
+   "stop_name": "Rua da Azinheira 2",
+   "stop_lat": 39.770907,
+   "stop_lon": -8.929538,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ts1z",
+   "stop_name": "Escola da Comeira",
+   "stop_lat": 39.730348,
+   "stop_lon": -8.922224,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "u3fp",
+   "stop_name": "Rua Cabeços da Garcia",
+   "stop_lat": 39.773669,
+   "stop_lon": -8.92688,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "u95d",
+   "stop_name": "Estrada da Nazaré/Amieirinha",
+   "stop_lat": 39.732983,
+   "stop_lon": -8.933033,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "u9n4",
+   "stop_name": "Largo do Luzeirão",
+   "stop_lat": 39.752104,
+   "stop_lon": -8.933351,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "u9ow",
+   "stop_name": "Avenida do Farol (cruzamento da Praia Velha)",
+   "stop_lat": 39.768693,
+   "stop_lon": -9.028464,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "uf8c",
+   "stop_name": "Rua da Azinheira 2",
+   "stop_lat": 39.770808,
+   "stop_lon": -8.929512,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "ujuj",
+   "stop_name": "Av. José Gregório / Parque Engenho",
+   "stop_lat": 39.763821,
+   "stop_lon": -8.934846,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "umr0",
+   "stop_name": "Rua do Brasil",
+   "stop_lat": 39.738329,
+   "stop_lon": -8.940468,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "uqfn",
+   "stop_name": "Rua Central / Travessa dos Carregueiros",
+   "stop_lat": 39.789226,
+   "stop_lon": -8.926551,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "usw8",
+   "stop_name": "Rua da Azinheira 1",
+   "stop_lat": 39.768072,
+   "stop_lon": -8.92855,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "uu0f",
+   "stop_name": "Rua dos Francos (Cruz. Rua dos Cordeiros)",
+   "stop_lat": 39.7737,
+   "stop_lon": -8.888151,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "vdbf",
+   "stop_name": "Travessa da Rua Central",
+   "stop_lat": 39.743512,
+   "stop_lon": -8.890104,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "vflp",
+   "stop_name": "Estrada da Nazaré/Rua do Tecelão",
+   "stop_lat": 39.727129,
+   "stop_lon": -8.933757,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "vfmr",
+   "stop_name": "Rotunda do Vidraceiro",
+   "stop_lat": 39.734801,
+   "stop_lon": -8.932823,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "vhtx",
+   "stop_name": "Rua António Maria da Silva",
+   "stop_lat": 39.730274,
+   "stop_lon": -8.918145,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "vl5i",
+   "stop_name": "Estrada da Nazaré/Rua 23 de Outubro",
+   "stop_lat": 39.708415,
+   "stop_lon": -8.942269,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "vlhr",
+   "stop_name": "Rua da Indústria Metalúrgica 2",
+   "stop_lat": 39.743337,
+   "stop_lon": -8.903198,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "vnxo",
+   "stop_name": "Rua Central 3",
+   "stop_lat": 39.767802,
+   "stop_lon": -8.934117,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "vwc4",
+   "stop_name": "Bairro do Camarnal",
+   "stop_lat": 39.739842,
+   "stop_lon": -8.944469,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "vwqf",
+   "stop_name": "Av. Victor Gallo / Cemitério",
+   "stop_lat": 39.74704,
+   "stop_lon": -8.932762,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "w5b4",
+   "stop_name": "Rua Nova",
+   "stop_lat": 39.74217,
+   "stop_lon": -8.920833,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "w6a1",
+   "stop_name": "Av. 1º de Maio / Antiga Ivima",
+   "stop_lat": 39.744384,
+   "stop_lon": -8.927827,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "w8os",
+   "stop_name": "Cruzamento da Rua João Fresco C/Rua das Rosas",
+   "stop_lat": 39.739932,
+   "stop_lon": -8.958168,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "wawi",
+   "stop_name": "Câmara",
+   "stop_lat": 39.749702,
+   "stop_lon": -8.933206,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "we8j",
+   "stop_name": "Rua Indústria de Plásticos",
+   "stop_lat": 39.742608,
+   "stop_lon": -8.942144,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "wjsq",
+   "stop_name": "Rua do Rego",
+   "stop_lat": 39.781459,
+   "stop_lon": -8.926613,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "wk7w",
+   "stop_name": "Largo do Relveiro",
+   "stop_lat": 39.766213,
+   "stop_lon": -8.925257,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "wkvf",
+   "stop_name": "Avenida do Farol (cruzamento da Praia Velha)",
+   "stop_lat": 39.768555,
+   "stop_lon": -9.0283,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "wltv",
+   "stop_name": "Rua da Passagem",
+   "stop_lat": 39.877279,
+   "stop_lon": -8.917534,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "wny1",
+   "stop_name": "Rua Central 1",
+   "stop_lat": 39.778255,
+   "stop_lon": -8.932176,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "wr2i",
+   "stop_name": "Rua da Indústria Metalúrgica 1",
+   "stop_lat": 39.74719,
+   "stop_lon": -8.902022,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "wt7s",
+   "stop_name": "Rua Vasco da Gama",
+   "stop_lat": 39.740338,
+   "stop_lon": -8.925472,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "wyvd",
+   "stop_name": "Rua das Portas Verdes / Turismo",
+   "stop_lat": 39.743788,
+   "stop_lon": -8.936093,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "x1n7",
+   "stop_name": "Rua Vila Real de Santo António",
+   "stop_lat": 39.743534,
+   "stop_lon": -8.917415,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "x704",
+   "stop_name": "Rua Catarina Eufémia",
+   "stop_lat": 39.736002,
+   "stop_lon": -8.938148,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "xd0i",
+   "stop_name": "Estrada da Nazaré/Rua 23 de Outubro",
+   "stop_lat": 39.708425,
+   "stop_lon": -8.942515,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "xgts",
+   "stop_name": "Rua do Bico da Garcia",
+   "stop_lat": 39.777635,
+   "stop_lon": -8.928274,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "xh8b",
+   "stop_name": "Início da Rua da Fé/Pedra de Cima",
+   "stop_lat": 39.741539,
+   "stop_lon": -8.950565,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "xk8b",
+   "stop_name": "Rua de Oeiras",
+   "stop_lat": 39.746185,
+   "stop_lon": -8.918621,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "xwqu",
+   "stop_name": "Rua 42 - 2",
+   "stop_lat": 39.757048,
+   "stop_lon": -8.908969,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "xz05",
+   "stop_name": "Av. Eng.º Arala Pinto / Zona Comercial",
+   "stop_lat": 39.74219,
+   "stop_lon": -8.92894,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "y6hk",
+   "stop_name": "Av. José Gregório / Parque Engenho",
+   "stop_lat": 39.763322,
+   "stop_lon": -8.934356,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "yrqk",
+   "stop_name": "Rua dos Carreirinhos 2",
+   "stop_lat": 39.730608,
+   "stop_lon": -8.929277,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "yuin",
+   "stop_name": "Rua 42 - 1",
+   "stop_lat": 39.756529,
+   "stop_lon": -8.912675,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "yzcp",
+   "stop_name": "Av. Victor Gallo 2",
+   "stop_lat": 39.749545,
+   "stop_lon": -8.920818,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "z1wd",
+   "stop_name": "Escola de Picassinos",
+   "stop_lat": 39.730674,
+   "stop_lon": -8.914203,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "z38b",
+   "stop_name": "Esc. da Amieirinha",
+   "stop_lat": 39.732097,
+   "stop_lon": -8.935573,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "zaje",
+   "stop_name": "Rotunda Fonte Santa/Camarnal",
+   "stop_lat": 39.733324,
+   "stop_lon": -8.954215,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "zjuq",
+   "stop_name": "Estrada do Pero Neto",
+   "stop_lat": 39.753659,
+   "stop_lon": -8.897427,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "zrqm",
+   "stop_name": "Largo N.ª Sra. Ajuda (Passagem) – Capela Passagem",
+   "stop_lat": 39.87625,
+   "stop_lon": -8.914529,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  },
+  {
+   "stop_id": "zug9",
+   "stop_name": "Rua dos Fundadores (Estrada da Maceira)",
+   "stop_lat": 39.72753,
+   "stop_lon": -8.914619,
+   "coord_source": "GTFS TUMG 2025 (NAP #10230)"
+  }
+ ]
+}
