@@ -1,0 +1,16 @@
+{
+  "routes": 3,
+  "stops": 94,
+  "trips": 42,
+  "stop_times": 1428,
+  "shape_points": 1328,
+  "start_date": "20261229",
+  "end_date": "20270831",
+  "holiday_exceptions": [
+    "20270101",
+    "20270326",
+    "20270610"
+  ],
+  "reference_weekday": "2027-01-12",
+  "trips_per_route": 14
+}
