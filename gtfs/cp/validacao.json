@@ -1,0 +1,44 @@
+{
+ "source": {
+  "errors": 0,
+  "warnings": 243,
+  "infos": 0,
+  "by_code": {
+   "duplicate_route_name": {
+    "severity": "WARNING",
+    "total": 186
+   },
+   "missing_recommended_file": {
+    "severity": "WARNING",
+    "total": 2
+   },
+   "unexpected_enum_value": {
+    "severity": "WARNING",
+    "total": 55
+   }
+  }
+ },
+ "derived": {
+  "errors": 0,
+  "warnings": 244,
+  "infos": 1820,
+  "by_code": {
+   "duplicate_route_name": {
+    "severity": "WARNING",
+    "total": 186
+   },
+   "stop_too_far_from_shape": {
+    "severity": "WARNING",
+    "total": 3
+   },
+   "trip_with_shape_dist_traveled_but_no_shape_distances": {
+    "severity": "INFO",
+    "total": 1820
+   },
+   "unexpected_enum_value": {
+    "severity": "WARNING",
+    "total": 55
+   }
+  }
+ }
+}
