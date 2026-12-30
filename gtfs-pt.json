@@ -1043,6 +1043,18 @@
    ]
   },
   {
+   "id": "cim-douro-restantes",
+   "nome": "CIM Douro — Transdev SIM Armamar e Moimenta (18 rotas; recolha pessoal não oficial; AVT em falta; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/cim-douro-restantes/cim-douro-restantes.zip",
+   "caixa": [
+    40.872599,
+    -7.74493,
+    41.15169,
+    -7.54943
+   ]
+  },
+  {
    "id": "braganca-concessionadas",
    "nome": "Bragança — linhas concessionadas Rodonorte (C_3003–C_3030; recolha pessoal não oficial; Inter 2000 em falta; sem licença aberta declarada)",
    "licenca": "",

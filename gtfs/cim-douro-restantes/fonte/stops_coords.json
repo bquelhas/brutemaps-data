@@ -1,0 +1,652 @@
+{
+ "SANFINS (Centro)": {
+  "lat": 41.01652,
+  "lon": -7.72316,
+  "source": "osm"
+ },
+ "SANFINS (Cruzamento)": {
+  "lat": 41.01652,
+  "lon": -7.72316,
+  "source": "osm"
+ },
+ "PASSÔ": {
+  "lat": 41.01943,
+  "lon": -7.71399,
+  "source": "osm"
+ },
+ "GRANJINHA/BARRACÃO": {
+  "lat": 41.00539,
+  "lon": -7.69875,
+  "source": "prev_transdev"
+ },
+ "SEVER (Centro)": {
+  "lat": 41.0047245,
+  "lon": -7.6988022,
+  "source": "osm"
+ },
+ "ARCAS (Centro)": {
+  "lat": 41.00205,
+  "lon": -7.68664,
+  "source": "prev_transdev"
+ },
+ "ARCAS (Cruzamento)": {
+  "lat": 41.00205,
+  "lon": -7.68664,
+  "source": "prev_transdev"
+ },
+ "CENTRAL CAMIONAGEM": {
+  "lat": 40.977849,
+  "lon": -7.613868,
+  "source": "osm"
+ },
+ "SARZEDO 1": {
+  "lat": 41.01096,
+  "lon": -7.65931,
+  "source": "osm"
+ },
+ "SARZEDO 2": {
+  "lat": 41.01096,
+  "lon": -7.65931,
+  "source": "osm"
+ },
+ "CABAÇOS": {
+  "lat": 41.01458,
+  "lon": -7.57486,
+  "source": "osm"
+ },
+ "CABAÇOS (Cruzamento)": {
+  "lat": 41.01458,
+  "lon": -7.57486,
+  "source": "osm"
+ },
+ "BALDOS": {
+  "lat": 40.9901,
+  "lon": -7.56758,
+  "source": "osm"
+ },
+ "BARRAGEM DO VILAR": {
+  "lat": 40.987,
+  "lon": -7.558,
+  "source": "approx"
+ },
+ "VILAR 1": {
+  "lat": 40.98125,
+  "lon": -7.54943,
+  "source": "osm"
+ },
+ "VILAR 2": {
+  "lat": 40.98125,
+  "lon": -7.54943,
+  "source": "osm"
+ },
+ "ARCOZELO DA TORRE 1": {
+  "lat": 40.96652,
+  "lon": -7.5866,
+  "source": "osm"
+ },
+ "ARCOZELO DA TORRE 2": {
+  "lat": 40.96652,
+  "lon": -7.5866,
+  "source": "osm"
+ },
+ "ARCOZELO DO CABO": {
+  "lat": 40.9695,
+  "lon": -7.59,
+  "source": "approx"
+ },
+ "BAIRRO DO LOBATO": {
+  "lat": 40.974,
+  "lon": -7.602,
+  "source": "approx"
+ },
+ "PEVA 1": {
+  "lat": 40.872599,
+  "lon": -7.691317,
+  "source": "osm"
+ },
+ "PEVA 2": {
+  "lat": 40.872599,
+  "lon": -7.691317,
+  "source": "osm"
+ },
+ "SOUTOSA 1": {
+  "lat": 40.888474,
+  "lon": -7.666597,
+  "source": "osm"
+ },
+ "SOUTOSA 2": {
+  "lat": 40.888474,
+  "lon": -7.666597,
+  "source": "osm"
+ },
+ "SOUTOSA 3": {
+  "lat": 40.888474,
+  "lon": -7.666597,
+  "source": "osm"
+ },
+ "ARIZ": {
+  "lat": 40.907353,
+  "lon": -7.655954,
+  "source": "osm"
+ },
+ "GRANJA DO PAIVA 1": {
+  "lat": 40.909197,
+  "lon": -7.632249,
+  "source": "osm"
+ },
+ "GRANJA DO PAIVA 2": {
+  "lat": 40.909197,
+  "lon": -7.632249,
+  "source": "osm"
+ },
+ "SR. DOS AFLITOS": {
+  "lat": 40.920783,
+  "lon": -7.615572,
+  "source": "prev_transdev"
+ },
+ "VILA COVA 1": {
+  "lat": 40.927,
+  "lon": -7.609,
+  "source": "approx"
+ },
+ "VILA COVA 2": {
+  "lat": 40.927,
+  "lon": -7.609,
+  "source": "approx"
+ },
+ "CARIA": {
+  "lat": 40.932368,
+  "lon": -7.598895,
+  "source": "osm"
+ },
+ "NAGOSA": {
+  "lat": 41.03962,
+  "lon": -7.59478,
+  "source": "osm"
+ },
+ "PARADINHA": {
+  "lat": 41.00936,
+  "lon": -7.60497,
+  "source": "osm"
+ },
+ "ALTO DE FORNOS": {
+  "lat": 40.99936,
+  "lon": -7.59584,
+  "source": "osm"
+ },
+ "CASTELO 1": {
+  "lat": 41.03728,
+  "lon": -7.62177,
+  "source": "osm"
+ },
+ "CASTELO 2": {
+  "lat": 41.03728,
+  "lon": -7.62177,
+  "source": "osm"
+ },
+ "PÊRA VELHA": {
+  "lat": 40.92237,
+  "lon": -7.6409,
+  "source": "osm"
+ },
+ "CARAPITO": {
+  "lat": 40.94154,
+  "lon": -7.63054,
+  "source": "osm"
+ },
+ "ALDEIA DE NACOMBA": {
+  "lat": 40.95741,
+  "lon": -7.61365,
+  "source": "osm"
+ },
+ "TOITAM": {
+  "lat": 40.96798,
+  "lon": -7.61445,
+  "source": "prev_transdev"
+ },
+ "PORTO DA NAVE": {
+  "lat": 40.95521,
+  "lon": -7.72732,
+  "source": "osm"
+ },
+ "ALVITE (Centro)": {
+  "lat": 40.97977,
+  "lon": -7.71149,
+  "source": "osm"
+ },
+ "ALVITE (Escolas)": {
+  "lat": 40.97996,
+  "lon": -7.70905,
+  "source": "osm"
+ },
+ "PARADUÇA": {
+  "lat": 40.9901,
+  "lon": -7.67835,
+  "source": "osm"
+ },
+ "PARADUÇA (Cruzamento)": {
+  "lat": 40.98951,
+  "lon": -7.67887,
+  "source": "prev_transdev"
+ },
+ "LEOMIL": {
+  "lat": 40.98359,
+  "lon": -7.65462,
+  "source": "osm"
+ },
+ "ALTO DA PORTELA": {
+  "lat": 40.982,
+  "lon": -7.6275,
+  "source": "approx"
+ },
+ "MILEU 1": {
+  "lat": 40.93024,
+  "lon": -7.58185,
+  "source": "prev_transdev"
+ },
+ "MILEU 2": {
+  "lat": 40.93024,
+  "lon": -7.58185,
+  "source": "prev_transdev"
+ },
+ "PRADOS DE BAIXO": {
+  "lat": 40.93505,
+  "lon": -7.56047,
+  "source": "osm"
+ },
+ "PRADOS DE CIMA": {
+  "lat": 40.93909,
+  "lon": -7.56405,
+  "source": "osm"
+ },
+ "VILA DA RUA": {
+  "lat": 40.94736,
+  "lon": -7.57172,
+  "source": "osm"
+ },
+ "GRANJA DE OLEIROS": {
+  "lat": 40.95681,
+  "lon": -7.5736,
+  "source": "osm"
+ },
+ "S. FRANCISCO": {
+  "lat": 40.965593,
+  "lon": -7.594686,
+  "source": "prev_transdev"
+ },
+ "FEIRA": {
+  "lat": 40.97984,
+  "lon": -7.61439,
+  "source": "osm"
+ },
+ "PENEDO GORDO": {
+  "lat": 40.9824,
+  "lon": -7.6165,
+  "source": "approx"
+ },
+ "ALTO DO FACHO": {
+  "lat": 40.9845,
+  "lon": -7.619,
+  "source": "approx"
+ },
+ "COOPERATIVA 2": {
+  "lat": 40.98665,
+  "lon": -7.62129,
+  "source": "osm"
+ },
+ "COOPERATIVA 1": {
+  "lat": 40.9862,
+  "lon": -7.6223,
+  "source": "approx"
+ },
+ "NOZEDO": {
+  "lat": 40.9915,
+  "lon": -7.6225,
+  "source": "approx"
+ },
+ "ZONA INDUSTRIAL 1": {
+  "lat": 40.9945,
+  "lon": -7.6205,
+  "source": "approx"
+ },
+ "PARQUE INDUSTRIAL 1": {
+  "lat": 40.9962,
+  "lon": -7.6175,
+  "source": "approx"
+ },
+ "PARQUE INDUSTRIAL 2": {
+  "lat": 40.9968,
+  "lon": -7.6165,
+  "source": "approx"
+ },
+ "PARQUE INDUSTRIAL 3": {
+  "lat": 40.9973,
+  "lon": -7.6155,
+  "source": "approx"
+ },
+ "ZONA INDUSTRIAL 2": {
+  "lat": 40.9963,
+  "lon": -7.6145,
+  "source": "approx"
+ },
+ "BAIRRO DOS SINOS": {
+  "lat": 40.9915,
+  "lon": -7.6165,
+  "source": "approx"
+ },
+ "CENTRO ESCOLAR": {
+  "lat": 40.98674,
+  "lon": -7.61643,
+  "source": "osm"
+ },
+ "ALAGOA": {
+  "lat": 40.9845,
+  "lon": -7.6158,
+  "source": "approx"
+ },
+ "EXT. INF. D. HENRIQUE": {
+  "lat": 40.9828,
+  "lon": -7.6157,
+  "source": "approx"
+ },
+ "BOMBEIROS": {
+  "lat": 40.98155,
+  "lon": -7.61555,
+  "source": "osm"
+ },
+ "ARRABALDE": {
+  "lat": 40.9835,
+  "lon": -7.6115,
+  "source": "approx"
+ },
+ "FONTAINHAS": {
+  "lat": 40.9855,
+  "lon": -7.6075,
+  "source": "approx"
+ },
+ "POÇA": {
+  "lat": 40.9968,
+  "lon": -7.5985,
+  "source": "approx"
+ },
+ "CAMPO MATÃO": {
+  "lat": 40.9935,
+  "lon": -7.6015,
+  "source": "approx"
+ },
+ "BAIRRO FORMIGA": {
+  "lat": 40.9905,
+  "lon": -7.604,
+  "source": "approx"
+ },
+ "TERREIRO FREIRAS": {
+  "lat": 40.9855,
+  "lon": -7.6085,
+  "source": "approx"
+ },
+ "MOIMENTA CENTRO": {
+  "lat": 40.98,
+  "lon": -7.613,
+  "source": "osm"
+ },
+ "AV. SÁ CARNEIRO 1": {
+  "lat": 40.97621,
+  "lon": -7.61189,
+  "source": "osm"
+ },
+ "AV. SÁ CARNEIRO 2": {
+  "lat": 40.97326,
+  "lon": -7.60918,
+  "source": "osm"
+ },
+ "ALTO DO POMBO": {
+  "lat": 40.97305,
+  "lon": -7.60646,
+  "source": "osm"
+ },
+ "AV. REPUBLICA": {
+  "lat": 40.97172,
+  "lon": -7.61,
+  "source": "osm"
+ },
+ "CENTRO DE SAÚDE": {
+  "lat": 40.97229,
+  "lon": -7.61177,
+  "source": "osm"
+ },
+ "SANTA CASA MISERICÓRDIA": {
+  "lat": 40.97365,
+  "lon": -7.61259,
+  "source": "osm"
+ },
+ "BAIRRO AGUIAR": {
+  "lat": 40.9755,
+  "lon": -7.6132,
+  "source": "approx"
+ },
+ "AV. 25 DE ABRIL": {
+  "lat": 40.98125,
+  "lon": -7.61561,
+  "source": "osm"
+ },
+ "QUEIMADELA (Lavadouros)": {
+  "lat": 41.08876,
+  "lon": -7.74493,
+  "source": "osm"
+ },
+ "ROTUNDA DO SERRADOIRO": {
+  "lat": 41.0925,
+  "lon": -7.7425,
+  "source": "approx"
+ },
+ "QUEIMADA (Via Cova)": {
+  "lat": 41.09916,
+  "lon": -7.73955,
+  "source": "osm"
+ },
+ "TÕES (Largo J. F. Matos)": {
+  "lat": 41.09655,
+  "lon": -7.71781,
+  "source": "osm"
+ },
+ "LUGAR DO ALCOUCE": {
+  "lat": 41.093,
+  "lon": -7.714,
+  "source": "approx"
+ },
+ "S. ROMÃO": {
+  "lat": 41.09026,
+  "lon": -7.7083,
+  "source": "osm"
+ },
+ "PASSOS": {
+  "lat": 41.0845,
+  "lon": -7.6995,
+  "source": "approx"
+ },
+ "SANTIAGO": {
+  "lat": 41.07853,
+  "lon": -7.69063,
+  "source": "osm"
+ },
+ "TRAVANCA (Fonte Fria)": {
+  "lat": 41.09091,
+  "lon": -7.68109,
+  "source": "osm"
+ },
+ "TRAVANCA (Centro)": {
+  "lat": 41.09265,
+  "lon": -7.684,
+  "source": "osm"
+ },
+ "OUTEIRO": {
+  "lat": 41.094,
+  "lon": -7.68547,
+  "source": "osm"
+ },
+ "BICA DO HOSPITAL": {
+  "lat": 41.09791,
+  "lon": -7.6859,
+  "source": "osm"
+ },
+ "ARMAMAR (Escolas)": {
+  "lat": 41.10602,
+  "lon": -7.688887,
+  "source": "osm"
+ },
+ "ARMAMAR (Mozes)": {
+  "lat": 41.10361,
+  "lon": -7.68751,
+  "source": "osm"
+ },
+ "ARMAMAR (Av. O. Salazar)": {
+  "lat": 41.10619,
+  "lon": -7.69028,
+  "source": "nominatim"
+ },
+ "FONTELO (Forcas)": {
+  "lat": 41.12278,
+  "lon": -7.73255,
+  "source": "osm"
+ },
+ "FONTELO (Bustelo)": {
+  "lat": 41.119,
+  "lon": -7.7275,
+  "source": "approx"
+ },
+ "ALDEIAS (Barracão)": {
+  "lat": 41.11666,
+  "lon": -7.72355,
+  "source": "osm"
+ },
+ "ALDEIAS (Lg. Meia Laranja)": {
+  "lat": 41.11464,
+  "lon": -7.718215,
+  "source": "prev_transdev"
+ },
+ "ALDEIAS (Padrão)": {
+  "lat": 41.11474,
+  "lon": -7.712038,
+  "source": "prev_transdev"
+ },
+ "CONTIM (Quintas)": {
+  "lat": 41.0395,
+  "lon": -7.6375,
+  "source": "approx"
+ },
+ "CONTIM": {
+  "lat": 41.04117,
+  "lon": -7.6401,
+  "source": "osm"
+ },
+ "S. COSMADO": {
+  "lat": 41.06365,
+  "lon": -7.64452,
+  "source": "osm"
+ },
+ "S. COSMADO (Torre)": {
+  "lat": 41.06365,
+  "lon": -7.64452,
+  "source": "osm"
+ },
+ "S. MARTINHO (Centro)": {
+  "lat": 41.07259,
+  "lon": -7.66383,
+  "source": "osm"
+ },
+ "LUMIARES (Av. D. E. Moniz)": {
+  "lat": 41.06331,
+  "lon": -7.66856,
+  "source": "osm"
+ },
+ "GOGIM (Campo do Eiró)": {
+  "lat": 41.07951,
+  "lon": -7.66881,
+  "source": "osm"
+ },
+ "GOGIM (Escola)": {
+  "lat": 41.07951,
+  "lon": -7.66881,
+  "source": "osm"
+ },
+ "CIMBRES (R. da Seara)": {
+  "lat": 41.05043,
+  "lon": -7.7026,
+  "source": "osm"
+ },
+ "CIMBRES (R. Ex-Combatentes)": {
+  "lat": 41.0507,
+  "lon": -7.7022,
+  "source": "approx"
+ },
+ "STA. CRUZ (R. Seara / Cruz.)": {
+  "lat": 41.06696,
+  "lon": -7.68685,
+  "source": "osm"
+ },
+ "STA. CRUZ (R. 12 de Março)": {
+  "lat": 41.06846,
+  "lon": -7.68536,
+  "source": "nominatim"
+ },
+ "STA. CRUZ (R. Seara / Café)": {
+  "lat": 41.0672,
+  "lon": -7.6864,
+  "source": "approx"
+ },
+ "STO. ADRIÃO (L. da Calçada)": {
+  "lat": 41.12593,
+  "lon": -7.63773,
+  "source": "osm"
+ },
+ "VILA SECA (Vale da Trapa)": {
+  "lat": 41.124,
+  "lon": -7.6555,
+  "source": "approx"
+ },
+ "V. SECA (Av. P. Botelho / Café)": {
+  "lat": 41.12319,
+  "lon": -7.66254,
+  "source": "osm"
+ },
+ "VILA SECA (Sobreiral)": {
+  "lat": 41.12319,
+  "lon": -7.66254,
+  "source": "osm"
+ },
+ "GOUJOIM": {
+  "lat": 41.08931,
+  "lon": -7.633,
+  "source": "osm"
+ },
+ "ARICERA (Largo das Moitas)": {
+  "lat": 41.09794,
+  "lon": -7.65758,
+  "source": "osm"
+ },
+ "MARMELAL": {
+  "lat": 41.14948,
+  "lon": -7.65598,
+  "source": "osm"
+ },
+ "FOLGOSA": {
+  "lat": 41.15169,
+  "lon": -7.6797,
+  "source": "osm"
+ },
+ "FOLGOSA (Igreja)": {
+  "lat": 41.15169,
+  "lon": -7.6797,
+  "source": "osm"
+ },
+ "S. JOANINHO": {
+  "lat": 41.12777,
+  "lon": -7.69744,
+  "source": "osm"
+ },
+ "VACALAR": {
+  "lat": 41.13133,
+  "lon": -7.68743,
+  "source": "osm"
+ }
+}

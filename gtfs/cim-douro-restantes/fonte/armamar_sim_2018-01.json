@@ -1,0 +1,723 @@
+{
+ "id": "armamar-sim",
+ "operator": "Transdev Interior, S.A.",
+ "service": "ArmamarSIM",
+ "source": {
+  "document": "SIM Armamar — ArmamarSIM (edição de janeiro de 2018; PDF ainda publicado no site da Transdev em 30/12/2026)",
+  "url": "https://www.transdev.pt/media/38/download?inline",
+  "page": "https://www.transdev.pt/horarios/douro (Soluções Integradas de Mobilidade)",
+  "collected": "2026-12-30",
+  "pdf_title": "SIM Armamar_info site_1908",
+  "pdf_moddate": "2019-08-14",
+  "notes": "Edição antiga (jan/2018) ainda ligada na página oficial; não confirmada atualidade. Viagens adicionais à 2ª feira em dias de feira em Armamar não modeladas (calendário de feiras não publicado). Paragens a pedido (Lapinha, Cardais, Ribeira da Goujoim) não incluídas."
+ },
+ "routes": [
+  {
+   "code": "AS-QUEIMADELA",
+   "name": "Linha de Queimadela",
+   "source_header": "HORÁRIO LINHA DE QUEIMADELA",
+   "days": [
+    0
+   ],
+   "weekday_label": "2ª feira",
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "QUEIMADELA (Lavadouros)",
+       "09:03"
+      ],
+      [
+       "ROTUNDA DO SERRADOIRO",
+       "09:04"
+      ],
+      [
+       "QUEIMADA (Via Cova)",
+       "09:05"
+      ],
+      [
+       "TÕES (Largo J. F. Matos)",
+       "09:09"
+      ],
+      [
+       "LUGAR DO ALCOUCE",
+       "09:12"
+      ],
+      [
+       "S. ROMÃO",
+       "09:13"
+      ],
+      [
+       "PASSOS",
+       "09:16"
+      ],
+      [
+       "SANTIAGO",
+       "09:20"
+      ],
+      [
+       "TRAVANCA (Fonte Fria)",
+       "09:24"
+      ],
+      [
+       "TRAVANCA (Centro)",
+       "09:25"
+      ],
+      [
+       "OUTEIRO",
+       "09:25"
+      ],
+      [
+       "BICA DO HOSPITAL",
+       "09:26"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "09:27"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "09:29"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "09:30"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "12:00"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "12:01"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "12:03"
+      ],
+      [
+       "BICA DO HOSPITAL",
+       "12:04"
+      ],
+      [
+       "OUTEIRO",
+       "12:05"
+      ],
+      [
+       "TRAVANCA (Centro)",
+       "12:05"
+      ],
+      [
+       "TRAVANCA (Fonte Fria)",
+       "12:06"
+      ],
+      [
+       "SANTIAGO",
+       "12:10"
+      ],
+      [
+       "PASSOS",
+       "12:14"
+      ],
+      [
+       "S. ROMÃO",
+       "12:17"
+      ],
+      [
+       "LUGAR DO ALCOUCE",
+       "12:18"
+      ],
+      [
+       "TÕES (Largo J. F. Matos)",
+       "12:21"
+      ],
+      [
+       "QUEIMADA (Via Cova)",
+       "12:25"
+      ],
+      [
+       "ROTUNDA DO SERRADOIRO",
+       "12:26"
+      ],
+      [
+       "QUEIMADELA (Lavadouros)",
+       "12:27"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AS-FONTELO",
+   "name": "Linha de Fontelo",
+   "source_header": "HORÁRIO LINHA DE FONTELO",
+   "days": [
+    0
+   ],
+   "weekday_label": "2ª feira",
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "FONTELO (Forcas)",
+       "08:39"
+      ],
+      [
+       "FONTELO (Bustelo)",
+       "08:40"
+      ],
+      [
+       "ALDEIAS (Barracão)",
+       "08:41"
+      ],
+      [
+       "ALDEIAS (Lg. Meia Laranja)",
+       "08:43"
+      ],
+      [
+       "ALDEIAS (Padrão)",
+       "08:45"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "08:50"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "08:51"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "08:53"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "ARMAMAR (Escolas)",
+       "12:07"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "12:09"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "12:10"
+      ],
+      [
+       "ALDEIAS (Padrão)",
+       "12:15"
+      ],
+      [
+       "ALDEIAS (Lg. Meia Laranja)",
+       "12:17"
+      ],
+      [
+       "ALDEIAS (Barracão)",
+       "12:19"
+      ],
+      [
+       "FONTELO (Bustelo)",
+       "12:20"
+      ],
+      [
+       "FONTELO (Forcas)",
+       "12:21"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AS-QUINTAS",
+   "name": "Linha de Quintas",
+   "source_header": "HORÁRIO LINHA DE QUINTAS",
+   "days": [
+    0
+   ],
+   "weekday_label": "2ª feira",
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CONTIM (Quintas)",
+       "08:30"
+      ],
+      [
+       "CONTIM",
+       "08:31"
+      ],
+      [
+       "S. COSMADO",
+       "08:34"
+      ],
+      [
+       "S. COSMADO (Torre)",
+       "08:35"
+      ],
+      [
+       "S. MARTINHO (Centro)",
+       "08:37"
+      ],
+      [
+       "LUMIARES (Av. D. E. Moniz)",
+       "08:40"
+      ],
+      [
+       "GOGIM (Campo do Eiró)",
+       "08:43"
+      ],
+      [
+       "GOGIM (Escola)",
+       "08:43"
+      ],
+      [
+       "TRAVANCA (Fonte Fria)",
+       "08:45"
+      ],
+      [
+       "TRAVANCA (Centro)",
+       "08:46"
+      ],
+      [
+       "OUTEIRO",
+       "08:46"
+      ],
+      [
+       "BICA DO HOSPITAL",
+       "08:47"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "08:48"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "08:50"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "08:51"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "10:44"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "10:45"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "10:47"
+      ],
+      [
+       "BICA DO HOSPITAL",
+       "10:48"
+      ],
+      [
+       "OUTEIRO",
+       "10:49"
+      ],
+      [
+       "TRAVANCA (Centro)",
+       "10:49"
+      ],
+      [
+       "TRAVANCA (Fonte Fria)",
+       "10:50"
+      ],
+      [
+       "GOGIM (Escola)",
+       "10:52"
+      ],
+      [
+       "GOGIM (Campo do Eiró)",
+       "10:52"
+      ],
+      [
+       "LUMIARES (Av. D. E. Moniz)",
+       "10:55"
+      ],
+      [
+       "S. MARTINHO (Centro)",
+       "10:58"
+      ],
+      [
+       "S. COSMADO (Torre)",
+       "11:00"
+      ],
+      [
+       "S. COSMADO",
+       "11:01"
+      ],
+      [
+       "CONTIM",
+       "11:04"
+      ],
+      [
+       "CONTIM (Quintas)",
+       "11:05"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AS-CIMBRES",
+   "name": "Linha de Cimbres",
+   "source_header": "HORÁRIO LINHA DE CIMBRES",
+   "days": [
+    1
+   ],
+   "weekday_label": "3ª feira",
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CIMBRES (R. da Seara)",
+       "09:15"
+      ],
+      [
+       "CIMBRES (R. Ex-Combatentes)",
+       "09:16"
+      ],
+      [
+       "STA. CRUZ (R. Seara / Cruz.)",
+       "09:19"
+      ],
+      [
+       "STA. CRUZ (R. 12 de Março)",
+       "09:20"
+      ],
+      [
+       "STA. CRUZ (R. Seara / Café)",
+       "09:21"
+      ],
+      [
+       "TRAVANCA (Fonte Fria)",
+       "09:24"
+      ],
+      [
+       "TRAVANCA (Centro)",
+       "09:25"
+      ],
+      [
+       "OUTEIRO",
+       "09:25"
+      ],
+      [
+       "BICA DO HOSPITAL",
+       "09:26"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "09:27"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "09:29"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "09:30"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "12:00"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "12:01"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "12:03"
+      ],
+      [
+       "BICA DO HOSPITAL",
+       "12:04"
+      ],
+      [
+       "OUTEIRO",
+       "12:05"
+      ],
+      [
+       "TRAVANCA (Centro)",
+       "12:05"
+      ],
+      [
+       "TRAVANCA (Fonte Fria)",
+       "12:06"
+      ],
+      [
+       "STA. CRUZ (R. Seara / Café)",
+       "12:09"
+      ],
+      [
+       "STA. CRUZ (R. 12 de Março)",
+       "12:10"
+      ],
+      [
+       "STA. CRUZ (R. Seara / Cruz.)",
+       "12:11"
+      ],
+      [
+       "CIMBRES (R. Ex-Combatentes)",
+       "12:14"
+      ],
+      [
+       "CIMBRES (R. da Seara)",
+       "12:15"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AS-STOADRIAO",
+   "name": "Linha de Sto. Adrião",
+   "source_header": "HORÁRIO LINHA DE STOADRIAO",
+   "days": [
+    2
+   ],
+   "weekday_label": "4ª feira",
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "STO. ADRIÃO (L. da Calçada)",
+       "09:13"
+      ],
+      [
+       "VILA SECA (Vale da Trapa)",
+       "09:19"
+      ],
+      [
+       "V. SECA (Av. P. Botelho / Café)",
+       "09:21"
+      ],
+      [
+       "VILA SECA (Sobreiral)",
+       "09:22"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "09:27"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "09:28"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "09:30"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "ARMAMAR (Escolas)",
+       "12:00"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "12:02"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "12:03"
+      ],
+      [
+       "VILA SECA (Sobreiral)",
+       "12:08"
+      ],
+      [
+       "V. SECA (Av. P. Botelho / Café)",
+       "12:09"
+      ],
+      [
+       "VILA SECA (Vale da Trapa)",
+       "12:11"
+      ],
+      [
+       "STO. ADRIÃO (L. da Calçada)",
+       "12:17"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AS-GOUJOIM",
+   "name": "Linha de Goujoim",
+   "source_header": "HORÁRIO LINHA DE GOUJOIM",
+   "days": [
+    3
+   ],
+   "weekday_label": "5ª feira",
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "GOUJOIM",
+       "09:13"
+      ],
+      [
+       "ARICERA (Largo das Moitas)",
+       "09:21"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "09:27"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "09:29"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "09:30"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "12:00"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "12:01"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "12:03"
+      ],
+      [
+       "ARICERA (Largo das Moitas)",
+       "12:09"
+      ],
+      [
+       "GOUJOIM",
+       "12:17"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "AS-MARMELAL",
+   "name": "Linha de Marmelal",
+   "source_header": "HORÁRIO LINHA DE MARMELAL",
+   "days": [
+    4
+   ],
+   "weekday_label": "6ª feira",
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "MARMELAL",
+       "09:06"
+      ],
+      [
+       "FOLGOSA",
+       "09:10"
+      ],
+      [
+       "FOLGOSA (Igreja)",
+       "09:11"
+      ],
+      [
+       "S. JOANINHO",
+       "09:15"
+      ],
+      [
+       "VACALAR",
+       "09:20"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "09:27"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "09:28"
+      ],
+      [
+       "ARMAMAR (Escolas)",
+       "09:30"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "ARMAMAR (Escolas)",
+       "12:00"
+      ],
+      [
+       "ARMAMAR (Mozes)",
+       "12:02"
+      ],
+      [
+       "ARMAMAR (Av. O. Salazar)",
+       "12:03"
+      ],
+      [
+       "VACALAR",
+       "12:10"
+      ],
+      [
+       "S. JOANINHO",
+       "12:15"
+      ],
+      [
+       "FOLGOSA (Igreja)",
+       "12:19"
+      ],
+      [
+       "FOLGOSA",
+       "12:20"
+      ],
+      [
+       "MARMELAL",
+       "12:24"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

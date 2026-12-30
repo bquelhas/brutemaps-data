@@ -1,0 +1,1508 @@
+{
+ "id": "moimenta-sim",
+ "operator": "Transdev Interior, S.A.",
+ "service": "MoimentaSIM / Mobilidade à Beirinha",
+ "source": {
+  "document": "SIM Moimenta — Mobilidade à Beirinha (edição de julho de 2026)",
+  "url": "https://www.transdev.pt/media/36/download?inline",
+  "page": "https://www.transdev.pt/horarios/douro (Soluções Integradas de Mobilidade)",
+  "collected": "2026-12-30",
+  "pdf_title": "sim-moimenta-info-site-2607",
+  "pdf_moddate": "2026-07-29",
+  "notes": "Places marked with an eye symbol are on-request stops with no fixed time; Monday fair-day trips and the on-request localities (Segões, S. Martinho, Fornos, Semitela, Vila Chã de Caria, Espinheiro, Quinta dos Caetanos, Beira Valente, Vide) are not modelled."
+ },
+ "routes": [
+  {
+   "code": "3637",
+   "name": "Linha de Sanfins",
+   "source_header": "HORÁRIO LINHA DE SANFINS",
+   "days": [
+    0
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "SANFINS (Centro)",
+       "07:31"
+      ],
+      [
+       "SANFINS (Cruzamento)",
+       "07:33"
+      ],
+      [
+       "PASSÔ",
+       "07:35"
+      ],
+      [
+       "GRANJINHA/BARRACÃO",
+       "07:39"
+      ],
+      [
+       "SEVER (Centro)",
+       "07:40"
+      ],
+      [
+       "ARCAS (Centro)",
+       "07:43"
+      ],
+      [
+       "ARCAS (Cruzamento)",
+       "07:44"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "07:55"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "12:30"
+      ],
+      [
+       "ARCAS (Cruzamento)",
+       "12:41"
+      ],
+      [
+       "ARCAS (Centro)",
+       "12:42"
+      ],
+      [
+       "SEVER (Centro)",
+       "12:45"
+      ],
+      [
+       "GRANJINHA/BARRACÃO",
+       "12:46"
+      ],
+      [
+       "PASSÔ",
+       "12:50"
+      ],
+      [
+       "SANFINS (Cruzamento)",
+       "12:52"
+      ],
+      [
+       "SANFINS (Centro)",
+       "12:54"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3638",
+   "name": "Linha de Sarzedo",
+   "source_header": "HORÁRIO LINHA DE SARZEDO",
+   "days": [
+    0
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "SARZEDO 1",
+       "07:37"
+      ],
+      [
+       "SARZEDO 2",
+       "07:39"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "07:55"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "13:30"
+      ],
+      [
+       "SARZEDO 2",
+       "13:46"
+      ],
+      [
+       "SARZEDO 1",
+       "13:48"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3639",
+   "name": "Linha de Cabaços",
+   "source_header": "HORÁRIO LINHA DE CABAÇOS",
+   "days": [
+    0
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CABAÇOS",
+       "07:25"
+      ],
+      [
+       "CABAÇOS (Cruzamento)",
+       "07:30"
+      ],
+      [
+       "BALDOS",
+       "07:35"
+      ],
+      [
+       "BARRAGEM DO VILAR",
+       "07:35"
+      ],
+      [
+       "VILAR 1",
+       "07:35"
+      ],
+      [
+       "VILAR 2",
+       "07:37"
+      ],
+      [
+       "ARCOZELO DA TORRE 2",
+       "07:45"
+      ],
+      [
+       "ARCOZELO DO CABO",
+       "07:45"
+      ],
+      [
+       "BAIRRO DO LOBATO",
+       "07:47"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "07:50"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "12:30"
+      ],
+      [
+       "BAIRRO DO LOBATO",
+       "12:33"
+      ],
+      [
+       "ARCOZELO DO CABO",
+       "12:35"
+      ],
+      [
+       "ARCOZELO DA TORRE 2",
+       "12:35"
+      ],
+      [
+       "VILAR 2",
+       "12:40"
+      ],
+      [
+       "VILAR 1",
+       "12:42"
+      ],
+      [
+       "BARRAGEM DO VILAR",
+       "12:45"
+      ],
+      [
+       "BALDOS",
+       "12:50"
+      ],
+      [
+       "CABAÇOS (Cruzamento)",
+       "12:55"
+      ],
+      [
+       "CABAÇOS",
+       "13:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3640",
+   "name": "Linha de Peva",
+   "source_header": "HORÁRIO LINHA DE PEVA",
+   "days": [
+    0
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "PEVA 1",
+       "07:37"
+      ],
+      [
+       "PEVA 2",
+       "07:38"
+      ],
+      [
+       "SOUTOSA 1",
+       "07:41"
+      ],
+      [
+       "SOUTOSA 2",
+       "07:42"
+      ],
+      [
+       "SOUTOSA 3",
+       "07:42"
+      ],
+      [
+       "ARIZ",
+       "07:45"
+      ],
+      [
+       "GRANJA DO PAIVA 1",
+       "07:47"
+      ],
+      [
+       "GRANJA DO PAIVA 2",
+       "07:48"
+      ],
+      [
+       "SR. DOS AFLITOS",
+       "07:50"
+      ],
+      [
+       "VILA COVA 1",
+       "07:51"
+      ],
+      [
+       "VILA COVA 2",
+       "07:52"
+      ],
+      [
+       "CARIA",
+       "07:53"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "08:10"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "11:25"
+      ],
+      [
+       "CARIA",
+       "11:37"
+      ],
+      [
+       "VILA COVA 2",
+       "11:38"
+      ],
+      [
+       "VILA COVA 1",
+       "11:39"
+      ],
+      [
+       "SR. DOS AFLITOS",
+       "11:40"
+      ],
+      [
+       "GRANJA DO PAIVA 2",
+       "11:42"
+      ],
+      [
+       "GRANJA DO PAIVA 1",
+       "11:43"
+      ],
+      [
+       "ARIZ",
+       "11:45"
+      ],
+      [
+       "SOUTOSA 3",
+       "11:48"
+      ],
+      [
+       "SOUTOSA 2",
+       "11:48"
+      ],
+      [
+       "SOUTOSA 1",
+       "11:49"
+      ],
+      [
+       "PEVA 2",
+       "11:52"
+      ],
+      [
+       "PEVA 1",
+       "11:53"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3641",
+   "name": "Linha de Nagosa",
+   "source_header": "HORÁRIO LINHA DE NAGOSA",
+   "days": [
+    1
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "NAGOSA",
+       "08:45"
+      ],
+      [
+       "PARADINHA",
+       "08:50"
+      ],
+      [
+       "ALTO DE FORNOS",
+       "08:53"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "09:00"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "12:10"
+      ],
+      [
+       "ALTO DE FORNOS",
+       "12:17"
+      ],
+      [
+       "PARADINHA",
+       "12:20"
+      ],
+      [
+       "NAGOSA",
+       "12:25"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3643",
+   "name": "Linha de Castelo",
+   "source_header": "HORÁRIO LINHA DE CASTELO",
+   "days": [
+    2
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CASTELO 1",
+       "08:15"
+      ],
+      [
+       "CASTELO 2",
+       "08:16"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "08:26"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "12:37"
+      ],
+      [
+       "CASTELO 2",
+       "12:47"
+      ],
+      [
+       "CASTELO 1",
+       "12:48"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3642",
+   "name": "Linha de Pêra Velha",
+   "source_header": "HORÁRIO LINHA DE PÊRA VELHA",
+   "days": [
+    2
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "PÊRA VELHA",
+       "08:43"
+      ],
+      [
+       "CARAPITO",
+       "08:49"
+      ],
+      [
+       "ALDEIA DE NACOMBA",
+       "08:52"
+      ],
+      [
+       "TOITAM",
+       "08:56"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "09:00"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "12:10"
+      ],
+      [
+       "TOITAM",
+       "12:14"
+      ],
+      [
+       "ALDEIA DE NACOMBA",
+       "12:18"
+      ],
+      [
+       "CARAPITO",
+       "12:21"
+      ],
+      [
+       "PÊRA VELHA",
+       "12:27"
+      ]
+     ]
+    }
+   ],
+   "omitted_on_request_stops": [
+    "SEMITELA"
+   ]
+  },
+  {
+   "code": "3644",
+   "name": "Linha de Alvite",
+   "source_header": "HORÁRIO LINHA DE ALVITE",
+   "days": [
+    3
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "PORTO DA NAVE",
+       "08:35"
+      ],
+      [
+       "ALVITE (Centro)",
+       "08:43"
+      ],
+      [
+       "ALVITE (Escolas)",
+       "08:44"
+      ],
+      [
+       "PARADUÇA",
+       "08:47"
+      ],
+      [
+       "PARADUÇA (Cruzamento)",
+       "08:49"
+      ],
+      [
+       "LEOMIL",
+       "08:52"
+      ],
+      [
+       "ALTO DA PORTELA",
+       "08:59"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "09:00"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "12:10"
+      ],
+      [
+       "ALTO DA PORTELA",
+       "12:11"
+      ],
+      [
+       "LEOMIL",
+       "12:18"
+      ],
+      [
+       "PARADUÇA (Cruzamento)",
+       "12:21"
+      ],
+      [
+       "PARADUÇA",
+       "12:23"
+      ],
+      [
+       "ALVITE (Escolas)",
+       "12:26"
+      ],
+      [
+       "ALVITE (Centro)",
+       "12:27"
+      ],
+      [
+       "PORTO DA NAVE",
+       "12:35"
+      ]
+     ]
+    }
+   ],
+   "omitted_on_request_stops": [
+    "ESPINHEIRO"
+   ]
+  },
+  {
+   "code": "3645",
+   "name": "Linha de Mileu",
+   "source_header": "HORÁRIO LINHA DE MILEU",
+   "days": [
+    4
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "MILEU 1",
+       "08:43"
+      ],
+      [
+       "MILEU 2",
+       "08:44"
+      ],
+      [
+       "PRADOS DE BAIXO",
+       "08:47"
+      ],
+      [
+       "PRADOS DE CIMA",
+       "08:48"
+      ],
+      [
+       "VILA DA RUA",
+       "08:49"
+      ],
+      [
+       "GRANJA DE OLEIROS",
+       "08:51"
+      ],
+      [
+       "S. FRANCISCO",
+       "08:52"
+      ],
+      [
+       "ARCOZELO DA TORRE 1",
+       "08:54"
+      ],
+      [
+       "ARCOZELO DA TORRE 2",
+       "08:55"
+      ],
+      [
+       "ARCOZELO DO CABO",
+       "08:55"
+      ],
+      [
+       "BAIRRO DO LOBATO",
+       "08:57"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "09:00"
+      ]
+     ]
+    },
+    {
+     "direction": 1,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "12:10"
+      ],
+      [
+       "BAIRRO DO LOBATO",
+       "12:13"
+      ],
+      [
+       "ARCOZELO DO CABO",
+       "12:15"
+      ],
+      [
+       "ARCOZELO DA TORRE 2",
+       "12:15"
+      ],
+      [
+       "ARCOZELO DA TORRE 1",
+       "12:16"
+      ],
+      [
+       "S. FRANCISCO",
+       "12:18"
+      ],
+      [
+       "GRANJA DE OLEIROS",
+       "12:19"
+      ],
+      [
+       "VILA DA RUA",
+       "12:21"
+      ],
+      [
+       "PRADOS DE CIMA",
+       "12:22"
+      ],
+      [
+       "PRADOS DE BAIXO",
+       "12:23"
+      ],
+      [
+       "MILEU 2",
+       "12:26"
+      ],
+      [
+       "MILEU 1",
+       "12:27"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3646",
+   "name": "Circuito Urbano (Circulação Grande)",
+   "source_header": "HORÁRIO CIRCULAÇÃO GRANDE",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "09:00"
+      ],
+      [
+       "FEIRA",
+       "09:02"
+      ],
+      [
+       "PENEDO GORDO",
+       "09:04"
+      ],
+      [
+       "ALTO DO FACHO",
+       "09:06"
+      ],
+      [
+       "COOPERATIVA 2",
+       "09:07"
+      ],
+      [
+       "NOZEDO",
+       "09:09"
+      ],
+      [
+       "ZONA INDUSTRIAL 1",
+       "09:13"
+      ],
+      [
+       "PARQUE INDUSTRIAL 1",
+       "09:14"
+      ],
+      [
+       "PARQUE INDUSTRIAL 2",
+       "09:15"
+      ],
+      [
+       "PARQUE INDUSTRIAL 3",
+       "09:16"
+      ],
+      [
+       "ZONA INDUSTRIAL 2",
+       "09:17"
+      ],
+      [
+       "BAIRRO DOS SINOS",
+       "09:19"
+      ],
+      [
+       "CENTRO ESCOLAR",
+       "09:21"
+      ],
+      [
+       "ALAGOA",
+       "09:22"
+      ],
+      [
+       "EXT. INF. D. HENRIQUE",
+       "09:23"
+      ],
+      [
+       "BOMBEIROS",
+       "09:24"
+      ],
+      [
+       "ARRABALDE",
+       "09:25"
+      ],
+      [
+       "FONTAINHAS",
+       "09:27"
+      ],
+      [
+       "ALTO DE FORNOS",
+       "09:30"
+      ],
+      [
+       "POÇA",
+       "09:31"
+      ],
+      [
+       "CAMPO MATÃO",
+       "09:33"
+      ],
+      [
+       "BAIRRO FORMIGA",
+       "09:34"
+      ],
+      [
+       "TERREIRO FREIRAS",
+       "09:36"
+      ],
+      [
+       "MOIMENTA CENTRO",
+       "09:39"
+      ],
+      [
+       "AV. SÁ CARNEIRO 1",
+       "09:40"
+      ],
+      [
+       "AV. SÁ CARNEIRO 2",
+       "09:41"
+      ],
+      [
+       "ALTO DO POMBO",
+       "09:42"
+      ],
+      [
+       "AV. REPUBLICA",
+       "09:43"
+      ],
+      [
+       "CENTRO SAUDE",
+       "09:44"
+      ],
+      [
+       "SANTA CASA MISERICÓRDIA",
+       "09:45"
+      ],
+      [
+       "BAIRRO AGUIAR",
+       "09:46"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "09:47"
+      ]
+     ]
+    },
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "11:20"
+      ],
+      [
+       "FEIRA",
+       "11:22"
+      ],
+      [
+       "PENEDO GORDO",
+       "11:24"
+      ],
+      [
+       "ALTO DO FACHO",
+       "11:26"
+      ],
+      [
+       "COOPERATIVA 2",
+       "11:27"
+      ],
+      [
+       "NOZEDO",
+       "11:29"
+      ],
+      [
+       "ZONA INDUSTRIAL 1",
+       "11:33"
+      ],
+      [
+       "PARQUE INDUSTRIAL 1",
+       "11:34"
+      ],
+      [
+       "PARQUE INDUSTRIAL 2",
+       "11:35"
+      ],
+      [
+       "PARQUE INDUSTRIAL 3",
+       "11:36"
+      ],
+      [
+       "ZONA INDUSTRIAL 2",
+       "11:37"
+      ],
+      [
+       "BAIRRO DOS SINOS",
+       "11:39"
+      ],
+      [
+       "CENTRO ESCOLAR",
+       "11:41"
+      ],
+      [
+       "ALAGOA",
+       "11:42"
+      ],
+      [
+       "EXT. INF. D. HENRIQUE",
+       "11:43"
+      ],
+      [
+       "BOMBEIROS",
+       "11:44"
+      ],
+      [
+       "ARRABALDE",
+       "11:45"
+      ],
+      [
+       "FONTAINHAS",
+       "11:47"
+      ],
+      [
+       "ALTO DE FORNOS",
+       "11:50"
+      ],
+      [
+       "POÇA",
+       "11:51"
+      ],
+      [
+       "CAMPO MATÃO",
+       "11:53"
+      ],
+      [
+       "BAIRRO FORMIGA",
+       "11:54"
+      ],
+      [
+       "TERREIRO FREIRAS",
+       "11:56"
+      ],
+      [
+       "MOIMENTA CENTRO",
+       "11:59"
+      ],
+      [
+       "AV. SÁ CARNEIRO 1",
+       "12:00"
+      ],
+      [
+       "AV. SÁ CARNEIRO 2",
+       "12:01"
+      ],
+      [
+       "ALTO DO POMBO",
+       "12:02"
+      ],
+      [
+       "AV. REPUBLICA",
+       "12:03"
+      ],
+      [
+       "CENTRO SAUDE",
+       "12:04"
+      ],
+      [
+       "SANTA CASA MISERICÓRDIA",
+       "12:05"
+      ],
+      [
+       "BAIRRO AGUIAR",
+       "12:06"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "12:07"
+      ]
+     ]
+    },
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "18:30"
+      ],
+      [
+       "FEIRA",
+       "18:32"
+      ],
+      [
+       "PENEDO GORDO",
+       "18:34"
+      ],
+      [
+       "ALTO DO FACHO",
+       "18:36"
+      ],
+      [
+       "COOPERATIVA 2",
+       "18:37"
+      ],
+      [
+       "NOZEDO",
+       "18:39"
+      ],
+      [
+       "ZONA INDUSTRIAL 1",
+       "18:43"
+      ],
+      [
+       "PARQUE INDUSTRIAL 1",
+       "18:44"
+      ],
+      [
+       "PARQUE INDUSTRIAL 2",
+       "18:45"
+      ],
+      [
+       "PARQUE INDUSTRIAL 3",
+       "18:46"
+      ],
+      [
+       "ZONA INDUSTRIAL 2",
+       "18:47"
+      ],
+      [
+       "BAIRRO DOS SINOS",
+       "18:49"
+      ],
+      [
+       "CENTRO ESCOLAR",
+       "18:51"
+      ],
+      [
+       "ALAGOA",
+       "18:52"
+      ],
+      [
+       "EXT. INF. D. HENRIQUE",
+       "18:53"
+      ],
+      [
+       "BOMBEIROS",
+       "18:54"
+      ],
+      [
+       "ARRABALDE",
+       "18:55"
+      ],
+      [
+       "FONTAINHAS",
+       "18:57"
+      ],
+      [
+       "ALTO DE FORNOS",
+       "19:00"
+      ],
+      [
+       "POÇA",
+       "19:01"
+      ],
+      [
+       "CAMPO MATÃO",
+       "19:03"
+      ],
+      [
+       "BAIRRO FORMIGA",
+       "19:04"
+      ],
+      [
+       "TERREIRO FREIRAS",
+       "19:06"
+      ],
+      [
+       "MOIMENTA CENTRO",
+       "19:09"
+      ],
+      [
+       "AV. SÁ CARNEIRO 1",
+       "19:10"
+      ],
+      [
+       "AV. SÁ CARNEIRO 2",
+       "19:11"
+      ],
+      [
+       "ALTO DO POMBO",
+       "19:12"
+      ],
+      [
+       "AV. REPUBLICA",
+       "19:13"
+      ],
+      [
+       "CENTRO SAUDE",
+       "19:14"
+      ],
+      [
+       "SANTA CASA MISERICÓRDIA",
+       "19:15"
+      ],
+      [
+       "BAIRRO AGUIAR",
+       "19:16"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "19:17"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "3646C",
+   "name": "Circuito Urbano (Circulação Curta)",
+   "source_header": "HORÁRIO CIRCULAÇÃO CURTA",
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "trips": [
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "07:40"
+      ],
+      [
+       "CAMPO MATÃO",
+       "07:45"
+      ],
+      [
+       "BAIRRO FORMIGA",
+       "07:46"
+      ],
+      [
+       "ALTO DE FORNOS",
+       "07:48"
+      ],
+      [
+       "POÇA",
+       "07:49"
+      ],
+      [
+       "TERREIRO FREIRAS",
+       "07:50"
+      ],
+      [
+       "MOIMENTA CENTRO",
+       "07:53"
+      ],
+      [
+       "AV. SÁ CARNEIRO 1",
+       "07:54"
+      ],
+      [
+       "AV. SÁ CARNEIRO 2",
+       "07:55"
+      ],
+      [
+       "ALTO DO POMBO",
+       "07:56"
+      ],
+      [
+       "AV. REPUBLICA",
+       "07:57"
+      ],
+      [
+       "CENTRO SAUDE",
+       "07:58"
+      ],
+      [
+       "STA CASA MISERICÓRDIA",
+       "07:59"
+      ],
+      [
+       "BAIRRO AGUIAR",
+       "08:00"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "08:01"
+      ],
+      [
+       "FEIRA",
+       "08:03"
+      ],
+      [
+       "PENEDO GORDO",
+       "08:05"
+      ],
+      [
+       "ALTO DO FACHO",
+       "08:07"
+      ],
+      [
+       "COOPERATIVA 2",
+       "08:08"
+      ],
+      [
+       "COOPERATIVA 1",
+       "08:09"
+      ],
+      [
+       "ZONA INDUSTRIAL 1",
+       "08:11"
+      ],
+      [
+       "BAIRRO DOS SINOS",
+       "08:12"
+      ],
+      [
+       "CENTRO ESCOLAR",
+       "08:13"
+      ],
+      [
+       "ALAGOA",
+       "08:14"
+      ],
+      [
+       "EXT. INF. D. HENRIQUE",
+       "08:15"
+      ],
+      [
+       "AV. 25 DE ABRIL",
+       "08:16"
+      ],
+      [
+       "MOIMENTA CENTRO",
+       "08:17"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "08:19"
+      ]
+     ]
+    },
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "14:00"
+      ],
+      [
+       "CAMPO MATÃO",
+       "14:05"
+      ],
+      [
+       "BAIRRO FORMIGA",
+       "14:06"
+      ],
+      [
+       "ALTO DE FORNOS",
+       "14:08"
+      ],
+      [
+       "POÇA",
+       "14:09"
+      ],
+      [
+       "TERREIRO FREIRAS",
+       "14:10"
+      ],
+      [
+       "MOIMENTA CENTRO",
+       "14:13"
+      ],
+      [
+       "AV. SÁ CARNEIRO 1",
+       "14:14"
+      ],
+      [
+       "AV. SÁ CARNEIRO 2",
+       "14:15"
+      ],
+      [
+       "ALTO DO POMBO",
+       "14:16"
+      ],
+      [
+       "AV. REPUBLICA",
+       "14:17"
+      ],
+      [
+       "CENTRO SAUDE",
+       "14:18"
+      ],
+      [
+       "STA CASA MISERICÓRDIA",
+       "14:19"
+      ],
+      [
+       "BAIRRO AGUIAR",
+       "14:20"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "14:21"
+      ],
+      [
+       "FEIRA",
+       "14:23"
+      ],
+      [
+       "PENEDO GORDO",
+       "14:25"
+      ],
+      [
+       "ALTO DO FACHO",
+       "14:27"
+      ],
+      [
+       "COOPERATIVA 2",
+       "14:28"
+      ],
+      [
+       "COOPERATIVA 1",
+       "14:29"
+      ],
+      [
+       "ZONA INDUSTRIAL 1",
+       "14:30"
+      ],
+      [
+       "BAIRRO DOS SINOS",
+       "14:31"
+      ],
+      [
+       "CENTRO ESCOLAR",
+       "14:33"
+      ],
+      [
+       "ALAGOA",
+       "14:34"
+      ],
+      [
+       "EXT. INF. D. HENRIQUE",
+       "14:35"
+      ],
+      [
+       "AV. 25 DE ABRIL",
+       "14:36"
+      ],
+      [
+       "MOIMENTA CENTRO",
+       "14:37"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "14:39"
+      ]
+     ]
+    },
+    {
+     "direction": 0,
+     "stops": [
+      [
+       "CENTRAL CAMIONAGEM",
+       "17:15"
+      ],
+      [
+       "MOIMENTA CENTRO",
+       "17:17"
+      ],
+      [
+       "AV. 25 DE ABRIL",
+       "17:18"
+      ],
+      [
+       "EXT. INF. D. HENRIQUE",
+       "17:19"
+      ],
+      [
+       "ALAGOA",
+       "17:20"
+      ],
+      [
+       "CENTRO ESCOLAR",
+       "17:21"
+      ],
+      [
+       "BAIRRO DOS SINOS",
+       "17:23"
+      ],
+      [
+       "ZONA INDUSTRIAL 1",
+       "17:24"
+      ],
+      [
+       "COOPERATIVA 1",
+       "17:26"
+      ],
+      [
+       "COOPERATIVA 2",
+       "17:27"
+      ],
+      [
+       "ALTO DO FACHO",
+       "17:28"
+      ],
+      [
+       "PENEDO GORDO",
+       "17:30"
+      ],
+      [
+       "FEIRA",
+       "17:32"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "17:34"
+      ],
+      [
+       "BAIRRO AGUIAR",
+       "17:35"
+      ],
+      [
+       "STA CASA MISERICÓRDIA",
+       "17:36"
+      ],
+      [
+       "CENTRO DE SAÚDE",
+       "17:37"
+      ],
+      [
+       "AV REPUBLICA",
+       "17:38"
+      ],
+      [
+       "ALTO DO POMBO",
+       "17:39"
+      ],
+      [
+       "AV. SÁ CARNEIRO 2",
+       "17:40"
+      ],
+      [
+       "AV. SÁ CARNEIRO 1",
+       "17:41"
+      ],
+      [
+       "MOIMENTA CENTRO",
+       "17:42"
+      ],
+      [
+       "TERREIRO FREIRAS",
+       "17:45"
+      ],
+      [
+       "POÇA",
+       "17:46"
+      ],
+      [
+       "ALTO DE FORNOS",
+       "17:47"
+      ],
+      [
+       "BAIRRO FORMIGA",
+       "17:49"
+      ],
+      [
+       "CAMPO MATÃO",
+       "17:50"
+      ],
+      [
+       "CENTRAL CAMIONAGEM",
+       "17:55"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
