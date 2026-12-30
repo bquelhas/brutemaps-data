@@ -36,10 +36,9 @@ atribuições e `feed_info.txt` actualizado.
 | `fonte/osm-relacoes-metro.json.gz` | snapshot das 28 relações OSM de metro (Lisboa + Porto) extraído do PBF Geofabrik de 30/12/2026 (432 326 794 B, SHA-256 `e202b6d76d0f689db15cc0df95f7069a065bb18ac7da1ef3befb6d34e1c0624e`). |
 | `fonte/osm-relacoes-metro.meta.json` | proveniência do snapshot (URL, bytes, SHA-256, data, IDs, licença ODbL). |
 
-Feeds publicados: `../metro-lisboa/` e `../metro-porto/`.
-CP preparado mas **não publicado** (ver secção seguinte).
+Feeds publicados: `../metro-lisboa/`, `../metro-porto/` e `../cp/` (activado pelo autor a 30/12/2026; confirmação escrita da CP ainda pendente; fora de packs).
 
-## CP — pronto, à espera de confirmação escrita
+## CP — publicado (30/12/2026), licença ainda por confirmar
 
 O gerador já cobre a CP (`--feed cp`, 259 padrões de 191 rotas): 257 por
 relação OSM + 2 costurados Aveiro→Leça do Balio, 180 shapes únicos, 439 933
@@ -49,17 +48,9 @@ info `trip_with_shape_dist_traveled_but_no_shape_distances` 1 820 porque o
 `shapes.txt` não leva `shape_dist_traveled`, para não misturar distâncias de
 rotas diferentes que partilham geometria).
 
-**Não está no catálogo `gtfs-pt.json` nem publicado** enquanto não houver
-confirmação escrita da CP para o feed derivado (regra do autor: CP, Metro de
-Lisboa, SMTUC e TUB não entram em pacotes públicos sem confirmação; o catálogo
-continua com a URL oficial da CP e `confirmar: true`). Para activar:
-
-1. obter confirmação escrita da CP (CC BY 4.0 + traçados OSM ODbL 1.0);
-2. correr `python3 gtfs/tracados-osm/atualizar.py --feeds cp --refresh-osm --validator ... --publicar`
-   (ou usar o snapshot CP preparado no branch local `gtfs/cp-tracados-osm`,
-   `fonte/osm-relacoes-cp.json.gz`); criar `gtfs/cp/` e rever avisos/relatório;
-3. apontar a entrada `cp` de `gtfs-pt.json` para
-   `https://bquelhas.github.io/brutemaps-data/gtfs/cp/cp.zip`, actualizar
-   `licenca`/atribuição e retirar `confirmar` quando o autor o decidir;
-4. incluir `cp` em `--feeds` do workflow semanal (opcional) e rever packs
-   (não mexer em packs sem confirmação explícita).
+**Publicado a 30/12/2026** por decisão do autor: `gtfs/cp/cp.zip` servido em
+`https://bquelhas.github.io/brutemaps-data/gtfs/cp/cp.zip` e entrada `cp` do
+catálogo actualizada (URL derivada, nome com atribuição OSM, licença
+`CC-BY-4.0 + ODbL-1.0`, mantendo `confirmar: true` enquanto não houver
+confirmação escrita da CP). O workflow semanal inclui `cp`; **CP continua fora
+de packs** (regra do autor). Atribuição: CC BY 4.0 (CP) + ODbL 1.0 (OSM).

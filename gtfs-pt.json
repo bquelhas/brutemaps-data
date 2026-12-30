@@ -51,9 +51,9 @@
   },
   {
    "id": "cp",
-   "nome": "CP - Comboios de Portugal, E.P.E.",
-   "licenca": "CC-BY-4.0",
-   "url": "https://publico.cp.pt/gtfs/gtfs.zip",
+   "nome": "CP - Comboios de Portugal, E.P.E. — traçados © OpenStreetMap contributors (ODbL 1.0); feed derivado brutemaps-data",
+   "licenca": "CC-BY-4.0 + ODbL-1.0",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/cp/cp.zip",
    "confirmar": true,
    "caixa": [
     37.009,

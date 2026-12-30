@@ -1,4 +1,4 @@
-name: GTFS traçados OSM (Metro Lisboa / Metro Porto)
+name: GTFS traçados OSM (Metro Lisboa / Metro Porto / CP)
 on:
   schedule: [{ cron: "45 3 * * 1" }]  # semanal (segunda): PBF fresco + GTFS oficiais actuais
   workflow_dispatch: {}
@@ -16,13 +16,13 @@ jobs:
       - name: Validador MobilityData 9.0.1
         run: curl -fsSL -o "$RUNNER_TEMP/gtfs-validator.jar" https://github.com/MobilityData/gtfs-validator/releases/download/v9.0.1/gtfs-validator-9.0.1-cli.jar
       - name: Actualizar feeds derivados (PBF fresco + GTFS oficiais)
-        run: python3 gtfs/tracados-osm/atualizar.py --workdir "$RUNNER_TEMP/tracados-osm" --refresh-osm --validator "$RUNNER_TEMP/gtfs-validator.jar" --publicar
+        run: python3 gtfs/tracados-osm/atualizar.py --feeds metro-lisboa,metro-porto,cp --workdir "$RUNNER_TEMP/tracados-osm" --refresh-osm --validator "$RUNNER_TEMP/gtfs-validator.jar" --publicar
       - name: Commit e push
         run: |
           git config user.name "brutemaps-data"
           git config user.email "neo.quelhas@gmail.com"
-          git add gtfs/metro-lisboa gtfs/metro-porto gtfs/tracados-osm/fonte
-          git diff --cached --quiet || git commit -m "GTFS traçados OSM: Metro Lisboa e Metro Porto actualizados $(date -u +%F)"
+          git add gtfs/metro-lisboa gtfs/metro-porto gtfs/cp gtfs/tracados-osm/fonte
+          git diff --cached --quiet || git commit -m "GTFS traçados OSM: Metro Lisboa, Metro Porto e CP actualizados $(date -u +%F)"
           for i in 1 2 3; do
             if git pull --rebase --autostash --quiet && git push --quiet; then exit 0; fi
             sleep 20

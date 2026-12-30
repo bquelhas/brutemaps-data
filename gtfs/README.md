@@ -158,10 +158,11 @@ paragens, `stop_times`, calendários, IDs) ficam intactos.
   reextrai o PBF fresco da Geofabrik; `--validator JAR` corre MobilityData e
   só publica com 0 erros). Workflow semanal
   `.github/workflows/gtfs-tracados-osm.yml` (segunda, 03:45 UTC).
-- **CP:** o gerador já produz o derivado completo (259/259 padrões, incluindo a
-  costura Aveiro→Leça do Balio; 0 erros MobilityData), mas **não está publicado
-  nem no catálogo** enquanto não houver confirmação escrita da CP (regra do
-  autor). Preparação e passos de activação em `gtfs/tracados-osm/README.md`.
+- **CP:** derivado completo (259/259 padrões, incluindo a costura
+  Aveiro→Leça do Balio; 0 erros MobilityData) **publicado a 30/12/2026** em
+  `gtfs/cp/cp.zip` e ligado no catálogo (URL derivada, `CC-BY-4.0 + ODbL-1.0`,
+  `confirmar: true` enquanto a confirmação escrita da CP não chegar); continua
+  **fora de packs**. Ver `gtfs/tracados-osm/README.md`.
 
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
