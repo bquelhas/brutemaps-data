@@ -1,5 +1,8 @@
 # Urbanos da Beira Interior / Serra da Estrela e Douro — o que existe e o que falta (documentação, sem feed GTFS)
 
+Ver também a camada informativa central de transporte flexível em
+`gtfs/transporte-flexivel/README.md`.
+
 Estado verificado a **30/12/2026**. Esta pasta **não tem zip nem feed**: documenta as
 redes urbanas/flexíveis da região que **não** têm horários regulares públicos
 suficientes para um GTFS estático, e prepara os pedidos a fazer.

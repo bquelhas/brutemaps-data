@@ -1,11 +1,13 @@
 {
- "id": "59e5882c-c19d-4b3b-bcf1-40aef56cc114",
- "title": "Dados GTFS",
- "url": "https://dados.gov.pt/s/resources/gtfs-estaticos-servicos-municipalizados-de-transportes-urbanos-de-coimbra/20261117-115142-bba239d8/smtuc-static-gtfs-20261116-143632-490411-7ac38d95.zip",
- "filesize": 3731109,
+ "id": "smtuc-static-20261216",
+ "title": "Dados GTFS (portal oficial gtfs.smtuc.pt / API estática)",
+ "url": "https://gtfs-api.smtuc.pt/api/static/",
+ "filename": "SMTUC-STATIC-GTFS-20261216_103746_861105-9612b029.zip",
+ "filesize": 3484965,
  "checksum": {
-  "type": "sha1",
-  "value": "b8cc1eefc9e006b859641701a5be88a80f7ef66a"
+  "type": "sha256",
+  "value": "522a5f5d272d595d5651dfbbf8cb70f7ba1e5832ffe121740859a16b083ff30e"
  },
- "last_modified": "2026-11-17T11:51:42.352000+00:00"
+ "last_modified": "2026-12-16T10:37:46Z",
+ "nota": "substitui o recurso de 17 nov 2026 do dados.gov.pt (terminava a 30 dez 2026); endpoint estático oficial, validade 16 dez 2026 a 30 jan 2027"
 }

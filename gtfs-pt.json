@@ -159,7 +159,7 @@
     38.712,
     -9.001
    ],
-   "url": "https://objectstorage.eu-frankfurt-1.oraclecloud.com/p/x3eIA-a8BWwwICttle1rNSZFb8Em1BcimhDwvAkQGeS_EBRgWVEkuXiDcyLi1dWr/n/frdvdrigd38a/b/tmlmobilidade-sae-production/o/plans/YYS70/8N012.zip"
+   "url": "https://objectstorage.eu-frankfurt-1.oraclecloud.com/p/0snFdx39VRBSwCJ3LKeAFmbyxIlJL9Z0XVGZAgq39nq-veE0AFZ5OSlL45mmvnTo/n/frdvdrigd38a/b/tmlmobilidade-sae-production/o/plans/YYS70/8N012.zip"
   },
   {
    "id": "tcb-barreiro",
@@ -213,7 +213,7 @@
    "id": "smtuc",
    "nome": "SMTUC / Município de Coimbra",
    "licenca": "",
-   "url": "https://dados.gov.pt/s/resources/gtfs-estaticos-servicos-municipalizados-de-transportes-urbanos-de-coimbra/20261117-115142-bba239d8/smtuc-static-gtfs-20261116-143632-490411-7ac38d95.zip",
+   "url": "https://gtfs-api.smtuc.pt/api/static/",
    "confirmar": true,
    "caixa": [
     40.103,
@@ -312,13 +312,14 @@
    "nome": "Autoridade de Transportes da CIM do Alto Tâmega e Barroso / Flaviamobil",
    "licenca": "CC-BY-4.0",
    "gohub": "QCY2N",
-   "plano": "1XTTM",
+   "plano": "E7QUK",
    "caixa": [
     41.153,
     -8.089,
     41.91,
     -7.157
-   ]
+   ],
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/flaviamobil/flaviamobil.zip"
   },
   {
    "id": "rmtejo-ii",
@@ -907,6 +908,18 @@
     -9.266203,
     39.155063,
     -8.950466
+   ]
+  },
+  {
+   "id": "tpac",
+   "nome": "TPAC — Transportes do Alentejo Central (TAC – Transportes do Alentejo Central, S.A.)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/tpac/tpac.zip",
+   "caixa": [
+    38.2017,
+    -8.8895,
+    39.2976,
+    -7.1608
    ]
   }
  ]

@@ -40,8 +40,8 @@ NETWORKS = [
          url="https://gtfs.itbusway.eu/GTFS_CIRA.zip"),
     dict(id="tamega-sousa", name="Tâmega e Sousa", licence="dados abertos (CIM Tâmega e Sousa)", trips=True,
          url="https://transportes.cimtamegaesousa.pt/Servico/services/consultas.svc/Feed/OpenGTFS"),
-    dict(id="smtuc", name="SMTUC", licence="dados.gov.pt", trips=True,
-         dataset="https://dados.gov.pt/api/1/datasets/gtfs-estaticos-servicos-municipalizados-de-transportes-urbanos-de-coimbra/"),
+    dict(id="smtuc", name="SMTUC", licence="gtfs.smtuc.pt (licença não especificada)", trips=True,
+         url="https://gtfs-api.smtuc.pt/api/static/"),
     # a STCP publica o horário mensal tarde (às vezes semanas depois de caducar): roll=True repete a última
     # semana com serviço nos dias sem horário; a app mostra essas partidas como aproximadas ("~")
     dict(id="stcp", name="STCP", licence="CC-BY 4.0 (Câmara do Porto, dados abertos)", roll=True, trips=True, shelters=True,
@@ -86,6 +86,8 @@ NETWORKS = [
          url="https://bquelhas.github.io/brutemaps-data/gtfs/averomar/averomar.zip", trips=True),
     dict(id="trimbal-aba", name="TRIMBAL / ABA — Baixo Alentejo", licence="recolha pessoal (site TRIMBAL / Opt.MoveMe3)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/trimbal-aba/trimbal-aba.zip", trips=True),
+    dict(id="tpac", name="TPAC — Transportes do Alentejo Central", licence="recolha pessoal (site TPAC / Opt.MoveMe3)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/tpac/tpac.zip", trips=True),
     dict(id="terceira", name="Terceira (Açores)", licence="recolha pessoal (MobAzores / Ubirider)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/terceira/terceira.zip", trips=True),
     dict(id="faial", name="Faial (Açores)", licence="recolha pessoal (Farias / Ubirider)",

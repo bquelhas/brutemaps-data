@@ -193,9 +193,11 @@ colunas por dia da semana/horas parciais ou menor prioridade):
 - **Portel / Viana do Alentejo / Alandroal:** além das linhas convertidas (8095,
   8157, 8912, etc.), faltam as linhas 8052, 8933, 8917 acima; pedir PDFs/GTFS à
   RA/CIMAC para confirmar se existem outras carreiras atuais.
-- **CIM Alentejo Central (CIMAC) — transporte flexível (TPAC / Transporte Público
-  Flexível):** serviço a pedido, sem horário fixo/GTFS; regulamentos e relatórios
-  em `cimac.pt`. Pedir dados operacionais/GTFS se existirem.
+- **CIM Alentejo Central (CIMAC):** a rede **regular TPAC** (TAC) foi convertida a
+  partir da API pública Opt.MoveMe3 em `gtfs/tpac/` (55 linhas, 478 viagens; ver
+  `gtfs/tpac/README.md`); o **TPF-AC** (transporte público flexível, a pedido) não
+  tem horário fixo/GTFS público — contactos e condições em
+  `gtfs/transporte-flexivel/README.md`.
 - **Transportes urbanos de Vendas Novas:** a Câmara tem um PDF antigo
   (`cm-vendasnovas.pt/wp-content/uploads/2022/10/Horarios-2.pdf`, “Linha A —
   Parque Industrial ↔ Afeiteira”, 4 viagens por sentido, data de 28/10/2022); não

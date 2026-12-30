@@ -92,7 +92,7 @@
   {
    "id": "smtuc",
    "name": "SMTUC",
-   "licence": "dados.gov.pt",
+   "licence": "gtfs.smtuc.pt (licença não especificada)",
    "bbox": [
     40.1079,
     -8.5509,
@@ -128,7 +128,7 @@
    "licence": "CC-BY 4.0 (TML GO Hub)",
    "bbox": [
     41.1584,
-    -7.9938,
+    -8.0838,
     41.9053,
     -7.1619
    ]
@@ -285,6 +285,17 @@
     -8.7838,
     38.5683,
     -6.9761
+   ]
+  },
+  {
+   "id": "tpac",
+   "name": "TPAC — Transportes do Alentejo Central",
+   "licence": "recolha pessoal (site TPAC / Opt.MoveMe3)",
+   "bbox": [
+    38.2017,
+    -8.8895,
+    39.2976,
+    -7.1608
    ]
   },
   {

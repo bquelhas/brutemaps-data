@@ -50,7 +50,10 @@ NETWORKS = {
     "flaviamobil": dict(
         id="flaviamobil",
         name="Flaviamobil",
-        agency_codes=["59"],  # plano activo: 1XTTM (2026-01-02..2027-02-28)
+        agency_codes=["59"],  # plano 2027: E7QUK (2027-03-01..2027-12-31; calendário 2027 completo)
+        # o plano 1XTTM ainda é o "activo" no GO mas o calendário normalizado só tem datas até 31 dez 2026;
+        # o plano E7QUK, publicado para 2027, traz calendar_dates de 2027 (inclui jan-fev).
+        plan_ids=["E7QUK"],
         orgs=["Y4FLB", "QCY2N"],
         licence="CC-BY 4.0 (TML GO Hub)",
     ),
@@ -108,8 +111,10 @@ NETWORKS = {
         id="smtuc",
         name="SMTUC",
         mode="existing",
-        dataset="https://dados.gov.pt/api/1/datasets/gtfs-estaticos-servicos-municipalizados-de-transportes-urbanos-de-coimbra/",
-        licence="dados.gov.pt (licença não especificada)",
+        # portal oficial gtfs.smtuc.pt -> API estática (o dataset dados.gov.pt ficou pela versão de 16 nov 2026,
+        # válida só até 30 dez 2026; este endpoint serve a publicação mais recente, 2026-12-16..2027-01-30)
+        url="https://gtfs-api.smtuc.pt/api/static/",
+        licence="dados.gov.pt / gtfs.smtuc.pt (licença não especificada)",
         attribution={
             "organization_name": "Serviços Municipalizados de Transportes Urbanos de Coimbra (SMTUC)",
             "attribution_url": "http://www.smtuc.pt",
@@ -323,8 +328,11 @@ def find_plans(net, cache: Path):
     codes = list(net["agency_codes"])
     names = set(net.get("agency_names") or ())
     por_code, vistos = {}, {}
+    plan_ids = set(net.get("plan_ids") or ())
     for org in net["orgs"]:
         for p in fetch_plans(org, cache):
+            if plan_ids and p.get("_id") not in plan_ids:
+                continue
             code = str(p.get("agency_code") or "")
             if code not in codes:
                 continue
@@ -332,7 +340,10 @@ def find_plans(net, cache: Path):
                 continue
             vistos[p.get("_id")] = p
             if not (p.get("is_active") and p.get("operation_gtfs_normalized_url")):
-                continue
+                # plano indicado explicitamente (ex.: E7QUK da Flaviamobil, já publicado para 2027
+                # mas ainda com is_active=false no GO)
+                if not (plan_ids and p.get("_id") in plan_ids and p.get("operation_gtfs_normalized_url")):
+                    continue
             old = por_code.get(code)
             hoje = date.today().strftime("%Y%m%d")
 

@@ -1,5 +1,8 @@
 # CIM Beira Baixa — Transporte Flexível «MOBBI» (documentação; **sem feed**)
 
+Ver também a camada informativa central de transporte flexível em
+`gtfs/transporte-flexivel/README.md` (contactos e condições de todos os TPF verificados).
+
 Este documento registra o estado da rede de **transporte público flexível (a pedido)** da
 CIM Beira Baixa, verificada a **30/12/2026**. **Não há feed GTFS publicado** para este
 serviço, porque o modelo é a pedido (não tem horários/percursos fixos publicados) e não

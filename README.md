@@ -11,7 +11,7 @@ ficheiros pequenos que a brute maps lê ao tocar numa paragem: `boards/index.jso
 partidas por quadrícula de 0,02°) e `s/<linha>_<sentido>.txt` (traçado, polyline precisão 5).
 
 Fontes: Minho Access Point (CIM do Cávado, Guimabus, Barcelos, V. N. de Famalicão — **CC-BY 4.0**),
-Busway (SIT Região de Coimbra, CIRA Região de Aveiro), CIM do Tâmega e Sousa, SMTUC (dados.gov.pt).
+Busway (SIT Região de Coimbra, CIRA Região de Aveiro), CIM do Tâmega e Sousa, SMTUC (gtfs.smtuc.pt / API estática).
 Os dados são dos operadores; aqui só mudam de formato.
 
 ### Redes com board próprio (`prebuilt=True`)
