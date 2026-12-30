@@ -1,5 +1,10 @@
 # Alentejo e Oeste — recolha pessoal não oficial de horários (29/12/2026)
 
+> **Nota (30/12/2026):** este feed parcial das 5 Rápidas foi substituído pelas
+> redes completas `rdo-oeste/`, `rodoleziria/` e `oeste-tejo/`, que incluem estas
+> linhas com horários do motor Bitcliq. Mantém-se apenas por compatibilidade.
+
+
 **Aviso:** esta pasta contém uma **recolha pessoal, não oficial e não publicada** de
 informação pública ao passageiro (horários, paragens, percursos) de operadores
 rodoviários do Alentejo. Não é produzida, validada nem endossada pelos operadores,
