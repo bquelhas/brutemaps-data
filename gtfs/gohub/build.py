@@ -179,6 +179,116 @@ NETWORKS = {
             "attribution_phone": "289 401 080",
         },
     ),
+    # Algarve (VAMUS + 6 urbanos): feeds públicos da TRENMO (Google Drive / gtfs.trenmo.com),
+    # integrados experimentalmente por decisão do autor enquanto se aguarda confirmação de
+    # licença/registo NAP (pedido a AMAL/TRENMO/municípios em gtfs/algarve/README.md).
+    # Licença desconhecida (o Transitland indica CC-BY-ND-4.0, não confirmado; sem licença no
+    # feed/MDB/NAP); a atribuição e o feed_info levam o aviso de integração experimental.
+    "vamus": dict(
+        id="vamus",
+        name="VAMUS Algarve (regional)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1CM8O4ndsfSJhka42SxFUZ9eB-wE10NqX",
+        feed_window="source",
+        licence="desconhecida (TRENMO/AMAL; Transitland indica CC-BY-ND-4.0, não confirmado) — feed experimental não oficial",
+        feed_publisher="brute maps (dados TRENMO VAMUS Algarve; recolha experimental não oficial; licença desconhecida)",
+        attribution={
+            "organization_name": "VAMUS Algarve / VIZUR — dados TRENMO — feed experimental não oficial; licença desconhecida (CC-BY-ND-4.0 indicada no Transitland, não confirmada)",
+            "attribution_url": "https://gtfs.trenmo.com",
+            "attribution_email": "info.gtfs@trenmo.com",
+            "attribution_phone": "+351 225 028 579",
+        },
+    ),
+    "algarve-a-onda": dict(
+        id="algarve-a-onda",
+        name="A Onda — Lagos (urbano)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1aPfsxHqopxxcjV8HlRzImzxh_a6zRxGp",
+        feed_window="source",
+        licence="desconhecida (TRENMO/AMAL; Transitland indica CC-BY-ND-4.0, não confirmado) — feed experimental não oficial",
+        feed_publisher="brute maps (dados TRENMO A Onda Lagos; recolha experimental não oficial; licença desconhecida)",
+        attribution={
+            "organization_name": "A Onda — Mobilidade Urbana (Lagos) / TRENMO — feed experimental não oficial; licença desconhecida (CC-BY-ND-4.0 indicada no Transitland, não confirmada)",
+            "attribution_url": "https://gtfs.trenmo.com",
+            "attribution_email": "info.gtfs@trenmo.com",
+            "attribution_phone": "+351 225 028 579",
+        },
+    ),
+    "algarve-vai-e-vem": dict(
+        id="algarve-vai-e-vem",
+        name="Vai e Vem — Portimão (urbano)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1Ii02y25MCOilAaQixsZNs1rcgdvNoYCs",
+        feed_window="source",
+        licence="desconhecida (TRENMO/AMAL; Transitland indica CC-BY-ND-4.0, não confirmado) — feed experimental não oficial",
+        feed_publisher="brute maps (dados TRENMO Vai e Vem Portimão; recolha experimental não oficial; licença desconhecida)",
+        attribution={
+            "organization_name": "Vai e Vem — Circuito Urbano (Portimão) / TRENMO — feed experimental não oficial; licença desconhecida (CC-BY-ND-4.0 indicada no Transitland, não confirmada)",
+            "attribution_url": "https://gtfs.trenmo.com",
+            "attribution_email": "info.gtfs@trenmo.com",
+            "attribution_phone": "+351 225 028 579",
+        },
+    ),
+    "algarve-circuito-olhao": dict(
+        id="algarve-circuito-olhao",
+        name="Circuito Olhão (urbano)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1X5uXAYJ5ItxMhrnDZSz3v9-U3kgL6QbJ",
+        feed_window="source",
+        licence="desconhecida (TRENMO/AMAL; Transitland indica CC-BY-ND-4.0, não confirmado) — feed experimental não oficial",
+        feed_publisher="brute maps (dados TRENMO Circuito Olhão; recolha experimental não oficial; licença desconhecida)",
+        attribution={
+            "organization_name": "Circuito Olhão / CUBO / TRENMO — feed experimental não oficial; licença desconhecida (CC-BY-ND-4.0 indicada no Transitland, não confirmada)",
+            "attribution_url": "https://gtfs.trenmo.com",
+            "attribution_email": "info.gtfs@trenmo.com",
+            "attribution_phone": "+351 225 028 579",
+        },
+    ),
+    "algarve-giro-albufeira": dict(
+        id="algarve-giro-albufeira",
+        name="GIRO — Albufeira (urbano)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1tkKV40lQlFcLiJhq8SwZQdxNVjFclRCA",
+        feed_window="source",
+        licence="desconhecida (TRENMO/AMAL; Transitland indica CC-BY-ND-4.0, não confirmado) — feed experimental não oficial",
+        feed_publisher="brute maps (dados TRENMO GIRO Albufeira; recolha experimental não oficial; licença desconhecida)",
+        attribution={
+            "organization_name": "GIRO — Transportes Urbanos de Albufeira / TRENMO — feed experimental não oficial; licença desconhecida (CC-BY-ND-4.0 indicada no Transitland, não confirmada)",
+            "attribution_url": "https://gtfs.trenmo.com",
+            "attribution_email": "info.gtfs@trenmo.com",
+            "attribution_phone": "+351 225 028 579",
+        },
+    ),
+    "algarve-proximo-faro": dict(
+        id="algarve-proximo-faro",
+        name="Próximo — Faro (urbano)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1xNHjM7yl-SS1jCkGrvIBBlOhUkFfNBjY",
+        feed_window="source",
+        licence="desconhecida (TRENMO/AMAL; Transitland indica CC-BY-ND-4.0, não confirmado) — feed experimental não oficial",
+        feed_publisher="brute maps (dados TRENMO Próximo Faro; recolha experimental não oficial; licença desconhecida)",
+        attribution={
+            "organization_name": "Próximo — Transportes Urbanos de Faro / TRENMO — feed experimental não oficial; licença desconhecida (CC-BY-ND-4.0 indicada no Transitland, não confirmada)",
+            "attribution_url": "https://gtfs.trenmo.com",
+            "attribution_email": "info.gtfs@trenmo.com",
+            "attribution_phone": "+351 225 028 579",
+        },
+    ),
+    "algarve-sobe-e-desce": dict(
+        id="algarve-sobe-e-desce",
+        name="Sobe e Desce — Tavira (urbano)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1C2KBOVsbm__ymWDgU1bXGbP0Gv3D2yo5",
+        feed_window="source",
+        licence="desconhecida (TRENMO/AMAL; Transitland indica CC-BY-ND-4.0, não confirmado) — feed experimental não oficial",
+        feed_publisher="brute maps (dados TRENMO Sobe e Desce Tavira; recolha experimental não oficial; licença desconhecida)",
+        attribution={
+            "organization_name": "Sobe e Desce — Transportes Urbanos de Tavira / TRENMO — feed experimental não oficial; licença desconhecida (CC-BY-ND-4.0 indicada no Transitland, não confirmada)",
+            "attribution_url": "https://gtfs.trenmo.com",
+            "attribution_email": "info.gtfs@trenmo.com",
+            "attribution_phone": "+351 225 028 579",
+        },
+    ),
     "cim-terras-tras-os-montes": dict(
         id="cim-terras-tras-os-montes",
         name="CIM Terras de Trás-os-Montes",
@@ -687,10 +797,18 @@ def build_network(net, cache: Path):
 
     # janela do feed
     if net.get("mode") == "existing":
-        feed_start = cal_start or date.today().strftime("%Y%m%d")
-        feed_end = cal_end or date.today().strftime("%Y%m%d")
         orig_fi = units[0][2]["feed_info"]
-        src_version = (orig_fi[0].get("feed_version") if orig_fi else "") or ""
+        fi0 = orig_fi[0] if orig_fi else {}
+        # nos feeds da TRENMO o calendar/calendar_dates inclui histórico desde 2025, mas o
+        # feed_info original declara a janela real da versão (ex.: VAMUS 2026-10-31..2027-12-31);
+        # `feed_window="source"` preserva essa janela em vez de a alargar ao histórico.
+        if net.get("feed_window") == "source" and fi0.get("feed_start_date") and fi0.get("feed_end_date"):
+            feed_start = fi0["feed_start_date"].strip()
+            feed_end = fi0["feed_end_date"].strip()
+        else:
+            feed_start = cal_start or date.today().strftime("%Y%m%d")
+            feed_end = cal_end or date.today().strftime("%Y%m%d")
+        src_version = (fi0.get("feed_version") or "").strip()
         versao = f"{net['id']}-{src_version}" if src_version else f"{net['id']}-clean"
     else:
         starts = [str(p.get("active_from")) for _, p in [(u[3]["org"], u[3]["plan"]) for u in units] if p.get("active_from")]
@@ -718,7 +836,7 @@ def build_network(net, cache: Path):
         write(out, "transfers.txt", ["from_stop_id", "to_stop_id", "from_route_id", "to_route_id", "from_trip_id", "to_trip_id", "transfer_type", "min_transfer_time"], transfers)
     write(out, "feed_info.txt", ["feed_publisher_name", "feed_publisher_url", "feed_lang", "feed_start_date", "feed_end_date", "feed_version", "feed_contact_url"],
           [{
-              "feed_publisher_name": f"brute maps (dados oficiais {net['name']}; não oficial)",
+              "feed_publisher_name": net.get("feed_publisher") or f"brute maps (dados oficiais {net['name']}; não oficial)",
               "feed_publisher_url": "https://github.com/bquelhas/brutemaps-data",
               "feed_lang": "pt",
               "feed_start_date": feed_start,

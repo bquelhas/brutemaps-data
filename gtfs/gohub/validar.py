@@ -134,6 +134,10 @@ def validar(zip_path: Path):
         if r["stop_id"] not in stops_by_id:
             erros.append(f"stop_time {tid}: stop inexistente {r['stop_id']}")
             continue
+        # GTFS permite arrival_time/departure_time vazios em paragens intermédias não
+        # cronometradas (timepoint=0), como nos feeds TRENMO (A Onda): ambos vazios é válido.
+        if not r["arrival_time"].strip() and not r["departure_time"].strip():
+            continue
         if not TIME.match(r["arrival_time"]) or not TIME.match(r["departure_time"]):
             erros.append(f"stop_time {tid}: hora inválida {r['arrival_time']}/{r['departure_time']}")
             continue

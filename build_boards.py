@@ -112,6 +112,22 @@ NETWORKS = [
     # Novas redes de Portugal (feeds publicados em gtfs/<id>/<id>.zip).
     dict(id="loule", name="Apanha-me! — Loulé (urbano)", licence="CC-BY-4.0",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/loule/loule.zip", trips=True),
+    # Algarve (VAMUS + 6 urbanos): feeds públicos TRENMO integrados experimentalmente
+    # (licença desconhecida; pedido NAP/AMAL/TRENMO em gtfs/algarve/README.md).
+    dict(id="vamus", name="VAMUS Algarve (regional)", licence="experimental não oficial (licença desconhecida)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/vamus/vamus.zip", trips=True),
+    dict(id="algarve-a-onda", name="A Onda — Lagos (urbano)", licence="experimental não oficial (licença desconhecida)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/algarve-a-onda/algarve-a-onda.zip", trips=True),
+    dict(id="algarve-vai-e-vem", name="Vai e Vem — Portimão (urbano)", licence="experimental não oficial (licença desconhecida)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/algarve-vai-e-vem/algarve-vai-e-vem.zip", trips=True),
+    dict(id="algarve-circuito-olhao", name="Circuito Olhão (urbano)", licence="experimental não oficial (licença desconhecida)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/algarve-circuito-olhao/algarve-circuito-olhao.zip", trips=True),
+    dict(id="algarve-giro-albufeira", name="GIRO — Albufeira (urbano)", licence="experimental não oficial (licença desconhecida)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/algarve-giro-albufeira/algarve-giro-albufeira.zip", trips=True),
+    dict(id="algarve-proximo-faro", name="Próximo — Faro (urbano)", licence="experimental não oficial (licença desconhecida)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/algarve-proximo-faro/algarve-proximo-faro.zip", trips=True),
+    dict(id="algarve-sobe-e-desce", name="Sobe e Desce — Tavira (urbano)", licence="experimental não oficial (licença desconhecida)",
+         url="https://bquelhas.github.io/brutemaps-data/gtfs/algarve-sobe-e-desce/algarve-sobe-e-desce.zip", trips=True),
     dict(id="azoresbus", name="AzoresBus — São Miguel (Açores)", licence="recolha pessoal (não oficial)",
          url="https://bquelhas.github.io/brutemaps-data/gtfs/azoresbus/azoresbus.zip", trips=True),
     dict(id="sao-jorge", name="Rumo à Natureza — São Jorge (Açores)", licence="recolha pessoal (não oficial)",

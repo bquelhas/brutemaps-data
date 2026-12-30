@@ -431,6 +431,83 @@
    ]
   },
   {
+   "id": "vamus",
+   "name": "VAMUS Algarve (regional)",
+   "licence": "experimental não oficial (licença desconhecida)",
+   "bbox": [
+    37.0078,
+    -8.9953,
+    37.644,
+    -7.415
+   ]
+  },
+  {
+   "id": "algarve-a-onda",
+   "name": "A Onda — Lagos (urbano)",
+   "licence": "experimental não oficial (licença desconhecida)",
+   "bbox": [
+    37.0735,
+    -8.7757,
+    37.1741,
+    -8.6475
+   ]
+  },
+  {
+   "id": "algarve-vai-e-vem",
+   "name": "Vai e Vem — Portimão (urbano)",
+   "licence": "experimental não oficial (licença desconhecida)",
+   "bbox": [
+    37.117,
+    -8.6567,
+    37.2405,
+    -8.5259
+   ]
+  },
+  {
+   "id": "algarve-circuito-olhao",
+   "name": "Circuito Olhão (urbano)",
+   "licence": "experimental não oficial (licença desconhecida)",
+   "bbox": [
+    37.0239,
+    -7.8721,
+    37.0588,
+    -7.8209
+   ]
+  },
+  {
+   "id": "algarve-giro-albufeira",
+   "name": "GIRO — Albufeira (urbano)",
+   "licence": "experimental não oficial (licença desconhecida)",
+   "bbox": [
+    37.0797,
+    -8.3167,
+    37.1339,
+    -8.147
+   ]
+  },
+  {
+   "id": "algarve-proximo-faro",
+   "name": "Próximo — Faro (urbano)",
+   "licence": "experimental não oficial (licença desconhecida)",
+   "bbox": [
+    37.0081,
+    -7.9949,
+    37.0615,
+    -7.9164
+   ]
+  },
+  {
+   "id": "algarve-sobe-e-desce",
+   "name": "Sobe e Desce — Tavira (urbano)",
+   "licence": "experimental não oficial (licença desconhecida)",
+   "bbox": [
+    37.1159,
+    -7.6608,
+    37.1398,
+    -7.6215
+   ]
+  },
+  {
    "id": "azoresbus",
    "name": "AzoresBus — São Miguel (Açores)",
    "licence": "recolha pessoal (não oficial)",

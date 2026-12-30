@@ -407,6 +407,90 @@
    ]
   },
   {
+   "id": "vamus",
+   "nome": "VAMUS Algarve — regional (GTFS TRENMO/AMAL; integração experimental não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/vamus/vamus.zip",
+   "caixa": [
+    37.007754,
+    -8.99527,
+    37.644005,
+    -7.414956
+   ]
+  },
+  {
+   "id": "algarve-a-onda",
+   "nome": "A Onda — Lagos (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/algarve-a-onda/algarve-a-onda.zip",
+   "caixa": [
+    37.073534,
+    -8.77565,
+    37.17412,
+    -8.647466
+   ]
+  },
+  {
+   "id": "algarve-vai-e-vem",
+   "nome": "Vai e Vem — Portimão (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/algarve-vai-e-vem/algarve-vai-e-vem.zip",
+   "caixa": [
+    37.116997,
+    -8.656656,
+    37.240522,
+    -8.52585
+   ]
+  },
+  {
+   "id": "algarve-circuito-olhao",
+   "nome": "Circuito Olhão (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/algarve-circuito-olhao/algarve-circuito-olhao.zip",
+   "caixa": [
+    37.023906,
+    -7.872084,
+    37.058794,
+    -7.82091
+   ]
+  },
+  {
+   "id": "algarve-giro-albufeira",
+   "nome": "GIRO — Albufeira (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/algarve-giro-albufeira/algarve-giro-albufeira.zip",
+   "caixa": [
+    37.079693,
+    -8.316714,
+    37.133866,
+    -8.147
+   ]
+  },
+  {
+   "id": "algarve-proximo-faro",
+   "nome": "Próximo — Faro (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/algarve-proximo-faro/algarve-proximo-faro.zip",
+   "caixa": [
+    37.008135,
+    -7.994885,
+    37.061513,
+    -7.916384
+   ]
+  },
+  {
+   "id": "algarve-sobe-e-desce",
+   "nome": "Sobe e Desce — Tavira (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/algarve-sobe-e-desce/algarve-sobe-e-desce.zip",
+   "caixa": [
+    37.115872,
+    -7.660804,
+    37.139809,
+    -7.621471
+   ]
+  },
+  {
    "id": "tuviana",
    "nome": "TUViana — Viana do Castelo",
    "licenca": "",

@@ -8,22 +8,33 @@ Verificação feita a 30/12/2026 dos 8 feeds públicos da TRENMO para o Algarve
 
 Só **Apanha-me! (Loulé)** tem licença aberta confirmada (CC BY 4.0 no NAP #10216) e é
 publicado em `gtfs/loule/loule.zip`. Os outros 7 feeds estão ativos e válidos
-(0 erros MobilityData 9.0.1), mas **não têm licença aberta declarada** — ficam fora do
-catálogo e dos packs até confirmação escrita/registo NAP com licença compatível
-(sem NC/ND). Foi preparado o pedido em baixo (CIM Algarve/AMAL, TRENMO e municípios).
+(0 erros MobilityData 9.0.1), mas **não têm licença aberta declarada**. Por decisão do
+autor a 30/12/2026 foram **integrados experimentalmente** como feeds pessoais/não
+oficiais, com aviso de licença no `feed_info.txt`/`attributions.txt`, `licenca: ""` no
+catálogo e README próprio em `gtfs/<id>/` (`vamus`, `algarve-a-onda`,
+`algarve-vai-e-vem`, `algarve-circuito-olhao`, `algarve-giro-albufeira`,
+`algarve-proximo-faro`, `algarve-sobe-e-desce`); continuam fora dos packs e o pedido
+de licença/registo NAP à AMAL/TRENMO/municípios (em baixo, CIM Algarve/AMAL, TRENMO e
+municípios) mantém-se. Se o operador pedir, retirar; quando confirmarem licença aberta
+compatível (sem NC/ND), actualizar licença/atribuição.
 
 | Feed MDB | Rede | URL actual (Google Drive, TRENMO) | Versão / janela | Rotas | Viagens | Paragens | `stop_times` | Licença | Estado |
 |---|---|---|---|---:|---:|---:|---:|---|---|
-| `tld-4315` | VAMUS Algarve (regional, 16 concelhos) | `1CM8O4ndsfSJhka42SxFUZ9eB-wE10NqX` | 20261028; 2026-10-31–2027-12-31 | 72 | 1 308 | 2 852 | 42 549 | desconhecida (sem licença no feed/TRENMO/NAP/MDB; Transitland diz CC-BY-ND-4.0, não confirmado) | **não publicado** |
-| `tld-4316` | A Onda — Lagos | `1aPfsxHqopxxcjV8HlRzImzxh_a6zRxGp` | 20261211; 2026-12-15–2027-12-31 | 10 | 614 | 306 | 16 913 | desconhecida (idem) | **não publicado** |
-| `tld-4317` | Vai e Vem — Portimão | `1Ii02y25MCOilAaQixsZNs1rcgdvNoYCs` | 20261218; 2027-01-01–2027-12-31 | 16 | 887 | 477 | 21 602 | desconhecida (idem) | **não publicado** |
+| `tld-4315` | VAMUS Algarve (regional, 16 concelhos) | `1CM8O4ndsfSJhka42SxFUZ9eB-wE10NqX` | 20261028; 2026-10-31–2027-12-31 | 72 | 1 308 | 2 852 | 42 549 | desconhecida (sem licença no feed/TRENMO/NAP/MDB; Transitland diz CC-BY-ND-4.0, não confirmado) | **experimental** (`gtfs/vamus/`) |
+| `tld-4316` | A Onda — Lagos | `1aPfsxHqopxxcjV8HlRzImzxh_a6zRxGp` | 20261211; 2026-12-15–2027-12-31 | 10 | 614 | 306 | 16 913 | desconhecida (idem) | **experimental** (`gtfs/algarve-a-onda/`) |
+| `tld-4317` | Vai e Vem — Portimão | `1Ii02y25MCOilAaQixsZNs1rcgdvNoYCs` | 20261218; 2027-01-01–2027-12-31 | 16 | 887 | 477 | 21 602 | desconhecida (idem) | **experimental** (`gtfs/algarve-vai-e-vem/`) |
 | `tld-4318` | Apanha-me! — Loulé | `1w92h129CWNSoImBRZQOWT6KRPzSFwJ42` | 20261125; 2026-11-30–2027-12-31 | 7 | 239 | 141 | 5 963 | **CC BY 4.0** (NAP #10216, Município de Loulé) | **publicado** (`gtfs/loule/`) |
-| `tld-4319` | Circuito Olhão | `1X5uXAYJ5ItxMhrnDZSz3v9-U3kgL6QbJ` | 20260821; 2026-08-25–2027-12-31 | 4 | 129 | 87 | 3 206 | desconhecida (idem) | **não publicado** |
-| `tld-4320` | GIRO — Albufeira | `1tkKV40lQlFcLiJhq8SwZQdxNVjFclRCA` | 20261218; 2027-01-01–2027-12-31 | 11 | 611 | 230 | 17 117 | desconhecida (idem) | **não publicado** |
-| `tld-4321` | Próximo — Faro | `1xNHjM7yl-SS1jCkGrvIBBlOhUkFfNBjY` | 20261218; 2027-01-01–2027-12-31 | 14 | 745 | 189 | 18 846 | desconhecida (idem) | **não publicado** |
-| `tld-4322` | Sobe e Desce — Tavira | `1C2KBOVsbm__ymWDgU1bXGbP0Gv3D2yo5` | 20261113; 2026-11-16–2027-12-31 | 2 | 28 | 51 | 1 008 | desconhecida (idem) | **não publicado** |
+| `tld-4319` | Circuito Olhão | `1X5uXAYJ5ItxMhrnDZSz3v9-U3kgL6QbJ` | 20260821; 2026-08-25–2027-12-31 | 4 | 129 | 87 | 3 206 | desconhecida (idem) | **experimental** (`gtfs/algarve-circuito-olhao/`) |
+| `tld-4320` | GIRO — Albufeira | `1tkKV40lQlFcLiJhq8SwZQdxNVjFclRCA` | 20261218; 2027-01-01–2027-12-31 | 11 | 611 | 230 | 17 117 | desconhecida (idem) | **experimental** (`gtfs/algarve-giro-albufeira/`) |
+| `tld-4321` | Próximo — Faro | `1xNHjM7yl-SS1jCkGrvIBBlOhUkFfNBjY` | 20261218; 2027-01-01–2027-12-31 | 14 | 745 | 189 | 18 846 | desconhecida (idem) | **experimental** (`gtfs/algarve-proximo-faro/`) |
+| `tld-4322` | Sobe e Desce — Tavira | `1C2KBOVsbm__ymWDgU1bXGbP0Gv3D2yo5` | 20261113; 2026-11-16–2027-12-31 | 2 | 28 | 51 | 1 008 | desconhecida (idem) | **experimental** (`gtfs/algarve-sobe-e-desce/`) |
 
 URL completo de cada feed: `https://drive.google.com/uc?export=download&id=<id>`.
+Os zips normalizados publicados a 30/12/2026 (todos com 0 erros MobilityData 9.0.1
+`-c PT`, `Europe/Lisbon` e aviso experimental no `feed_info.txt`/`attributions.txt`)
+estão em `gtfs/<id>/<id>.zip`; hashes, contagens e limitações nos READMEs de cada
+feed. Os zips originais acima foram reconfirmados a 30/12/2026 (mesmos tamanhos e
+hashes abaixo).
 
 ### Hashes dos zips verificados (30/12/2026)
 
@@ -36,6 +47,19 @@ circuito-olhao.zip  6de752c48182aeafa184e99b00105e180d5d14f0ef523b5dc3c7c4411af0
 giro.zip            ea253173907c1098fd5e58f7ccf403084145ef0d90f0124c9b155e069c2b6799  282 527 B
 proximo.zip         34e761bda29b2b72d7f3fa1766d15289b0825285d023252ca6aa694a134b6944  233 664 B
 sobeedesce.zip      eaa3109ee8d46fe7b3521b44cf6b6cfadb25cac986aa281f8ed7022bf6c1ffb1  79 882 B
+```
+
+Zips normalizados publicados experimentalmente (30/12/2026; 0 erros MobilityData
+9.0.1 `-c PT`):
+
+```
+vamus.zip                     1537df02eae675f673f9ad7a05fdcd7c21232a68453d4655f6797de0a06867bb  1 809 836 B
+algarve-a-onda.zip            119927007b05c725e4bf2e5b8c1e49473089ada8117182df747255567c9607a6  376 047 B
+algarve-vai-e-vem.zip         acfaee454189bead3b120ecd0ce5c93a3b8315f10fad942ca038ff3e26cfd2f2  415 030 B
+algarve-circuito-olhao.zip    e91c0095ea80841771d8a165c020341c38d108c07e17ccd6a0c5d49d115565f6  39 929 B
+algarve-giro-albufeira.zip    382a6e94dbe579aed684cdc542e58cd5a93c5379f2b52cf7fc87398e567524c6  214 582 B
+algarve-proximo-faro.zip      8315b917b677ab0965a67e8e064c1c1c156cd3cbe8ad162c0a220ff3d426a6ed  188 316 B
+algarve-sobe-e-desce.zip      9f6ad9c75ebf1c26528d6e2d14d534eab56df40e4af108cd69a030f2cfe9159a  49 406 B
 ```
 
 Todos os 8 zips originais passam o MobilityData GTFS Validator 9.0.1 com **0 erros**
@@ -58,7 +82,10 @@ Nenhum contém `license.txt` ou coluna de licença; `feed_info.txt` só indica
   (`create_derived_product: no`) para os 8 feeds — incluindo Loulé —, pelo que é um
   indício não verificado e está contradito pelo NAP para Loulé. O Trilho classifica-os
   como `UNKNOWN` e diz explicitamente que a etiqueta do Transitland «is a hint, not a source».
-  **Não se publica sem confirmação** (regra do projecto: nada de NC/ND/desconhecida).
+  A regra do projecto é não publicar como oficial sem licença compatível (sem NC/ND);
+  por decisão do autor a 30/12/2026 estes 7 feeds foram integrados **experimentalmente
+  como feeds pessoais/não oficiais**, com aviso explícito de licença desconhecida e o
+  pedido de confirmação/registo NAP em baixo (continuam fora dos packs).
 
 ## Pedido de licença preparado (para enviar)
 
@@ -105,8 +132,10 @@ Circuito Olhão e Sobe e Desce).
 > - Próximo (Faro) — `https://drive.google.com/uc?export=download&id=1xNHjM7yl-SS1jCkGrvIBBlOhUkFfNBjY`
 > - Sobe e Desce (Tavira) — `https://drive.google.com/uc?export=download&id=1C2KBOVsbm__ymWDgU1bXGbP0Gv3D2yo5`
 >
-> Mantemos estes 7 feeds fora da aplicação até recebermos essa confirmação. Obrigado pela
-> disponibilidade; ficamos ao dispor para esclarecer qualquer ponto.
+> Integrámos estes 7 feeds experimentalmente na aplicação, como feeds pessoais/não
+> oficiais e com aviso de licença desconhecida, e retiraremos se pedirem; agradecemos a
+> confirmação por escrito e o registo no NAP. Obrigado pela disponibilidade; ficamos ao
+> dispor para esclarecer qualquer ponto.
 >
 > Com os melhores cumprimentos,
 > brute maps — `https://github.com/bquelhas/brutemaps-data/issues`
@@ -145,5 +174,10 @@ Loulé tem CC BY 4.0. Nada destes 7 foi publicado.**
   anexar/indicar as fichas NAP #10216 (Loulé) e #10226 (CIM do Ave, CC BY 4.0) como
   precedentes na mesma região/pais.
 
-Quando um destes feeds passar a ter licença aberta confirmada, acrescentar uma entrada em
-`gtfs/gohub/build.py` (`NETWORKS`) e publicar em `gtfs/<id>/` como foi feito para `loule`.
+Estes 7 feeds já estão em `gtfs/gohub/build.py` (`NETWORKS`), no catálogo
+`gtfs-pt.json` e nos boards (`boards/<id>/`), com a janela real do `feed_info` de
+origem (`feed_window="source"`). Quando algum passar a ter licença aberta confirmada,
+actualizar `licence`/`attribution` em `gtfs/gohub/build.py` (e `licenca`/`nome` no
+catálogo e `licence` no `build_boards.py`), reconstruir o zip e o board, e retirar o
+aviso experimental do README/feed. Se o operador pedir a remoção, retirar do catálogo,
+boards e `gtfs/<id>/`.
