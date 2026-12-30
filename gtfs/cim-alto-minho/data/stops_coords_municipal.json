@@ -101,6 +101,16 @@
     "municipality": "arcos-de-valdevez",
     "label": "Fenteira"
   },
+  "MUNI:arcos-de-valdevez:Giela": {
+    "lat": 41.8541171,
+    "lon": -8.4115175,
+    "source": "nominatim:Giela, Arcos de Valdevez, Portugal",
+    "display_name": "Giela, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "historic",
+    "municipality": "arcos-de-valdevez",
+    "label": "Giela",
+    "match_muni_name": true
+  },
   "MUNI:arcos-de-valdevez:Gondoriz": {
     "lat": 41.905206,
     "lon": -8.4075995,
@@ -264,6 +274,16 @@
     "note": "APROXIMADO: sem resultado Nominatim; coordenada aproximada a partir de paragens vizinhas (MUNI:arcos-de-valdevez:Soajo / MUNI:arcos-de-valdevez:Grade).",
     "municipality": "arcos-de-valdevez",
     "label": "Portela do Mezio"
+  },
+  "MUNI:arcos-de-valdevez:Prozelo": {
+    "lat": 41.8659112,
+    "lon": -8.4389934,
+    "source": "nominatim:Prozelo, Arcos de Valdevez, Portugal",
+    "display_name": "Prozelo, Arcos de Valdevez, Viana do Castelo, Portugal",
+    "type": "administrative",
+    "municipality": "arcos-de-valdevez",
+    "label": "Prozelo",
+    "match_muni_name": true
   },
   "MUNI:arcos-de-valdevez:Redondelo": {
     "lat": 41.8252805,

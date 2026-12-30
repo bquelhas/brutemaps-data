@@ -5,12 +5,13 @@ publicados pela CIM Alto Minho em
 <https://www.cim-altominho.pt/pt/transportes-publicos/>, mais a página municipal de
 Melgaço (<https://www.cm-melgaco.pt/viver/areas-de-atividade/centro-coord-de-transportes/>).
 
-- **Data de recolha:** 2026-12-29
+- **Data de recolha:** 2026-12-29 (complemento a 2026-12-30: 2 linhas de Arcos de
+  Valdevez completadas com as páginas oficiais de horários da AVIC).
 - **Âmbito convertido:** rede inter-regional/intermunicipal da CIM (16 linhas) +
-  **todos os concelhos com PDFs na CIM**: Caminha (3), Arcos de Valdevez (11 de 13 PDFs),
+  **todos os concelhos com PDFs na CIM**: Caminha (3), Arcos de Valdevez (13 de 13 PDFs),
   Monção (9), Paredes de Coura (5), Ponte da Barca (7), Ponte de Lima (23), Valença (6),
   Viana do Castelo (14) e Vila Nova de Cerveira (3); e ainda Melgaço (3 linhas municipais
-  do portal municipal). Total: **100 linhas** no feed completo.
+  do portal municipal). Total: **102 linhas** no feed completo.
 - **Validação:** MobilityData GTFS Validator **9.0.1**, `-c PT`: **0 erros em todos os
   14 zips** (avisos documentados abaixo).
 - **Não foi publicado nada** (R2, Drive, PR, etc.).
@@ -25,6 +26,8 @@ Melgaço (<https://www.cm-melgaco.pt/viver/areas-de-atividade/centro-coord-de-tr
 |---|---|
 | `pdf/` | 101 PDFs da CIM + `melgaco__Horarios-operadores-CCT.pdf` (portal municipal) |
 | `raw/transportes-publicos.html`, `raw/linhas-*.html` | Páginas-fonte da CIM (11 subpáginas, incluindo Melgaço sem PDFs) |
+| `raw/avic/` | Páginas públicas de horários da AVIC para `Arcos de Valdevez – Giela – Sabadim` e `Arcos de Valdevez – Prozelo – Sabadim` (paragens intermédias e horas de chegada), `schedules.json` e HTML de evidência (recolha 2026-12-30) |
+| `raw/viana_escolas_verificacao.md` | Reverificação (2026-12-30) dos 3 PDFs escolares de Viana do Castelo: só têm `Saídas Escola` sem destino/paragens/chegada |
 | `raw/melgaco/` | Página e manifesto do portal de Melgaço (PDF das carreiras + imagem) |
 | `raw/manifest.json` | URLs, etiquetas, data de recolha, páginas, camada de texto/OCR dos 101 PDFs da CIM |
 | `raw/classification.csv` / `.json` | Classificação dos 101 PDFs da CIM (concelho, linha, sentidos/dias, estado, notas) |
@@ -33,8 +36,8 @@ Melgaço (<https://www.cm-melgaco.pt/viver/areas-de-atividade/centro-coord-de-tr
 | `raw/parsed_municipal.json` | Tabelas extraídas por `scripts/parse_pdfs.py` (bbox do `pdftotext`) |
 | `raw/geocode_cache.json` | Cache Nominatim (OSM) usada na geocodificação (1 req/s) |
 | `data/stops_coords.json` | Coordenadas das paragens inter/Caminha (fase anterior) |
-| `data/stops_coords_municipal.json` | Coordenadas das 320 novas paragens municipais (+ origem/nota) |
-| `data/municipal_routes.json` | Transcrição dos 78 PDFs municipais + 3 linhas de Melgaço (gerada por `scripts/transcribe_municipal.py`) |
+| `data/stops_coords_municipal.json` | Coordenadas das 322 novas paragens municipais (+ origem/nota) |
+| `data/municipal_routes.json` | Transcrição dos 80 PDFs municipais + 3 linhas de Melgaço (gerada por `scripts/transcribe_municipal.py`) |
 | `scripts/` | `fetch_site.py`, `parse_pdfs.py`, `service_rules.py`, `transcribe_municipal.py`, `geocode.py`, `geocode_municipal.py`, `build_gtfs.py`, `classify.py`, `validate_all.sh` |
 | `gtfs/*.zip` | 14 feeds GTFS (inter, Caminha, inter+Caminha, municipais, completo, 8 concelhos, Melgaço) |
 | `validation/report-*.json`, `validation/summary.txt` | Relatórios MobilityData 9.0.1 |
@@ -52,14 +55,14 @@ java -jar /tmp/opencode/gtfs-validator.jar -i <zip> -o /tmp/val_cim_alto_minho_<
 | `cim-alto-minho-inter.zip` | 16 | 76 | 140 | 772 | 6 | **0** | 3 |
 | `cim-alto-minho-caminha.zip` | 3 | 10 | 10 | 36 | 1 | **0** | 1 |
 | `cim-alto-minho-inter-caminha.zip` | 19 | 84 | 150 | 808 | 6 | **0** | 3 |
-| `cim-alto-minho-municipais.zip` (todos os municipais, inclui Caminha e Melgaço) | 84 | 356 | 420 | 2129 | 14 | **0** | 57 |
-| `cim-alto-minho-completo.zip` (inter + todos os municipais) | 100 | 403 | 560 | 2901 | 15 | **0** | 67 |
-| `cim-alto-minho-arcos-de-valdevez.zip` | 11 | 44 | 40 | 192 | 1 | **0** | 9 |
+| `cim-alto-minho-municipais.zip` (todos os municipais, inclui Caminha e Melgaço) | 86 | 358 | 424 | 2141 | 14 | **0** | 57 |
+| `cim-alto-minho-completo.zip` (inter + todos os municipais) | 102 | 405 | 564 | 2913 | 15 | **0** | 67 |
+| `cim-alto-minho-arcos-de-valdevez.zip` | 13 | 46 | 44 | 204 | 1 | **0** | 8 |
 | `cim-alto-minho-moncao.zip` | 9 | 49 | 34 | 230 | 2 | **0** | 5 |
 | `cim-alto-minho-paredes-de-coura.zip` | 5 | 26 | 22 | 143 | 1 | **0** | 2 |
 | `cim-alto-minho-ponte-da-barca.zip` | 7 | 46 | 42 | 306 | 2 | **0** | 4 |
 | `cim-alto-minho-ponte-de-lima.zip` | 23 | 57 | 132 | 449 | 8 | **0** | 9 |
-| `cim-alto-minho-valenca.zip` | 6 | 49 | 30 | 265 | 1 | **0** | 16 |
+| `cim-alto-minho-valenca.zip` | 6 | 49 | 30 | 265 | 1 | **0** | 15 |
 | `cim-alto-minho-viana-do-castelo.zip` | 14 | 61 | 94 | 446 | 3 | **0** | 18 |
 | `cim-alto-minho-vila-nova-de-cerveira.zip` | 3 | 12 | 9 | 48 | 1 | **0** | 2 |
 | `cim-alto-minho-melgaco.zip` | 3 | 4 | 7 | 14 | 3 | **0** | 1 |
@@ -72,33 +75,33 @@ Avisos (todos os zips têm 0 erros; pormenor em `validation/summary.txt`):
   paragens distintas no mesmo local (ex.: `Valença C.C.T.`/`Valença Terminal`,
   `Gondomil`/`Gondomil - Pedreiras`, `S. Pedro da Torre`/`S. Pedro - Ponte Romana`).
   Está marcado como aproximado em `stop_desc`.
-- `trip_coverage_not_active_for_next7_days` (Arcos de Valdevez e Valença) — viagens
-  exclusivamente de “fora do período escolar” (modelado como julho/agosto) não têm
-  datas ativas na semana de 2026-12-29; é consequência da aproximação do calendário
-  escolar (ver limitações).
+- `trip_coverage_not_active_for_next7_days` — na validação de 2026-12-30 já não ocorre
+  em nenhum zip (as viagens “fora do período escolar” de julho/agosto continuam a existir,
+  mas a janela de validação já não as penaliza neste dia).
 - `big_gap_in_service` (info) — lacuna letiva de julho/agosto nos serviços escolares.
 - Sem avisos de `fast_travel`, `leading_or_trailing_whitespaces` ou nomes curtos longos
   após correções.
 
 ## Cobertura por concelho
 
-**101 PDFs da CIM** (18 inter + 83 municipais): **94 convertidos** + **3 convertidos
-parcialmente** (escolas de Viana) + **2 não convertidos** (Arcos, sem horas de chegada)
-+ **2 duplicados arquivados** (inter). **0 pendentes.** Mais 1 PDF de Melgaço (fora da CIM)
+**101 PDFs da CIM** (18 inter + 83 municipais): **96 convertidos** + **3 convertidos
+parcialmente** (escolas de Viana) + **2 duplicados arquivados** (inter). **0 pendentes.**
+As 2 linhas de Arcos que o PDF só listava com partida/chegada foram completadas com as
+páginas oficiais da AVIC (`raw/avic/`). Mais 1 PDF de Melgaço (fora da CIM)
 com 3 linhas municipais. **89 PDFs** da CIM têm camada de texto; **12** são scan/OCR.
 
 | Concelho / rede | PDFs CIM | Convertidos | Parciais/sem conversão | Observações |
 |---|---:|---:|---:|---|
 | Inter-regional / Intermunicipal | 18 | 16 | 2 arquivados | 12 scan/OCR + 6 texto; 1 duplicado antigo + 1 duplicado com título invertido |
 | Caminha | 3 | 3 | 0 | Fase anterior |
-| Arcos de Valdevez | 13 | 11 | 2 sem conversão | `Arcos–Giela–Sabadim` e `Arcos–Prozelo–Sabadim`: só partida, sem paragens/chegada |
+| Arcos de Valdevez | 13 | 13 | 0 | `Arcos–Giela–Sabadim` (ARV_12) e `Arcos–Prozelo–Sabadim` (ARV_13) completadas com o horário oficial detalhado da AVIC (paragens intermédias e chegada) |
 | Melgaço (CIM) | 0 | — | — | CIM remete para portal municipal; ver fonte adicional abaixo |
 | Monção | 9 | 9 | 0 | |
 | Paredes de Coura | 5 | 5 | 0 | |
 | Ponte da Barca | 7 | 7 | 0 | 2 PDFs com gralhas de horas corrigidas |
 | Ponte de Lima | 23 | 23 | 0 | 1 PDF sem versão/data/operador |
 | Valença | 6 | 6 | 0 | |
-| Viana do Castelo | 14 | 14 (11 completos + 3 parciais) | 0 | Linhas municipais/freguesia e escolares, **não é a TUViana urbana** (ver abaixo) |
+| Viana do Castelo | 14 | 14 (11 completos + 3 parciais) | 0 | Linhas municipais/freguesia e escolares, **não é a TUViana urbana** (ver abaixo); 3 escolas revistas a 2026-12-30 (`raw/viana_escolas_verificacao.md`) |
 | Vila Nova de Cerveira | 3 | 3 | 0 | |
 | **Melgaço (extra, cm-melgaco.pt)** | 1 PDF | 3 linhas (MEL_01..03) | 0 | Carreiras municipais com origem/destino e partida/chegada (sem paragens intermédias) |
 
@@ -123,7 +126,7 @@ A tabela completa das 19 linhas inter/Caminha está no histórico do repositóri
 ficam as linhas municipais e de Melgaço (dias detalhados em `raw/classification.csv` e
 `routes.txt`).
 
-#### Arcos de Valdevez (11 linhas)
+#### Arcos de Valdevez (13 linhas)
 
 | ID | Linha | Operador | PDF | Viagens |
 |---|---|---|---|---:|
@@ -138,11 +141,23 @@ ficam as linhas municipais e de Melgaço (dias detalhados em `raw/classification
 | ARV_09 | Távora - Arcos de Valdevez | Salvador Alves Pereira & Filhos, Lda. | v02 2026-03-17 | 4 |
 | ARV_10 | Travassos – Arcos de Valdevez | Salvador Alves Pereira & Filhos, Lda. | v01 2025-10-20 | 2 |
 | ARV_11 | Vilarinho de Souto – Arcos de Valdevez | Salvador Alves Pereira & Filhos, Lda. | v01 2025-10-20 | 2 |
+| ARV_12 | Arcos de Valdevez – Giela – Sabadim | Salvador Alves Pereira & Filhos, Lda. | v01 2025-10-20 + AVIC 2026-12-30 | 2 |
+| ARV_13 | Arcos de Valdevez – Prozelo – Sabadim | Salvador Alves Pereira & Filhos, Lda. | v01 2025-10-20 + AVIC 2026-12-30 | 2 |
 
-Não convertidos (2): `arcos_de_valdevez_y_giela_sabadim.pdf` e
-`arcos_de_valdevez_y_prozelo_sabadim.pdf` — só dizem “Arcos–Giela–Sabadim 07:40” e
-“Sabadim–Giela–Arcos 17:15”, sem paragens intermédias nem hora de chegada; preferiu-se
-não inventar horários.
+`ARV_12` e `ARV_13` foram acrescentadas no fim da numeração para preservar os IDs
+existentes. Os PDFs da CIM só indicam “Arcos–Giela–Sabadim 07:40 / Sabadim–Giela–Arcos
+17:15” e “Arcos–Prozelo–Sabadim 07:40 / Sabadim–Prozelo–Arcos 17:15”, sem paragens
+intermédias nem horas de chegada. Completaram-se com as páginas públicas de horários da
+AVIC (recolha 2026-12-30, `raw/avic/`), que dão, em dias úteis do período escolar:
+
+- Giela: ida Arcos 07:40 → Giela 08:05 → Sabadim 08:30; volta Sabadim 17:10 → Giela
+  17:35 → Arcos 17:50;
+- Prozelo: ida Arcos 07:40 → Prozelo 08:05 → Sabadim 08:30; volta Sabadim 17:10 →
+  Prozelo 17:35 → Arcos 18:00.
+
+**Discrepância documentada:** o PDF da CIM imprime a partida da volta às 17:15, enquanto
+a página atual da AVIC indica 17:10 (com chegada a Arcos às 17:50/18:00); adotaram-se as
+horas detalhadas da AVIC.
 
 #### Monção (9 linhas)
 
@@ -242,9 +257,12 @@ municipal de Ponte de Lima.
 | VCT_13 | Outeiro – Viana do Castelo | Transcunha - Transportes Rodoviários de Viana, Lda | v01 2026-03-30 | 8 |
 | VCT_14 | Portela de Susã – Viana do Castelo | Auto Viação do Minho, Lda. | v01 2025-10-20 | 8 |
 
-VCT_05, VCT_06 e VCT_07 (escolas): convertidas as viagens de ida para a escola; o PDF
-indica apenas horas de “Saídas Escola” sem destino/paragens/horas de chegada, pelo que
-essas viagens de regresso não foram modeladas.
+VCT_05, VCT_06 e VCT_07 (escolas): convertidas as viagens de ida para a escola; os PDFs
+atuais (versão 02, 2026-03-16) indicam apenas horas de “Saídas Escola” sem
+destino/paragens/horas de chegada, pelo que essas viagens de regresso continuam sem
+modelação. Reverificado a 2026-12-30 na página da CIM e no catálogo da AVIC (que não
+publica estas três linhas escolares); transcrição literal em
+`raw/viana_escolas_verificacao.md`.
 
 #### Vila Nova de Cerveira (3 linhas)
 
@@ -325,9 +343,10 @@ Municipais (registadas em `scripts/transcribe_municipal.py`):
 
 ## Paragens e geocodificação
 
-- **403 paragens** no feed completo (356 no municipal + 76 no inter, com 29 partilhadas);
-  320 paragens municipais novas geocodificadas por Nominatim/OSM, com cache em
-  `raw/geocode_cache.json` e 1 req/s. Reutilizaram-se paragens existentes quando o nome
+- **405 paragens** no feed completo (358 no municipal + 76 no inter, com 29 partilhadas);
+  322 paragens municipais novas geocodificadas por Nominatim/OSM, com cache em
+  `raw/geocode_cache.json` e 1 req/s (Giela e Prozelo geocodificadas em 2026-12-30 para
+  ARV_12/ARV_13). Reutilizaram-se paragens existentes quando o nome
   e o local coincidem (ex.: `Ponte de Lima`, `Valença`, `Monção`, `Viana do Castelo`,
   `Friestas`, `Ganfei`, `Albergaria`, `Barbeita`, `Valinha`, `Refóios`, `Reboreda`,
   `Bravães`, `Arão`). `Gondomil` é partilhada entre Monção e Valença.
@@ -350,9 +369,11 @@ Municipais (registadas em `scripts/transcribe_municipal.py`):
 ## Limitações e o que falta
 
 1. **3 escolas de Viana** (VCT_05/06/07): viagens de regresso (“Saídas Escola”) não
-   convertidas por falta de destino/paragens/horas de chegada.
-2. **2 linhas de Arcos de Valdevez** (Giela–Sabadim, Prozelo–Sabadim): PDF só indica
-   partida; não convertidas para não inventar horários.
+   convertidas por falta de destino/paragens/horas de chegada; PDFs atuais revistos a
+   2026-12-30 (`raw/viana_escolas_verificacao.md`).
+2. **Arcos de Valdevez (Giela–Sabadim, Prozelo–Sabadim):** completadas com a AVIC, mas
+   os PDFs da CIM continuam a indicar a volta às 17:15; a AVIC indica 17:10 (adotado) e
+   as paragens intermédias/chegadas vêm só da página da AVIC, não dos PDFs da CIM.
 3. **Horários escolares:** calendário escolar aproximado (set–jun; férias de Natal/Páscoa
    não distinguidas); pode haver dias a mais/menos. Serviços “fora do período escolar”
    limitados a julho/agosto; `c)` de 15 em 15 dias aproximado.
@@ -373,8 +394,10 @@ Municipais (registadas em `scripts/transcribe_municipal.py`):
 
 - Os horários PDF são informação pública ao passageiro publicada pela **CIM Alto Minho**,
   pelo **Município de Melgaço** e pelos municípios/operadores indicados em cada PDF; os
-  PDFs originais mantêm os direitos dos respectivos autores. Não foi identificada uma
-  licença aberta explícita para os PDFs.
+  PDFs originais mantêm os direitos dos respectivos autores. As páginas de horários da
+  **AVIC** usadas para completar ARV_12/ARV_13 são informação pública ao passageiro do
+  operador/grupo AVIC; também não foi identificada licença aberta explícita. Não há
+  licença aberta explícita identificada para os PDFs.
 - Esta compilação GTFS é **pessoal e não oficial**, sem garantia; deve ser redistribuída
   com atribuição a `cim-altominho.pt`, ao município de Melgaço e aos
   operadores/municípios. `feed_info.txt` e `attributions.txt` apontam para
@@ -388,7 +411,7 @@ Municipais (registadas em `scripts/transcribe_municipal.py`):
 ```bash
 python3 scripts/fetch_site.py          # descarrega páginas e 101 PDFs da CIM (se necessário)
 python3 scripts/parse_pdfs.py          # tabelas dos PDFs municipais via pdftotext -bbox
-python3 scripts/transcribe_municipal.py# transpõe tabelas + correções -> data/municipal_routes.json
+python3 scripts/transcribe_municipal.py# transpõe tabelas + correções + AVIC (Arcos) -> data/municipal_routes.json
 python3 scripts/geocode_municipal.py   # geocodifica paragens novas (cache Nominatim, 1 req/s)
 python3 scripts/build_gtfs.py          # gera todos os feeds em gtfs/*.zip
 ./scripts/validate_all.sh              # valida todos os zips (MobilityData 9.0.1, -c PT)

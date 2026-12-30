@@ -13654,6 +13654,160 @@
       ]
     },
     {
+      "id": "ARV_12",
+      "short_name": "Arcos 12",
+      "long_name": "Arcos de Valdevez – Giela - Sabadim",
+      "operator": "Salvador Alves Pereira & Filhos, Lda.",
+      "pdf": "pdf/linhas-municipais-arcos-de-valdevez__arcos_de_valdevez_y_giela_sabadim.pdf",
+      "version": "01",
+      "date": "2025-10-20",
+      "notes": "PDF da CIM só indica partida/chegada da linha ('Arcos-Prozelo-Sabadim 07:40' / 'Sabadim-Prozelo-Arcos 17:15' no PDF; paragens intermédias e horas de chegada completadas com a página oficial de horários da AVIC (https://www.avic.pt/transportes/pt/transportes/interurbanos/arcos-de-valdevez-giela-sabadim/seg, recolhida a 2026-12-30). A AVIC dá a volta a partir das 17:10 (o PDF da CIM imprime 17:15); adotam-se as horas detalhadas da AVIC. Legenda PDF: a) Segunda a Sexta-feira, período escolar.",
+      "municipality": "arcos-de-valdevez",
+      "directions": [
+        {
+          "id": "ARV_12_1",
+          "headsign": "Sabadim",
+          "stops": [
+            "Arcos de Valdevez",
+            "MUNI:arcos-de-valdevez:Giela",
+            "MUNI:arcos-de-valdevez:Sabadim"
+          ],
+          "partial_stops": {
+            "0": [
+              "Arcos de Valdevez",
+              "MUNI:arcos-de-valdevez:Giela",
+              "MUNI:arcos-de-valdevez:Sabadim"
+            ]
+          },
+          "trips": [
+            {
+              "times": [
+                "07:40",
+                "08:05",
+                "08:30"
+              ],
+              "service": "WD_SCHOOL",
+              "annotation": "a) Segunda a Sexta-feira, no período escolar (AVIC)",
+              "partial_stops": [
+                "Arcos de Valdevez",
+                "MUNI:arcos-de-valdevez:Giela",
+                "MUNI:arcos-de-valdevez:Sabadim"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ARV_12_2",
+          "headsign": "Arcos de Valdevez",
+          "stops": [
+            "MUNI:arcos-de-valdevez:Sabadim",
+            "MUNI:arcos-de-valdevez:Giela",
+            "Arcos de Valdevez"
+          ],
+          "partial_stops": {
+            "0": [
+              "MUNI:arcos-de-valdevez:Sabadim",
+              "MUNI:arcos-de-valdevez:Giela",
+              "Arcos de Valdevez"
+            ]
+          },
+          "trips": [
+            {
+              "times": [
+                "17:10",
+                "17:35",
+                "17:50"
+              ],
+              "service": "WD_SCHOOL",
+              "annotation": "a) Segunda a Sexta-feira, no período escolar (AVIC)",
+              "partial_stops": [
+                "MUNI:arcos-de-valdevez:Sabadim",
+                "MUNI:arcos-de-valdevez:Giela",
+                "Arcos de Valdevez"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ARV_13",
+      "short_name": "Arcos 13",
+      "long_name": "Arcos de Valdevez – Prozelo - Sabadim",
+      "operator": "Salvador Alves Pereira & Filhos, Lda.",
+      "pdf": "pdf/linhas-municipais-arcos-de-valdevez__arcos_de_valdevez_y_prozelo_sabadim.pdf",
+      "version": "01",
+      "date": "2025-10-20",
+      "notes": "PDF da CIM só indica partida/chegada da linha ('Arcos-Prozelo-Sabadim 07:40' / 'Sabadim-Prozelo-Arcos 17:15' no PDF; paragens intermédias e horas de chegada completadas com a página oficial de horários da AVIC (https://www.avic.pt/transportes/pt/transportes/interurbanos/arcos-de-valdevez-prozelo-sabadim/seg, recolhida a 2026-12-30). A AVIC dá a volta a partir das 17:10 (o PDF da CIM imprime 17:15); adotam-se as horas detalhadas da AVIC. Legenda PDF: a) Segunda a Sexta-feira, período escolar.",
+      "municipality": "arcos-de-valdevez",
+      "directions": [
+        {
+          "id": "ARV_13_1",
+          "headsign": "Sabadim",
+          "stops": [
+            "Arcos de Valdevez",
+            "MUNI:arcos-de-valdevez:Prozelo",
+            "MUNI:arcos-de-valdevez:Sabadim"
+          ],
+          "partial_stops": {
+            "0": [
+              "Arcos de Valdevez",
+              "MUNI:arcos-de-valdevez:Prozelo",
+              "MUNI:arcos-de-valdevez:Sabadim"
+            ]
+          },
+          "trips": [
+            {
+              "times": [
+                "07:40",
+                "08:05",
+                "08:30"
+              ],
+              "service": "WD_SCHOOL",
+              "annotation": "a) Segunda a Sexta-feira, no período escolar (AVIC)",
+              "partial_stops": [
+                "Arcos de Valdevez",
+                "MUNI:arcos-de-valdevez:Prozelo",
+                "MUNI:arcos-de-valdevez:Sabadim"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ARV_13_2",
+          "headsign": "Arcos de Valdevez",
+          "stops": [
+            "MUNI:arcos-de-valdevez:Sabadim",
+            "MUNI:arcos-de-valdevez:Prozelo",
+            "Arcos de Valdevez"
+          ],
+          "partial_stops": {
+            "0": [
+              "MUNI:arcos-de-valdevez:Sabadim",
+              "MUNI:arcos-de-valdevez:Prozelo",
+              "Arcos de Valdevez"
+            ]
+          },
+          "trips": [
+            {
+              "times": [
+                "17:10",
+                "17:35",
+                "18:00"
+              ],
+              "service": "WD_SCHOOL",
+              "annotation": "a) Segunda a Sexta-feira, no período escolar (AVIC)",
+              "partial_stops": [
+                "MUNI:arcos-de-valdevez:Sabadim",
+                "MUNI:arcos-de-valdevez:Prozelo",
+                "Arcos de Valdevez"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "MEL_01",
       "short_name": "Melgaço 01",
       "long_name": "São Gregório – Melgaço",
@@ -13877,8 +14031,5 @@
       ]
     }
   ],
-  "skipped": {
-    "linhas-municipais-arcos-de-valdevez__arcos_de_valdevez_y_giela_sabadim.pdf": "PDF indica apenas 'Arcos-Giela-Sabadim 07:40' e 'Sabadim-Giela-Arcos 17:15', sem paragens intermédias nem horas de chegada; não convertido para não inventar horários.",
-    "linhas-municipais-arcos-de-valdevez__arcos_de_valdevez_y_prozelo_sabadim.pdf": "PDF indica apenas 'Arcos-Prozelo-Sabadim 07:40' e 'Sabadim-Prozelo-Arcos 17:15', sem paragens intermédias nem horas de chegada; não convertido para não inventar horários."
-  }
+  "skipped": {}
 }

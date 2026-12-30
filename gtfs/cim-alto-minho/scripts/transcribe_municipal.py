@@ -43,13 +43,12 @@ MUNI_FULL = {
     "vila-nova-de-cerveira": "Vila Nova de Cerveira",
 }
 
-# PDFs that only give a route label + one departure time (no intermediate stops/arrival) -> not GTFS-convertible
-SKIP_PDFS = {
-    "linhas-municipais-arcos-de-valdevez__arcos_de_valdevez_y_giela_sabadim.pdf":
-        "PDF indica apenas 'Arcos-Giela-Sabadim 07:40' e 'Sabadim-Giela-Arcos 17:15', sem paragens intermédias nem horas de chegada; não convertido para não inventar horários.",
-    "linhas-municipais-arcos-de-valdevez__arcos_de_valdevez_y_prozelo_sabadim.pdf":
-        "PDF indica apenas 'Arcos-Prozelo-Sabadim 07:40' e 'Sabadim-Prozelo-Arcos 17:15', sem paragens intermédias nem horas de chegada; não convertido para não inventar horários.",
+# PDFs that only give a route label + one departure time (no intermediate stops/arrival) -> resolved later from AVIC official pages
+AVIC_ARCOS_PDFS = {
+    "linhas-municipais-arcos-de-valdevez__arcos_de_valdevez_y_giela_sabadim.pdf": "ARV_12",
+    "linhas-municipais-arcos-de-valdevez__arcos_de_valdevez_y_prozelo_sabadim.pdf": "ARV_13",
 }
+SKIP_PDFS = {}
 
 # Time corrections for evident PDF typos (block, row, column) -> time
 TIME_FIXES = {
@@ -389,6 +388,9 @@ def main():
         idx = 0
         for fn in files:
             base = os.path.basename(fn)
+            if fn in AVIC_ARCOS_PDFS:
+                # Converted below with fixed IDs from AVIC complementary official timetable pages
+                continue
             if fn in SKIP_PDFS:
                 skipped[fn] = SKIP_PDFS[fn]
                 continue
@@ -538,6 +540,59 @@ def main():
                 "municipality": muni,
                 "directions": directions,
             })
+    # --- Arcos de Valdevez: 2 lines whose CIM PDF only prints route label + departure;
+    # completed with AVIC official timetable pages (intermediate stops and arrival times).
+    avic_path = os.path.join(ROOT, "raw", "avic", "schedules.json")
+    if os.path.exists(avic_path):
+        avic = json.load(open(avic_path, encoding="utf-8"))
+        for item in avic["routes"]:
+            base = os.path.basename(item["file"])
+            txt_path = os.path.join(ROOT, "raw", "text", base[:-4] + ".txt")
+            txt = open(txt_path, encoding="utf-8", errors="replace").read()
+            title, op, ver, dat = parse_meta(txt)
+            rid = AVIC_ARCOS_PDFS[base]
+            num = rid.split("_")[1]
+            short = f"Arcos {num}"
+            if not op:
+                op = "Salvador Alves Pereira & Filhos, Lda."
+            directions = []
+            for di, d in enumerate(item["directions"], start=1):
+                stops = []
+                for lab in d["stops"]:
+                    label = normalize_space(lab)
+                    if label in MUNI_TO_EXISTING.get("arcos-de-valdevez", {}):
+                        key = MUNI_TO_EXISTING["arcos-de-valdevez"][label]
+                        display = key
+                    else:
+                        key = f"MUNI:arcos-de-valdevez:{label}"
+                        display = label
+                    stops.append(key)
+                directions.append({
+                    "id": f"{rid}_{di}",
+                    "headsign": d["headsign"],
+                    "stops": stops,
+                    "partial_stops": {0: stops},
+                    "trips": [{"times": d["times"], "service": "WD_SCHOOL", "annotation": "a) Segunda a Sexta-feira, no período escolar (AVIC)", "partial_stops": stops}],
+                })
+            mid = "Giela" if "Giela" in item["file"] else "Prozelo"
+            note = (f"PDF da CIM só indica partida/chegada da linha ('Arcos-{mid}-Sabadim 07:40' / 'Sabadim-{mid}-Arcos 17:15' no PDF; "
+                    "paragens intermédias e horas de chegada completadas com a página oficial de horários da AVIC ("
+                    + item["url"] + ", recolhida a " + avic["collected"] + "). "
+                    "A AVIC dá a volta a partir das 17:10 (o PDF da CIM imprime 17:15); adotam-se as horas detalhadas da AVIC. "
+                    "Legenda PDF: a) " + item["days"])
+            routes.append({
+                "id": rid,
+                "short_name": short,
+                "long_name": pretty_title(title),
+                "operator": op,
+                "pdf": item["file"],
+                "version": ver or "s/d",
+                "date": dat or "s/d",
+                "notes": note,
+                "municipality": "arcos-de-valdevez",
+                "directions": directions,
+            })
+
     # --- Melgaço: extra source from the municipal portal (not hosted on CIM site) ---
     if os.path.exists(os.path.join(ROOT, "raw", "melgaco", "Horarios-operadores-CCT.pdf")):
         mel_note = ("Fonte adicional: portal municipal de Melgaço (PDF 'Horários das carreiras municipais', criado a 2026-11-06). "
