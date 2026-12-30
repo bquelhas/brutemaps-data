@@ -43,7 +43,7 @@ declarada**: confirme autorização antes de redistribuir/publicar.
 
 **Contagens GTFS:** 1 agência, **99 paragens**, **17 rotas**, **402 viagens**,
 **2 033 stop_times**, 28 `service_id`, 710 exceções em `calendar_dates.txt`.
-`out/stats.json` e `out/rodoviaria-alentejo-central-restantes.zip`.
+`out/stats.json` (não versionado; `out/` está no `.gitignore`) e o zip `rodoviaria-alentejo-central-restantes.zip` na raiz da pasta.
 
 ### Verificações pedidas
 
@@ -128,7 +128,7 @@ declarada**: confirme autorização antes de redistribuir/publicar.
 ## 4. Validação
 
 ```bash
-java -jar /tmp/opencode/gtfs-validator.jar -i out/rodoviaria-alentejo-central-restantes.zip \
+java -jar /tmp/opencode/gtfs-validator.jar -i rodoviaria-alentejo-central-restantes.zip \
   -o validation/rodoviaria-alentejo-central-restantes -c PT
 ```
 
