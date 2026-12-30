@@ -1,5 +1,6 @@
 # MobiViseuDãoLafões (VDL Mobilidade) — GTFS pessoal **não oficial** (recolha de 30/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 738 sequências únicas de paragens e atribuído em `trips.txt`: 738 shapes, 257952 pontos, 1089 viagens; Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stops_too_close` (3), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 **Aviso importante:** este feed é uma **recolha pessoal, não oficial e não afiliada** da
 informação pública ao passageiro da MobiViseuDãoLafões / VDL Mobilidade (Transdev) e da
 CIM Viseu Dão Lafões. Não é produzido, validado nem endossado pelo operador, pela CIM ou

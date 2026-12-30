@@ -118,7 +118,13 @@ e CIM Alto Minho (228/66 572; 8 paragens aproximadas fora do traçado).
 
 Lote 7 (30 dez 2026): AzoresBus — São Miguel (189 shapes, 108 861 pts;
 76 paragens aproximadas fora do traçado) e TRIMBAL / ABA — Baixo Alentejo
-(269/61 278).
+(269/61 468).
+
+Lote 8 (30 dez 2026): AVEROMAR — Alentejo Litoral (326 shapes, 118 370 pts),
+RDO-Oeste (469/130 854), RodoLezíria (205/178 379; 9 paragens aproximadas fora
+do traçado), Oeste/Tejo combinado (670/308 751; 9 fora do traçado) e
+MobiViseuDãoLafões (738/257 952). Total: os 35 feeds sem shapes oficiais
+passaram a ter `shapes.txt` OSRM aproximado, 0 erros MobilityData em todos.
 
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,

@@ -1,5 +1,6 @@
 # Oeste/Tejo — GTFS pessoal não oficial (RDO, RodoLezíria e grupo Rodoviária do Tejo)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 469 sequências únicas de paragens e atribuído em `trips.txt`: 469 shapes, 130854 pontos, 992 viagens; Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `duplicate_trips` (3), `fast_travel_between_consecutive_stops` (187), `fast_travel_between_far_stops` (97), `mixed_case_recommended_field` (1011), `stops_too_close` (76), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 **Aviso:** esta pasta contém uma **recolha pessoal, não oficial** de informação pública
 ao passageiro (horários, paragens, percursos) de operadores rodoviários do Oeste / Tejo,
 obtida do motor de horários Bitcliq dos sites dos operadores, de PDFs oficiais e de

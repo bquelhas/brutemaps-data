@@ -1,5 +1,6 @@
 # Alentejo e Oeste — recolha pessoal não oficial de horários (29/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 326 sequências únicas de paragens e atribuído em `trips.txt`: 326 shapes, 118370 pontos, 597 viagens; Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `fast_travel_between_consecutive_stops` (233), `fast_travel_between_far_stops` (86), `mixed_case_recommended_field` (58), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 **Aviso:** esta pasta contém uma **recolha pessoal, não oficial e não publicada** de
 informação pública ao passageiro (horários, paragens, percursos) de operadores
 rodoviários do Alentejo. Não é produzida, validada nem endossada pelos operadores,
@@ -266,7 +267,7 @@ Avisos principais (todos **não** são erros):
 2. **Calendário escolar 2027/2028** aproximado (set–dez 2027) e calendários
    escolares específicos de cada operador podem variar; as notas de exceção mais
    complexas estão assinaladas acima.
-3. **Sem `shapes.txt`** e **sem preços** (apenas horários/paragens/percursos).
+3. **Shapes OSRM aproximados** e **sem preços** (apenas horários/paragens/percursos).
 4. **Oeste/Lezíria e Alentejo Central (Rodoviária do Alentejo) e Portalegre
    SMAT** não foram convertidos: RDO/RT só têm motor de pesquisa O/D lento
    (Bitcliq); Rodoviária do Alentejo só PDFs por linha; SMAT só PDFs

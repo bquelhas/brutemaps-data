@@ -38,7 +38,7 @@ PROVIDERS = [
     ("osmde", "https://routing.openstreetmap.de/routed-car/route/v1/driving/"),
 ]
 CHUNK = 45  # paragens por pedido (coordenadas por pedido)
-PAUSE = 1.05  # segundos entre pedidos de rede
+PAUSE = 1.0  # segundos entre inícios de pedidos de rede (<= 1 req/s)
 FIXED_ZIP_TIME = (2026, 12, 30, 0, 0, 0)
 
 
@@ -122,7 +122,6 @@ def fetch_chunk(coords, pause_state):
                 pause_state["last"] = time.monotonic()
                 with urllib.request.urlopen(req, timeout=90) as r:
                     data = json.loads(r.read().decode())
-                pause_state["last"] = time.monotonic()
                 if data.get("code") != "Ok" or not data.get("routes"):
                     last_err = f"{provider}: {data.get('code')} {data.get('message', '')}"
                     # NoRoute/NoSegment: não vale a pena repetir no mesmo provider
@@ -135,7 +134,6 @@ def fetch_chunk(coords, pause_state):
                 return {"code": "Ok", "geometry": geom, "_provider": provider,
                         "_coords": [[lat, lon] for lat, lon in coords]}
             except urllib.error.HTTPError as e:
-                pause_state["last"] = time.monotonic()
                 last_err = f"{provider}: HTTP {e.code}"
                 if e.code in (429, 503, 504, 500, 502):
                     ra = e.headers.get("Retry-After")
@@ -147,7 +145,6 @@ def fetch_chunk(coords, pause_state):
                     continue
                 break
             except Exception as e:
-                pause_state["last"] = time.monotonic()
                 last_err = f"{provider}: {e}"
                 time.sleep(3 * (attempt + 1))
                 continue
