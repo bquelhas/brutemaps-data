@@ -11,7 +11,7 @@
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
   "bytes": 2349903,
-  "sha256": "9394b218e1f1098970929e85e7d4513a14e207b3706802c8f160de2b2dcadf4b",
+  "sha256": "812ce160d28200bfaa30a32ea97b43730369c86c0b8966f71e8b9b2fd4916ac9",
   "paragens": 12683,
   "viagens": 22333,
   "viagens_por_fonte": {
@@ -55,7 +55,7 @@
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
   "bytes": 6904160,
-  "sha256": "a2a6d473316387576526821ce85b307f06d5983da755aa431c4790cd2f656270",
+  "sha256": "bae1521df92ce16ab8a2cf09537d67ed30ef563b3ed160956e567778ac3c34d9",
   "paragens": 16154,
   "viagens": 235241,
   "viagens_por_fonte": {
@@ -113,11 +113,11 @@
    40.65,
    -7.69
   ],
-  "de": 20261227,
-  "ate": 20270123,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 711638,
-  "sha256": "9b1c3a6aa9225a94276900fedf6d5cb051f1f28447aeaa751e4b4e5ec19307fc",
+  "bytes": 720003,
+  "sha256": "07545a00303cc9e8d8b74b8cd03733499bdd3438c9ec0cb48e6af9eacff3b00c",
   "paragens": 5555,
   "viagens": 3894,
   "viagens_por_fonte": {
@@ -145,15 +145,15 @@
    41.05,
    -8.16
   ],
-  "de": 20261227,
-  "ate": 20270123,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 209463,
-  "sha256": "12e09302f4e0a55393e791236e02aeef6ebf05804a32a9df0bb0f57b21d4e97e",
-  "paragens": 1869,
-  "viagens": 489,
+  "bytes": 367415,
+  "sha256": "47e066df78cee7ab7842fa1885f23a4fedb77b162a047159673759fc0dbc49bb",
+  "paragens": 2417,
+  "viagens": 841,
   "viagens_por_fonte": {
-   "cira-aveiro": 489
+   "cira-aveiro": 841
   },
   "fontes": [
    {
@@ -171,11 +171,11 @@
    41.52,
    -7.73
   ],
-  "de": 20261227,
-  "ate": 20270123,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 731112,
-  "sha256": "2dea5600ad7b7921ce742ace148224aaf7d58068ee823a7ec4c8883c96494ba7",
+  "bytes": 738619,
+  "sha256": "d9b44a996370a6eb0e2f5eb65daa1d8ecb841af64a6409ffb4e1451dfd723eda",
   "paragens": 6472,
   "viagens": 1848,
   "viagens_por_fonte": {
@@ -201,7 +201,7 @@
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
   "bytes": 72218,
-  "sha256": "35c6a9a5ea680a3addaf9333eaa96a665e46db4efcc341655ed80b8d35e57987",
+  "sha256": "fa5ed1f497aa275a129328dd0fa51fe28530ca9fde862d2c969ad6c7de143b97",
   "paragens": 633,
   "viagens": 415,
   "viagens_por_fonte": {
@@ -223,11 +223,11 @@
    40.02,
    -7.82
   ],
-  "de": 20261227,
-  "ate": 20270123,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 520094,
-  "sha256": "0fbb97612c298c130cd84dd03d02c7492627e752b76a8c82c34158ef31f8dc98",
+  "bytes": 524624,
+  "sha256": "06123d2450851e28e376e21a8fa9b37ff7de5d490a7b2e76e4ccea162f1f1598",
   "paragens": 4966,
   "viagens": 1080,
   "viagens_por_fonte": {
@@ -249,11 +249,11 @@
    41.98,
    -6.21
   ],
-  "de": 20261227,
-  "ate": 20270122,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 229865,
-  "sha256": "12788bae5955eb6046975fac6efb568cf6602238a57b974a226388863c35be53",
+  "bytes": 231699,
+  "sha256": "b0b7ee175eaa6219245a6a6fcffcf28685905853bb8b36a637a6091aafa0a5d7",
   "paragens": 663,
   "viagens": 442,
   "viagens_por_fonte": {
@@ -275,11 +275,11 @@
    33.1,
    -16.29
   ],
-  "de": 20261227,
-  "ate": 20270123,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 1331853,
-  "sha256": "81243d01d1a44016815bbb1ee24f7ed57c6e8d2d027b6f61541c31ef46c93b01",
+  "bytes": 1378030,
+  "sha256": "069367bef0f917bdb7d5c66e49ba6f69ef6692c6cd5293b491267ec3122bd1b0",
   "paragens": 5560,
   "viagens": 11507,
   "viagens_por_fonte": {
