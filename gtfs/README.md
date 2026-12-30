@@ -75,6 +75,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | Seia — VAIeVEM (2 circuitos urbanos CSR/CS; recolha pessoal de imagens oficiais, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/seia-vaievem/seia-vaievem.zip | 30 dez 2026 – 31 dez 2027* |
 | TUMG — Marinha Grande (linhas 1–16/5-6, 7-8, 14V, 14N, 16N, N; recolha pessoal dos PDFs oficiais, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/tumg/tumg.zip | 30 dez 2026 – 31 dez 2027* (14V/N/14N/16N só Verão 2027, janela assumida 29 jun–31 ago) |
 | Pinhel — «Siga o Falcão» (5 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal do PDF oficial; paragens a pedido e circuito do comboio fora; sem licença aberta) | https://bquelhas.github.io/brutemaps-data/gtfs/pinhel-siga-o-falcao/pinhel-siga-o-falcao.zip | 30 dez 2026 – 31 dez 2027* |
+| Trancoso — «Trancoso-SIM» (7 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal do PDF oficial 2026; paragens a pedido e circuito de Vila Franca das Naves fora; sem licença aberta) | https://bquelhas.github.io/brutemaps-data/gtfs/trancoso-sim/trancoso-sim.zip | 30 dez 2026 – 31 dez 2027* |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
 
@@ -262,7 +263,7 @@ acrescenta shapes OSRM às viagens sem `shape_id`; a **CP** está em `gtfs/cp/`.
 - **Trevo — Évora:** recolha pessoal e não oficial da API JSON pública do site `trevo.com.pt` (Ubirider), 13 circuitos urbanos, 300 paragens, 358 viagens, 96 shapes; 0 erros MobilityData. Licença aberta não encontrada; confirmar autorização antes de redistribuir oficialmente.
 - **TAA, AVEROMAR e TRIMBAL/ABA (Alentejo):** recolha pessoal e não oficial das APIs públicas dos sites (Opt.MoveMe3) — 46/58/52 linhas, 547/681/567 paragens, 338/597/492 viagens; 0 erros MobilityData; sem shapes e com calendário escolar aproximado em alguns casos. Licença aberta não declarada; confirmar autorização antes de redistribuir oficialmente.
 - **TPAC — Transportes do Alentejo Central (TAC, 30 dez 2026):** recolha pessoal e não oficial do front-end público Opt.MoveMe3 em <https://tpac.pt/> (providers `TAC`; API `provider/lines/TAC`): **55 rotas, 478 viagens, 669 paragens, 8 389 `stop_times`, 25 serviços**; janela 29 dez 2026 – 31 dez 2027; MobilityData 9.0.1 (`-c PT`) **0 erros** (avisos de `shapes.txt` em falta, 145+67 `fast_travel`, 55 mixed case; 3 horas não monótonas limitadas). Licença aberta não declarada; scripts e detalhes em `gtfs/tpac/README.md`. Inclui as linhas urbanas A/B/C de Vendas Novas (sobrepõe-se parcialmente a `vendas-novas-mais-perto`).
-- **Flexíveis/a pedido (CIMAC TPF-AC, CIMLT USO, CIMAA TAAPedido, CIMBAL LINIS, CIMBB MOBBI, Fundão Mobiflex.BSE, Trancoso-SIM, Pinhel Siga o Falcão, Guarda flexível, CIM VDL IR e VIR, 30 dez 2026):** sem GTFS/GTFS-Flex público nos portais/NAP (241 registos)/MDB (8 206 linhas)/Transitous; camada informativa com contactos, condições de reserva, tarifas e fontes em `gtfs/transporte-flexivel/README.md` (e nos READMEs da Beira Baixa/Beira Interior). **Excepção:** os 5 circuitos **regulares** de Pinhel («Siga o Falcão») foram convertidos em feed pessoal não oficial `gtfs/pinhel-siga-o-falcao/` (10 viagens, 62 paragens, 0 erros MobilityData; paragens a pedido e circuito do comboio fora). O Trancoso-SIM tem PDF 2026 com horários regulares + paragens a pedido (próximo candidato, não convertido).
+- **Flexíveis/a pedido (CIMAC TPF-AC, CIMLT USO, CIMAA TAAPedido, CIMBAL LINIS, CIMBB MOBBI, Fundão Mobiflex.BSE, Trancoso-SIM, Pinhel Siga o Falcão, Guarda flexível, CIM VDL IR e VIR, 30 dez 2026):** sem GTFS/GTFS-Flex público nos portais/NAP (241 registos)/MDB (8 206 linhas)/Transitous; camada informativa com contactos, condições de reserva, tarifas e fontes em `gtfs/transporte-flexivel/README.md` (e nos READMEs da Beira Baixa/Beira Interior). **Excepção:** os circuitos **regulares** de Pinhel («Siga o Falcão», 5 rotas/10 viagens/62 paragens) e de Trancoso-SIM (7 circuitos/14 viagens/80 paragens) foram convertidos em feeds pessoais não oficiais `gtfs/pinhel-siga-o-falcao/` e `gtfs/trancoso-sim/` (0 erros MobilityData; paragens a pedido e circuitos inteiramente a pedido fora, documentados nos READMEs).
 - **Açores — Terceira, Faial, Pico, Graciosa, Flores e Santa Maria:** recolha pessoal e não oficial: Terceira/Faial por API oficial (MobAzores/Farias, Ubirider BFF; 21/9 linhas, 850/312 paragens, 585/68 viagens, shapes); Pico/Graciosa/Flores/Santa Maria por PDFs/imagens oficiais (OCR e verificação; 2/2/5/6 linhas; horas intermédias interpoladas em Graciosa/Santa Maria; shapes em falta); 0 erros MobilityData em todos. Licença aberta não declarada.
 - **São Jorge — Rumo à Natureza (30 dez 2026):** recolha pessoal e não oficial das 5 imagens de horários em `rumoanatureza.pt/carreiras-2` (Carreira Norte, Rosais, Sul, Sábado Sul e Sábado Norte; imagens de abr/2025, verificadas a 30 dez 2026): **5 rotas, 14 viagens, 23 paragens, 130 stop_times**, `Atlantic/Azores`; 0 erros MobilityData 9.0.1 (único aviso: `shapes.txt` em falta). Horas transcritas sem interpolação; coordenadas aproximadas por localidade (Nominatim/OSM) — `Rosais (Ponta)` e `Ribeira de Vimes (Serra)` aproximadas; a `ATLANTICOLINE` (Julho–Agosto de 2025) é sazonal/expirada e ficou fora. Calendários segunda–sexta e sábado; feriados não modelados. Licença aberta não declarada; scripts/validação em `gtfs/sao-jorge/`.
 - **Covilhã Mobilidade (Covilhã urbano, 30 dez 2026):** recolha pessoal e não oficial da API pública do portal/aplicação (`cov.elevensystems.pt/api`, Eleven Systems) + 16 PDFs oficiais arquivados; **16 rotas, 556 viagens (variantes de semana), 338 paragens, 20 466 stop_times, 148 shapes**; `Europe/Lisbon`; MobilityData 9.0.1: **0 erros** (avisos de nomes em maiúsculas, `shapes`/paragens fora de ordem em 3, contactos e coluna extra em `attributions.txt`). Horários E/FE/A e variantes Mon–Wed/Thu–Fri (Mercado Municipal só 5ª/6ª) inferidos da API e confirmados com os PDFs; `21A` forçada a escolar; calendário escolar 2027 aproximado; uma hora não monótona oficial limitada. Sem licença aberta declarada; scripts/raw/validação em `gtfs/covilha-mobilidade/`.
@@ -355,11 +356,26 @@ acrescenta shapes OSRM às viagens sem `shape_id`; a **CP** está em `gtfs/cp/`.
   Paragens «A PEDIDO» e circuito Pinhel–Vila Franca das Naves/Comboio ficaram fora e
   estão listados no README; coordenadas aproximadas por localidade (Moinhos de Aveia e
   Abadia sem OSM/Nominatim); sem licença aberta declarada; `gtfs/pinhel-siga-o-falcao/`.
+- **Trancoso — «Trancoso-SIM» (30 dez 2026):** recolha pessoal e não oficial do PDF
+  oficial «Horários Trancoso-SIM 2026» (15 páginas digitalizadas, SHA-256
+  `9b61c445…337a973`; transcrição visual página a página, OCR só como apoio):
+  **7 circuitos regulares (Sebadelhe 2.ª, Guilheiro e Aldeia Nova 3.ª, Póvoa do
+  Concelho 4.ª, Ribeira do Freixo 5.ª, Vilares 6.ª e A do Cavalo «Mercado em Trancoso»
+  6.ª), 14 viagens, 80 paragens, 295 `stop_times`**, 14 shapes OSRM aproximados
+  (5 443 pontos, 0 fallbacks); 0 erros MobilityData 9.0.1 (`-c PT`; avisos
+  `fast_travel_between_consecutive_stops` 1 — A dos Ferreiros/Cótimos ambos 12:48 no
+  PDF, sem minuto inventado — e `trip_coverage_not_active_for_next7_days` 1; info
+  `big_gap_in_service` 1 e `trip_headsign_matches_intermediate_stop` 6). Paragens
+  «(a pedido)» (Montes, Benvende na volta, Barrocal, Dominga Chã, Vale Mouro,
+  Falachos, São Martinho, Avelal, Freixial) e o circuito inteiramente a pedido
+  Vila Franca das Naves–Trancoso ficaram fora e estão listados no README; várias
+  coordenadas urbanas/rurais aproximadas; sem licença aberta declarada;
+  `gtfs/trancoso-sim/`.
 - **Urbanos/flexíveis da Beira Interior sem feed (30 dez 2026):** Fundão (só Mobiflex.BSE
-  a pedido), Trancoso-SIM (PDF 2026 com horários regulares + paragens a pedido — próximo
-  candidato, não convertido) e restantes concelhos sem rede urbana própria identificada
-  estão documentados com fontes, contactos e rascunho de pedido em
-  `gtfs/beira-interior-urbanos/README.md`.
+  a pedido) e restantes concelhos sem rede urbana própria identificada estão
+  documentados com fontes, contactos e rascunho de pedido em
+  `gtfs/beira-interior-urbanos/README.md`. O Trancoso-SIM regular foi convertido em
+  `gtfs/trancoso-sim/`; o serviço a pedido e o pedido de GTFS-Flex continuam documentados.
 - **SMAT Portalegre:** recolha pessoal e não oficial dos PDFs atuais (OCR/transcrição verificada), 10 linhas, 43 paragens, 92 viagens; 0 erros MobilityData.
 - **Rodoviária do Alentejo:** 3 linhas atuais extraídas de PDFs (8902 Évora–Setúbal, 8205 Arraiolos–Évora, 8975 Cabrela–Vendas Novas), 0 erros; linhas antigas e complexas pendentes.
 - **Oeste/Tejo — Rápidas:** feed parcial com RDO Rápida Verde/Azul/Rosa + RodoLezíria Laranja/Vermelha (5 linhas, 220 viagens); 0 erros. Substituído pelas redes completas abaixo.

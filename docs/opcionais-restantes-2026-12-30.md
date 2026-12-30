@@ -151,15 +151,16 @@ verificados.
 | **CIMBAL — LINIS** | Só reserva (300 079 000; +351 284 310 160 opção 1; `autoridade.transportes@cimbal.org.pt`). Site tem páginas próprias do flexível (horários, circuitos municipais/intermunicipais/inter-regionais, Hospital de Beja, documentos, tarifas, FAQ) e PDFs (`cms.cimbal.pt/.../Abrigos-linis/circuito-*.pdf`, `Condicoes_transp_flexivel.pdf`), mas só HTML/PDF, sem GTFS/JSON. A rede regular do Baixo Alentejo está em `gtfs/trimbal-aba/`. |
 | **CIMBB — MOBBI** | Só reserva (800 502 502; `flexivel.cimbeirabaixa.pt`); eixos Idanha-a-Nova–Castelo Branco, Proença-a-Nova–Vila Velha de Ródão e Penamacor; folhetos `eixo-penamacor.pdf`, `folheto-idn.pdf`, `folheto-pnv.pdf`. Sem GTFS/GTFS-Flex. |
 | **Fundão — Mobiflex.BSE** | Só reserva (800 222 800 até 15:00 do dia útil anterior); 2 circuitos piloto (Vale d'Urso, segundas/quartas; Quintas da Torre, terças/quintas), sem horários fixos por paragem. Sem GTFS/GTFS-Flex. |
-| **Trancoso — Trancoso-SIM** | **Fonte nova:** página municipal passou a ligar o PDF **«Horários Trancoso-SIM 2026»** (`https://www.cm-trancoso.pt/wp-content/uploads/2026/06/horarios-transp-Trancoso-Sim-2026.pdf`, 15 páginas em imagem, SHA-256 `9b61c445…337a973`), substituindo o de 2023-2024. Tem **horários regulares por circuito/dia** (7 circuitos: Sebadelhe 2ª, Guilheiro 3ª, Aldeia Nova 3ª, Póvoa do Concelho 4ª, Ribeira do Freixo 5ª, Vilares 6ª, Vale do Cavalo 6ª «Mercado em Trancoso»), com paragens regulares e algumas «(a pedido)» (Barrocal, Montes, Benvende, Dominga Chã, Vale Mouro, Avelal, São Martinho, Falachos). A página diz que o agendamento só se aplica aos percursos a pedido. **Não convertido nesta passagem** (scan de 15 páginas, mistura regular/a pedido; precisa de transcrição/revisão manual) — próximo candidato a feed pessoal. Contactos: 271 829 120 (CM), 271 813 259 (Central de Camionagem), Transdev Interior 232 319 100, `geral@cm-trancoso.pt`; 271 812 189 é fax. |
+| **Trancoso — Trancoso-SIM** | **Fonte nova:** página municipal passou a ligar o PDF **«Horários Trancoso-SIM 2026»** (`https://www.cm-trancoso.pt/wp-content/uploads/2026/06/horarios-transp-Trancoso-Sim-2026.pdf`, 15 páginas em imagem, SHA-256 `9b61c445…337a973`), substituindo o de 2023-2024. Tem **horários regulares por circuito/dia** (7 circuitos: Sebadelhe 2ª, Guilheiro 3ª, Aldeia Nova 3ª, Póvoa do Concelho 4ª, Ribeira do Freixo 5ª, Vilares 6ª, Vale do Cavalo 6ª «Mercado em Trancoso»), com paragens regulares e algumas «(a pedido)» (Barrocal, Montes, Benvende, Dominga Chã, Vale Mouro, Avelal, São Martinho, Falachos). A página diz que o agendamento só se aplica aos percursos a pedido. **Convertido (30/12/2026):** feed pessoal não oficial em `gtfs/trancoso-sim/` — 7 rotas, 14 viagens, 80 paragens, 295 `stop_times`, 14 shapes OSRM aproximados, MobilityData 9.0.1 (`-c PT`) 0 erros; paragens «(a pedido)» e circuito Vila Franca das Naves ↔ Trancoso fora (listados no README). Contactos: 271 829 120 (CM), 271 813 259 (Central de Camionagem), Transdev Interior 232 319 100, `geral@cm-trancoso.pt`; 271 812 189 é fax. |
 | **Pinhel — Siga o Falcão** | **Feed pessoal publicado:** `gtfs/pinhel-siga-o-falcao/`. 5 circuitos **regulares** de 2.ª a 6.ª feira do PDF oficial de 2019 (ainda ligado na página em 30/12/2026; 0,50 €/viagem): 5 rotas, 10 viagens, 62 paragens, 134 `stop_times`, 10 shapes OSRM aproximados, MobilityData 9.0.1 (`-c PT`) **0 erros** (avisos `stops_too_close` 25 + 2 info). As paragens «A PEDIDO» (Cidadelhe, Quinta Nova, João Durão, Espedrada, Argomil, Carvalhal de Gouveias, Arco, Roque, Vendada, Freixinho, Granja, Salgueiral) e o circuito Pinhel–Vila Franca das Naves/Comboio ficaram fora. Contactos actualizados: reservas **271 410 115 / 914 844 112**, geral 271 410 000, `cm-pinhel@cm-pinhel.pt`. PDF de 2019: confirmar actualidade; sem licença aberta declarada. |
 | **Guarda — flexível** | Só reserva; `/Documentos` do portal municipal tem os PDFs «Transporte Publico Flexivel — Circuito …» (Aldeia do Bispo, Aldeia Viçosa, Amoreiras, Avelãs da Ribeira, Castanheira, Codeceiro, Vila Fernando; data 15/10/2025), fora do feed urbano `guarda-stug`. Sem GTFS/GTFS-Flex. |
 | **CIM VDL — IR/VIR** | Só reserva (800 10 20 30, até 12:00 do dia útil anterior; site + `/regulamento/` acessíveis, Regulamento n.º 889/2025); sem GTFS/GTFS-Flex. |
 
 **Resumo:** entre os serviços pedidos, só **Pinhel (5 circuitos regulares)** e
 **Trancoso-SIM (PDF 2026 com horários regulares + paragens a pedido)** têm
-horários regulares verificáveis; Pinhel foi convertido e validado, Trancoso
-fica documentado como próximo candidato. Os restantes são só reserva/a pedido.
+horários regulares verificáveis; ambos foram convertidos e validados
+(`gtfs/pinhel-siga-o-falcao/` e `gtfs/trancoso-sim/`), ficando fora as paragens
+e circuitos a pedido. Os restantes são só reserva/a pedido.
 A camada informativa `gtfs/transporte-flexivel/README.md` (e os READMEs da
 Beira Baixa/Beira Interior) foi actualizada com fontes/contactos.
 
@@ -174,9 +175,9 @@ Beira Baixa/Beira Interior) foi actualizada com fontes/contactos.
 - `gtfs/transporte-flexivel/README.md` — reverificação final 30/12/2026,
   contactos/fontes actualizados (CIMAC, CIMLT/Alpiarça, CIMAA, CIMBAL, CIMBB,
   Trancoso 2026, Pinhel/914 844 112, Guarda, CIM VDL), resultados NAP/MDB/
-  Transitous e feed Pinhel.
-- `gtfs/beira-interior-urbanos/README.md` — Pinhel publicado; Trancoso com PDF
-  2026 e pedido actualizado.
+  Transitous e feeds Pinhel e Trancoso-SIM.
+- `gtfs/beira-interior-urbanos/README.md` — Pinhel e Trancoso-SIM publicados;
+  paragens/circuito a pedido e pedido actualizado.
 - `docs/opcionais-restantes-2026-12-30.md` — este documento.
 
 Não foram alterados a app, os packs, `gtfs-pt.json`, nem foram commitados
@@ -192,9 +193,8 @@ Não foram alterados a app, os packs, `gtfs-pt.json`, nem foram commitados
 2. **BlaBlaCar Bus:** não derivar geometria por OSRM; opcionalmente pedir
    `shapes.txt` à BlaBlaCar. O fallback rodoviário da app chega para já.
 3. **GTFS-Flex:** manter a camada informativa; pedir GTFS-Flex/GTFS aberto às
-   CIMs/municípios com licença aberta. Próximo candidato a conversão: PDF 2026
-   do Trancoso-SIM (7 circuitos; separar paragens regulares das «a pedido»),
-   com geocodificação aproximada e aviso de scan.
+   CIMs/municípios com licença aberta (incluindo as paragens/circuito a pedido
+   do Trancoso-SIM e de Pinhel, já com os circuitos regulares em feeds pessoais).
 4. **Pinhel:** feed pronto a usar; se for para o catálogo/boards da app, o
    Claude pode adicionar a entrada em `gtfs-pt.json`/boards quando não houver
    conflito com a publicação Carris (não foi tocado aqui de propósito).

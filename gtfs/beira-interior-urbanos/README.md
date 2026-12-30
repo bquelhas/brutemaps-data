@@ -6,9 +6,10 @@ Ver também a camada informativa central de transporte flexível em
 Estado verificado a **30/12/2026**. Esta pasta **não tem zip nem feed**: documenta as
 redes urbanas/flexíveis da região que **não** têm horários regulares públicos
 suficientes para um GTFS estático, e prepara os pedidos a fazer. (O Pinhel
-«Siga o Falcão» — 5 circuitos regulares — foi agora publicado em separado em
-`gtfs/pinhel-siga-o-falcao/`; o Trancoso-SIM 2026 tem PDF com horários
-regulares + paragens a pedido e fica como próximo candidato.)
+«Siga o Falcão» — 5 circuitos regulares — e os 7 circuitos regulares do
+Trancoso-SIM 2026 foram publicados em separado em `gtfs/pinhel-siga-o-falcao/`
+e `gtfs/trancoso-sim/`; as paragens/circuitos a pedido continuam aqui
+documentados.)
 
 ## Redes urbanas publicadas (pastas próprias)
 
@@ -20,6 +21,7 @@ regulares + paragens a pedido e fica como próximo candidato.)
 | Peso da Régua (TUPR, Linha Verde/Vermelha) | `gtfs/regua-tupr/` | publicado (pessoal, não oficial, 0 erros) |
 | Covilhã (Covilhã Mobilidade) | `gtfs/covilha-mobilidade/` | já publicado anteriormente |
 | Pinhel (Siga o Falcão — 5 circuitos regulares de 2.ª a 6.ª) | `gtfs/pinhel-siga-o-falcao/` | publicado (pessoal, não oficial, 0 erros; paragens a pedido e comboio fora) |
+| Trancoso (Trancoso-SIM — 7 circuitos regulares de 2.ª a 6.ª) | `gtfs/trancoso-sim/` | publicado (pessoal, não oficial, 0 erros; paragens a pedido e circuito Vila Franca das Naves fora) |
 
 Cobertura regional associada já existente: `transdev-bse` (50 carreiras regionais
 das Beiras e Serra da Estrela), `transdev-beira-baixa` (19 linhas CIM Beira Baixa),
@@ -53,30 +55,29 @@ das Beiras e Serra da Estrela), `transdev-beira-baixa` (19 linhas CIM Beira Baix
 - **Contactos:** Município do Fundão — `geral@cm-fundao.pt`, tel. 275 779 060
   (geral) / 275 779 079; página de contacto em <https://www.cm-fundao.pt/>.
 
-### Trancoso — «Trancoso-SIM» (transporte público flexível / a pedido)
+### Trancoso — «Trancoso-SIM» (7 circuitos regulares + paragens/circuito a pedido)
 
 - **Fontes (reverificado 30/12/2026):** <https://www.cm-trancoso.pt/municipio/transportes-trancoso-sim>;
-  **PDF novo «Horários Trancoso-SIM 2026»**
+  **PDF «Horários Trancoso-SIM 2026»**
   <https://www.cm-trancoso.pt/wp-content/uploads/2026/06/horarios-transp-Trancoso-Sim-2026.pdf>
   (15 páginas em imagem; SHA-256 `9b61c4455a62f5ca41c37ef38b8369c93b6569dd7aa11ea03cb5bd49b337a973`;
-  substitui o PDF 2023-2024 referido antes); Diagnóstico Social de Trancoso 2024
-  (classifica-o como transporte público flexível, com percurso específico por
-  dia da semana).
-- **O que existe:** serviço municipal com tarifa 0,50 € (centro urbano) /
-  1 € (restantes percursos). O PDF de 2026 tem **horários regulares por
-  circuito/dia** (ANEXO III Sebadelhe–Trancoso, Segundas; Guilheiro–Trancoso,
-  Terças; Aldeia Nova–Trancoso, Terças; Póvoa do Concelho–Trancoso, Quartas;
-  Ribeira do Freixo–Trancoso, Quintas; Vilares–Trancoso, Sextas; Vale do
-  Cavalo–Trancoso, Sextas «Mercado em Trancoso»), com paragens regulares e
-  algumas assinaladas **«(a pedido)»**. A página esclarece que «o modo de
-  agendamento apenas está disponível para os percursos a pedido», através dos
+  substitui o PDF 2023-2024); Diagnóstico Social de Trancoso 2024.
+- **Feed pessoal publicado:** **`gtfs/trancoso-sim/`** (recolha pessoal não
+  oficial, 0 erros MobilityData 9.0.1): **7 circuitos regulares** (Sebadelhe 2.ª;
+  Guilheiro e Aldeia Nova 3.ª; Póvoa do Concelho / Vila Franca das Naves 4.ª;
+  Ribeira do Freixo 5.ª; Vilares 6.ª; A do Cavalo «Mercado em Trancoso» 6.ª),
+  14 viagens, 80 paragens, 295 `stop_times` e 14 shapes OSRM aproximados.
+  As paragens assinaladas **«(a pedido)»** (Montes, Benvende na volta, Barrocal,
+  Dominga Chã, Vale Mouro, Falachos, São Martinho, Avelal, Freixial) e o circuito
+  inteiramente a pedido **Vila Franca das Naves ↔ Trancoso** ficaram fora do feed
+  e estão documentados no README de `gtfs/trancoso-sim/`.
+- **Tarifas/agendamento:** tarifa 0,50 € (centro urbano) / 1 € (restantes
+  percursos); o agendamento só se aplica aos percursos a pedido, através dos
   telefones **271 829 120** (Câmara Municipal) e **271 813 259** (Central de
   Camionagem). As carreiras regionais de Trancoso (4008, 4015–4019, 4021, 4032,
   4051, 4055, 4103; várias Trancoso-SIM) estão na Transdev / `transdev-bse`.
-- **Não convertido nesta passagem:** o PDF é um scan de 15 páginas e mistura
-  paragens regulares com paragens «a pedido»; precisa de transcrição/revisão
-  manual antes de publicar como feed pessoal (próximo candidato). Não há GTFS
-  nem GTFS-Flex oficial.
+- **Em falta:** representação GTFS-Flex/booking rules das paragens e circuito a
+  pedido; confirmação oficial/licença aberta do município para o feed regular.
 - **Contactos:** `geral@cm-trancoso.pt`, tel. 271 829 120; Trancoso, Praça do
   Município, 6420-107 Trancoso; Transdev Interior 232 319 100 (271 812 189 é
   fax).
@@ -140,11 +141,9 @@ Douro** (<https://www.cimdouro.pt/>), **Município do Fundão**
 >    (circuitos Vale d'Urso e Quintas da Torre), zonas, paragens e calendário, e
 >    confirmação de que não existe rede urbana regular própria; indicação dos
 >    operadores/linhas urbanas se existirem.
-> 2. **Trancoso-SIM:** GTFS-Flex (ou GTFS estático dos percursos regulares, se os
->    houver) com paragens, horários e calendário do serviço a pedido e regras de
->    reserva; confirmação dos circuitos semanais regulares vs. a pedido (o PDF
->    2026 está publicado, mas é scan e falta confirmar vias/datas e paragens a
->    pedido).
+> 2. **Trancoso-SIM:** confirmação oficial dos 7 circuitos regulares do PDF
+>    2026 e licença aberta (ou GTFS oficial); GTFS-Flex/regras de reserva para
+>    as paragens «(a pedido)» e para o circuito Vila Franca das Naves ↔ Trancoso.
 > 3. **Siga o Falcão (Pinhel):** GTFS-Flex oficial das paragens a pedido e do
 >    circuito Vila Franca das Naves/Comboio (os 5 circuitos regulares já estão
 >    no feed pessoal `gtfs/pinhel-siga-o-falcao/`); confirmação da actualidade do

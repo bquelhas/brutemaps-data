@@ -981,6 +981,30 @@
     39.879774,
     -8.88767
    ]
+  },
+  {
+   "id": "pinhel-siga-o-falcao",
+   "nome": "Pinhel — «Siga o Falcão» (5 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal não oficial do PDF oficial; paragens a pedido e circuito do comboio fora; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/pinhel-siga-o-falcao/pinhel-siga-o-falcao.zip",
+   "caixa": [
+    40.602522,
+    -7.241513,
+    40.870002,
+    -6.992777
+   ]
+  },
+  {
+   "id": "trancoso-sim",
+   "nome": "Trancoso — «Trancoso-SIM» (7 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal não oficial do PDF oficial 2026; paragens a pedido e circuito de Vila Franca das Naves fora; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/trancoso-sim/trancoso-sim.zip",
+   "caixa": [
+    40.709151,
+    -7.442661,
+    40.898686,
+    -7.205367
+   ]
   }
  ]
 }
