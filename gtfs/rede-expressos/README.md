@@ -1,42 +1,47 @@
-# Rede Expressos — GTFS pessoal (25 ligações entre 19 cidades)
+# Rede Expressos — GTFS pessoal (30 ligações entre 21 cidades)
 
 Recolha pessoal do site `rede-expressos.pt` (API interna `one-way-for-selected-date` e
 `one-way-itinerary`). Não é oficial e não deve ser publicado como se fosse.
 
 ## Conteúdo do zip
 
-`rede-expressos.zip` — 1381 viagens, 80 rotas, 100 paragens, 4959 stop_times, 50 shapes, 29 dez 2026 – 31 mar 2027 (o site não dá viagens a 31 mar; algumas direções também não têm a 30 mar; as 5 ligações novas começam a 30 dez):
+`rede-expressos.zip` — 1515 viagens, 90 rotas, 108 paragens, 5530 stop_times, 60 shapes, 29 dez 2026 – 31 mar 2027 (o site não dá viagens a 31 mar; algumas direções também não têm a 30 mar; os 10 pares novos dos últimos lotes começam a 30 dez):
 
-- **25 pares de cidades, nos dois sentidos:** Lisboa (Sete Rios) ↔ Porto (Campanhã),
+- **30 pares de cidades, nos dois sentidos:** Lisboa (Sete Rios) ↔ Porto (Campanhã),
   Lisboa ↔ Coimbra, Porto ↔ Coimbra, Lisboa ↔ Faro, Porto ↔ Faro, Lisboa ↔ Braga,
   Porto ↔ Braga, Lisboa ↔ Évora, Lisboa ↔ Viseu, Porto ↔ Vila Real, Lisboa ↔ Albufeira,
   Lisboa ↔ Portimão, Lisboa ↔ Lagos, Lisboa ↔ Setúbal, Lisboa ↔ Leiria, Lisboa ↔ Aveiro,
   Lisboa ↔ Fátima, Lisboa ↔ Viana do Castelo, Porto ↔ Chaves, Porto ↔ Bragança,
-  Lisboa ↔ Guimarães, Porto ↔ Portimão, Porto ↔ Lagos, Lisboa ↔ Bragança e Lisboa ↔ Vila Real
+  Lisboa ↔ Guimarães, Porto ↔ Portimão, Porto ↔ Lagos, Lisboa ↔ Bragança, Lisboa ↔ Vila Real,
+  Lisboa ↔ Guarda, Lisboa ↔ Beja, Porto ↔ Viseu, Lisboa ↔ Chaves e Coimbra ↔ Faro
   (Porto ↔ Portimão e Porto ↔ Lagos só com o serviço directo RENEX, 1 viagem diária por
-  sentido; as ligações com transbordo são excluídas);
+  sentido; Lisboa ↔ Chaves e Coimbra ↔ Faro só com os horários directos, cerca de 2 por dia
+  por sentido; as ligações com transbordo são excluídas);
 - agências separadas: Rede Expressos, RENEX e Mundial Turismo (uma viagem pode mudar de
   agência entre dias, ex. RENEX → Rede Expressos; o serviço é dividido por transportadora);
-- paragens intermédias e horários por troço (`rede_itineraries.json`): **922 padrões directos
-  com `stopsCount>0` têm todos itinerário** (925/1381 viagens com paragens intermédias; as
-  restantes 456 viagens são directas, `stopsCount=0`). Inclui, por exemplo, Lisboa–Porto (Lisboa
+- paragens intermédias e horários por troço (`rede_itineraries.json`): **1046 padrões directos
+  com `stopsCount>0` têm todos itinerário** (1049/1515 viagens com paragens intermédias; as
+  restantes 466 viagens são directas, `stopsCount=0`). Inclui, por exemplo, Lisboa–Porto (Lisboa
   Oriente, Lisboa Aeroporto, Fátima, Santa Maria da Feira), Lisboa–Albufeira/Portimão/Lagos via
   Almada/Algarve, Lisboa–Leiria–Aveiro–Fátima, Lisboa–Viana do Castelo via Porto, Porto–Chaves
   via Guimarães/Vila Pouca de Aguiar, Porto–Bragança via Vila Real/Mirandela, Lisboa–Coimbra,
-  Porto–Coimbra, Lisboa–Faro/Braga/Évora/Viseu e Porto–Braga/Faro; os itinerários são pedidos
+  Porto–Coimbra, Lisboa–Faro/Braga/Évora/Viseu, Porto–Braga/Faro, Lisboa–Chaves via
+  Coimbra/Viseu, Coimbra–Faro via Lisboa/Algarve, Porto–Viseu via Aveiro/Albergaria-a-Velha,
+  Lisboa–Guarda via Castelo Branco/Covilhã e Lisboa–Beja via Évora; os itinerários são pedidos
   por `scheduleId` numa data em que o horário ainda está à venda (a API responde 500 a datas
   passadas ou horários esgotados) e reaproveitados para o mesmo padrão noutros dias;
-- `shapes.txt` via OSRM para os 50 sentidos;
+- `shapes.txt` via OSRM para os 60 sentidos;
 - `calendar.txt` regular + `calendar_dates.txt` com as excepções dos dias em que o serviço não existe.
 
 Validação MobilityData 9.0.1: **0 erros**; avisos esperados:
-`route_short_name_too_long` (40) e `stop_too_far_from_shape` (443, shape OSRM directo não
+`route_short_name_too_long` (44) e `stop_too_far_from_shape` (522, shape OSRM directo não
 passa nas paragens/terminais/intermédias).
 
 ## Ficheiros
 
 - `routes.json` — a fonte das rotas: par de paragens, IDs do site (`Rel3`…), nomes, raw e shape;
-- `raw_<direção>.json` — respostas da pesquisa por dia (93 dias: 29 dez 2026 a 31 mar 2027);
+- `raw_<direção>.json` — respostas da pesquisa por dia (93 dias: 29 dez 2026 a 31 mar 2027;
+  92 dias nos 10 pares novos, que começam a 30 dez);
 - `rede_itineraries.json` — `one-way-itinerary` (paragens/horas por troço; só a janela actual
   29 dez 2026–31 mar 2027);
 - `osrm_<direção>.json` — geometria OSRM para `shapes.txt`;
