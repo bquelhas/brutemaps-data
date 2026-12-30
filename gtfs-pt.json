@@ -812,6 +812,18 @@
     39.1716,
     -7.1607
    ]
+  },
+  {
+   "id": "braganca-rural",
+   "nome": "STUB — Bragança (rural e industrial)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/braganca-rural/braganca-rural.zip",
+   "caixa": [
+    41.5654,
+    -6.9037,
+    41.9393,
+    -6.6168
+   ]
   }
  ]
 }

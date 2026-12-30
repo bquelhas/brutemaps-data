@@ -7,8 +7,9 @@ oficial nem tem endosso da Câmara Municipal de Bragança / STUB.
 
 O feed oficial da **CIM Terras de Trás-os-Montes** (`cim-terras-tras-os-montes`) cobre a
 rede interurbana/regional e exclui a rede urbana de Bragança; este feed acrescenta as
-**3 linhas urbanas circulares** (U1, U2 e U3). As linhas rurais do STUB (R1–R14), a
-linha LI e a restante rede da CIM TTM **não** estão aqui.
+**3 linhas urbanas circulares** (U1, U2 e U3). As linhas rurais do STUB (R1–R7, R9–R14) e a linha LI foram
+convertidas no feed irmão `gtfs/braganca-rural`; R8 não existe na plataforma e a
+restante rede interurbana da CIM TTM está no feed oficial `cim-terras-tras-os-montes`.
 
 ## Fontes
 

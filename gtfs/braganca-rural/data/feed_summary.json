@@ -1,0 +1,33 @@
+{
+  "routes": 14,
+  "stops": 321,
+  "trips": 217,
+  "stop_times": 6842,
+  "shape_points": 18680,
+  "start_date": "20270104",
+  "end_date": "20270831",
+  "services": [
+    "WD_MONDAY",
+    "WD_TUESDAY",
+    "WD_WEDNESDAY",
+    "WD_THURSDAY",
+    "WD_FRIDAY"
+  ],
+  "trips_by_route": {
+    "LI": 29,
+    "R1": 30,
+    "R10": 4,
+    "R11": 4,
+    "R12": 2,
+    "R13": 2,
+    "R14": 2,
+    "R2": 15,
+    "R3": 40,
+    "R4": 20,
+    "R5": 25,
+    "R6": 20,
+    "R7": 20,
+    "R9": 4
+  },
+  "warnings": []
+}
