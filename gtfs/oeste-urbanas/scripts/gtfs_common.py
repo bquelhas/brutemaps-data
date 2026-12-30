@@ -103,11 +103,12 @@ class Feed:
         self.stop_order.append(sid)
         return sid
 
-    def route(self, rid, short, long_name, rtype=3):
+    def route(self, rid, short, long_name, rtype=3, agency_id=None):
         if rid in self.route_ids:
             return rid
         self.route_ids.add(rid)
-        self.routes.append({"route_id": rid, "agency_id": self.agencies[0]["agency_id"],
+        self.routes.append({"route_id": rid,
+                            "agency_id": agency_id or self.agencies[0]["agency_id"],
                             "route_short_name": short, "route_long_name": long_name,
                             "route_type": rtype})
         return rid

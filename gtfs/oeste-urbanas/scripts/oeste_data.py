@@ -704,3 +704,224 @@ NETWORKS.append({
     "manual": OBIDOS_MANUAL,
     "routes": _obi_routes_build(),
 })
+
+# =============================================================== NAZARÉ (ONDA)
+# nazare_onda_v2.pdf (ONDA Nazaré, "265-112 — HORÁRIOS DIGITAIS", criado
+# 26/01/2026; todas as tabelas indicam "Entrada em vigor dia 01 de Fevereiro
+# de 2026"). O PDF tem as tabelas em imagem/raster; as horas foram transcritas
+# por inspeção visual às 440 dpi e conferidas coluna a coluna. Legenda:
+#   - Linhas 1, 2 e 3: dias úteis (2.ª a 6.ª feira, exceto feriados).
+#   - Linha 4: Sábados, Domingos e Feriados. Duas colunas (13:25 e 19:30)
+#     estão assinaladas a verde "Efetua-se 15/07 a 15/09" (só verão).
+#     As células azuis indicam: "No horário de verão, a partir da carreira das
+#     14:55, a saída do Interface não passa pela Praça Dr Manuel Arriaga."
+#     Modelou-se o horário de verão legal (Europe/Lisbon: último domingo de
+#     março a último domingo de outubro) com viagens próprias sem essa paragem
+#     a partir das 14:55.
+
+NAZ_STOPS = [
+    "Interface | Terminal", "Mercado", "Praça Dr Manuel Arriaga", "Bombeiros",
+    "Pedralva", "Externato", "Amadeu Gaudêncio", "Zona Comercial",
+    "Sítio | Praça Vasco da Gama | Santuário",
+    "Pederneira | Miradouro | Cercina", "Cooperativa", "Nova Nazaré",
+    "Camarção", "Camping", "Fanhais | Centro | Saída",
+    "Fanhais | Centro", "Fanhais | Saída", "Porto de Pesca",
+]
+
+NAZ_MANUAL = {
+    "Interface | Terminal": (39.59672, -9.06898),          # STePP 2024 — NAZARÉ (TERMINAL)
+    "Mercado": (39.59887, -9.07059),                       # STePP 2024 — NAZARÉ (MERCADO)
+    "Praça Dr Manuel Arriaga": (39.60090, -9.07345),       # STePP 2024 — NAZARÉ (PÇ.MANARRIAGA)
+    "Bombeiros": (39.60079, -9.06839),                     # STePP 2024 — NAZARÉ (BOMBEIROS)
+    "Pedralva": (39.60042, -9.06657),                      # OSM/Nominatim — Parque da Pedralva (aprox.)
+    "Externato": (39.60178, -9.06776),                     # STePP 2024 — NAZARÉ (EXTERNATO, N22)
+    "Amadeu Gaudêncio": (39.60752, -9.06519),              # OSM/Nominatim — Rua da Olaria (aprox.)
+    "Zona Comercial": (39.60860, -9.06720),                # APROXIMADA — sem resultado OSM exato
+    "Sítio | Praça Vasco da Gama | Santuário": (39.60587, -9.07619),  # STePP 2024 — NAZARÉ (SANTUARIO)
+    "Pederneira | Miradouro | Cercina": (39.59765, -9.06175),         # STePP 2024 — PEDERNEIRA (CERCINA)
+    "Cooperativa": (39.59949, -9.06074),                   # STePP 2024 — PEDERNEIRA (COOPERATIVA)
+    "Nova Nazaré": (39.60882, -9.05839),                   # STePP 2024 — NAZARÉ (NOVA NAZARÉ 1)
+    "Camarção": (39.60530, -9.06310),                      # APROXIMADA — entre Externato e Nova Nazaré
+    "Camping": (39.62006, -9.05618),                       # STePP 2024 — NAZARÉ (CAMPING V. PARAISO)
+    "Fanhais | Centro | Saída": (39.62688, -8.99738),      # OSM/Nominatim — Fanhais (Centro)
+    "Fanhais | Centro": (39.62688, -8.99738),              # OSM/Nominatim — Fanhais (Centro)
+    "Fanhais | Saída": (39.62705, -8.99770),               # APROXIMADA — saída de Fanhais (~40 m)
+    "Porto de Pesca": (39.58382, -9.07653),                # OSM/Nominatim — Porto de Pesca da Nazaré
+}
+
+
+def _naz_columns(rows, services):
+    n = len(rows[0][1])
+    assert len(services) == n, (len(services), n)
+    trips = []
+    for j in range(n):
+        items = [(name, times[j]) for name, times in rows if times[j] not in ("-", "", None)]
+        assert len(items) >= 2, (j, items)
+        trips.append({"service": services[j], "stops_times": items})
+    return trips
+
+
+# Linha 1 — sentido Sítio (dias úteis, exceto feriados)
+NAZ_L1_ROWS = [
+    ("Interface | Terminal", ["08:55", "14:55", "17:55"]),
+    ("Mercado", ["09:00", "15:00", "18:00"]),
+    ("Praça Dr Manuel Arriaga", ["09:02", "15:02", "18:02"]),
+    ("Bombeiros", ["09:04", "15:04", "18:04"]),
+    ("Externato", ["09:07", "15:07", "18:07"]),
+    ("Amadeu Gaudêncio", ["09:08", "15:08", "18:08"]),
+    ("Zona Comercial", ["09:10", "15:10", "18:10"]),
+    ("Sítio | Praça Vasco da Gama | Santuário", ["09:15", "15:15", "18:15"]),
+    ("Amadeu Gaudêncio", ["09:19", "15:19", "18:19"]),
+    ("Externato", ["09:20", "15:20", "-"]),
+    ("Camarção", ["-", "-", "18:21"]),
+    ("Cooperativa", ["-", "-", "18:23"]),
+    ("Pederneira | Miradouro | Cercina", ["-", "-", "18:25"]),
+    ("Bombeiros", ["09:22", "15:22", "18:27"]),
+    ("Interface | Terminal", ["09:25", "15:25", "18:30"]),
+]
+
+# Linha 2 — sentido Pederneira (dias úteis, exceto feriados)
+NAZ_L2_ROWS = [
+    ("Interface | Terminal", ["07:55", "09:55", "11:25", "12:40", "14:10", "15:55", "17:05", "18:55", "19:55", "21:55"]),
+    ("Mercado", ["08:00", "10:00", "11:30", "12:45", "14:15", "16:00", "17:10", "19:00", "20:00", "22:00"]),
+    ("Praça Dr Manuel Arriaga", ["-", "10:02", "-", "-", "14:17", "-", "-", "-", "-", "-"]),
+    ("Bombeiros", ["08:03", "10:04", "11:33", "12:48", "14:19", "16:03", "17:13", "19:03", "20:03", "22:03"]),
+    ("Pedralva", ["08:05", "10:05", "11:35", "12:50", "14:20", "16:05", "17:15", "19:05", "20:05", "22:05"]),
+    ("Pederneira | Miradouro | Cercina", ["08:10", "10:10", "11:40", "12:55", "14:25", "16:10", "17:20", "19:10", "20:10", "22:10"]),
+    ("Cooperativa", ["08:15", "10:15", "11:45", "13:00", "14:30", "16:15", "17:25", "19:15", "20:15", "22:15"]),
+    ("Nova Nazaré", ["08:17", "10:17", "11:47", "13:02", "14:32", "16:17", "17:27", "19:17", "20:17", "22:17"]),
+    ("Camarção", ["08:18", "10:18", "11:48", "13:03", "14:33", "16:18", "17:28", "19:18", "20:18", "22:18"]),
+    ("Zona Comercial", ["08:20", "10:20", "11:50", "13:05", "14:35", "16:20", "17:30", "19:20", "20:20", "22:20"]),
+    ("Amadeu Gaudêncio", ["08:22", "10:22", "11:52", "13:07", "14:37", "16:22", "17:32", "19:22", "20:22", "22:23"]),
+    ("Camarção", ["08:24", "10:24", "11:54", "13:09", "14:39", "16:24", "17:34", "19:24", "20:24", "22:24"]),
+    ("Cooperativa", ["08:25", "10:25", "11:55", "13:10", "14:40", "16:25", "17:35", "19:25", "20:25", "22:25"]),
+    ("Pederneira | Miradouro | Cercina", ["08:27", "10:27", "11:57", "13:12", "14:42", "16:27", "17:37", "19:27", "20:27", "22:27"]),
+    ("Bombeiros", ["08:30", "10:30", "12:00", "13:15", "14:45", "16:30", "17:40", "19:30", "20:30", "22:30"]),
+    ("Interface | Terminal", ["08:35", "10:35", "12:05", "13:20", "14:50", "16:35", "17:45", "19:35", "20:35", "22:35"]),
+]
+
+# Linha 3 — Porto de Abrigo – Sítio – Fanhais (dias úteis, exceto feriados)
+NAZ_L3_ROWS = [
+    ("Interface | Terminal", ["07:25", "08:40", "10:25", "12:05", "13:55", "16:55", "17:55"]),
+    ("Mercado", ["07:30", "08:45", "10:30", "12:10", "14:00", "17:00", "18:00"]),
+    ("Porto de Pesca", ["07:35", "08:50", "-", "12:15", "14:05", "17:05", "18:05"]),
+    ("Bombeiros", ["07:38", "-", "10:32", "-", "14:10", "17:10", "18:08"]),
+    ("Externato", ["07:39", "-", "10:33", "-", "14:11", "17:11", "18:09"]),
+    ("Amadeu Gaudêncio", ["07:40", "-", "10:34", "-", "14:12", "17:12", "18:10"]),
+    ("Sítio | Praça Vasco da Gama | Santuário", ["-", "-", "10:36", "-", "14:14", "17:14", "-"]),
+    ("Zona Comercial", ["07:41", "-", "10:38", "-", "14:15", "17:15", "18:11"]),
+    ("Fanhais | Centro | Saída", ["07:50", "-", "10:45", "-", "14:25", "17:25", "18:20"]),
+    ("Camping", ["07:55", "-", "10:50", "-", "14:30", "17:30", "18:25"]),
+    ("Zona Comercial", ["07:58", "-", "10:53", "-", "14:33", "17:33", "18:28"]),
+    ("Amadeu Gaudêncio", ["08:00", "-", "10:55", "-", "14:34", "17:35", "18:30"]),
+    ("Externato", ["08:02", "-", "10:56", "-", "14:38", "17:36", "18:32"]),
+    ("Bombeiros", ["08:03", "-", "10:58", "-", "14:39", "17:37", "18:33"]),
+    ("Interface | Terminal", ["08:05", "08:55", "11:00", "12:20", "14:40", "17:40", "18:35"]),
+]
+
+# Linha 4 — Circular Urbana (Sábados, Domingos e Feriados)
+NAZ_L4_A_ROWS = [
+    ("Interface | Terminal", ["07:25", "07:55", "08:55", "09:55", "11:25", "12:00", "12:40", "13:25"]),
+    ("Mercado", ["07:30", "08:00", "09:00", "10:00", "11:30", "12:05", "12:45", "13:30"]),
+    ("Praça Dr Manuel Arriaga", ["-", "-", "09:02", "10:02", "-", "-", "-", "-"]),
+    ("Bombeiros", ["07:31", "08:02", "09:03", "10:03", "11:32", "12:06", "12:47", "13:31"]),
+    ("Pedralva", ["-", "08:05", "-", "10:05", "11:35", "-", "12:50", "-"]),
+    ("Externato", ["07:35", "-", "09:05", "-", "-", "12:10", "-", "13:35"]),
+    ("Amadeu Gaudêncio", ["07:36", "-", "09:06", "-", "-", "12:11", "-", "13:36"]),
+    ("Zona Comercial", ["07:38", "-", "-", "-", "-", "12:13", "-", "13:38"]),
+    ("Sítio | Praça Vasco da Gama | Santuário", ["-", "-", "09:10", "-", "-", "-", "-", "-"]),
+    ("Zona Comercial", ["-", "-", "09:15", "-", "-", "-", "-", "-"]),
+    ("Pederneira | Miradouro | Cercina", ["-", "08:10", "-", "10:10", "11:40", "-", "12:55", "-"]),
+    ("Cooperativa", ["-", "08:15", "-", "10:15", "11:45", "-", "13:00", "-"]),
+    ("Nova Nazaré", ["-", "08:17", "09:16", "10:17", "11:47", "-", "13:02", "-"]),
+    ("Camarção", ["-", "08:18", "09:17", "10:18", "11:48", "-", "13:03", "-"]),
+    ("Camping", ["07:40", "-", "-", "-", "-", "12:15", "-", "13:40"]),
+    ("Fanhais | Centro", ["07:45", "-", "-", "-", "-", "12:20", "-", "13:45"]),
+    ("Fanhais | Saída", ["07:46", "-", "-", "-", "-", "12:21", "-", "13:46"]),
+    ("Camping", ["07:50", "-", "-", "-", "-", "12:25", "-", "13:50"]),
+    ("Zona Comercial", ["07:51", "08:20", "-", "10:20", "11:50", "12:26", "13:05", "13:51"]),
+    ("Amadeu Gaudêncio", ["07:52", "08:21", "-", "10:22", "11:51", "12:27", "13:06", "13:52"]),
+    ("Cooperativa", ["-", "-", "09:18", "-", "-", "-", "-", "-"]),
+    ("Pederneira | Miradouro | Cercina", ["-", "-", "09:25", "-", "-", "-", "-", "-"]),
+    ("Externato", ["07:53", "08:22", "-", "10:25", "11:52", "12:28", "13:07", "13:53"]),
+    ("Bombeiros", ["07:54", "08:23", "09:30", "10:27", "11:53", "12:29", "13:08", "13:54"]),
+    ("Interface | Terminal", ["07:55", "08:25", "09:35", "10:30", "11:55", "12:30", "13:10", "13:55"]),
+]
+
+NAZ_L4_B_ROWS = [
+    ("Interface | Terminal", ["14:10", "14:55", "16:15", "17:55", "18:55", "19:30", "20:00", "21:55"]),
+    ("Mercado", ["14:15", "15:00", "16:20", "18:00", "19:00", "19:35", "20:05", "22:00"]),
+    ("Praça Dr Manuel Arriaga", ["14:17", "15:02", "16:22", "18:02", "19:02", "-", "20:07", "22:02"]),
+    ("Bombeiros", ["14:18", "15:03", "16:23", "18:03", "19:03", "19:36", "20:08", "22:04"]),
+    ("Pedralva", ["14:20", "-", "16:25", "18:05", "19:05", "-", "20:10", "22:06"]),
+    ("Externato", ["-", "15:05", "-", "-", "-", "19:40", "-", "-"]),
+    ("Amadeu Gaudêncio", ["-", "15:06", "-", "-", "-", "19:41", "-", "-"]),
+    ("Zona Comercial", ["-", "-", "-", "-", "-", "19:43", "-", "-"]),
+    ("Sítio | Praça Vasco da Gama | Santuário", ["-", "15:10", "-", "-", "-", "-", "-", "-"]),
+    ("Zona Comercial", ["-", "15:15", "-", "-", "-", "-", "-", "-"]),
+    ("Pederneira | Miradouro | Cercina", ["14:25", "-", "16:30", "18:10", "19:10", "-", "20:15", "22:11"]),
+    ("Cooperativa", ["14:30", "-", "16:35", "18:15", "19:15", "-", "20:20", "22:16"]),
+    ("Nova Nazaré", ["14:32", "15:16", "16:37", "18:17", "19:17", "-", "20:22", "22:18"]),
+    ("Camarção", ["14:33", "15:17", "16:38", "18:18", "19:18", "-", "20:23", "22:19"]),
+    ("Camping", ["-", "-", "-", "-", "-", "19:45", "-", "-"]),
+    ("Fanhais | Centro", ["-", "-", "-", "-", "-", "19:50", "-", "-"]),
+    ("Fanhais | Saída", ["-", "-", "-", "-", "-", "19:51", "-", "-"]),
+    ("Camping", ["-", "-", "-", "-", "-", "19:55", "-", "-"]),
+    ("Zona Comercial", ["14:35", "-", "16:40", "18:20", "19:20", "19:56", "20:25", "-"]),
+    ("Amadeu Gaudêncio", ["14:37", "-", "16:42", "18:22", "19:22", "19:57", "20:27", "-"]),
+    ("Cooperativa", ["-", "15:18", "-", "-", "-", "-", "-", "-"]),
+    ("Pederneira | Miradouro | Cercina", ["-", "15:25", "-", "-", "-", "-", "-", "-"]),
+    ("Externato", ["14:40", "-", "16:45", "18:25", "19:25", "19:58", "20:30", "22:21"]),
+    ("Bombeiros", ["14:42", "15:30", "16:47", "18:27", "19:27", "19:59", "20:32", "22:23"]),
+    ("Interface | Terminal", ["14:45", "15:35", "16:50", "18:30", "19:30", "20:00", "20:35", "22:25"]),
+]
+
+
+def _naz_l4_trips():
+    trips = []
+    # Bloco A: 7 viagens anuais + 1.ª viagem sazonal (13:25, 15/07–15/09)
+    svcs_a = ["NAZ_FDS_FER"] * 8
+    svcs_a[7] = "NAZ_VERAO_EXTRA"
+    trips += _naz_columns(NAZ_L4_A_ROWS, svcs_a)
+    # Bloco B: 14:10 anual; 14:55..21:55 (exceto 19:30 sazonal) têm variante
+    # de horário de verão (sem Praça Dr Manuel Arriaga); 19:30 sazonal.
+    n = 8
+    for j, svc in enumerate(["NAZ_FDS_FER", "NAZ_FDS_FER", "NAZ_FDS_FER", "NAZ_FDS_FER",
+                             "NAZ_FDS_FER", "NAZ_VERAO_EXTRA", "NAZ_FDS_FER", "NAZ_FDS_FER"]):
+        winter_items = [(name, times[j]) for name, times in NAZ_L4_B_ROWS
+                        if times[j] not in ("-", "", None)]
+        assert len(winter_items) >= 2
+        if j == 0 or j == 5:
+            # 14:10 mantém a Praça em todo o ano; 19:30 sazonal não tem Praça
+            trips.append({"service": svc, "stops_times": winter_items})
+        else:
+            trips.append({"service": "NAZ_FDS_FER_INV", "stops_times": winter_items})
+            summer_items = [(name, tm) for name, tm in winter_items
+                            if name != "Praça Dr Manuel Arriaga"]
+            trips.append({"service": "NAZ_FDS_FER_VER", "stops_times": summer_items})
+    return trips
+
+
+NETWORKS.append({
+    "code": "NAZ", "city": "Nazaré", "stop_prefix": "OU_NAZ_",
+    "bbox": (39.57, -9.09, 39.64, -9.05), "center": (39.59673, -9.06898),
+    "manual": NAZ_MANUAL,
+    "routes": [
+        {"id": "OU_NAZ_L1", "short": "NazL1",
+         "long": "ONDA Nazaré — Linha 1 — Interface/Terminal – Sítio",
+         "stops": NAZ_STOPS,
+         "trips": _naz_columns(NAZ_L1_ROWS, ["NAZ_UTIL"] * 3)},
+        {"id": "OU_NAZ_L2", "short": "NazL2",
+         "long": "ONDA Nazaré — Linha 2 — Interface/Terminal – Pederneira",
+         "stops": NAZ_STOPS,
+         "trips": _naz_columns(NAZ_L2_ROWS, ["NAZ_UTIL"] * 10)},
+        {"id": "OU_NAZ_L3", "short": "NazL3",
+         "long": "ONDA Nazaré — Linha 3 — Porto de Abrigo – Sítio – Fanhais",
+         "stops": NAZ_STOPS,
+         "trips": _naz_columns(NAZ_L3_ROWS, ["NAZ_UTIL"] * 7)},
+        {"id": "OU_NAZ_L4", "short": "NazL4",
+         "long": "ONDA Nazaré — Linha 4 — Circular Urbana (Sábados, Domingos e Feriados)",
+         "stops": NAZ_STOPS,
+         "trips": _naz_l4_trips()},
+    ],
+})

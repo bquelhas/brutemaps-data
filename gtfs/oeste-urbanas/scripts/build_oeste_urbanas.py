@@ -22,7 +22,8 @@ RAW = os.path.join(ROOT, "raw")
 PDFDIR = os.path.join(RAW, "oeste", "pdf")
 if not os.path.isdir(PDFDIR):
     PDFDIR = os.path.join(ROOT, "raw", "pdf")
-CACHE_PATH = os.path.join(RAW, "oeste", "geocode_cache.json")
+_flat_cache = os.path.join(RAW, "geocode_cache.json")
+CACHE_PATH = _flat_cache if os.path.exists(_flat_cache) else os.path.join(RAW, "oeste", "geocode_cache.json")
 os.makedirs(OUT, exist_ok=True)
 
 # ------------------------------------------------------------------ helpers
@@ -393,14 +394,24 @@ def build_toma_networks():
     }]
 
 
+from oeste_urbanos_restantes import build_restantes_networks
+
+
 def all_networks():
-    return NETWORKS + build_toma_networks()
+    return (NETWORKS + build_toma_networks()
+            + build_restantes_networks(PDFDIR))
 
 
 def build():
     feed = G.Feed("OU")
     feed.agency("RDO", "RDO — Rodoviária do Oeste, Lda. (redes urbanas municipais CHITA, e...peras, Dinobus, OBI, Peniche, ONDA Nazaré e TOMA)",
                 "https://rodoviariadooeste.pt/")
+    feed.agency("BO", "Barraqueiro Oeste, Lda. — TUT (Transportes Urbanos de Torres Vedras)",
+                "https://barraqueiro-oeste.pt/")
+    feed.agency("BV", "Boa Viagem, Lda. — TUC (Carregado) e linha 65 (Sobral de Monte Agraço)",
+                "https://boa-viagem.pt/")
+    feed.agency("ARR", "Município de Arruda dos Vinhos — TUA-C.A.S.A.",
+                "https://www.cm-arruda.pt/")
     service_sets = {}
 
     def service(sid):
@@ -438,6 +449,37 @@ def build():
             ds = G.school_days()
         elif sid == "NAZ_UTIL":
             ds = G.weekdays()
+        elif sid in ("NAZ_FDS_FER", "NAZ_FDS_FER_INV", "NAZ_FDS_FER_VER", "NAZ_VERAO_EXTRA"):
+            fds = {d for d in G.all_days()
+                   if d.weekday() in (5, 6) or d in G.HOLIDAYS}
+            # Horário de verão legal em Portugal continental (Europe/Lisbon):
+            # último domingo de março a último domingo de outubro de 2027.
+            dst_start, dst_end = date(2027, 3, 28), date(2027, 10, 31)
+            if sid == "NAZ_FDS_FER":
+                ds = fds
+            elif sid == "NAZ_FDS_FER_INV":
+                ds = {d for d in fds if not (dst_start <= d <= dst_end)}
+            elif sid == "NAZ_FDS_FER_VER":
+                ds = {d for d in fds if dst_start <= d <= dst_end}
+            else:
+                ds = {d for d in fds if date(2027, 7, 15) <= d <= date(2027, 9, 15)}
+        elif sid in ("TUT_UTIL", "TUC_UTIL", "SOB_AU"):
+            ds = G.weekdays()
+        elif sid in ("TUT_FDS_FER",):
+            ds = {d for d in G.all_days()
+                  if d.weekday() in (5, 6) or d in G.HOLIDAYS}
+        elif sid == "TUC_SAT":
+            ds = G.saturdays()
+        elif sid == "TUC_SUN_FER":
+            ds = G.sundays_and_holidays()
+        elif sid == "SOB_EU":
+            ds = G.school_days()
+        elif sid == "ARR_MON_WED":
+            ds = {d for d in G.weekdays() if d.weekday() in (0, 2)}
+        elif sid == "ARR_TUE_FRI":
+            ds = {d for d in G.weekdays() if d.weekday() in (1, 4)}
+        elif sid == "ARR_THU":
+            ds = {d for d in G.weekdays() if d.weekday() == 3}
         else:
             raise ValueError(sid)
         service_sets[sid] = ds
@@ -472,7 +514,8 @@ def build():
 
         for r in net["routes"]:
             rid = r["id"]
-            feed.route(rid, r["short"], r["long"])
+            feed.route(rid, r["short"], r["long"],
+                       agency_id=r.get("agency_id") or net.get("agency_id"))
             for tr in r["trips"]:
                 svc = service(tr["service"])
                 stops = []
@@ -513,14 +556,26 @@ def build():
         "feed_lang": "pt",
         "feed_start_date": "20261229",
         "feed_end_date": "20271231",
-        "feed_version": "2026-12-29-recolha-pessoal-nao-oficial",
+        "feed_version": "2026-12-30-recolha-pessoal-nao-oficial",
         "feed_contact_url": "https://rodoviariadooeste.pt/",
     }
     attribution = [
         {"attribution_id": "RDO", "agency_id": "RDO",
-         "organization_name": "Rodoviária do Oeste, Lda. (RDO); horários municipais publicados por RDO e Câmaras Municipais de Alcobaça, Bombarral, Lourinhã, Óbidos, Peniche e Caldas da Rainha (TOMA)",
+         "organization_name": "Rodoviária do Oeste, Lda. (RDO); horários municipais publicados por RDO e Câmaras Municipais de Alcobaça, Bombarral, Lourinhã, Óbidos, Peniche, Caldas da Rainha (TOMA) e Nazaré (ONDA)",
          "attribution_url": "https://rodoviariadooeste.pt/",
          "is_producer": 1, "is_operator": 1, "is_authority": 0},
+        {"attribution_id": "BO", "agency_id": "BO",
+         "organization_name": "Barraqueiro Oeste, Lda. — TUT (Transportes Urbanos de Torres Vedras); horários publicados em barraqueiro-oeste.pt (recolha pessoal não oficial)",
+         "attribution_url": "https://barraqueiro-oeste.pt/",
+         "is_producer": 1, "is_operator": 1, "is_authority": 0},
+        {"attribution_id": "BV", "agency_id": "BV",
+         "organization_name": "Boa Viagem, Lda. — TUC (Transporte Urbano do Carregado) e carreira 65 (Sobral de Monte Agraço); horários publicados em boa-viagem.pt (recolha pessoal não oficial)",
+         "attribution_url": "https://boa-viagem.pt/",
+         "is_producer": 1, "is_operator": 1, "is_authority": 0},
+        {"attribution_id": "ARR", "agency_id": "ARR",
+         "organization_name": "Município de Arruda dos Vinhos — TUA-C.A.S.A. (Transportes Urbanos de Arruda); horário publicado em cm-arruda.pt (recolha pessoal não oficial)",
+         "attribution_url": "https://www.cm-arruda.pt/",
+         "is_producer": 1, "is_operator": 1, "is_authority": 1},
     ]
     stats = feed.write(out_zip, feed_info, attribution)
     stats.update({"networks": counts})
