@@ -278,18 +278,24 @@
   "de": 20261229,
   "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 1378030,
-  "sha256": "069367bef0f917bdb7d5c66e49ba6f69ef6692c6cd5293b491267ec3122bd1b0",
-  "paragens": 5560,
-  "viagens": 11507,
+  "bytes": 1378303,
+  "sha256": "725e40f89e65b193bb98de31f44e1ea2e0a19899a39a462c3536a85aec800dea",
+  "paragens": 5562,
+  "viagens": 11510,
   "viagens_por_fonte": {
-   "madeira-siga": 11507
+   "madeira-siga": 11507,
+   "porto-santo-line": 3
   },
   "fontes": [
    {
     "id": "madeira-siga",
     "nome": "IMT - Instituto de Mobilidade e Transportes IP-RAM",
     "licenca": "CC-BY-4.0"
+   },
+   {
+    "id": "porto-santo-line",
+    "nome": "Porto Santo Line — Funchal/Porto Santo (Lobo Marinho; horários mensais; recolha pessoal não oficial; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
    }
   ]
  },
@@ -8744,6 +8750,476 @@
     "id": "mdb-3238",
     "nome": "GTFS Regional UL",
     "licenca": "CC0-1.0"
+   }
+  ]
+ },
+ "algarve": {
+  "ficheiro": "algarve.rpk.gz",
+  "zona": [
+   36.85,
+   -9.05,
+   37.55,
+   -7.3
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Lisbon",
+  "bytes": 506361,
+  "sha256": "ef567005ac4a901b47f551203a5e36375c29bf20e7c66ca214403aa55027fd46",
+  "paragens": 4333,
+  "viagens": 4561,
+  "viagens_por_fonte": {
+   "vamus": 1308,
+   "algarve-a-onda": 614,
+   "algarve-vai-e-vem": 887,
+   "algarve-circuito-olhao": 129,
+   "algarve-giro-albufeira": 611,
+   "algarve-proximo-faro": 745,
+   "algarve-sobe-e-desce": 28,
+   "loule": 239
+  },
+  "fontes": [
+   {
+    "id": "vamus",
+    "nome": "VAMUS Algarve — regional (GTFS TRENMO/AMAL; integração experimental não oficial; sem licença aberta declarada)",
+    "licenca": "experimental não oficial (licença desconhecida)"
+   },
+   {
+    "id": "algarve-a-onda",
+    "nome": "A Onda — Lagos (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+    "licenca": "experimental não oficial (licença desconhecida)"
+   },
+   {
+    "id": "algarve-vai-e-vem",
+    "nome": "Vai e Vem — Portimão (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+    "licenca": "experimental não oficial (licença desconhecida)"
+   },
+   {
+    "id": "algarve-circuito-olhao",
+    "nome": "Circuito Olhão (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+    "licenca": "experimental não oficial (licença desconhecida)"
+   },
+   {
+    "id": "algarve-giro-albufeira",
+    "nome": "GIRO — Albufeira (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+    "licenca": "experimental não oficial (licença desconhecida)"
+   },
+   {
+    "id": "algarve-proximo-faro",
+    "nome": "Próximo — Faro (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+    "licenca": "experimental não oficial (licença desconhecida)"
+   },
+   {
+    "id": "algarve-sobe-e-desce",
+    "nome": "Sobe e Desce — Tavira (urbano; GTFS TRENMO; integração experimental não oficial; sem licença aberta declarada)",
+    "licenca": "experimental não oficial (licença desconhecida)"
+   },
+   {
+    "id": "loule",
+    "nome": "Apanha-me! — Loulé (urbano)",
+    "licenca": "CC-BY-4.0"
+   }
+  ]
+ },
+ "alentejo": {
+  "ficheiro": "alentejo.rpk.gz",
+  "zona": [
+   37.35,
+   -9.0,
+   39.7,
+   -6.8
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Lisbon",
+  "bytes": 548839,
+  "sha256": "64c8696da2830a470ead583f63f07cd7d313db4cc8c463d14900832ca95f455e",
+  "paragens": 3128,
+  "viagens": 2954,
+  "viagens_por_fonte": {
+   "taa": 336,
+   "averomar": 468,
+   "trimbal-aba": 472,
+   "trevo-evora": 358,
+   "smat-portalegre": 92,
+   "rodoviaria-alentejo": 37,
+   "rodoviaria-alentejo-restantes": 128,
+   "rodoviaria-alentejo-central": 107,
+   "rodoviaria-alentejo-central-restantes": 388,
+   "tpac": 468,
+   "vendas-novas-mais-perto": 24,
+   "atlantic-ferries": 76
+  },
+  "fontes": [
+   {
+    "id": "taa",
+    "nome": "TAA — Alto Alentejo",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "averomar",
+    "nome": "AVEROMAR — Alentejo Litoral",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "trimbal-aba",
+    "nome": "TRIMBAL / ABA — Baixo Alentejo",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "trevo-evora",
+    "nome": "Trevo — Évora",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "smat-portalegre",
+    "nome": "SMAT Portalegre",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "rodoviaria-alentejo",
+    "nome": "Rodoviária do Alentejo",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "rodoviaria-alentejo-restantes",
+    "nome": "Rodoviária do Alentejo (restantes)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "rodoviaria-alentejo-central",
+    "nome": "Rodoviária do Alentejo — Alentejo Central",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "rodoviaria-alentejo-central-restantes",
+    "nome": "Rodoviária do Alentejo — Alentejo Central (restantes)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "tpac",
+    "nome": "TPAC — Transportes do Alentejo Central (TAC – Transportes do Alentejo Central, S.A.)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "vendas-novas-mais-perto",
+    "nome": "Vendas Novas — «Mais Perto» (linhas A/B/C)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "atlantic-ferries",
+    "nome": "Atlantic Ferries — Setúbal/Tróia (ferry e catamarã; horários públicos 2026; recolha pessoal não oficial; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   }
+  ]
+ },
+ "beira-interior": {
+  "ficheiro": "beira-interior.rpk.gz",
+  "zona": [
+   39.7,
+   -8.4,
+   41.15,
+   -6.7
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Lisbon",
+  "bytes": 874986,
+  "sha256": "14c5c14297936de2782d5f9a998b33d250dc7b14ddb180371564b5d7d53e5cf4",
+  "paragens": 5462,
+  "viagens": 2872,
+  "viagens_por_fonte": {
+   "transdev-bse": 215,
+   "transdev-beira-baixa": 101,
+   "covilha-mobilidade": 556,
+   "guarda-stug": 150,
+   "seia-vaievem": 26,
+   "gouveia-estrelinha": 11,
+   "mobicab": 230,
+   "mobi-viseu-dl": 1070,
+   "muv-viseu": 489,
+   "pinhel-siga-o-falcao": 10,
+   "trancoso-sim": 14
+  },
+  "fontes": [
+   {
+    "id": "transdev-bse",
+    "nome": "Transdev — Beiras e Serra da Estrela (regional)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "transdev-beira-baixa",
+    "nome": "Transdev Interior — Beira Baixa (CIM Beira Baixa)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "covilha-mobilidade",
+    "nome": "Covilhã Mobilidade (Covilhã urbano)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "guarda-stug",
+    "nome": "Guarda — STUG/ETUG (urbanos U01–U06)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "seia-vaievem",
+    "nome": "Seia — VAIeVEM (circuitos urbanos)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "gouveia-estrelinha",
+    "nome": "Gouveia — Transporte Urbano «Estrelinha»",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "mobicab",
+    "nome": "Mobicab — Castelo Branco",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "mobi-viseu-dl",
+    "nome": "MobiViseuDãoLafões — VDL Mobilidade (CIM Viseu Dão Lafões)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "muv-viseu",
+    "nome": "MUV Viseu",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "pinhel-siga-o-falcao",
+    "nome": "Pinhel — «Siga o Falcão» (5 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal não oficial do PDF oficial; paragens a pedido e circuito do comboio fora; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "trancoso-sim",
+    "nome": "Trancoso — «Trancoso-SIM» (7 circuitos regulares de 2.ª a 6.ª feira; recolha pessoal não oficial do PDF oficial 2026; paragens a pedido e circuito de Vila Franca das Naves fora; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   }
+  ]
+ },
+ "douro": {
+  "ficheiro": "douro.rpk.gz",
+  "zona": [
+   40.8,
+   -8.3,
+   41.6,
+   -6.85
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Lisbon",
+  "bytes": 218792,
+  "sha256": "b74607b32bc209a5c1eeb4ee82d831113d57b12366aba282ad05cec96cd5e965",
+  "paragens": 1281,
+  "viagens": 720,
+  "viagens_por_fonte": {
+   "transdev-douro": 274,
+   "cim-douro-rodonorte": 128,
+   "cim-douro-restantes": 38,
+   "lamego": 236,
+   "regua-tupr": 44
+  },
+  "fontes": [
+   {
+    "id": "transdev-douro",
+    "nome": "Transdev — Douro (regional)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "cim-douro-rodonorte",
+    "nome": "CIM Douro — linhas restantes do grupo Rodonorte (28 linhas; recolha pessoal não oficial; myinfo dez 2026; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "cim-douro-restantes",
+    "nome": "CIM Douro — Transdev SIM Armamar e Moimenta (18 rotas; recolha pessoal não oficial; AVT em falta; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "lamego",
+    "nome": "Vale do Ave — Lamego (Verdinho + linhas municipais)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "regua-tupr",
+    "nome": "Peso da Régua — TUPR (Linhas Verde e Vermelha)",
+    "licenca": "recolha pessoal (não oficial)"
+   }
+  ]
+ },
+ "oeste": {
+  "ficheiro": "oeste.rpk.gz",
+  "zona": [
+   38.4,
+   -9.6,
+   39.8,
+   -7.6
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Lisbon",
+  "bytes": 847566,
+  "sha256": "bc5c3965424c96dd42b8f0b0aec24d168eada038d3c845a3ee6656271c96f110",
+  "paragens": 1969,
+  "viagens": 3674,
+  "viagens_por_fonte": {
+   "rdo-oeste": 972,
+   "rodoleziria": 507,
+   "oeste-urbanas": 380,
+   "barraqueiro-oeste-interurbano": 575,
+   "boa-viagem-interurbano": 746,
+   "tejo-restantes": 166,
+   "ribatejana-verde": 328
+  },
+  "fontes": [
+   {
+    "id": "rdo-oeste",
+    "nome": "Rodoviária do Oeste — RDO + Rápida Verde, Azul e Rosa",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "rodoleziria",
+    "nome": "RodoLezíria — Lezíria do Tejo (grupo Rodoviária do Tejo)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "oeste-urbanas",
+    "nome": "Redes urbanas do Oeste (CHITA, e...peras, Dinobus, OBI, Peniche, TOMA, ONDA Nazaré, TUT Torres Vedras, TUC Carregado, Boa Viagem 65 Sobral, TUA-C.A.S.A. Arruda)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "barraqueiro-oeste-interurbano",
+    "nome": "Barraqueiro Oeste — carreiras interurbanas (pessoal não oficial; PDFs 2026; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "boa-viagem-interurbano",
+    "nome": "Boa Viagem — carreiras interurbanas e escolares (pessoal não oficial; PDFs 2026 incl. raster 8/87 OCR; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "tejo-restantes",
+    "nome": "Lezíria do Tejo — lacunas urbanas/RT (Scalabus Santarém, TUC Cartaxo, RodoLezíria Azambuja–Rio Maior; recolha pessoal não oficial; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "ribatejana-verde",
+    "nome": "Ribatejana Verde — Lezíria do Tejo (Magos Bus e carreiras 901–942; recolha pessoal não oficial; PDFs Nov 2026; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   }
+  ]
+ },
+ "braganca": {
+  "ficheiro": "braganca.rpk.gz",
+  "zona": [
+   41.0,
+   -7.5,
+   42.0,
+   -6.2
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Europe/Lisbon",
+  "bytes": 44210,
+  "sha256": "7581d217578d8b0e1cea895f7ca3b0322956d843b5fa2b8b23bc8696ee46b05d",
+  "paragens": 468,
+  "viagens": 305,
+  "viagens_por_fonte": {
+   "braganca": 42,
+   "braganca-rural": 217,
+   "braganca-concessionadas": 46
+  },
+  "fontes": [
+   {
+    "id": "braganca",
+    "nome": "STUB — Bragança (urbano)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "braganca-rural",
+    "nome": "STUB — Bragança (rural e industrial)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "braganca-concessionadas",
+    "nome": "Bragança — linhas concessionadas Rodonorte (C_3003–C_3030; recolha pessoal não oficial; Inter 2000 em falta; sem licença aberta declarada)",
+    "licenca": "recolha pessoal (não oficial)"
+   }
+  ]
+ },
+ "acores": {
+  "ficheiro": "acores.rpk.gz",
+  "zona": [
+   36.9,
+   -31.3,
+   39.8,
+   -24.9
+  ],
+  "de": 20261229,
+  "ate": 20270125,
+  "fuso": "Atlantic/Azores",
+  "bytes": 313235,
+  "sha256": "a0f97086458029ab89eab5980e241b67ecf064e65cf3f0f10f37a7be71e422e3",
+  "paragens": 2206,
+  "viagens": 1803,
+  "viagens_por_fonte": {
+   "azoresbus": 965,
+   "terceira": 585,
+   "faial": 68,
+   "pico": 27,
+   "graciosa": 20,
+   "flores": 37,
+   "santa-maria": 43,
+   "sao-jorge": 14,
+   "atlanticoline": 44
+  },
+  "fontes": [
+   {
+    "id": "azoresbus",
+    "nome": "AzoresBus — São Miguel (Açores)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "terceira",
+    "nome": "Terceira (Açores)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "faial",
+    "nome": "Faial (Açores)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "pico",
+    "nome": "Pico (Açores)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "graciosa",
+    "nome": "Graciosa (Açores)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "flores",
+    "nome": "Flores (Açores)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "santa-maria",
+    "nome": "Santa Maria (Açores)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "sao-jorge",
+    "nome": "Rumo à Natureza — São Jorge (Açores)",
+    "licenca": "recolha pessoal (não oficial)"
+   },
+   {
+    "id": "atlanticoline",
+    "nome": "Atlânticoline — Açores (ferries inter-ilhas; recolha pessoal experimental não oficial; termos restritivos — ver README; sem licença aberta declarada)",
+    "licenca": "recolha pessoal experimental (não oficial; termos restritivos)"
    }
   ]
  }
