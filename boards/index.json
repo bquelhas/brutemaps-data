@@ -849,6 +849,39 @@
    ]
   },
   {
+   "id": "atlanticoline",
+   "name": "Atlânticoline — Açores (ferries inter-ilhas; recolha pessoal experimental não oficial; termos restritivos)",
+   "licence": "recolha pessoal experimental (não oficial; termos restritivos)",
+   "bbox": [
+    38.5313,
+    -31.1259,
+    39.6719,
+    -28.2036
+   ]
+  },
+  {
+   "id": "atlantic-ferries",
+   "name": "Atlantic Ferries — Setúbal/Tróia (ferry e catamarã; horários públicos 2026)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.4673,
+    -8.901,
+    38.5214,
+    -8.8631
+   ]
+  },
+  {
+   "id": "porto-santo-line",
+   "name": "Porto Santo Line — Funchal/Porto Santo (Lobo Marinho; horários mensais)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    32.6414,
+    -16.9167,
+    33.059,
+    -16.3114
+   ]
+  },
+  {
    "id": "tumg",
    "name": "TUMG — Marinha Grande (linhas 1–16/5-6, 7-8, 14V, 14N, 16N, N)",
    "licence": "recolha pessoal (não oficial)",
