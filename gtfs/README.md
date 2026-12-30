@@ -98,6 +98,10 @@ São Jorge (10/4 363), Santa Maria (9/6 361), Seia VAIeVEM (6/3 459),
 Vendas Novas Mais Perto (6/686), Gouveia Estrelinha (4/2 400) e Peso da Régua
 TUPR (2/501).
 
+Lote 2 (30 dez 2026): Oeste urbanas (61 shapes, 15 616 pts), Rodoviária do
+Alentejo — Alentejo Central restantes (51/8 474), Alentejo Central (50/7 738),
+Guarda STUG (43/6 049) e SMAT Portalegre (28/7 588). e TUViana (66/16 317).
+
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
   `https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/plans`) — dados do GO com licença CC BY 4.0

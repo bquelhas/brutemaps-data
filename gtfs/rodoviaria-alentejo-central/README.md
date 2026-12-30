@@ -1,5 +1,7 @@
 # Rodoviária do Alentejo — Alentejo Central / interior (linhas atuais em falta) — recolha pessoal não oficial (29–30/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 50 sequências únicas de paragens e atribuído em `trips.txt`: 50 shapes, 7738 pontos, 108 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 **Aviso:** feed **pessoal, não oficial**, construído por transcrição dos PDFs atuais
 publicados em `rodalentejo.pt/XlsHtml/<Código>.pdf`. Não é produzido nem endossado
 pela Rodoviária do Alentejo, CIMAC ou autoridades de transporte. Os PDFs e horários
@@ -135,7 +137,7 @@ publicados. Não foram incluídas (por já estarem cobertas):
   exata (`Bairro Casinha`, `Aldeia da Serra X`, `Alto Mata`, `Frandina`) usam
   coordenadas aproximadas marcadas em `stop_desc`; a correspondência por ordem
   em 8026 (nomes STePP diferentes) está anotada em `stop_desc`.
-- **Sem `shapes.txt`** e sem preços.
+- **Shapes OSRM aproximados** e sem preços.
 
 ## 4. Validação
 

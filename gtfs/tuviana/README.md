@@ -1,5 +1,7 @@
 # GTFS pessoais (não oficiais) — TUViana e Urbanas de Beja
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`/`routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 66 sequências únicas de paragens e atribuído em `trips.txt`: 66 shapes, 16317 pontos, 422 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stops_too_close` (4)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 Recolha pessoal, factual e **não oficial**, feita em **29 de dezembro de 2026** a partir da
 informação pública ao passageiro das duas redes. Não é um feed oficial nem tem endosso das
 entidades. Ver secção **Licença e uso** no fim.

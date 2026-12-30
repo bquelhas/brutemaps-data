@@ -1,5 +1,7 @@
 # Redes urbanas do Oeste (CIM Oeste) — recolha pessoal não oficial (29–30/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 61 sequências únicas de paragens e atribuído em `trips.txt`: 61 shapes, 15616 pontos, 388 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stops_too_close` (10)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 **Aviso:** feed **pessoal, não oficial**, construído por transcrição dos PDFs atuais
 publicados pela Rodoviária do Oeste (RDO), pelos Municípios de Alcobaça, Bombarral,
 Lourinhã, Óbidos, Peniche, Caldas da Rainha (TOMA), Nazaré (ONDA), Torres Vedras
@@ -168,7 +170,7 @@ java -jar /tmp/opencode/gtfs-validator.jar -i out/oeste-urbanas.zip -o validatio
 
 ## 5. Limitações e lacunas
 
-- **Sem `shapes.txt`** nem tarifários (apenas horários/paragens/percursos).
+- **Shapes OSRM aproximados** nem tarifários (apenas horários/paragens/percursos).
 - **Dados extraídos de PDFs raster/desenhados** (CHITA, Bombarral, Dinobus, TOMA,
   Peniche, **ONDA Nazaré**): transcrição manual/verificação visual (Nazaré
   inspecionada a 440 dpi) + extração `pdftotext -bbox`/OCR; pequenas diferenças de

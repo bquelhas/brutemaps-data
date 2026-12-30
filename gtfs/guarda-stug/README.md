@@ -1,5 +1,7 @@
 # Guarda — STUG / ETUG (linhas urbanas U01–U06) — recolha pessoal não oficial
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 43 sequências únicas de paragens e atribuído em `trips.txt`: 43 shapes, 6049 pontos, 150 viagens; 0 fallbacks OSRM. Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `mixed_case_recommended_field` (153), `stops_too_close` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
+
 **Aviso:** feed **pessoal, não oficial**, construído a partir das tabelas públicas do
 portal municipal `transportes.mun-guarda.pt` (que indica importar dados de operação
 da ETUG, «dados abertos GTFS») e da API pública Eleven Systems do portal de
@@ -21,7 +23,7 @@ licença aberta declarada** — confirme autorização antes de redistribuir/pub
 ## Resultado
 
 **6 rotas, 150 viagens, 140 paragens, 3 247 `stop_times`**, 1 agência, 4 códigos de
-serviço (`calendar.txt` + 15 exceções em `calendar_dates.txt`). Sem `shapes.txt`.
+serviço (`calendar.txt` + 15 exceções em `calendar_dates.txt`). Shapes OSRM aproximados em `shapes.txt` (ver nota no início).
 
 | Linha | Nome oficial (portal municipal) | Viagens únicas no feed |
 |---|---|---:|
