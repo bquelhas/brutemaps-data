@@ -1,5 +1,6 @@
 # GTFS pessoal (não oficial) — CIM Alto Minho / Autoridade de Transportes do Alto Minho
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 228 sequências únicas de paragens e atribuído em `trips.txt`: 228 shapes, 66572 pontos, 544 viagens; 8 paragens aproximadas a mais de 300 m do traçado não foram inseridas (daí `stop_too_far_from_shape`). Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `stop_too_far_from_shape` (8), `stops_too_close` (66)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 Recolha pessoal, **não oficial e não publicada**, dos horários públicos ao passageiro
 publicados pela CIM Alto Minho em
 <https://www.cim-altominho.pt/pt/transportes-publicos/>, mais a página municipal de
@@ -305,7 +306,7 @@ férias (viagens separadas). O PDF só dá paragens extremas.
   Seg–Sex excepto feriados.
 - **Labruja** (PDL_12): `a)` “Segunda a sexta-feira, excepto julho e agosto” modelado
   sem julho/agosto e sem feriados; `b)` Seg–Sex todo o ano excepto feriados.
-- Feriados municipais não são tratados. Sem `shapes.txt`.
+- Feriados municipais não são tratados. Shapes OSRM aproximados em `shapes.txt` (ver nota no início).
 
 ### Correcções de gralhas evidentes nos PDFs
 

@@ -1,5 +1,6 @@
 # Barraqueiro Oeste — carreiras interurbanas (recolha pessoal não oficial, 30/12/2026)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 205 sequências únicas de paragens e atribuído em `trips.txt`: 205 shapes, 40226 pontos, 578 viagens; Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `duplicate_trips` (1), `fast_travel_between_consecutive_stops` (4), `fast_travel_between_far_stops` (4), `mixed_case_recommended_field` (3), `stops_too_close` (12), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 **Aviso:** feed **pessoal e não oficial**, construído por transcrição cuidada dos PDFs
 atuais publicados pela Barraqueiro Oeste, Lda. em
 `https://barraqueiro-oeste.pt/horarios-em-pdf/` (consulta e recolha em 30/12/2026).

@@ -113,6 +113,9 @@ Lote 4 (30 dez 2026): Transdev Beiras e Serra da Estrela (172 shapes,
 Lote 5 (30 dez 2026): TAA — Alto Alentejo (203 shapes, 52 479 pts) e
 Transdev Douro (183/86 160; 17 paragens aproximadas fora do traçado).
 
+Lote 6 (30 dez 2026): Barraqueiro Oeste interurbano (205 shapes, 40 226 pts)
+e CIM Alto Minho (228/66 572; 8 paragens aproximadas fora do traçado).
+
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
   `https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/plans`) — dados do GO com licença CC BY 4.0
