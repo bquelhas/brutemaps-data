@@ -728,6 +728,17 @@
    ]
   },
   {
+   "id": "tumg",
+   "name": "TUMG — Marinha Grande (linhas 1–16/5-6, 7-8, 14V, 14N, 16N, N)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    39.6976,
+    -9.0296,
+    39.8798,
+    -8.8877
+   ]
+  },
+  {
    "id": "rede-expressos",
    "name": "Rede Expressos",
    "licence": "recolha pessoal (site Rede Expressos)",
