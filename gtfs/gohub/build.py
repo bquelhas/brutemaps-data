@@ -159,6 +159,21 @@ NETWORKS = {
             "attribution_phone": "236 210 500",
         },
     ),
+    # Apanha-me! (Loulé urbano): único feed do Algarve com licença aberta confirmada
+    # (CC BY 4.0 no NAP #10216, Município de Loulé; dados publicados pela TRENMO).
+    "loule": dict(
+        id="loule",
+        name="Apanha-me! (Loulé urbano)",
+        mode="existing",
+        url="https://drive.google.com/uc?export=download&id=1w92h129CWNSoImBRZQOWT6KRPzSFwJ42",
+        licence="CC-BY 4.0 (Município de Loulé, NAP #10216)",
+        attribution={
+            "organization_name": "Município de Loulé — Apanha-me! (dados publicados pela TRENMO) — CC BY 4.0",
+            "attribution_url": "https://nap-portugal.imt-ip.pt/nap/multimodalsupplydetail/10216",
+            "attribution_email": "",
+            "attribution_phone": "289 401 080",
+        },
+    ),
     "cim-terras-tras-os-montes": dict(
         id="cim-terras-tras-os-montes",
         name="CIM Terras de Trás-os-Montes",
