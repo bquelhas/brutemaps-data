@@ -34,6 +34,11 @@ ENDPOINTS = {
     'Guimarães': ('RE_GUIMARAES', 41.4417677, -8.2955712),
     'Guarda': ('RE_GUARDA', 40.5345190, -7.2634114),
     'Beja': ('RE_BEJA', 38.0090048, -7.8584608),
+    'Castelo Branco': ('RE_CASTELO_BRANCO', 39.9767583, -7.4460599),
+    'Covilhã': ('RE_COVILHA', 40.2804021, -7.5041910),
+    'Portalegre': ('RE_PORTALEGRE', 39.2076447, -7.7215134),
+    'Elvas': ('RE_ELVAS', 38.8748757, -7.1607497),
+    'Caldas da Rainha': ('RE_CALDAS_DA_RAINHA', 39.4071857, -9.1346004),
 }
 DIRS = {r['direction_key']: r for r in json.load(open(HERE / 'routes.json'))}
 AGENCIES = {
