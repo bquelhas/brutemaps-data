@@ -61,6 +61,11 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | MobiViseuDãoLafões — VDL Mobilidade (167 linhas; 167 PDFs oficiais + API de paragens; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/mobi-viseu-dl/mobi-viseu-dl.zip | 30 dez 2026 – 31 dez 2027* |
 | Mobicab — Castelo Branco (21 linhas urbanas/interurbanas; PDFs oficiais + API; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/mobicab/mobicab.zip | 30 dez 2026 – 31 dez 2027* |
 | Transdev Interior — Beira Baixa (19 linhas regulares; PDFs oficiais; recolha pessoal; exclui Boom Festival 1052) | https://bquelhas.github.io/brutemaps-data/gtfs/transdev-beira-baixa/transdev-beira-baixa.zip | 30 dez 2026 – 31 dez 2027* |
+| Vendas Novas — «Mais Perto» (linhas A/B/C; recolha pessoal do PDF municipal, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/vendas-novas-mais-perto/vendas-novas-mais-perto.zip | 30 dez 2026 – 31 dez 2027* |
+| Guarda — STUG/ETUG (U01–U06; recolha pessoal do site municipal + API Eleven, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/guarda-stug/guarda-stug.zip | 30 dez 2026 – 31 dez 2027* |
+| Peso da Régua — TUPR (Linha Verde/Vermelha; recolha pessoal do PDF municipal + API Eleven, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/regua-tupr/regua-tupr.zip | 30 dez 2026 – 31 dez 2027* |
+| Gouveia — Transporte Urbano «Estrelinha» (1 circuito; recolha pessoal do PDF municipal, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/gouveia-estrelinha/gouveia-estrelinha.zip | 30 dez 2026 – 31 dez 2027* |
+| Seia — VAIeVEM (2 circuitos urbanos CSR/CS; recolha pessoal de imagens oficiais, não oficial) | https://bquelhas.github.io/brutemaps-data/gtfs/seia-vaievem/seia-vaievem.zip | 30 dez 2026 – 31 dez 2027* |
 
 **Não são oficiais.** Se o operador publicar um GTFS, use esse. Erros: abrir uma issue neste repositório.
 
@@ -177,6 +182,46 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
   Mobicab, OSM, Nominatim e interpolação). Rede flexível MOBBI da CIMBB documentada em
   `gtfs/beira-baixa-flexivel/README.md` (sem feed: serviço a pedido, sem horários
   estáticos públicos). Sem licença aberta declarada; `gtfs/transdev-beira-baixa/`.
+- **Vendas Novas — «Mais Perto» (30 dez 2026):** recolha pessoal e não oficial do
+  PDF oficial atual `cm-vendasnovas.pt/wp-content/uploads/2025/07/Mais-Perto-horarios-set24.pdf`
+  (página municipal atualizada em 04/05/2026; 3 linhas A/B/C, serviço de segunda a
+  sexta-feira, sem sábados/domingos/feriados): **3 rotas, 62 paragens, 24 viagens,
+  464 stop_times**; 0 erros MobilityData 9.0.1 (`-c PT`). A PDF tem uma incoerência de
+  1 minuto em Bombel (linha B ida), ajustada para ordem não decrescente; paragens de
+  Afeiteira/Bombel com coordenadas aproximadas; sem licença aberta declarada;
+  `gtfs/vendas-novas-mais-perto/`.
+- **Guarda — STUG/ETUG (30 dez 2026):** recolha pessoal e não oficial das tabelas do
+  portal municipal `transportes.mun-guarda.pt` (importadas de dados de operação ETUG,
+  validade declarada 07/09–31/12/2026) + API pública Eleven `etug.elevensystems.pt/api`:
+  **6 rotas (U01–U06), 140 paragens, 150 viagens, 3 247 stop_times**; 0 erros
+  MobilityData 9.0.1 (`-c PT`). Calendário distinguido por dias úteis, fim de semana e
+  feriados; U06 tem 3 viagens «Só à quarta»; padrão de 2027 repetido como modelação
+  (a API só devolve datas de 2026). Sem `shapes.txt`/licença aberta declarada;
+  `gtfs/guarda-stug/`.
+- **Peso da Régua — TUPR (30 dez 2026):** recolha pessoal e não oficial do PDF/mapas
+  municipais 2025 + API Eleven `tupr.elevensystems.pt/api`: **2 rotas circulares
+  (Verde/Vermelha), 63 paragens, 44 viagens, 1 584 stop_times**; 0 erros MobilityData
+  9.0.1 (`-c PT`). Segunda–sexta 12 viagens/hora a hora 08:00–19:00 (inclui feriados em
+  dias úteis, como a API), sábado 10 viagens 08:00–17:00, domingo sem serviço. Sem
+  `shapes.txt`/licença aberta declarada; `gtfs/regua-tupr/`.
+- **Gouveia — Estrelinha (30 dez 2026):** recolha pessoal e não oficial do desdobrável
+  oficial `cm-gouveia.pt/wp-content/uploads/2024/06/Estrelinha-Desdobravel.pdf`:
+  **1 rota, 52 paragens, 11 viagens, 546 stop_times**; 0 erros MobilityData 9.0.1
+  (`-c PT`). Dias úteis (feriados nacionais excluídos), com as variantes industrial
+  (6 partidas) e Cabeço de Maria (13:00 e 15:00) preservadas; várias paragens com
+  coordenadas OSM/Overpass aproximadas; sem `shapes.txt`/licença aberta declarada;
+  `gtfs/gouveia-estrelinha/`.
+- **Seia — VAIeVEM (30 dez 2026):** recolha pessoal e não oficial das duas imagens
+  oficiais de horário de `cm-seia.pt/viver/mobilidade/vaievem`: **2 rotas (CSR
+  Seia/São Romão com 11 viagens; CS Seia escolar com 15 viagens), 47 paragens, 26
+  viagens, 775 stop_times**; 0 erros MobilityData 9.0.1 (`-c PT`). Funciona em dias
+  úteis; CS só em período escolar (calendário escolar 2027 aproximado, com 79
+  exceções); várias coordenadas aproximadas; sem `shapes.txt`/licença aberta
+  declarada; `gtfs/seia-vaievem/`.
+- **Urbanos/flexíveis da Beira Interior sem feed (30 dez 2026):** Fundão (só Mobiflex.BSE
+  a pedido), Trancoso-SIM (flexível), Pinhel «Siga o Falcão» (circuitos semanais + a
+  pedido) e restantes concelhos sem rede urbana própria identificada estão documentados
+  com fontes, contactos e rascunho de pedido em `gtfs/beira-interior-urbanos/README.md`.
 - **SMAT Portalegre:** recolha pessoal e não oficial dos PDFs atuais (OCR/transcrição verificada), 10 linhas, 43 paragens, 92 viagens; 0 erros MobilityData.
 - **Rodoviária do Alentejo:** 3 linhas atuais extraídas de PDFs (8902 Évora–Setúbal, 8205 Arraiolos–Évora, 8975 Cabrela–Vendas Novas), 0 erros; linhas antigas e complexas pendentes.
 - **Oeste/Tejo — Rápidas:** feed parcial com RDO Rápida Verde/Azul/Rosa + RodoLezíria Laranja/Vermelha (5 linhas, 220 viagens); 0 erros. Substituído pelas redes completas abaixo.
