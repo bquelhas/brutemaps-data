@@ -308,6 +308,18 @@
    ]
   },
   {
+   "id": "cim-ave",
+   "nome": "CIM do Ave / Ave Mobilidade (feed 2027 derivado do oficial 2026)",
+   "licenca": "CC-BY-4.0",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/cim-ave/cim-ave.zip",
+   "caixa": [
+    41.17,
+    -8.775,
+    41.829,
+    -7.731
+   ]
+  },
+  {
    "id": "flaviamobil",
    "nome": "Autoridade de Transportes da CIM do Alto Tâmega e Barroso / Flaviamobil",
    "licenca": "CC-BY-4.0",

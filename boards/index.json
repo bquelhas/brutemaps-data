@@ -57,6 +57,17 @@
    ]
   },
   {
+   "id": "cim-ave",
+   "name": "CIM do Ave / Ave Mobilidade",
+   "licence": "CC-BY 4.0 (CIM do Ave / Minho Access Point; feed 2027 derivado do oficial 2026)",
+   "bbox": [
+    41.1752,
+    -8.7658,
+    41.8238,
+    -7.7359
+   ]
+  },
+  {
    "id": "sit-coimbra",
    "name": "SIT Região de Coimbra",
    "licence": "dados abertos (Busway)",

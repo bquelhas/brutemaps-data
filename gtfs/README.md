@@ -25,6 +25,7 @@ Feeds GTFS feitos por nós onde o operador não publica um. Servidos pelo GitHub
 | Mobilis (Leiria urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/mobilis/mobilis.zip | 5 dez 2026 – 31 dez 2027 |
 | POMBUS (Pombal urbano, 9 linhas) | https://bquelhas.github.io/brutemaps-data/gtfs/pombus/pombus.zip | 7 ago 2026 – 31 jul 2027 |
 | Apanha-me! — Loulé (urbano, 7 linhas; GTFS oficial CC BY 4.0 — NAP #10216) | https://bquelhas.github.io/brutemaps-data/gtfs/loule/loule.zip | 30 nov 2026 – 31 dez 2027 |
+| CIM do Ave / Ave Mobilidade (feed 2027 derivado do GTFS oficial 2026 CC BY 4.0 — NAP #10226; 96 rotas, calendário 2027 modelado) | https://bquelhas.github.io/brutemaps-data/gtfs/cim-ave/cim-ave.zip | 1 jan 2027 – 31 dez 2027 |
 | Rede Expressos (Lisboa–Porto–Coimbra–Faro–Braga–Évora–Viseu–Albufeira–Portimão–Lagos–Setúbal–Leiria–Aveiro–Fátima–Viana do Castelo, Porto–Vila Real–Chaves–Bragança; 20 pares; recolha pessoal do site) | https://bquelhas.github.io/brutemaps-data/gtfs/rede-expressos/rede-expressos.zip | 29 dez 2026 – 31 mar 2027 |
 | Gipsyy (serviços próprios que tocam Portugal: Lisboa/Cascais/Setúbal/Évora ↔ Madrid e Porto/Aveiro/Viseu ↔ Madrid; recolha pessoal) | https://bquelhas.github.io/brutemaps-data/gtfs/gipsyy/gipsyy.zip | 29 dez 2026 – 31 mar 2027 |
 | TUViana (Viana do Castelo; 12 linhas, recolha pessoal do site/PDFs) | https://bquelhas.github.io/brutemaps-data/gtfs/tuviana/tuviana.zip | 2 mar 2026 – 1 mar 2027* |
@@ -164,13 +165,18 @@ passaram a ter `shapes.txt` OSRM aproximado, 0 erros MobilityData em todos.
 - **SMTUC:** portal oficial <https://gtfs.smtuc.pt/> → endpoint estático <https://gtfs-api.smtuc.pt/api/static/> (GTFS estático, sem `calendar.txt`; versão `Ep230_Prg2@202612161032`, 16 dez 2026 – 30 jan 2027). O dataset dados.gov.pt ficou pela versão de 17 nov 2026 (terminava a 30 dez 2026). Licença não especificada; no Transitous usa-se `mdb-2851`.
 - **Minho (5 feeds):** recursos das versões mais recentes no **Minho Access Point** (CC-BY 4.0);
   o build limpa parent_stations inexistentes (Guimabus `GUI466`), inteiros em float e tarifários.
-  O **CIM do Ave** ficou **fora do catálogo e dos packs** desde 29 dez 2026: o último feed oficial
+  O **CIM do Ave** ficou fora do catálogo entre 29 e 30 dez 2026: o último feed oficial
   (`gtfs_ave_v9.13_20261103-2.zip`, Minho Access Point / NAP IMT #10226) termina a 31 dez 2026 e
-  não existe versão para 2027 (verificado no Minho Access Point, NAP do IMT, `cim-ave.pt`/
-  `avemobilidade.pt` e dados.gov.pt); esse feed também falha a validação (46 444
+  não existe versão para 2027 (verificado no Minho Access Point, Ubiwhere, NAP do IMT, `cim-ave.pt`,
+  `avemobilidade.pt`, dados.gov.pt, GitHub e Wayback); esse feed falhava a validação (46 444
   `foreign_key_violation` em `fare_rules.txt`, 20 `decreasing_or_equal_stop_time_distance`, 3
-  `trip_distance_exceeds_shape_distance`). Voltar a incluir quando a CIM do Ave/Ave Mobilidade
-  publicar um GTFS válido para 2027.
+  `trip_distance_exceeds_shape_distance`). A 30 dez 2026 foi publicado **`gtfs/cim-ave/cim-ave.zip`**
+  como fallback 2027 derivado do feed oficial 2026 (CC BY 4.0): 96 rotas, 1 999 viagens, 3 792
+  paragens, 77 954 `stop_times`, 550 shapes, janela 2027-01-01–2027-12-31, MobilityData 9.0.1
+  **0 erros** (avisos herdados do oficial documentados em `gtfs/cim-ave/README.md`); inclui a
+  alteração oficial da linha 7893 de 4 jan 2027 e calendário escolar 2027 aproximado. O feed entra
+  no catálogo `gtfs-pt.json` e nos boards; fica fora dos packs até à publicação do GTFS oficial
+  2027 pela CIM do Ave/Ave Mobilidade (pedido em `gtfs/cim-ave/README.md`).
 - **Rede Expressos:** recolha pessoal do site `rede-expressos.pt` (API de pesquisa do site, não é
   feed oficial; sem relação com a empresa). 20 pares entre 18 cidades (Lisboa, Porto, Coimbra, Faro,
   Braga, Évora, Viseu, Vila Real, Albufeira, Portimão, Lagos, Setúbal, Leiria, Aveiro, Fátima,
@@ -181,7 +187,7 @@ passaram a ter `shapes.txt` OSRM aproximado, 0 erros MobilityData em todos.
   e paragens longe do shape). Para actualizar: `cd gtfs/rede-expressos && python3 scrape.py` (Chrome
   com perfil persistente para passar o Cloudflare; `routes.json` define as ligações e `--from/--to` a
   janela).
-- **CIM Região de Leiria (RDL), Mobilis e POMBUS:** GTFS publicados pela CIMRL/TRENMO na pasta Google Drive do NAP do IMT (#10230), descarregados por `gtfs/gohub/build.py` (modo `existing`) e normalizados como os restantes. Licença **CC BY 4.0** (NAP #10230, publicador TRENMO Engenharia), confirmada a 29 dez 2026. O TUMG (Marinha Grande) ficou de fora: revisto a 30 dez 2026, a pasta do NAP #10230 continua só com o `tumg.zip` de 2025 (id `1ttAzAvxnF5iE9zqU1uE7nmdMLkMUfykq`, 136 929 B), caducado a 15 set 2026 e inválido (3 `invalid_character`, 2 `missing_required_field`); não há feed 2026/2027 — pedido preparado em `gtfs/tumg/README.md`.
+- **CIM Região de Leiria (RDL), Mobilis e POMBUS:** GTFS publicados pela CIMRL/TRENMO na pasta Google Drive do NAP do IMT (#10230), descarregados por `gtfs/gohub/build.py` (modo `existing`) e normalizados como os restantes. Licença **CC BY 4.0** (NAP #10230, publicador TRENMO Engenharia), confirmada a 29 dez 2026. O TUMG (Marinha Grande) ficou de fora: revisto a 30 dez 2026, a pasta do NAP #10230 continua só com o `tumg.zip` de 2025 (id `1ttAzAvxnF5iE9zqU1uE7nmdMLkMUfykq`, 136 929 B, hash inalterado), caducado a 15 set 2026 e inválido (3 `invalid_character`, 2 `missing_required_field`); não há feed 2026/2027 no NAP, CIMRL, TRENMO, Mobility Database, Transitland/Transitous, dados.gov.pt nem GitHub. O site oficial `www.tumg.pt` não tem GTFS mas tem os **PDFs de horários urbanos atualizados a 14 set 2026** (linhas 1–16/14V, 14N/16N/N); contactos e pedido atualizado em `gtfs/tumg/README.md` (`geral@tumg.pt`, +351 244 570 260; CIMRL `cimrl@cimregiaodeleiria.pt`; TRENMO `info.gtfs@trenmo.com`).
 - **Apanha-me! (Loulé urbano):** GTFS oficial da TRENMO no Google Drive (NAP #10216, proprietário Município de Loulé), normalizado por `gtfs/gohub/build.py` (modo `existing`): 7 rotas, 239 viagens, 141 paragens, 5 963 stop_times, `Europe/Lisbon`, atribuição no `attributions.txt`; MobilityData 9.0.1: 0 erros (avisos: `missing_recommended_field` em 42 viagens sem `trip_headsign` e info `big_gap_in_service`). Licença **CC BY 4.0** confirmada no NAP #10216 a 30 dez 2026. É o **único** feed do Algarve publicado: os outros 7 (VAMUS `tld-4315` e urbanos `tld-4316/4317/4319/4320/4321/4322`) foram verificados a 30 dez 2026, estão ativos e com 0 erros de validação, mas **não têm licença aberta declarada** (NAP/MDB/TRENMO sem licença; o Transitland aponta CC-BY-ND 4.0, indício não verificado). Ficam fora do catálogo e dos packs até confirmação; estado, hashes e pedido de licença (AMAL/TRENMO/municípios) em `gtfs/algarve/README.md`.
 - **CIM Terras de Trás-os-Montes:** GTFS oficial do MobilityHub da CIM TTM (NAP #10231), CC BY-SA 4.0; o build limpa o `parent_station` que apontava para a própria paragem em todas as 663 paragens e normaliza o resto. Exclui a rede urbana de Bragança (acrescentada no feed pessoal `braganca`).
 - **Gipsyy:** recolha pessoal e não oficial da API pública do site `gipsyy.com/pt` (`api.gipsyy.com/api/trips`), feita a 29 dez 2026; só os serviços operados pela Gipsyy que tocam Portugal (os domésticos vendidos no site são operados pela Rede Expressos e ficam no feed dela). Horas convertidas para `Europe/Lisbon` (paragens em Espanha −1 h); `shapes` OSRM. Validação MobilityData 9.0.1: 0 erros, 0 avisos. Para actualizar: `gtfs/gipsyy/scrape.py` (não precisa de browser; a API responde a `urllib`/`curl`).

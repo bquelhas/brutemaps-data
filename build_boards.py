@@ -23,7 +23,6 @@ UA = {"User-Agent": "curl/8 (brutemaps-data)"}  # o servidor da Busway recusa Us
 
 MINHO = "https://minhoaccesspoint.eu/dataset"
 NETWORKS = [
-    # o CIM do Ave (v9.13_20261103) acaba a 31 dez 2026 e não há versão 2027: fica de fora até haver
     dict(id="cim-cavado-1", name="CIM do Cávado", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
          url=f"{MINHO}/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/b42515d8-f6c6-44dd-bba4-1756d675340a/download/gtfs_cav_9.4.2_20251120_l1.zip"),
     dict(id="cim-cavado-2", name="CIM do Cávado", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
@@ -34,6 +33,8 @@ NETWORKS = [
          url=f"{MINHO}/1842a15c-1aec-4f65-8e29-e57c8b4cbd74/resource/6221b66c-f160-45be-810d-0fb16aa7ab6f/download/11_gtfs_bcl_v4.4.1_20251120-tuba.zip"),
     dict(id="famalicao", name="V. N. de Famalicão", licence="CC-BY 4.0 (Minho Access Point)", trips=True,
          url=f"{MINHO}/fe6015e4-86c7-437a-8d31-10759fe21a1d/resource/f4c4f4c2-0397-41dc-98d3-6afd52bae32e/download/opengtfs_famalicao.zip"),
+    dict(id="cim-ave", name="CIM do Ave / Ave Mobilidade", licence="CC-BY 4.0 (CIM do Ave / Minho Access Point; feed 2027 derivado do oficial 2026)",
+         trips=True, url="https://bquelhas.github.io/brutemaps-data/gtfs/cim-ave/cim-ave.zip"),
     dict(id="sit-coimbra", name="SIT Região de Coimbra", licence="dados abertos (Busway)", trips=True,
          url="https://gtfs.itbusway.eu/GTFS_SIT_Metropolitano.zip"),
     dict(id="cira", name="Região de Aveiro (Busway)", licence="dados abertos (Busway)", trips=True,

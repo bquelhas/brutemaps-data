@@ -111,5 +111,39 @@ Circuito Olhão e Sobe e Desce).
 > Com os melhores cumprimentos,
 > brute maps — `https://github.com/bquelhas/brutemaps-data/issues`
 
+## Investigação complementar de licença (30/12/2026)
+
+Segunda volta, alargada a fontes alternativas (não só os sites oficiais). **Conclusão
+mantém-se: continua sem licença aberta declarada nos 7 feeds (VAMUS + 6 urbanos); só
+Loulé tem CC BY 4.0. Nada destes 7 foi publicado.**
+
+| Fonte verificada a 30/12/2026 | Resultado |
+|---|---|
+| **NAP Portugal — pesquisa completa** (`POST https://nap-portugal.imt-ip.pt/API/api/MultimodalSupplies/Search`, 241 registos, + detalhe de todos os candidatos) | Só há registo do Algarve com licença aberta: **#10216 Apanha-me (Loulé)** — `contractOrLicence` «Licença e grátis», `CC BY 4.0`, proprietário Município de Loulé, `accessURL` Google Drive `1w92h129CWNSoImBRZQOWT6KRPzSFwJ42`. **Não existe registo NAP para VAMUS, Próximo, GIRO, Vai e Vem, A Onda, Circuito Olhão nem Sobe e Desce.** Registos antigos do Algarve no NAP: **#79 STePP — PXM (Faro)** e **#67 STePP — Frota Azul (Algarve)** (ZIPs de 2023 em `imt-ip.pt/.../Ano 2023/`), ambos `contractOrLicence` «Sem licença - Sem contrato»; **#178/#180 STePP** (serviços rodoviários regulares/calendários, Google Drive `1bt9YnaUGTywuBSu-SLyAvrus8u2-iy3-`), também «Sem licença - Sem contrato». Nenhum é reutilizável sob licença aberta. |
+| **Mobility Database `feeds_v2.csv`** (`https://files.mobilitydatabase.org/feeds_v2.csv`, extraído 30/12/2026) | `tld-4315` (Vamus), `tld-4316` (A Onda), `tld-4317` (Vai e Vem), `tld-4318` (Apanha-me/Loulé), `tld-4319` (Circuito Olhão; `is_official=false`), `tld-4320` (GIRO), `tld-4321` (Próximo), `tld-4322` (Sobe e Desce; `is_official=false`): **`urls.license` vazio em todos os 8**, incluindo Loulé (que tem CC BY 4.0 no NAP — a MDB não foi atualizada). Nenhum feed novo do Algarve na MDB. |
+| **Transitland Atlas** (`transitland/transitland-atlas` `feeds/algarve.pt.dmfr.json`, revisto 30/12/2026) | Os 8 feeds com a mesma etiqueta genérica `license.url = https://creativecommons.org/licenses/by-nd/4.0/` e `create_derived_product=no` — incluindo `f-eyd-apanhame` (Loulé), cuja ficha NAP diz CC BY 4.0. É um indício não verificado/não fiável, não uma licença; CC BY-ND não permite obras derivadas. |
+| **Transitous** (`public-transport/transitous` `feeds/pt.json`, revisto 30/12/2026) | `Algarve-Vamus` entra por `transitland-atlas-id: f-ey-vizur`, **sem licença própria** (herda o vazio/indício do Transitland); não há override de licença para o Algarve. |
+| **Trilho** (`api.trilhoapp.com/attributions`, lido 30/12/2026) | VAMUS, Próximo, GIRO, Sobe e Desce, A Onda, Vai e Vem e Circuito Olhão: `licenseStatus: "UNKNOWN"`, `licenseCheckedOn: 2026-10-10`, nota «Publisher TRENMO states no licence on its site, in the feed or on NAP Portugal. Transitland's CC BY-ND 4.0 entry is a hint, not a source.» Loulé: `VERIFIED`, `CC-BY-4.0`, fonte NAP #10216. |
+| **TRENMO** (`gtfs.trenmo.com`, páginas Home/About/Contact/Google Maps/Human Readable Displays e site institucional) | Não há página de termos/licença de dados; só descrição do serviço GTFS (VAMUS 72 linhas + 28 circuitos flexíveis; Loulé; etc.) e contacto. `robots.txt`/`sitemap.xml` devolvem 404. Sem `license.txt` nos zips. |
+| **AMAL / CIM do Algarve** (`amal.pt`, notas de imprensa, página do contrato de concessão VAMUS, termos do site) | Página «Contrato de Concessão – VAMUS» descreve concurso de 2018/contrato de abril de 2020 com a VIZUR (início 1 dez 2021, 5 anos) e liga ao BASE.gov (`id=8448289`) e a `vamus.pt`; não tem portal de dados abertos nem licença. `dadosabertos.amal.pt`, `opendata.amal.pt`, `geoportal.amal.pt` e `transparencia.amal.pt` não resolvem. Apresentação da AMAL sobre a concessão (PDF `amal.pt/images/Apresentação_VAMUS__Assembleia_Lagos.pdf`) confirma que a rede VAMUS foi convertida para GTFS e integrada em Google Maps, site/app VAMUS, terminais e STePP — mas não declara licença aberta. `vamus.pt/termos-de-utilizacao-e-politica-de-privacidade/` só tem política de privacidade RGPD, sem licença de conteúdos. |
+| **Portais de dados abertos / municípios** | `dados.gov.pt`: organizações «Comunidade Intermunicipal do Algarve» (AMAL), Município de Faro, Câmara Municipal de Lagos, Câmara Municipal de Olhão, Município de Tavira, São Brás de Alportel e Aljezur existem mas **0 datasets GTFS** (Tavira só tem «Limites Administrativos», Aljezur só «Balanço Social 2024»); pesquisa por `GTFS Algarve`, `VAMUS`, `GTFS Faro/Portimão/Albufeira/Lagos/Olhão/Tavira` = 0. Páginas iniciais de Faro, Portimão, Albufeira, Lagos, Olhão e Tavira sem ligação a GTFS/dados abertos; subdomínios usuais `dadosabertos/opendata/dados.cm-<município>.pt` não resolvem. |
+| **Operadores urbanos / sites** | `vamusalgarve.pt` hoje é só página de bilheteira Distribusion (sem GTFS/termos); `proximo.pt`, `aonda.pt`, `cm-portimao.pt` (Vai e Vem), `cm-albufeira.pt` (GIRO), `cm-tavira.pt` (Sobe e Desce), `cm-olhao.pt` (Circuito Olhão) não publicam GTFS nem licença de dados. |
+| **NT/Reddit/fóruns/GitHub/Wayback** | `gh search code` por `1CM8O4ndsfSJhka42SxFUZ9eB-wE10NqX`, `tld-4315`, `vamus-transportes-do-algarve` só devolve o feed oficial, o Transitland Atlas, cópias consumidoras (`solobxy/parou`, `jqueguiner/gtfs`, `study-c-java/City-pulse`, `U-Shift/GTFShift`) e o README do **brutemaps-data**; nenhuma licença nova. Wayback CDX de `gtfs.trenmo.com` só tem as 5 páginas do site (sem termos/licença). Fóruns/Reddit sem anúncio de abertura de dados do Algarve. |
+
+**Contactos atualizados para o pedido:**
+- **AMAL / CIM do Algarve** — `geral@amal.pt`, Tel. **+351 289 880 800**, R. General
+  Humberto Delgado, **n.º 20**, 8000-355 Faro, `https://amal.pt`.
+- **TRENMO** — `geral@trenmo.com`, `info.gtfs@trenmo.com`, Tel. **+351 225 028 579**,
+  `https://gtfs.trenmo.com`; contacto de dados: `info.gtfs@trenmo.com`.
+- **Operadores/municípios** (em cópia): Município de Faro (Próximo), Câmara Municipal
+  de Portimão (Vai e Vem), Câmara Municipal de Albufeira (GIRO), Câmara Municipal de
+  Lagos (A Onda), Câmara Municipal de Olhão (Circuito Olhão), Câmara Municipal de
+  Tavira (Sobe e Desce); VIZUR / Grupo Barraqueiro (concessionária VAMUS, via AMAL).
+- **Sugestão para o pedido:** pedir à AMAL que registe a VAMUS e os 6 urbanos no NAP
+  com o mesmo modelo de **Loulé #10216** (proprietário município/AMAL, «Licença e
+  grátis», «CC BY 4.0»), além de URL estável e da licença na Mobility Database;
+  anexar/indicar as fichas NAP #10216 (Loulé) e #10226 (CIM do Ave, CC BY 4.0) como
+  precedentes na mesma região/pais.
+
 Quando um destes feeds passar a ter licença aberta confirmada, acrescentar uma entrada em
 `gtfs/gohub/build.py` (`NETWORKS`) e publicar em `gtfs/<id>/` como foi feito para `loule`.
