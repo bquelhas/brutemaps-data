@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "networks": [
   {
    "id": "cim-cavado-1",
@@ -395,6 +395,281 @@
     -8.2286,
     39.0542,
     -7.3459
+   ]
+  },
+  {
+   "id": "loule",
+   "name": "Apanha-me! — Loulé (urbano)",
+   "licence": "CC-BY-4.0",
+   "bbox": [
+    37.0645,
+    -8.1177,
+    37.1468,
+    -7.9907
+   ]
+  },
+  {
+   "id": "azoresbus",
+   "name": "AzoresBus — São Miguel (Açores)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    37.7172,
+    -25.8369,
+    37.8962,
+    -25.1472
+   ]
+  },
+  {
+   "id": "sao-jorge",
+   "name": "Rumo à Natureza — São Jorge (Açores)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.5463,
+    -28.252,
+    38.7206,
+    -27.7658
+   ]
+  },
+  {
+   "id": "braganca",
+   "name": "STUB — Bragança (urbano)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    41.7801,
+    -6.7903,
+    41.819,
+    -6.7432
+   ]
+  },
+  {
+   "id": "braganca-rural",
+   "name": "STUB — Bragança (rural e industrial)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    41.5654,
+    -6.9037,
+    41.9393,
+    -6.6168
+   ]
+  },
+  {
+   "id": "rdo-oeste",
+   "name": "Rodoviária do Oeste — RDO + Rápida Verde, Azul e Rosa",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.6212,
+    -9.3739,
+    39.7503,
+    -8.6876
+   ]
+  },
+  {
+   "id": "rodoleziria",
+   "name": "RodoLezíria — Lezíria do Tejo (grupo Rodoviária do Tejo)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.5568,
+    -9.3361,
+    39.8873,
+    -7.6937
+   ]
+  },
+  {
+   "id": "oeste-tejo",
+   "name": "Oeste/Tejo — combinado RDO + RodoLezíria",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.5568,
+    -9.3739,
+    39.8873,
+    -7.6937
+   ]
+  },
+  {
+   "id": "oeste-urbanas",
+   "name": "Redes urbanas do Oeste (CHITA, e...peras, Dinobus, OBI, Peniche, TOMA, ONDA Nazaré, TUT Torres Vedras, TUC Carregado, Boa Viagem 65 Sobral, TUA-C.A.S.A. Arruda)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.9346,
+    -9.4012,
+    39.627,
+    -8.9292
+   ]
+  },
+  {
+   "id": "barraqueiro-oeste-interurbano",
+   "name": "Barraqueiro Oeste — carreiras interurbanas (pessoal não oficial; PDFs 2026; sem licença aberta declarada)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.7592,
+    -9.4192,
+    39.2594,
+    -9.0431
+   ]
+  },
+  {
+   "id": "boa-viagem-interurbano",
+   "name": "Boa Viagem — carreiras interurbanas e escolares (pessoal não oficial; PDFs 2026 incl. raster 8/87 OCR; sem licença aberta declarada)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.7592,
+    -9.2662,
+    39.1551,
+    -8.9505
+   ]
+  },
+  {
+   "id": "rodoviaria-alentejo-central",
+   "name": "Rodoviária do Alentejo — Alentejo Central",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.2271,
+    -8.6649,
+    39.2956,
+    -7.2398
+   ]
+  },
+  {
+   "id": "rodoviaria-alentejo-central-restantes",
+   "name": "Rodoviária do Alentejo — Alentejo Central (restantes)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.2099,
+    -8.504,
+    39.1716,
+    -7.1607
+   ]
+  },
+  {
+   "id": "covilha-mobilidade",
+   "name": "Covilhã Mobilidade (Covilhã urbano)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    40.2267,
+    -7.613,
+    40.3216,
+    -7.456
+   ]
+  },
+  {
+   "id": "lamego",
+   "name": "Vale do Ave — Lamego (Verdinho + linhas municipais)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    41.0057,
+    -7.9042,
+    41.1583,
+    -7.7446
+   ]
+  },
+  {
+   "id": "transdev-bse",
+   "name": "Transdev — Beiras e Serra da Estrela (regional)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    40.0224,
+    -7.8013,
+    41.0959,
+    -6.8312
+   ]
+  },
+  {
+   "id": "transdev-douro",
+   "name": "Transdev — Douro (regional)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    40.6617,
+    -7.9312,
+    41.2769,
+    -7.0555
+   ]
+  },
+  {
+   "id": "mobi-viseu-dl",
+   "name": "MobiViseuDãoLafões — VDL Mobilidade (CIM Viseu Dão Lafões)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    40.3462,
+    -8.3283,
+    41.0208,
+    -7.3908
+   ]
+  },
+  {
+   "id": "mobicab",
+   "name": "Mobicab — Castelo Branco",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    39.6813,
+    -7.7399,
+    40.0598,
+    -7.2961
+   ]
+  },
+  {
+   "id": "transdev-beira-baixa",
+   "name": "Transdev Interior — Beira Baixa (CIM Beira Baixa)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    39.616,
+    -8.0965,
+    40.2746,
+    -6.8793
+   ]
+  },
+  {
+   "id": "vendas-novas-mais-perto",
+   "name": "Vendas Novas — «Mais Perto» (linhas A/B/C)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    38.6591,
+    -8.5143,
+    38.6865,
+    -8.436
+   ]
+  },
+  {
+   "id": "guarda-stug",
+   "name": "Guarda — STUG/ETUG (urbanos U01–U06)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    40.5214,
+    -7.2885,
+    40.5627,
+    -7.2003
+   ]
+  },
+  {
+   "id": "regua-tupr",
+   "name": "Peso da Régua — TUPR (Linhas Verde e Vermelha)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    41.156,
+    -7.8071,
+    41.178,
+    -7.7776
+   ]
+  },
+  {
+   "id": "gouveia-estrelinha",
+   "name": "Gouveia — Transporte Urbano «Estrelinha»",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    40.4858,
+    -7.609,
+    40.505,
+    -7.5843
+   ]
+  },
+  {
+   "id": "seia-vaievem",
+   "name": "Seia — VAIeVEM (circuitos urbanos)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    40.3988,
+    -7.7215,
+    40.4294,
+    -7.6957
    ]
   },
   {
