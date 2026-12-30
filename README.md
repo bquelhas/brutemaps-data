@@ -61,10 +61,20 @@ quatro semanas de horários, para calcular viagens no próprio aparelho: `packs/
 sha256, fontes) e `packs/<cidade>.rpk.gz`. Só entram fontes com licença aberta. Se uma falhar ou encolher
 muito, fica publicado o pacote anterior.
 
-Porto: STCP (**CC0**), Metro do Porto (**CC BY 4.0**), UNIR / Transportes Metropolitanos do Porto (**CC BY 4.0**),
-Metrobus (**ODbL**, traçado © OpenStreetMap contributors). Os dados são dos operadores; aqui só mudam de formato.
+Porto: STCP (**CC0**), Metro do Porto (**CC BY 4.0 + ODbL 1.0**, feed derivado
+`gtfs/metro-porto/metro-porto.zip` com traçados © OpenStreetMap contributors), UNIR / Transportes
+Metropolitanos do Porto (**CC BY 4.0**), Metrobus (**ODbL**, traçado © OpenStreetMap contributors).
+Os dados são dos operadores; aqui só mudam de formato. Alto Tâmega: Flaviamobil (TML GO Hub,
+plano 2027 `E7QUK`, **CC BY 4.0**); Lisboa inclui Carris, Carris Metropolitana, Fertagus, MTS,
+Mobicascais, Transtejo/Soflusa (plano activo do TML GO Hub) e TCB Barreiro.
 
-Zonas: Porto, Lisboa, Minho, Coimbra, Aveiro, Tâmega e Sousa, Alto Tâmega, Médio Tejo, Trás-os-Montes e Madeira.
+Zonas: Porto, Lisboa, Coimbra, Aveiro, Tâmega e Sousa, Alto Tâmega, Médio Tejo, Trás-os-Montes e Madeira.
+**Minho:** retirado dos packs a 30 dez 2026 — o Minho Access Point ainda só tem feeds de 2026
+(Cávado L1/L2, Guimabus, Barcelos e Famalicão terminam a 31 dez 2026) e o CIM do Ave só tem o
+feed de recurso 2027 em `gtfs/cim-ave` (fora dos packs até haver GTFS oficial 2027). Até lá a app
+usa o GTFS directo do catálogo (`gtfs-pt.json`) para essa zona; o pack volta quando houver feeds
+2027 válidos. Reconstrução manual de uma zona com `--so <cidade>` (os outros packs ficam intactos).
+
 `packs/<cidade>.paragens.json` traz só as paragens (`[nome, lat, lon, 1 se não for só autocarro]`), para o mapa.
 CP, Metro de Lisboa, SMTUC e TUB ficam de fora enquanto não houver autorização escrita. Uma zona que falhe não
 trava as outras. Cada entrada do `index.json` inclui também `fuso` (`Europe/Lisbon` / `Atlantic/Madeira`).

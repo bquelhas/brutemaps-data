@@ -17,7 +17,7 @@ CIDADES = {
         'zona': (40.95, -8.80, 41.42, -8.30),  # sul, oeste, norte, este
         'fontes': [
             ('stcp', 'STCP', 'CC0-1.0', 'https://dadosabertos.cm-porto.pt/dataset/71490e40-9e19-11f1-84ed-6abdb6d5cf34/resource/cbf5d1b1-4b8d-408c-9429-39ce96d57bb2/download/gtfs_feed.zip'),
-            ('metro-porto', 'Metro do Porto', 'CC-BY-4.0', 'https://www.metrodoporto.pt/metrodoporto/uploads/document/file/794/google_transit.zip'),
+            ('metro-porto', 'Metro do Porto, S.A. — traçados © OpenStreetMap contributors (ODbL 1.0); feed derivado brutemaps-data', 'CC-BY-4.0 + ODbL-1.0', 'gtfs/metro-porto/metro-porto.zip'),
             ('metrobus-porto', 'Metro do Porto; traçado © OpenStreetMap contributors', 'ODbL-1.0', 'gtfs/metrobus-porto/metrobus-porto.zip'),
             ('unir', 'Transportes Metropolitanos do Porto (UNIR)', 'CC-BY-4.0', 'gtfs/unir/unir.zip'),
         ],
@@ -34,18 +34,21 @@ CIDADES = {
             ('tcb-barreiro', 'Serviços Municipalizados de Transportes Colectivos do Barreiro', 'CC-BY-4.0', 'https://backend.tcbarreiro.pt/download-gtfs'),
         ],
     },
-    'minho': {
-        'zona': (41.17, -8.9, 41.86, -7.73),
-        'fontes': [
-            ('cim-cavado-1', 'CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/b42515d8-f6c6-44dd-bba4-1756d675340a/download/gtfs_cav_9.4.2_20251120_l1.zip'),
-            ('cim-cavado-2', 'CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/655b4bec-3a0b-45ee-9805-89c0d9cacaab/download/gtfs_cav_v9.4.1_20251120_l2.zip'),
-            ('guimabus', 'Município de Guimarães / Guimabus', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/ee6d46e4-9f19-4f4a-ab93-1a3cd69df349/resource/8ccbc875-55ac-4adb-85e2-88294cd7e39e/download/xi_gmr_gtfs_complete.zip'),
-            ('barcelos', 'Município de Barcelos (TUBA)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/1842a15c-1aec-4f65-8e29-e57c8b4cbd74/resource/6221b66c-f160-45be-810d-0fb16aa7ab6f/download/11_gtfs_bcl_v4.4.1_20251120-tuba.zip'),
-            ('famalicao', 'Município de Vila Nova de Famalicão', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/fe6015e4-86c7-437a-8d31-10759fe21a1d/resource/f4c4f4c2-0397-41dc-98d3-6afd52bae32e/download/opengtfs_famalicao.zip'),
-            # CIM do Ave: feed 2027 de recurso em gtfs/cim-ave (derivado do oficial 2026
-            # CC BY 4.0); entra nos packs quando a CIM publicar o GTFS oficial 2027.
-        ],
-    },
+    # Minho: os 4 feeds do Minho Access Point (Cávado L1/L2, Guimabus, Barcelos,
+    # Famalicão) terminam a 31 dez 2026 e não há versões 2027; a CIM do Ave só tem o
+    # feed de recurso 2027 em gtfs/cim-ave, que fica fora dos packs até haver GTFS
+    # oficial. Zona retirada dos packs a 30 dez 2026; a app usa o GTFS directo do
+    # catálogo (gtfs-pt.json) até os operadores publicarem feeds 2027:
+    #   'minho': {
+    #       'zona': (41.17, -8.9, 41.86, -7.73),
+    #       'fontes': [
+    #           ('cim-cavado-1', 'CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/b42515d8-f6c6-44dd-bba4-1756d675340a/download/gtfs_cav_9.4.2_20251120_l1.zip'),
+    #           ('cim-cavado-2', 'CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/332cc43a-5567-4521-88aa-6a0fc8d11eaa/resource/655b4bec-3a0b-45ee-9805-89c0d9cacaab/download/gtfs_cav_v9.4.1_20251120_l2.zip'),
+    #           ('guimabus', 'Município de Guimarães / Guimabus', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/ee6d46e4-9f19-4f4a-ab93-1a3cd69df349/resource/8ccbc875-55ac-4adb-85e2-88294cd7e39e/download/xi_gmr_gtfs_complete.zip'),
+    #           ('barcelos', 'Município de Barcelos (TUBA)', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/1842a15c-1aec-4f65-8e29-e57c8b4cbd74/resource/6221b66c-f160-45be-810d-0fb16aa7ab6f/download/11_gtfs_bcl_v4.4.1_20251120-tuba.zip'),
+    #           ('famalicao', 'Município de Vila Nova de Famalicão', 'CC-BY-4.0', 'https://minhoaccesspoint.eu/dataset/fe6015e4-86c7-437a-8d31-10759fe21a1d/resource/f4c4f4c2-0397-41dc-98d3-6afd52bae32e/download/opengtfs_famalicao.zip'),
+    #       ],
+    #   },
     'coimbra': {
         'zona': (39.85, -8.91, 40.65, -7.69),
         'fontes': [
@@ -69,7 +72,9 @@ CIDADES = {
         'vazios': 10,  # sem viagens ao fim de semana e feriados
         'zona': (41.15, -8.09, 41.91, -7.15),
         'fontes': [
-            ('flaviamobil', 'Autoridade de Transportes da CIM do Alto Tâmega e Barroso / Flaviamobil', 'CC-BY-4.0', 'gohub:QCY2N/1XTTM'),
+            # E7QUK: plano 2027 (calendário 1 jan–31 dez 2027); o GO ainda o marca
+            # is_active=false mas já tem operation_gtfs_normalized_url.
+            ('flaviamobil', 'Autoridade de Transportes da CIM do Alto Tâmega e Barroso / Flaviamobil', 'CC-BY-4.0', 'gohub:QCY2N/E7QUK'),
         ],
     },
     'medio-tejo': {
@@ -480,14 +485,20 @@ def dias_vazios(svc, exc, usados, de, ate):
 
 
 def morada(url):
-    """`gohub:<organização>/<plano>`: o ficheiro do plano muda de sítio, pergunta-se à TML."""
+    """`gohub:<organização>/<plano>`: o ficheiro do plano muda de sítio, pergunta-se à TML.
+    Um plano indicado explicitamente (ex.: E7QUK da Flaviamobil, já publicado para 2027
+    mas ainda `is_active=false` no GO) é aceite quando tem URL GTFS normalizado."""
     if not url.startswith('gohub:'):
         return url
     org, plano = url[6:].split('/')
     with urllib.request.urlopen(urllib.request.Request(GOHUB.format(org), headers={'User-Agent': 'brutemaps-data'}), timeout=60) as r:
         for p in json.load(r)['data']:
-            if p['_id'] == plano and p.get('is_active'):
+            if p['_id'] != plano:
+                continue
+            if p.get('is_active'):
                 return p.get('operation_gtfs_normalized_url') or p['operation_gtfs_original_url']
+            if p.get('operation_gtfs_normalized_url'):
+                return p['operation_gtfs_normalized_url']
     raise ValueError(f'{url}: o plano já não está ativo')
 
 

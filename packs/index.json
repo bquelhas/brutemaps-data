@@ -7,18 +7,18 @@
    41.42,
    -8.3
   ],
-  "de": 20261227,
-  "ate": 20270123,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 2539513,
-  "sha256": "c6efcbcc7387236c2d3b5863b4c32323d321d13fa4ce013913b3a1c26cdabeac",
+  "bytes": 2349903,
+  "sha256": "9394b218e1f1098970929e85e7d4513a14e207b3706802c8f160de2b2dcadf4b",
   "paragens": 12683,
-  "viagens": 25636,
+  "viagens": 22333,
   "viagens_por_fonte": {
-   "stcp": 8816,
+   "stcp": 5599,
    "metro-porto": 2941,
    "metrobus-porto": 274,
-   "unir": 13605
+   "unir": 13519
   },
   "fontes": [
    {
@@ -28,8 +28,8 @@
    },
    {
     "id": "metro-porto",
-    "nome": "Metro do Porto",
-    "licenca": "CC-BY-4.0"
+    "nome": "Metro do Porto, S.A. — traçados © OpenStreetMap contributors (ODbL 1.0); feed derivado brutemaps-data",
+    "licenca": "CC-BY-4.0 + ODbL-1.0"
    },
    {
     "id": "metrobus-porto",
@@ -51,21 +51,21 @@
    39.08,
    -8.45
   ],
-  "de": 20261227,
-  "ate": 20270123,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 6246949,
-  "sha256": "b13c8b74dacb2f21094ed105708734436c068babd7f6a6198dcd9d14a8d0a837",
-  "paragens": 16030,
-  "viagens": 214868,
+  "bytes": 6904160,
+  "sha256": "a2a6d473316387576526821ce85b307f06d5983da755aa431c4790cd2f656270",
+  "paragens": 16154,
+  "viagens": 235241,
   "viagens_por_fonte": {
-   "carris": 53262,
-   "carris-metropolitana": 148425,
+   "carris": 53272,
+   "carris-metropolitana": 168348,
    "fertagus": 260,
    "mts": 2067,
    "mobicascais": 8755,
    "transtejo-soflusa": 938,
-   "tcb-barreiro": 1161
+   "tcb-barreiro": 1601
   },
   "fontes": [
    {
@@ -101,62 +101,6 @@
    {
     "id": "tcb-barreiro",
     "nome": "Serviços Municipalizados de Transportes Colectivos do Barreiro",
-    "licenca": "CC-BY-4.0"
-   }
-  ]
- },
- "minho": {
-  "ficheiro": "minho.rpk.gz",
-  "zona": [
-   41.17,
-   -8.9,
-   41.86,
-   -7.73
-  ],
-  "de": 20261227,
-  "ate": 20261231,
-  "fuso": "Europe/Lisbon",
-  "bytes": 1428990,
-  "sha256": "e6e2215ed9c527ca878aaa57a520dbd15b139f42159e3c30baf098c997a363a2",
-  "paragens": 12055,
-  "viagens": 7389,
-  "viagens_por_fonte": {
-   "cim-cavado-1": 559,
-   "cim-cavado-2": 678,
-   "guimabus": 1460,
-   "barcelos": 747,
-   "famalicao": 1946,
-   "cim-ave": 1999
-  },
-  "fontes": [
-   {
-    "id": "cim-cavado-1",
-    "nome": "CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)",
-    "licenca": "CC-BY-4.0"
-   },
-   {
-    "id": "cim-cavado-2",
-    "nome": "CIM do Cávado (Mov Cávado; Transdev & Avic Cávado)",
-    "licenca": "CC-BY-4.0"
-   },
-   {
-    "id": "guimabus",
-    "nome": "Município de Guimarães / Guimabus",
-    "licenca": "CC-BY-4.0"
-   },
-   {
-    "id": "barcelos",
-    "nome": "Município de Barcelos (TUBA)",
-    "licenca": "CC-BY-4.0"
-   },
-   {
-    "id": "famalicao",
-    "nome": "Município de Vila Nova de Famalicão",
-    "licenca": "CC-BY-4.0"
-   },
-   {
-    "id": "cim-ave",
-    "nome": "CIM do Ave / Associação de Municípios Pentágono Urbano",
     "licenca": "CC-BY-4.0"
    }
   ]
@@ -253,15 +197,15 @@
    41.91,
    -7.15
   ],
-  "de": 20261227,
-  "ate": 20261231,
+  "de": 20261229,
+  "ate": 20270125,
   "fuso": "Europe/Lisbon",
-  "bytes": 106733,
-  "sha256": "45490bffef20a12c83e2226354045ea92d134db9860d145c222897b4eef53251",
-  "paragens": 528,
-  "viagens": 274,
+  "bytes": 72218,
+  "sha256": "35c6a9a5ea680a3addaf9333eaa96a665e46db4efcc341655ed80b8d35e57987",
+  "paragens": 633,
+  "viagens": 415,
   "viagens_por_fonte": {
-   "flaviamobil": 274
+   "flaviamobil": 415
   },
   "fontes": [
    {
