@@ -1,21 +1,23 @@
-# Rede Expressos — GTFS pessoal (20 ligações entre 18 cidades)
+# Rede Expressos — GTFS pessoal (23 ligações entre 19 cidades)
 
 Recolha pessoal do site `rede-expressos.pt` (API interna `one-way-for-selected-date` e
 `one-way-itinerary`). Não é oficial e não deve ser publicado como se fosse.
 
 ## Conteúdo do zip
 
-`rede-expressos.zip` — 1300 viagens, 70 rotas, 94 paragens, 4535 stop_times, 40 shapes, 29 dez 2026 – 31 mar 2027 (o site não dá viagens a 31 mar; algumas direções também não têm a 30 mar):
+`rede-expressos.zip` — 1316 viagens, 76 rotas, 95 paragens, 4623 stop_times, 46 shapes, 29 dez 2026 – 31 mar 2027 (o site não dá viagens a 31 mar; algumas direções também não têm a 30 mar; as 3 ligações novas começam a 30 dez):
 
-- **20 pares de cidades, nos dois sentidos:** Lisboa (Sete Rios) ↔ Porto (Campanhã),
+- **23 pares de cidades, nos dois sentidos:** Lisboa (Sete Rios) ↔ Porto (Campanhã),
   Lisboa ↔ Coimbra, Porto ↔ Coimbra, Lisboa ↔ Faro, Porto ↔ Faro, Lisboa ↔ Braga,
   Porto ↔ Braga, Lisboa ↔ Évora, Lisboa ↔ Viseu, Porto ↔ Vila Real, Lisboa ↔ Albufeira,
   Lisboa ↔ Portimão, Lisboa ↔ Lagos, Lisboa ↔ Setúbal, Lisboa ↔ Leiria, Lisboa ↔ Aveiro,
-  Lisboa ↔ Fátima, Lisboa ↔ Viana do Castelo, Porto ↔ Chaves, Porto ↔ Bragança;
+  Lisboa ↔ Fátima, Lisboa ↔ Viana do Castelo, Porto ↔ Chaves, Porto ↔ Bragança,
+  Lisboa ↔ Guimarães, Porto ↔ Portimão e Porto ↔ Lagos (estas duas últimas só com o
+  serviço directo RENEX, 1 viagem diária por sentido; as ligações com transbordo são excluídas);
 - agências separadas: Rede Expressos, RENEX e Mundial Turismo (uma viagem pode mudar de
   agência entre dias, ex. RENEX → Rede Expressos; o serviço é dividido por transportadora);
-- paragens intermédias e horários por troço (`rede_itineraries.json`): **846 padrões directos
-  com `stopsCount>0` têm todos itinerário** (849/1300 viagens com paragens intermédias; as
+- paragens intermédias e horários por troço (`rede_itineraries.json`): **862 padrões directos
+  com `stopsCount>0` têm todos itinerário** (865/1316 viagens com paragens intermédias; as
   restantes 451 viagens são directas, `stopsCount=0`). Inclui, por exemplo, Lisboa–Porto (Lisboa
   Oriente, Lisboa Aeroporto, Fátima, Santa Maria da Feira), Lisboa–Albufeira/Portimão/Lagos via
   Almada/Algarve, Lisboa–Leiria–Aveiro–Fátima, Lisboa–Viana do Castelo via Porto, Porto–Chaves
@@ -23,11 +25,11 @@ Recolha pessoal do site `rede-expressos.pt` (API interna `one-way-for-selected-d
   Porto–Coimbra, Lisboa–Faro/Braga/Évora/Viseu e Porto–Braga/Faro; os itinerários são pedidos
   por `scheduleId` numa data em que o horário ainda está à venda (a API responde 500 a datas
   passadas ou horários esgotados) e reaproveitados para o mesmo padrão noutros dias;
-- `shapes.txt` via OSRM para os 40 sentidos;
+- `shapes.txt` via OSRM para os 46 sentidos;
 - `calendar.txt` regular + `calendar_dates.txt` com as excepções dos dias em que o serviço não existe.
 
 Validação MobilityData 9.0.1: **0 erros**; avisos esperados:
-`route_short_name_too_long` (32) e `stop_too_far_from_shape` (357, shape OSRM directo não
+`route_short_name_too_long` (36) e `stop_too_far_from_shape` (397, shape OSRM directo não
 passa nas paragens/terminais/intermédias).
 
 ## Ficheiros

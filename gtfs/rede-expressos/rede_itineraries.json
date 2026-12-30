@@ -93979,5 +93979,1893 @@
     "needChangeBus": false
    }
   ]
+ },
+ "lis_gui:9276402:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "72",
+    "tripId": "88801",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "07:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "88801",
+    "travelTime": "02h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "88801",
+    "travelTime": "00h 50m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:50",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_gui:9277196:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "72",
+    "tripId": "89803",
+    "travelTime": "00h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:20",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "89803",
+    "travelTime": "01h 20m",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:50",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "89803",
+    "travelTime": "00h 55m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:50",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "89803",
+    "travelTime": "01h 40m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:25",
+     "daysOffset": 0,
+     "nameStop": "Santo Tirso"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "89803",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:25",
+     "daysOffset": 0,
+     "nameStop": "Santo Tirso"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:55",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_gui:9278339:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "21702",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "21702",
+    "travelTime": "02h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "21702",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:45",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_gui:9506723:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "16",
+    "tripId": "25302",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:10",
+     "daysOffset": 0,
+     "nameStop": "Caldas da Rainha"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25302",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:15",
+     "daysOffset": 0,
+     "nameStop": "Caldas da Rainha"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Nazaré"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25302",
+    "travelTime": "01h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Nazaré"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Figueira da Foz"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25302",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Figueira da Foz"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Aveiro"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25302",
+    "travelTime": "01h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Aveiro"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25302",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:15",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_gui:9549716:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "72",
+    "tripId": "87102",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "19:45",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "20:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87102",
+    "travelTime": "03h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "20:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "23:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87102",
+    "travelTime": "00h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "23:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "23:20",
+     "daysOffset": 0,
+     "nameStop": "Porto (Aeroporto)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87102",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "23:20",
+     "daysOffset": 0,
+     "nameStop": "Porto (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "23:55",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_gui:9771949:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "72",
+    "tripId": "87102",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:45",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87102",
+    "travelTime": "03h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87102",
+    "travelTime": "00h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:20",
+     "daysOffset": 0,
+     "nameStop": "Porto (Aeroporto)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87102",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:20",
+     "daysOffset": 0,
+     "nameStop": "Porto (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:55",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "gui_lis:9276436:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "72",
+    "tripId": "88802",
+    "travelTime": "00h 50m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:50",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "88802",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "88802",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "gui_lis:9277183:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "72",
+    "tripId": "89802",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "08:30",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Santo Tirso"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "89802",
+    "travelTime": "01h 40m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Santo Tirso"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "10:40",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "89802",
+    "travelTime": "00h 55m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:45",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:40",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "89802",
+    "travelTime": "01h 20m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:45",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:05",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "89802",
+    "travelTime": "00h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:05",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:25",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "gui_lis:9278333:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "21701",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "06:15",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "07:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "21701",
+    "travelTime": "02h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "07:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "21701",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "10:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "gui_lis:9506632:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "16",
+    "tripId": "25301",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "10:15",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25301",
+    "travelTime": "01h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:15",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:15",
+     "daysOffset": 0,
+     "nameStop": "Aveiro"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25301",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:15",
+     "daysOffset": 0,
+     "nameStop": "Aveiro"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:00",
+     "daysOffset": 0,
+     "nameStop": "Figueira da Foz"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25301",
+    "travelTime": "01h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:00",
+     "daysOffset": 0,
+     "nameStop": "Figueira da Foz"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:00",
+     "daysOffset": 0,
+     "nameStop": "Nazaré"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25301",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:00",
+     "daysOffset": 0,
+     "nameStop": "Nazaré"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:30",
+     "daysOffset": 0,
+     "nameStop": "Caldas da Rainha"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "16",
+    "tripId": "25301",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:30",
+     "daysOffset": 0,
+     "nameStop": "Caldas da Rainha"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:40",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "gui_lis:9549959:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "72",
+    "tripId": "87101",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "13:15",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "13:50",
+     "daysOffset": 0,
+     "nameStop": "Porto (Aeroporto)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87101",
+    "travelTime": "00h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "13:50",
+     "daysOffset": 0,
+     "nameStop": "Porto (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "14:10",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87101",
+    "travelTime": "03h",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "14:15",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "17:15",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87101",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:15",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "gui_lis:9771945:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "72",
+    "tripId": "87101",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:15",
+     "daysOffset": 0,
+     "nameStop": "Guimarães"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:50",
+     "daysOffset": 0,
+     "nameStop": "Porto (Aeroporto)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87101",
+    "travelTime": "00h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:50",
+     "daysOffset": 0,
+     "nameStop": "Porto (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:10",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87101",
+    "travelTime": "03h",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:15",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:15",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "72",
+    "tripId": "87101",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:15",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "por_ptm:9523432:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:45",
+     "daysOffset": 1,
+     "nameStop": "Coimbra"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "02h 05m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "00:45",
+     "daysOffset": 1,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "02:50",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "02:50",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "03:00",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "02h 45m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "03:15",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "06:00",
+     "daysOffset": 1,
+     "nameStop": "Albufeira"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "06:00",
+     "daysOffset": 1,
+     "nameStop": "Albufeira"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "06:30",
+     "daysOffset": 1,
+     "nameStop": "Portimão"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "ptm_por:9523513:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:55",
+     "daysOffset": 0,
+     "nameStop": "Portimão"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:25",
+     "daysOffset": 1,
+     "nameStop": "Albufeira"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "02h 45m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "00:30",
+     "daysOffset": 1,
+     "nameStop": "Albufeira"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "03:15",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "03:30",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "03:40",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "02h 05m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "03:40",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "05:45",
+     "daysOffset": 1,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "05:45",
+     "daysOffset": 1,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "07:00",
+     "daysOffset": 1,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "por_lgs:9523433:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:45",
+     "daysOffset": 1,
+     "nameStop": "Coimbra"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "02h 05m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "00:45",
+     "daysOffset": 1,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "02:50",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "02:50",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "03:00",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "02h 45m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "03:15",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "06:00",
+     "daysOffset": 1,
+     "nameStop": "Albufeira"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "06:00",
+     "daysOffset": 1,
+     "nameStop": "Albufeira"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "06:30",
+     "daysOffset": 1,
+     "nameStop": "Portimão"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30603",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "06:30",
+     "daysOffset": 1,
+     "nameStop": "Portimão"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "06:55",
+     "daysOffset": 1,
+     "nameStop": "Lagos"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lgs_por:9523506:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:30",
+     "daysOffset": 0,
+     "nameStop": "Lagos"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:55",
+     "daysOffset": 0,
+     "nameStop": "Portimão"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:55",
+     "daysOffset": 0,
+     "nameStop": "Portimão"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:25",
+     "daysOffset": 1,
+     "nameStop": "Albufeira"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "02h 45m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "00:30",
+     "daysOffset": 1,
+     "nameStop": "Albufeira"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "03:15",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "03:30",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Oriente)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "03:40",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "02h 05m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "03:40",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Aeroporto)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "05:45",
+     "daysOffset": 1,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "58",
+    "tripId": "30604",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "77",
+     "name": "RENEX",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638749689877037990.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "05:45",
+     "daysOffset": 1,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "07:00",
+     "daysOffset": 1,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   }
+  ]
  }
 }

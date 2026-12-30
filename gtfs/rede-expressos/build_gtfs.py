@@ -31,6 +31,7 @@ ENDPOINTS = {
     'Viana do Castelo': ('RE_VIANA_CASTELO', 41.6952925, -8.8320229),
     'Chaves': ('RE_CHAVES', 41.7456580, -7.4681144),
     'Bragança': ('RE_BRAGANCA', 41.8106032, -6.7612138),
+    'Guimarães': ('RE_GUIMARAES', 41.4417677, -8.2955712),
 }
 DIRS = {r['direction_key']: r for r in json.load(open(HERE / 'routes.json'))}
 AGENCIES = {
