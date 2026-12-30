@@ -87,8 +87,8 @@ class CDP:
                     raise RuntimeError(str(r['exceptionDetails'])[:400])
                 return r['result']['result'].get('value')
         raise TimeoutError('cdp eval')
-    def call(self, builder, label):
-        for _ in range(6):
+    def call(self, builder, label, retries=6):
+        for _ in range(retries):
             try:
                 d = json.loads(self.ev(builder()))
             except Exception as e:
@@ -139,6 +139,10 @@ def main():
     if not args.no_itineraries:
         itin_path = HERE / 'rede_itineraries.json'
         cache = json.load(open(itin_path)) if itin_path.exists() else {}
+        today = datetime.date.today().isoformat()
+        def itin_ok(v):
+            return (v.get('status') == 200 and v.get('outgoing')
+                    and not any(seg.get('needChangeBus') for seg in v['outgoing']))
         for cfg in routes:
             direction = cfg['direction_key']
             path = HERE / cfg.get('raw', f'raw_{direction}.json')
@@ -156,18 +160,32 @@ def main():
                         if dd < d0.isoformat() or dd > d1.isoformat():
                             continue
                         prev = pats.get(s['scheduleId'])
-                        if prev is None or dd < prev[1]:
-                            pats[s['scheduleId']] = (s['stopsCount'], dd)
-            for sid, (sc, dd) in sorted(pats.items()):
-                if sc <= 0:
+                        if prev is None:
+                            pats[s['scheduleId']] = [s['stopsCount'], s.get('transfersCount', 0), {dd}]
+                        else:
+                            prev[2].add(dd)
+            for sid, (sc, transfers, siddates) in sorted(pats.items()):
+                if sc <= 0 or transfers != 0:
                     continue
-                key = f'{direction}:{sid}:{dd}'
-                if key in cache and cache[key].get('status') == 200:
+                pref = f'{direction}:{sid}:'
+                # um itinerário válido já serve o padrão, mesmo vindo de outro dia
+                if any(k.startswith(pref) and itin_ok(v) for k, v in cache.items()):
                     continue
-                res = cdp.call(lambda sid=sid, dd=dd: f'({ITIN_JS})({json.dumps(sid)},{json.dumps(dd)})', f'itin {direction} {sid}')
-                cache[key] = res
-                itin_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
-                print('itin', key, res.get('status'), len(res.get('outgoing', [])), flush=True)
+                all_dates = sorted(siddates)
+                # evitar datas já passadas (a API responde 500 a horários de ontem)
+                candidates = [d for d in all_dates if d >= today] or all_dates
+                for dd in candidates[:4]:
+                    key = f'{direction}:{sid}:{dd}'
+                    if key in cache and cache[key].get('status') == 200:
+                        break
+                    res = cdp.call(lambda sid=sid, dd=dd: f'({ITIN_JS})({json.dumps(sid)},{json.dumps(dd)})',
+                                   f'itin {direction} {sid} {dd}', retries=2)
+                    cache[key] = res
+                    itin_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
+                    print('itin', key, res.get('status'), len(res.get('outgoing', [])), flush=True)
+                    if res.get('status') == 200:
+                        break
+                    time.sleep(DELAY)
                 time.sleep(DELAY)
     print('scrape done; a gerar GTFS...', flush=True)
     if not args.no_build:
