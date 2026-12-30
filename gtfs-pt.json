@@ -1101,6 +1101,18 @@
     40.898686,
     -7.205367
    ]
+  },
+  {
+   "id": "tejo-restantes",
+   "nome": "Lezíria do Tejo — lacunas urbanas/RT (Scalabus Santarém, TUC Cartaxo, RodoLezíria Azambuja–Rio Maior; recolha pessoal não oficial; sem licença aberta declarada)",
+   "licenca": "",
+   "url": "https://bquelhas.github.io/brutemaps-data/gtfs/tejo-restantes/tejo-restantes.zip",
+   "caixa": [
+    39.074515,
+    -8.955021,
+    39.34382,
+    -8.675358
+   ]
   }
  ]
 }

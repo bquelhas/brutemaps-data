@@ -629,6 +629,17 @@
    ]
   },
   {
+   "id": "tejo-restantes",
+   "name": "Lezíria do Tejo — lacunas urbanas/RT (Scalabus Santarém, TUC Cartaxo, Azambuja–Rio Maior; recolha pessoal não oficial)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    39.0745,
+    -8.955,
+    39.3438,
+    -8.6754
+   ]
+  },
+  {
    "id": "cim-douro-rodonorte",
    "name": "CIM Douro — linhas restantes do grupo Rodonorte (28 linhas; recolha pessoal não oficial; sem licença aberta declarada)",
    "licence": "recolha pessoal (não oficial)",
