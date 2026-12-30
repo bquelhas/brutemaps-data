@@ -1,5 +1,6 @@
 # GTFS pessoal (não oficial) — Transdev Interior / Douro (carreiras regionais)
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 183 sequências únicas de paragens e atribuído em `trips.txt`: 183 shapes, 86160 pontos, 277 viagens; 17 paragens aproximadas a mais de 300 m do traçado não foram inseridas (daí `stop_too_far_from_shape`). Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `missing_feed_contact_email_and_url` (1), `missing_recommended_field` (44), `mixed_case_recommended_field` (278), `stop_too_far_from_shape` (16), `stops_too_close` (92), `trip_coverage_not_active_for_next7_days` (1)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 Recolha pessoal e **não oficial** feita em **30 de dezembro de 2026** a partir dos
 **44 horários PDF oficiais** publicados pela Transdev em
 <https://www.transdev.pt/horarios/douro> (região Douro). Não é um feed oficial nem

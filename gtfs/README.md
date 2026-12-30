@@ -110,6 +110,9 @@ Lote 4 (30 dez 2026): Transdev Beiras e Serra da Estrela (172 shapes,
 84 396 pts; 24 paragens aproximadas fora do traçado), Boa Viagem interurbano
 (202/47 172) e MUV Viseu (153/53 893).
 
+Lote 5 (30 dez 2026): TAA — Alto Alentejo (203 shapes, 52 479 pts) e
+Transdev Douro (183/86 160; 17 paragens aproximadas fora do traçado).
+
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
   `https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/plans`) — dados do GO com licença CC BY 4.0
