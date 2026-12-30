@@ -116,6 +116,10 @@ Transdev Douro (183/86 160; 17 paragens aproximadas fora do traçado).
 Lote 6 (30 dez 2026): Barraqueiro Oeste interurbano (205 shapes, 40 226 pts)
 e CIM Alto Minho (228/66 572; 8 paragens aproximadas fora do traçado).
 
+Lote 7 (30 dez 2026): AzoresBus — São Miguel (189 shapes, 108 861 pts;
+76 paragens aproximadas fora do traçado) e TRIMBAL / ABA — Baixo Alentejo
+(269/61 278).
+
 ## Fontes
 - **UNIR (AMP):** planos oficiais ativos publicados pelo **TML GO Hub** (organização TMP `53JAZ`,
   `https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/plans`) — dados do GO com licença CC BY 4.0

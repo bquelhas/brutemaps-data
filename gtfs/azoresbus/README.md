@@ -1,5 +1,6 @@
 # AzoresBus — São Miguel (Açores) — GTFS pessoal **não oficial**
 
+> **Shapes OSRM aproximados (30/12/2026):** `shapes.txt` gerado com OSRM (`router.project-osrm.org`, fallback `routing.openstreetmap.de`, cache em `raw/osrm_*.json`) para 189 sequências únicas de paragens e atribuído em `trips.txt`: 189 shapes, 108861 pontos, 975 viagens; 76 paragens aproximadas a mais de 300 m do traçado não foram inseridas (daí `stop_too_far_from_shape`). Script: `add_shapes_osrm.py`. Validação MobilityData 9.0.1 (`-c PT`): **0 erros** (avisos: `fast_travel_between_consecutive_stops` (1176), `fast_travel_between_far_stops` (222), `stop_too_far_from_shape` (439), `stops_too_close` (7518)). Limitações: shapes **aproximados** (snapping OSRM; paragens com coordenadas aproximadas podem originar desvios/espigões) e não oficiais.
 Feed GTFS **pessoal e não oficial** da rede de autocarros de São Miguel operada pela
 **AzoresBus**, compilado a partir dos 56 horários públicos em PDF publicados em
 <https://azoresbus.pt> (índice consultado em **2026-12-29**).
@@ -157,7 +158,7 @@ Avisos informativos: `big_gap_in_service` (1, serviço escolar `E-4` só às qua
   `FE-*` em todos os dias úteis. Para uso real, é necessário filtrar pelo calendário
   escolar oficial de 2026/2027 e 2027/2028 (ou gerar `calendar_dates.txt` com as datas
   letivas oficiais).
-- **Sem `shapes.txt`**: os PDFs não têm geometria; as viagens são sequências de paragens.
+- **Shapes OSRM aproximados**: os PDFs não têm geometria; as viagens são sequências de paragens.
 - **Coordenadas aproximadas**: só 22/832 paragens têm geocodificação pelo próprio nome;
   as restantes usam o centro da localidade ou média de vizinhas. Idealmente, obter
   coordenadas oficiais das paragens ou geocodificar cada paragem individualmente com
