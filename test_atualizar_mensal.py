@@ -12,6 +12,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from types import SimpleNamespace
 
 import atualizar_mensal as A
 
@@ -216,11 +217,226 @@ class TestSecoNaoAlteraFicheiros(unittest.TestCase):
             env['HOME'] = str(tmp / 'home')
             env['BRUTEMAPS_STATE_DIR'] = str(tmp / 'state')
             env['BRUTEMAPS_CACHE_DIR'] = str(tmp / 'cache')
+            env['BRUTEMAPS_GH'] = '0'
             r = subprocess.run([sys.executable, str(repo / 'atualizar_mensal.py'), '--seco'],
                                cwd=str(repo), env=env, text=True, capture_output=True, timeout=60)
             self.assertEqual(r.returncode, 0, r.stderr)
             depois = self._snapshot(repo)
             self.assertEqual(antes, depois)
+            self.assertTrue((tmp / 'state' / 'ultima-execucao.json').is_file())
+
+
+class TestActualizacoesEFalhas(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.olds = {k: getattr(A, k) for k in ('STATE', 'LOG', 'FEEDS_API_ORDEM')}
+        self.addCleanup(lambda: [setattr(A, k, v) for k, v in self.olds.items()])
+        A.STATE = Path(self.tmp.name) / 'state'
+        A.LOG = A.STATE / 'log.txt'
+
+    def test_tpac_no_catalogo_api(self):
+        self.assertIn('tpac', A.FEEDS_API)
+        self.assertEqual(A.normalizar_id_api('TPAC'), 'tpac')
+        self.assertEqual(A.normalizar_id_api('tpac-tac'), 'tpac')
+        self.assertIn('tpac', A.FEEDS_API_ORDEM)
+        self.assertEqual(A.FEEDS_API['tpac']['tipo'], 'tpac')
+        self.assertIn('tpac', A.ESTAGIADORES_API)
+        self.assertTrue((Path(__file__).resolve().parent / 'gtfs' / 'tpac' / 'scripts' /
+                         'fetch_optmove.py').is_file())
+
+    def test_falha_numa_fonte_nao_para_as_outras(self):
+        A.FEEDS_API_ORDEM = ['taa', 'averomar']
+        args = SimpleNamespace(api=True, tudo=True, so='', dias=60, sem_publicar=False)
+        chamadas = []
+        orig_re, orig_gip, orig_api = (A.actualizar_rede_expressos, A.actualizar_gipsyy,
+                                       A.actualizar_api_feed)
+
+        def re_falha(a, h):
+            chamadas.append('rede-expressos')
+            raise RuntimeError('scrape em baixo')
+
+        def gip_ok(a, h):
+            chamadas.append('gipsyy')
+            return {'id': 'gipsyy', 'inicio': '2026-12-30', 'fim': '2027-03-01', 'viagens': 10}
+
+        def api_ok(fid, a, h):
+            chamadas.append(fid)
+            if fid == 'averomar':
+                raise RuntimeError('API 503')
+            return {'id': fid, 'inicio': '2026-12-30', 'fim': '2027-12-31', 'viagens': 5}
+
+        A.actualizar_rede_expressos = re_falha
+        A.actualizar_gipsyy = gip_ok
+        A.actualizar_api_feed = api_ok
+        try:
+            feeds, falhas = A.correr_actualizacoes(args, datetime.date(2026, 12, 30),
+                                                  escolhidos={'rede-expressos', 'gipsyy',
+                                                              'taa', 'averomar'})
+        finally:
+            A.actualizar_rede_expressos = orig_re
+            A.actualizar_gipsyy = orig_gip
+            A.actualizar_api_feed = orig_api
+        self.assertEqual([f['id'] for f in feeds], ['gipsyy', 'taa'])
+        self.assertEqual([f['id'] for f in falhas], ['rede-expressos', 'averomar'])
+        self.assertEqual(chamadas, ['rede-expressos', 'gipsyy', 'taa', 'averomar'])
+
+    def test_guardar_ultima_execucao(self):
+        old = A.ULTIMA_EXECUCAO
+        self.addCleanup(lambda: setattr(A, 'ULTIMA_EXECUCAO', old))
+        A.ULTIMA_EXECUCAO = A.STATE / 'ultima.json'
+        args = SimpleNamespace(seco=False, sem_publicar=True, api=True, pdf_check=True,
+                               tudo=True, so='', dias=60)
+        A.guardar_ultima_execucao(
+            datetime.datetime(2026, 12, 30, 3, 0), args,
+            [{'id': 'taa', 'viagens': 10}], [{'id': 'gipsyy', 'erro': 'x'}],
+            [{'id': 'tumg', 'mudancas': ['mudou'], 'erros': []},
+             {'id': 'pico', 'mudancas': [], 'erros': ['timeout']}],
+            Path('/tmp/rel.md'), 3)
+        d = json.loads(A.ULTIMA_EXECUCAO.read_text(encoding='utf-8'))
+        self.assertEqual(d['feeds_actualizados'][0]['id'], 'taa')
+        self.assertEqual(d['falhas'][0]['id'], 'gipsyy')
+        self.assertEqual(d['pdf']['alterados'], ['tumg'])
+        self.assertEqual(d['pdf']['com_erros'], ['pico'])
+        self.assertEqual(d['avisos_expiracao'], 3)
+
+
+class TestRelatorioEFontes(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        tmp = Path(self.tmp.name)
+        self.olds = {k: getattr(A, k) for k in ('GTFS', 'AQUI', 'STATE', 'LOG', 'CATALOGO')}
+        self.addCleanup(lambda: [setattr(A, k, v) for k, v in self.olds.items()])
+        A.GTFS = tmp / 'gtfs'
+        A.AQUI = tmp
+        A.STATE = tmp / 'state'
+        A.LOG = A.STATE / 'log.txt'
+        A.CATALOGO = tmp / 'gtfs-pt.json'
+        (tmp / 'packs').mkdir(parents=True)
+        (tmp / 'packs' / 'index.json').write_text('{}', encoding='utf-8')
+        (tmp / 'rt.json').write_text('{"fontes": []}', encoding='utf-8')
+
+    def test_dias_esperados_cron(self):
+        self.assertEqual(A.dias_esperados_cron('0 2 * * *'), 1)
+        self.assertEqual(A.dias_esperados_cron('0 3 * * 1'), 7)
+        self.assertEqual(A.dias_esperados_cron('0 4 1 * *'), 31)
+
+    def test_relatorio_expiracao_por_catalogo_e_grupos(self):
+        # hoje fixo 2026-12-30: expirado, <14, 14-29, 30-45 e ok
+        _criar_zip_gtfs(A.GTFS / 'exp' / 'exp.zip', trips=2, start='20260101', end='20261229')
+        _criar_zip_gtfs(A.GTFS / 'curto' / 'curto.zip', trips=3, start='20260101', end='20270105')
+        _criar_zip_gtfs(A.GTFS / 'medio' / 'medio.zip', trips=4, start='20260101', end='20270119')
+        _criar_zip_gtfs(A.GTFS / 'aviso' / 'aviso.zip', trips=5, start='20260101', end='20270205')
+        _criar_zip_gtfs(A.GTFS / 'ok' / 'ok.zip', trips=6, start='20260101', end='20271231')
+        catalogo = {'fontes': [
+            {'id': 'exp', 'url': 'https://x/gtfs/exp/exp.zip'},
+            {'id': 'curto', 'url': 'https://x/gtfs/curto/curto.zip'},
+            {'id': 'medio', 'url': 'https://x/gtfs/medio/medio.zip'},
+            {'id': 'aviso', 'url': 'https://x/gtfs/aviso/aviso.zip'},
+            {'id': 'ok', 'url': 'https://x/gtfs/ok/ok.zip'},
+            {'id': 'externo', 'url': 'https://exemplo.pt/feed.zip'},
+        ]}
+        A.CATALOGO.write_text(json.dumps(catalogo), encoding='utf-8')
+        rel, avisos = A.verificar_fontes(hoje=datetime.date(2026, 12, 30), workflows=False)
+        texto = rel.read_text(encoding='utf-8')
+        self.assertEqual(avisos, 4)  # expirado + <14 + 14-29 + 30-45
+        self.assertIn('## Feeds GTFS locais', texto)
+        self.assertIn('Expiram em <14 dias', texto)
+        self.assertIn('Expiram em 14–29 dias', texto)
+        self.assertIn('## Validade por fonte do catálogo', texto)
+        self.assertIn('**`exp`**', texto)
+        self.assertIn('EXPIRADO', texto)
+        self.assertIn('`externo`', texto)
+        self.assertIn('**`curto`**', texto)
+        self.assertIn('**`medio`**', texto)
+        self.assertNotIn('**`ok`**', texto)
+        self.assertIn('Verificação de workflows desactivada', texto)
+
+    def test_workflows_falha_atraso_e_ok(self):
+        tmp = Path(self.tmp.name)
+        wdir = tmp / '.github' / 'workflows'
+        wdir.mkdir(parents=True)
+        (wdir / 'a.yml').write_text('name: Diário\non:\n  schedule: [{ cron: "0 2 * * *" }]\n',
+                                    encoding='utf-8')
+        (wdir / 'b.yml').write_text('name: Semanal\non:\n  schedule: [{ cron: "0 3 * * 1" }]\n',
+                                    encoding='utf-8')
+        (wdir / 'c.yml').write_text('name: Mau\non:\n  schedule: [{ cron: "0 3 * * 1" }]\n',
+                                    encoding='utf-8')
+        agora = datetime.datetime.now(datetime.timezone.utc).isoformat().replace('+00:00', 'Z')
+
+        def fake_gh(args):
+            url = args[0]
+            if url.endswith('/actions/workflows'):
+                return {'workflows': [
+                    {'id': 1, 'path': '.github/workflows/a.yml'},
+                    {'id': 2, 'path': '.github/workflows/b.yml'},
+                    {'id': 3, 'path': '.github/workflows/c.yml'},
+                ]}
+            if '/1/runs' in url:
+                return {'workflow_runs': [{'status': 'completed', 'conclusion': 'success',
+                                           'created_at': agora, 'html_url': 'u1'}]}
+            if '/2/runs' in url:
+                return {'workflow_runs': [{'status': 'completed', 'conclusion': 'success',
+                                           'created_at': '2020-01-01T00:00:00Z', 'html_url': 'u2'}]}
+            if '/3/runs' in url:
+                return {'workflow_runs': [{'status': 'completed', 'conclusion': 'failure',
+                                           'created_at': agora, 'html_url': 'u3'}]}
+            raise AssertionError(url)
+
+        wfs = A.estado_workflows(gh_runner=fake_gh)
+        por = {w['path']: w['estado'] for w in wfs}
+        self.assertEqual(por['.github/workflows/a.yml'], 'ok')
+        self.assertEqual(por['.github/workflows/b.yml'], 'ATRASADO')
+        self.assertEqual(por['.github/workflows/c.yml'], 'FALHA')
+        rel, _ = A.verificar_fontes(hoje=datetime.date(2026, 12, 30), workflows=True,
+                                    gh_runner=fake_gh)
+        texto = rel.read_text(encoding='utf-8')
+        self.assertIn('**FALHA**', texto)
+        self.assertIn('**ATRASADO**', texto)
+
+    def test_workflows_indisponivel_nao_parte(self):
+        wdir = Path(self.tmp.name) / '.github' / 'workflows'
+        wdir.mkdir(parents=True)
+        (wdir / 'a.yml').write_text('name: Diário\non:\n  schedule: [{ cron: "0 2 * * *" }]\n',
+                                    encoding='utf-8')
+
+        def fake_gh(_args):
+            raise RuntimeError('gh não autenticado')
+
+        rel, _ = A.verificar_fontes(hoje=datetime.date(2026, 12, 30), workflows=True,
+                                    gh_runner=fake_gh)
+        texto = rel.read_text(encoding='utf-8')
+        self.assertIn('Estado dos workflows indisponível', texto)
+
+
+class TestPdfNovos(unittest.TestCase):
+    def test_novas_fontes_pdf_registadas(self):
+        for fid in ('tumg', 'cim-douro-restantes', 'ribatejana-verde', 'tejo-restantes',
+                    'pinhel-siga-o-falcao', 'trancoso-sim', 'atlanticoline',
+                    'atlantic-ferries', 'porto-santo-line', 'cim-ave', 'vamus',
+                    'algarve-a-onda', 'algarve-proximo-faro', 'tejo-restantes'):
+            self.assertIn(fid, A.FEEDS_PDF, fid)
+            fontes = A.fontes_pdf_para(fid, A.FEEDS_PDF[fid])
+            self.assertTrue(fontes, fid)
+            for url in fontes:
+                self.assertTrue(url.startswith('http'), url)
+
+    def test_verificar_pdfs_somente_tumg(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            state = Path(tmp) / 'pdf-check.json'
+
+            def fetcher(url, metodo):
+                return {'status': 200, 'sha256': 'abc'} if metodo == 'corpo' else {'status': 200, 'etag': 'e'}
+
+            res = A.verificar_pdfs(hoje=datetime.date(2026, 12, 30), fetcher=fetcher,
+                                   state_path=state, atualizar_estado=False,
+                                   somente={'tumg'})
+            self.assertEqual(len(res), 1)
+            self.assertEqual(res[0]['id'], 'tumg')
+            self.assertEqual(res[0]['fontes_verificadas'], 2)
+            self.assertEqual(res[0]['mudancas'], [])
+            self.assertTrue(res[0]['baseline'])
 
 
 if __name__ == '__main__':

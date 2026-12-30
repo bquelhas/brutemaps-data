@@ -5,27 +5,41 @@ O que faz, por omissão:
   1. Rede Expressos: recolhe os próximos dias (Chrome com sessão para o Cloudflare),
      poda datas antigas, actualiza START/END, reconstrói e valida o GTFS.
   2. Gipsyy: recolhe a API pública (sem browser), reconstrói e valida o GTFS.
-  3. Valida os feeds alterados com o MobilityData GTFS Validator 9.0.1.
-  4. Publica em `brutemaps-data` (só se 0 erros e as viagens não colapsaram),
-     actualiza o README e reconstrói os boards afectados.
-  5. Relatório mensal: feeds GTFS a expirar, packs a expirar e endpoints RT.
+  3. `--api`: actualiza os feeds estruturados/API (TAA, AVEROMAR, TRIMBAL, TPAC, Trevo,
+     Terceira, Faial, Beja, TUViana) em diretório temporário.
+  4. `--pdf-check`: verifica fontes PDF/OCR por URL/hash/ETag/validade e avisa alterações;
+     NUNCA substitui nem publica feeds PDF/OCR sem validação humana.
+  5. Valida os feeds alterados com o MobilityData GTFS Validator 9.0.1.
+  6. Publica em `brutemaps-data` (só se 0 erros e as viagens não colapsaram),
+     actualiza o README e reconstrói os boards afectados. Uma fonte que falhe
+     não impede as outras de continuar.
+  7. Relatório em ~/.local/state/brutemaps/: validade por fonte do catálogo
+     (`gtfs-pt.json`) com grupos <14/<30/expirou, packs a expirar, endpoints RT,
+     estado dos workflows do GitHub Actions (via `gh`) e fontes PDF/OCR.
+     Também grava `ultima-execucao.json` e notifica no ambiente gráfico.
 
 O que já é automático no GitHub Actions (não precisa deste script):
-  painéis diários (`boards.yml`), GTFS GO Hub (`gtfs-gohub.yml`), packs de Portugal
-  (`packs.yml`), packs da Europa (`packs-eu.yml`), células e locais.
+  painéis diários (`boards.yml`), GTFS GO Hub + feeds existentes — incluindo Algarve
+  TRENMO/Drive, SMTUC, CIMRL, CIRA, CIM TTM, Cávado/Guimarães/Barcelos/Famalicão,
+  Flaviamobil, RMTejo II, SIT Coimbra, Tâmega e Sousa, Mobilis, Pombus, Loulé
+  (`gtfs-gohub.yml`), UNIR (`gtfs-unir.yml`), traçados OSM de Metro Lisboa/Porto/CP
+  (`gtfs-tracados-osm.yml`), Carris (`gtfs-carris.yml`), packs de Portugal
+  (`packs.yml`), packs da Europa (`packs-eu.yml`), células, locais e pré-construídos.
 
 Uso:
-  python3 atualizar_mensal.py --seco          # só relatório (validade + RT), sem recolher nem publicar
+  ./atualizar.sh                              # equivalente a --tudo, com flock (recomendado)
+  python3 atualizar_mensal.py --tudo          # Rede Expressos + Gipsyy + API + pdf-check + publicar
+  python3 atualizar_mensal.py --seco          # só relatório (validade/RT/workflows), sem recolher nem publicar
   python3 atualizar_mensal.py                 # actualização Rede Expressos + Gipsyy + publicar
-  python3 atualizar_mensal.py --api           # actualiza feeds API (TAA, AVEROMAR, TRIMBAL, Trevo, Terceira, Faial, Beja, TUViana)
+  python3 atualizar_mensal.py --api           # actualiza feeds API (TAA, AVEROMAR, TRIMBAL, TPAC, Trevo, Terceira, Faial, Beja, TUViana)
   python3 atualizar_mensal.py --api --so taa  # só um feed API
   python3 atualizar_mensal.py --pdf-check     # verifica fontes PDF/OCR e avisa (nunca publica feeds PDF)
   python3 atualizar_mensal.py --sem-publicar  # constrói/valida localmente, sem git push
   python3 atualizar_mensal.py --so rede-expressos
 
-Requer: python3, git, gh (autenticado), java, google-chrome e sessão gráfica para a
-Rede Expressos. O validador procura-se em ~/.cache/brutemaps/gtfs-validator.jar
-(ou /tmp/opencode/gtfs-validator.jar).
+Requer: python3, git, java, google-chrome e sessão gráfica para a Rede Expressos;
+`gh` autenticado é opcional (só para o estado dos workflows). O validador procura-se
+em ~/.cache/brutemaps/gtfs-validator.jar (ou /tmp/opencode/gtfs-validator.jar).
 """
 import argparse
 import csv
@@ -52,13 +66,21 @@ CACHE = Path(os.environ.get('BRUTEMAPS_CACHE_DIR', Path.home() / '.cache' / 'bru
 STATE = Path(os.environ.get('BRUTEMAPS_STATE_DIR', Path.home() / '.local' / 'state' / 'brutemaps'))
 LOG = STATE / 'transportes-mensal.log'
 PDF_STATE = STATE / 'pdf-check.json'
+ULTIMA_EXECUCAO = STATE / 'ultima-execucao.json'
+CATALOGO = AQUI / 'gtfs-pt.json'
 VALIDATOR = CACHE / 'gtfs-validator.jar'
+GH_REPO = 'bquelhas/brutemaps-data'
 UA = {'User-Agent': 'brutemaps-data/atualizar-mensal'}
 MESES = ('jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez')
 
 
 def log(msg):
     STATE.mkdir(parents=True, exist_ok=True)
+    if LOG.exists() and LOG.stat().st_size > 10 * 1024 * 1024:
+        try:
+            LOG.replace(LOG.with_suffix('.log.1'))
+        except OSError:
+            pass
     linha = f'{datetime.datetime.now():%Y-%m-%d %H:%M:%S} {msg}'
     print(linha, flush=True)
     with open(LOG, 'a', encoding='utf-8') as f:
@@ -229,38 +251,227 @@ def copiar_mais_recente(origem, destino):
         shutil.copy2(origem, destino)
 
 
-def verificar_fontes(pdf_resultados=None):
-    """Relatório de validade dos feeds/packs, endpoints RT e (opcional) fontes PDF."""
-    hoje = datetime.date.today()
+def carregar_catalogo():
+    """Lista de fontes de gtfs-pt.json (vazia se não existir)."""
+    try:
+        with open(CATALOGO, encoding='utf-8') as f:
+            d = json.load(f)
+        return d.get('fontes', []) if isinstance(d, dict) else (d if isinstance(d, list) else [])
+    except Exception:
+        return []
+
+
+def zip_local_para_fonte(entrada):
+    """Zip local correspondente a uma entrada do catálogo (ou None se externa/derivada)."""
+    fid = str(entrada.get('id') or '')
+    url = str(entrada.get('url') or '')
+    candidatos = []
+    m = re.search(r'/gtfs/([^/]+)/([^/]+\.zip)', url)
+    if m:
+        candidatos.append(GTFS / m.group(1) / m.group(2))
+    if fid:
+        candidatos.append(GTFS / fid / f'{fid}.zip')
+        d = GTFS / fid
+        if d.is_dir():
+            candidatos.extend(sorted(d.glob('*.zip')))
+    for p in candidatos:
+        if p.is_file():
+            return p
+    return None
+
+
+def dias_esperados_cron(cron):
+    """Intervalo aproximado (dias) de uma expressão cron de 5 campos."""
+    try:
+        campos = str(cron).split()
+        if len(campos) < 5:
+            return None
+        dom, mon, dow = campos[2], campos[3], campos[4]
+        if dom not in ('*', '?') and not dom.startswith('*/'):
+            return 31
+        if dow not in ('*', '?'):
+            return 7
+        if mon not in ('*', '?'):
+            return 30
+        return 1
+    except Exception:
+        return None
+
+
+def ler_workflows_locais():
+    """Metadados de .github/workflows/*.yml (nome, caminho e cadência)."""
+    infos = []
+    wdir = AQUI / '.github' / 'workflows'
+    if not wdir.is_dir():
+        return infos
+    for p in sorted(wdir.glob('*.yml')):
+        try:
+            txt = p.read_text(encoding='utf-8')
+        except OSError:
+            continue
+        m = re.search(r'^name:\s*(.+)$', txt, re.M)
+        if not m:
+            continue
+        c = re.search(r'cron:\s*["\']([^"\']+)["\']', txt)
+        infos.append({
+            'path': f'.github/workflows/{p.name}',
+            'nome': m.group(1).strip().strip('"\''),
+            'dias_esperados': dias_esperados_cron(c.group(1)) if c else None,
+        })
+    return infos
+
+
+def estado_workflows(hoje=None, gh_runner=None):
+    """Estado do último run de cada workflow local (via `gh api`, sem tokens no código)."""
+    infos = ler_workflows_locais()
+    if not infos:
+        return []
+    agora = datetime.datetime.now(datetime.timezone.utc)
+
+    def gh_api(args):
+        if gh_runner is not None:
+            out = gh_runner(args)
+            return json.loads(out) if isinstance(out, (str, bytes)) else out
+        if not shutil.which('gh'):
+            raise RuntimeError('gh não instalado')
+        r = subprocess.run(['gh', 'api', *args], text=True, capture_output=True, timeout=30)
+        if r.returncode != 0:
+            raise RuntimeError((r.stderr or r.stdout or f'gh rc={r.returncode}').strip()[:200])
+        return json.loads(r.stdout)
+
+    wfs = gh_api([f'repos/{GH_REPO}/actions/workflows']).get('workflows', [])
+    por_path = {w.get('path'): w for w in wfs}
+    resultados = []
+    for info in infos:
+        item = dict(info)
+        w = por_path.get(info['path'])
+        if not w:
+            item.update(estado='SEM WORKFLOW', conclusao=None, criado_em=None,
+                        idade_dias=None, url=None)
+            resultados.append(item)
+            continue
+        runs = gh_api([f"repos/{GH_REPO}/actions/workflows/{w['id']}/runs?per_page=1"]).get(
+            'workflow_runs') or []
+        if not runs:
+            item.update(estado='SEM EXECUÇÕES', conclusao=None, criado_em=None,
+                        idade_dias=None, url=None)
+            resultados.append(item)
+            continue
+        run = runs[0]
+        status = run.get('status')
+        conclusao = run.get('conclusion')
+        criado = run.get('created_at') or run.get('createdAt') or ''
+        idade = None
+        if criado:
+            try:
+                dt = datetime.datetime.fromisoformat(str(criado).replace('Z', '+00:00'))
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=datetime.timezone.utc)
+                idade = (agora - dt).days
+            except ValueError:
+                pass
+        if status and status != 'completed':
+            estado = 'EM CURSO'
+        elif conclusao == 'success':
+            esperados = info.get('dias_esperados')
+            estado = 'ok'
+            if idade is not None and esperados and idade > esperados + 1:
+                estado = 'ATRASADO'
+        else:
+            estado = 'FALHA'
+        item.update(estado=estado, conclusao=conclusao, criado_em=criado,
+                    idade_dias=idade, url=run.get('html_url'))
+        resultados.append(item)
+    return resultados
+
+
+def verificar_fontes(pdf_resultados=None, workflows=None, gh_runner=None, hoje=None):
+    """Relatório de validade (por fonte/catálogo), packs, RT, workflows e PDFs."""
+    hoje = hoje or datetime.date.today()
     linhas = [f'# Relatório mensal de transportes — {hoje.isoformat()}', '']
     # 1. Feeds GTFS locais
     feeds = []
+    validade_por_zip = {}
     for zpath in sorted(GTFS.glob('*/*.zip')):
         n, ini, fim = datas_do_zip(zpath)
-        if not fim:
-            continue
-        try:
-            fim_iso = f'{fim[:4]}-{fim[4:6]}-{fim[6:8]}' if len(fim) == 8 and fim.isdigit() else fim
-            fd = datetime.date.fromisoformat(fim_iso)
-            fim = fd.isoformat()
-        except ValueError:
+        fd = parse_data(fim)
+        relzip = zpath.relative_to(GTFS).as_posix()
+        if not fd:
+            validade_por_zip[relzip] = {'dias': None, 'n': n, 'ini': ini, 'fim': None}
             continue
         dias = (fd - hoje).days
-        feeds.append((dias, zpath.relative_to(GTFS).as_posix(), n, ini, fim))
-    feeds.sort()
-    expirados = [f for f in feeds if f[0] < 0]
-    a_expirar = [f for f in feeds if 0 <= f[0] <= 45]
-    linhas += ['## Feeds GTFS locais a expirar (≤45 dias) ou expirados', '']
-    if not expirados and not a_expirar:
+        item = {'dias': dias, 'zip': relzip, 'n': n, 'ini': ini, 'fim': fd.isoformat()}
+        feeds.append(item)
+        validade_por_zip[relzip] = item
+    feeds.sort(key=lambda x: (x['dias'], x['zip']))
+    expirados = [f for f in feeds if f['dias'] < 0]
+    lt14 = [f for f in feeds if 0 <= f['dias'] < 14]
+    lt30 = [f for f in feeds if 14 <= f['dias'] < 30]
+    ate45 = [f for f in feeds if 30 <= f['dias'] <= 45]
+    linhas += ['## Feeds GTFS locais — expirados e a expirar', '']
+    grupos = [
+        ('Expirados', expirados),
+        ('Expiram em <14 dias', lt14),
+        ('Expiram em 14–29 dias (<30 dias)', lt30),
+        ('Expiram em 30–45 dias', ate45),
+    ]
+    if not (expirados or lt14 or lt30 or ate45):
         linhas.append('Nenhum feed local expira nos próximos 45 dias.')
-    for dias, nome, n, ini, fim in expirados + a_expirar:
-        estado = 'EXPIRADO' if dias < 0 else f'expira em {dias} dias'
-        linhas.append(f'- **{nome}** — {estado} ({fim}, {n} viagens)')
-    linhas += ['', f'Feeds locais verificados: {len(feeds)} (expostos acima: {len(expirados) + len(a_expirar)})', '']
-    # 2. Packs
+    for titulo, itens in grupos:
+        if not itens:
+            continue
+        linhas += ['', f'### {titulo} ({len(itens)})', '']
+        for f in itens:
+            estado = 'EXPIRADO' if f['dias'] < 0 else (
+                f"expira em {f['dias']} dia" if f['dias'] == 1 else f"expira em {f['dias']} dias")
+            linhas.append(f"- **{f['zip']}** — {estado} ({f['fim']}, {f['n']} viagens)")
+    linhas += ['', f'Feeds locais verificados: {len(feeds)} '
+               f'(expirados: {len(expirados)}, <14 dias: {len(lt14)}, '
+               f'14–29 dias: {len(lt30)}, 30–45 dias: {len(ate45)})', '']
+    # 2. Validade por fonte do catálogo
+    catalogo = carregar_catalogo()
+    catalogo_ok, catalogo_sem_zip = [], []
+    for e in catalogo:
+        fid = e.get('id') or '?'
+        z = zip_local_para_fonte(e)
+        if z is None:
+            catalogo_sem_zip.append(fid)
+            continue
+        relzip = z.relative_to(GTFS).as_posix()
+        v = validade_por_zip.get(relzip)
+        if v is None:
+            n, _, fim = janela_do_zip(z)
+            fd = parse_data(fim)
+            dias = (fd - hoje).days if fd else None
+            v = {'dias': dias, 'fim': fd.isoformat() if fd else None, 'n': n, 'zip': relzip}
+        catalogo_ok.append({'id': fid, 'zip': relzip, **v})
+    catalogo_ok.sort(key=lambda x: (x['dias'] is None, x['dias'] if x['dias'] is not None else 9999, x['id']))
+    linhas += ['## Validade por fonte do catálogo (`gtfs-pt.json`)', '',
+               f'Fontes no catálogo: {len(catalogo)}; com zip local: {len(catalogo_ok)}; '
+               f'sem zip local (URL externa/directa ou derivada): {len(catalogo_sem_zip)}.', '']
+    for titulo, cond in [
+        ('Expirados', lambda d: d is not None and d < 0),
+        ('<14 dias', lambda d: d is not None and 0 <= d < 14),
+        ('14–29 dias (<30 dias)', lambda d: d is not None and 14 <= d < 30),
+        ('30–45 dias', lambda d: d is not None and 30 <= d <= 45),
+    ]:
+        itens = [f for f in catalogo_ok if cond(f['dias'])]
+        if not itens:
+            continue
+        linhas += [f'### Catálogo — {titulo} ({len(itens)})', '']
+        for f in itens:
+            estado = 'EXPIRADO' if f['dias'] < 0 else (
+                f"expira em {f['dias']} dia" if f['dias'] == 1 else f"expira em {f['dias']} dias")
+            linhas.append(f"- **`{f['id']}`** — {estado} ({f['fim']}, {f['n']} viagens; `{f['zip']}`)")
+        linhas.append('')
+    if catalogo_sem_zip:
+        linhas += ['Fontes do catálogo sem zip local (não verificável por data local): '
+                   + ', '.join(f'`{x}`' for x in catalogo_sem_zip), '']
+    # 3. Packs
     linhas += ['## Packs a expirar (≤14 dias)', '']
     try:
-        idx = json.load(open(AQUI / 'packs' / 'index.json', encoding='utf-8'))
+        with open(AQUI / 'packs' / 'index.json', encoding='utf-8') as f:
+            idx = json.load(f)
         entradas = idx.items() if isinstance(idx, dict) else ((e.get('id'), e) for e in idx)
         vencidos = []
         for pid, e in entradas:
@@ -278,10 +489,11 @@ def verificar_fontes(pdf_resultados=None):
     except Exception as e:
         linhas.append(f'Não li packs/index.json: {e}')
     linhas.append('')
-    # 3. Catálogo RT
+    # 4. Catálogo RT
     linhas += ['## Endpoints GTFS-RT (`rt.json`)', '']
     try:
-        rt = json.load(open(AQUI / 'rt.json', encoding='utf-8'))
+        with open(AQUI / 'rt.json', encoding='utf-8') as f:
+            rt = json.load(f)
         for f in rt.get('fontes', []):
             estados = []
             for campo in ('url', 'url_updates', 'url_alerts'):
@@ -299,6 +511,31 @@ def verificar_fontes(pdf_resultados=None):
     except Exception as e:
         linhas.append(f'Não li rt.json: {e}')
     linhas.append('')
+    # 5. Workflows do GitHub Actions
+    if workflows is None:
+        workflows = os.environ.get('BRUTEMAPS_GH', '1') != '0'
+    linhas += ['## Estado dos workflows do GitHub Actions', '']
+    if not workflows:
+        linhas.append('Verificação de workflows desactivada (BRUTEMAPS_GH=0).')
+    else:
+        try:
+            wfs = estado_workflows(hoje, gh_runner=gh_runner)
+            if not wfs:
+                linhas.append('Sem workflows locais em `.github/workflows`.')
+            for w in wfs:
+                det = []
+                if w.get('conclusao'):
+                    det.append(str(w['conclusao']))
+                if w.get('criado_em'):
+                    det.append(f"último: {w['criado_em']} ({w.get('idade_dias')} dias)")
+                if w.get('url'):
+                    det.append(str(w['url']))
+                extra = ' — ' + ', '.join(det) if det else ''
+                linhas.append(f"- `{w['path']}` — **{w['estado']}** ({w.get('nome', '')}){extra}")
+        except Exception as e:
+            linhas.append(f'Estado dos workflows indisponível: {e}')
+    linhas.append('')
+    # 6. Fontes PDF/OCR
     if pdf_resultados is not None:
         linhas += ['## Fontes PDF/OCR (--pdf-check — apenas aviso, sem publicação automática)', '']
         for r in pdf_resultados:
@@ -320,8 +557,9 @@ def verificar_fontes(pdf_resultados=None):
     STATE.mkdir(parents=True, exist_ok=True)
     rel = STATE / f'relatorio-transportes-{hoje:%Y-%m}.md'
     rel.write_text(texto, encoding='utf-8')
-    log(f'Relatório escrito em {rel} (feeds expirados/a expirar: {len(expirados) + len(a_expirar)})')
-    return rel, len(expirados) + len(a_expirar)
+    total = len(expirados) + len(lt14) + len(lt30) + len(ate45)
+    log(f'Relatório escrito em {rel} (feeds expirados/a expirar ≤45 dias: {total})')
+    return rel, total
 
 
 def _datas_rede_expressos(work, hoje, ate=None):
@@ -528,6 +766,10 @@ FEEDS_API = {
         'nome': 'TRIMBAL / ABA — Baixo Alentejo', 'pasta': 'trimbal-aba', 'zip': 'trimbal-aba.zip',
         'tipo': 'optmove', 'prov': 'TRIMBAL',
     },
+    'tpac': {
+        'nome': 'TPAC — Transportes do Alentejo Central', 'pasta': 'tpac', 'zip': 'tpac.zip',
+        'tipo': 'tpac',
+    },
     'trevo-evora': {
         'nome': 'Trevo — Évora', 'pasta': 'trevo-evora', 'zip': 'trevo-evora.zip',
         'tipo': 'trevo',
@@ -552,8 +794,9 @@ FEEDS_API = {
 ALIASES_API = {
     'trimbal': 'trimbal-aba',
     'trevo': 'trevo-evora',
+    'tpac-tac': 'tpac',
 }
-FEEDS_API_ORDEM = ['taa', 'averomar', 'trimbal-aba', 'trevo-evora', 'terceira', 'faial', 'beja', 'tuviana']
+FEEDS_API_ORDEM = ['taa', 'averomar', 'trimbal-aba', 'tpac', 'trevo-evora', 'terceira', 'faial', 'beja', 'tuviana']
 
 
 def normalizar_id_api(nome):
@@ -646,6 +889,13 @@ def _estagiar_optmove(work, cfg, hoje):
     return work / 'out' / f'{prov.lower()}-gtfs-2026-12-29.zip'
 
 
+def _estagiar_tpac(work, cfg, hoje):
+    _copiar_scripts(GTFS / 'tpac' / 'scripts', work / 'scripts')
+    correr([sys.executable, 'scripts/fetch_optmove.py'], cwd=work)
+    correr([sys.executable, 'scripts/build_gtfs.py'], cwd=work)
+    return work / 'out' / 'tpac.zip'
+
+
 def _estagiar_trevo(work, cfg, hoje):
     (work / 'scripts').mkdir(parents=True, exist_ok=True)
     fetch_src = GTFS / 'taa' / 'scripts' / 'fetch_trevo.py'
@@ -711,6 +961,7 @@ def _estagiar_tuviana(work, cfg, hoje):
 
 ESTAGIADORES_API = {
     'optmove': _estagiar_optmove,
+    'tpac': _estagiar_tpac,
     'trevo': _estagiar_trevo,
     'ubirider': _estagiar_ubirider,
     'beja': _estagiar_beja,
@@ -811,6 +1062,185 @@ FEEDS_PDF = {
     'oeste-tejo-rapidas': {
         'nome': 'Oeste/Tejo — Rápidas (PDF)',
         'corpo': ['https://rodoviariadooeste.pt/', 'https://rodoleziria.pt/'],
+    },
+    # --- feeds novos/actualizados em 30/12/2026 (PDF/OCR/Drive/index) ---
+    'ribatejana-verde': {
+        'nome': 'Ribatejana Verde — Lezíria do Tejo (PDF)',
+        'corpo': ['https://ribatejana.pt/horarios-em-pdf/'],
+    },
+    'barraqueiro-oeste-interurbano': {
+        'nome': 'Barraqueiro Oeste — interurbanas (PDF)',
+        'corpo': ['https://barraqueiro-oeste.pt/horarios-em-pdf/'],
+    },
+    'boa-viagem-interurbano': {
+        'nome': 'Boa Viagem — interurbanas/escolares (PDF/OCR)',
+        'corpo': ['https://boa-viagem.pt/horarios-em-pdf/'],
+    },
+    'tumg': {
+        'nome': 'TUMG — Marinha Grande (PDF)',
+        'corpo': ['https://www.tumg.pt/transportes-urbanos/',
+                  'https://www.tumg.pt/wp-json/wp/v2/pages?per_page=100&_fields=id,slug,modified'],
+    },
+    'cim-douro-restantes': {
+        'nome': 'CIM Douro — Transdev SIM Armamar/Moimenta (PDF)',
+        'cabecalhos': ['https://www.transdev.pt/media/36/download?inline',
+                       'https://www.transdev.pt/media/38/download?inline'],
+    },
+    'pinhel-siga-o-falcao': {
+        'nome': 'Pinhel — Siga o Falcão (PDF)',
+        'corpo': ['https://www.cm-pinhel.pt/viver-pinhel/siga-falcao/'],
+        'cabecalhos': ['https://www.cm-pinhel.pt/wp-content/uploads/2019/09/Circuitos-Semanais.pdf'],
+    },
+    'trancoso-sim': {
+        'nome': 'Trancoso-SIM (PDF)',
+        'corpo': ['https://www.cm-trancoso.pt/municipio/transportes-trancoso-sim'],
+        'cabecalhos': ['https://www.cm-trancoso.pt/wp-content/uploads/2026/06/'
+                       'horarios-transp-Trancoso-Sim-2026.pdf'],
+    },
+    'tejo-restantes': {
+        'nome': 'Lezíria do Tejo — Scalabus/TUC/Azambuja–Rio Maior (PDF)',
+        'corpo': ['http://www.scalabus.pt/',
+                  'https://www.cm-cartaxo.pt/informacao/tuc-transporte-urbano-do-cartaxo',
+                  'https://www.rodotejo.pt/urbanas/'],
+        'cabecalhos': ['http://www.scalabus.pt/catalogo/cartaz_scalabus_abril23.at26.pdf',
+                       'https://www.rodotejo.pt/wp-content/uploads/'
+                       'Info-RLZ_novos-hor%C3%A1riosAz-RM.pdf'],
+    },
+    'atlanticoline': {
+        'nome': 'Atlânticoline — Açores (horários públicos)',
+        'corpo': ['https://www.atlanticoline.pt/horarios/',
+                  'https://booking.atlanticoline.pt/pt/horarios/'],
+    },
+    'atlantic-ferries': {
+        'nome': 'Atlantic Ferries — Setúbal/Tróia (PDF)',
+        # /horarios-e-tarifas passou a redireccionar para a página inicial
+        'corpo': ['https://www.atlanticferries.pt/'],
+        'cabecalhos': [
+            'https://www.atlanticferries.pt/wp-content/uploads/2025/12/Ferries_EpocaBaixa_2026.pdf',
+            'https://www.atlanticferries.pt/wp-content/uploads/2025/12/Ferries_EpocaIntermedia_2026.pdf',
+            'https://www.atlanticferries.pt/wp-content/uploads/2025/12/Ferries_EpocaAlta_2026.pdf',
+            'https://www.atlanticferries.pt/wp-content/uploads/2025/12/Catamaran_EpocaBaixa_2026.pdf',
+            'https://www.atlanticferries.pt/wp-content/uploads/2025/12/Catamaran_EpocaAlta_2026.pdf',
+        ],
+    },
+    'porto-santo-line': {
+        'nome': 'Porto Santo Line — Lobo Marinho (tabelas mensais)',
+        'corpo': ['https://reservasc.portosantoline.pt/pt/horarios/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-dezembro-2026/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-janeiro-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-marco-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-abril-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-maio-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-junho-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-julho-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-agosto-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-setembro-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-outubro-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-novembro-2027/',
+                  'https://reservasc.portosantoline.pt/pt/horarios-dezembro-2027/'],
+    },
+    'cim-ave': {
+        'nome': 'CIM do Ave / Ave Mobilidade (GTFS oficial 2026 + derivado 2027)',
+        'corpo': ['https://avemobilidade.pt/',
+                  'https://minhoaccesspoint.eu/dataset/d4d6e951-1fb5-45f7-a36f-5484cc79a95d'],
+        'cabecalhos': [
+            'https://minhoaccesspoint.eu/dataset/d4d6e951-1fb5-45f7-a36f-5484cc79a95d/'
+            'resource/6c0214b5-cd48-40dd-b62e-47fcacce2af9/download/'
+            'gtfs_ave_v9.13_20261103-2.zip'],
+    },
+    'muv-viseu': {
+        'nome': 'MUV Viseu (PDF oficiais + API)',
+        'corpo': ['https://www.cm-viseu.pt/pt/areas-servicos/mobilidade-urbana-estacionamento/'
+                  'tarifarios-e-horarios'],
+    },
+    'covilha-mobilidade': {
+        'nome': 'Covilhã Mobilidade (API Eleven + PDFs)',
+        'corpo': ['https://covilhamobilidade.pt/Schedule',
+                  'https://cov.elevensystems.pt/api/cms/Schedules/Career'],
+    },
+    'lamego': {
+        'nome': 'Lamego — Vale do Ave (API Eleven + PDFs)',
+        'corpo': ['https://valedoavelamego.pt/Schedule',
+                  'https://lam.elevensystems.pt/api/cms/Schedules/Career'],
+    },
+    'guarda-stug': {
+        'nome': 'Guarda — STUG/ETUG (portal + API Eleven)',
+        'corpo': ['https://transportes.mun-guarda.pt/Horarios',
+                  'https://etug.elevensystems.pt/api/routes?active=true&passengerInfo=true'],
+    },
+    'regua-tupr': {
+        'nome': 'Peso da Régua — TUPR (portal + API Eleven)',
+        'corpo': ['https://cm-pesoregua.pt/municipio/transportes-urbanos',
+                  'https://tupr.elevensystems.pt/api/routes?active=true&passengerInfo=true'],
+    },
+    'mobicab': {
+        'nome': 'Mobicab — Castelo Branco (PDF/API)',
+        'corpo': ['https://mobicab.pt/horarios/'],
+    },
+    'mobi-viseu-dl': {
+        'nome': 'MobiViseuDãoLafões — VDL (PDF/API)',
+        'corpo': ['https://vdl.elevensystems.pt/api/cms/Schedules/Career'],
+    },
+    'transdev-bse': {
+        'nome': 'Transdev — Beiras e Serra da Estrela (PDF)',
+        'corpo': ['https://www.transdev.pt/horarios/beiras-serra-estrela'],
+    },
+    'transdev-douro': {
+        'nome': 'Transdev — Douro (PDF)',
+        'corpo': ['https://www.transdev.pt/horarios/douro'],
+    },
+    'transdev-beira-baixa': {
+        'nome': 'Transdev Interior — Beira Baixa (PDF)',
+        'corpo': ['https://www.transdev.pt/horarios/beira-baixa'],
+    },
+    'vendas-novas-mais-perto': {
+        'nome': 'Vendas Novas — Mais Perto (PDF)',
+        'cabecalhos': ['https://www.cm-vendasnovas.pt/wp-content/uploads/2025/07/'
+                       'Mais-Perto-horarios-set24.pdf'],
+    },
+    'gouveia-estrelinha': {
+        'nome': 'Gouveia — Estrelinha (PDF)',
+        'corpo': ['https://www.cm-gouveia.pt/transportes-urbanos'],
+        'cabecalhos': ['https://cm-gouveia.pt/wp-content/uploads/2024/06/'
+                       'Estrelinha-Desdobravel.pdf'],
+    },
+    'seia-vaievem': {
+        'nome': 'Seia — VAIeVEM (imagens oficiais)',
+        'corpo': ['https://cm-seia.pt/viver/mobilidade/vaievem'],
+    },
+    'sao-jorge': {
+        'nome': 'São Jorge — Rumo à Natureza (imagens oficiais)',
+        'corpo': ['https://rumoanatureza.pt/carreiras-2/'],
+    },
+    # Algarve TRENMO/Google Drive: já actualizado diariamente por gtfs-gohub.yml;
+    # aqui só se detectam alterações da fonte (o --pdf-check nunca substitui feeds).
+    'vamus': {
+        'nome': 'VAMUS Algarve — TRENMO/Drive (monitorização)',
+        'cabecalhos': ['https://drive.google.com/uc?export=download&id=1CM8O4ndsfSJhka42SxFUZ9eB-wE10NqX'],
+    },
+    'algarve-a-onda': {
+        'nome': 'A Onda — Lagos, TRENMO/Drive (monitorização)',
+        'cabecalhos': ['https://drive.google.com/uc?export=download&id=1aPfsxHqopxxcjV8HlRzImzxh_a6zRxGp'],
+    },
+    'algarve-vai-e-vem': {
+        'nome': 'Vai e Vem — Portimão, TRENMO/Drive (monitorização)',
+        'cabecalhos': ['https://drive.google.com/uc?export=download&id=1Ii02y25MCOilAaQixsZNs1rcgdvNoYCs'],
+    },
+    'algarve-circuito-olhao': {
+        'nome': 'Circuito Olhão — TRENMO/Drive (monitorização)',
+        'cabecalhos': ['https://drive.google.com/uc?export=download&id=1X5uXAYJ5ItxMhrnDZSz3v9-U3kgL6QbJ'],
+    },
+    'algarve-giro-albufeira': {
+        'nome': 'GIRO Albufeira — TRENMO/Drive (monitorização)',
+        'cabecalhos': ['https://drive.google.com/uc?export=download&id=1tkKV40lQlFcLiJhq8SwZQdxNVjFclRCA'],
+    },
+    'algarve-proximo-faro': {
+        'nome': 'Próximo Faro — TRENMO/Drive (monitorização)',
+        'cabecalhos': ['https://drive.google.com/uc?export=download&id=1xNHjM7yl-SS1jCkGrvIBBlOhUkFfNBjY'],
+    },
+    'algarve-sobe-e-desce': {
+        'nome': 'Sobe e Desce Tavira — TRENMO/Drive (monitorização)',
+        'cabecalhos': ['https://drive.google.com/uc?export=download&id=1C2KBOVsbm__ymWDgU1bXGbP0Gv3D2yo5'],
     },
 }
 
@@ -1012,7 +1442,7 @@ def actualizar_readme(feeds):
     mapa = [
         ('rede-expressos', 'Rede Expressos'), ('gipsyy', 'Gipsyy'),
         ('taa', 'TAA'), ('averomar', 'AVEROMAR'), ('trimbal-aba', 'TRIMBAL'),
-        ('trevo-evora', 'Trevo'), ('terceira', 'Terceira'), ('faial', 'Faial'),
+        ('tpac', 'TPAC'), ('trevo-evora', 'Trevo'), ('terceira', 'Terceira'), ('faial', 'Faial'),
         ('beja', 'Urbanas de Beja'), ('tuviana', 'TUViana'),
     ]
     for nome, prefixo in mapa:
@@ -1043,19 +1473,20 @@ def git(cmd, cwd=AQUI):
 
 
 def git_push_com_retry(mensagem, caminhos, max_tentativas=4):
+    subprocess.run(['git', 'add', *caminhos], cwd=str(AQUI), check=True)
+    if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=str(AQUI)).returncode == 0:
+        log('  nada novo para commit')
+        return False
+    git(['commit', '-m', mensagem])
     for i in range(max_tentativas):
-        subprocess.run(['git', 'add', *caminhos], cwd=str(AQUI), check=True)
-        if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=str(AQUI)).returncode != 0:
-            git(['commit', '-m', mensagem])
-        else:
-            log('  nada novo para commit')
-            return False
-        if i:
-            subprocess.run(['git', 'pull', '--rebase', '--autostash', '--quiet', 'origin', 'main'],
-                           cwd=str(AQUI), check=True)
         if subprocess.run(['git', 'push', '--quiet', 'origin', 'main'], cwd=str(AQUI)).returncode == 0:
             return True
+        if i == max_tentativas - 1:
+            break
         time.sleep(10 * (i + 1))
+        log('  push recusado; a integrar origin/main antes de tentar de novo')
+        subprocess.run(['git', 'pull', '--rebase', '--autostash', '--quiet', 'origin', 'main'],
+                       cwd=str(AQUI), check=True)
     raise RuntimeError('git push falhou depois de várias tentativas')
 
 
@@ -1097,7 +1528,7 @@ def publicar(feeds):
         f"{f['id']} {f['inicio']}..{f['fim']}" for f in feeds), caminhos)
     publicar_paginas()
     # boards das redes que tenham board
-    boards_com_feed = {'rede-expressos', 'taa', 'averomar', 'trimbal-aba', 'trevo-evora',
+    boards_com_feed = {'rede-expressos', 'taa', 'averomar', 'trimbal-aba', 'tpac', 'trevo-evora',
                        'terceira', 'faial', 'beja', 'tuviana'}
     boards = []
     for f in feeds:
@@ -1119,22 +1550,84 @@ def notificar(resumo):
         pass
 
 
+def correr_actualizacoes(args, hoje, escolhidos=None):
+    """Corre cada feed em separado; uma falha fica registada e não trava os restantes."""
+    if escolhidos is None:
+        escolhidos = {normalizar_id_api(x) for x in args.so.split(',') if x.strip()}
+    feeds, falhas = [], []
+
+    def tentar(nome, fn):
+        try:
+            r = fn()
+            if r:
+                feeds.append(r)
+            return r
+        except Exception as e:
+            msg = f'{type(e).__name__}: {e}'
+            log(f'{nome}: falhou ({msg}); os outros feeds continuam')
+            falhas.append({'id': nome, 'erro': msg[:300]})
+            return None
+
+    if not args.api or args.tudo:
+        if not escolhidos or 'rede-expressos' in escolhidos:
+            tentar('rede-expressos', lambda: actualizar_rede_expressos(args, hoje))
+        if not escolhidos or 'gipsyy' in escolhidos:
+            tentar('gipsyy', lambda: actualizar_gipsyy(args, hoje))
+    if args.api:
+        for feed_id in [i for i in FEEDS_API_ORDEM if not escolhidos or i in escolhidos]:
+            tentar(feed_id, lambda fid=feed_id: actualizar_api_feed(fid, args, hoje))
+    return feeds, falhas
+
+
+def guardar_ultima_execucao(inicio, args, feeds, falhas, pdf_resultados, rel, avisos):
+    estado = {
+        'inicio': inicio.isoformat(timespec='seconds'),
+        'fim': datetime.datetime.now().isoformat(timespec='seconds'),
+        'seco': bool(args.seco),
+        'sem_publicar': bool(args.sem_publicar),
+        'argumentos': {'api': bool(args.api), 'pdf_check': bool(args.pdf_check),
+                       'tudo': bool(args.tudo), 'so': args.so, 'dias': args.dias},
+        'feeds_actualizados': feeds,
+        'falhas': falhas,
+        'relatorio': str(rel),
+        'avisos_expiracao': avisos,
+    }
+    if pdf_resultados is not None:
+        estado['pdf'] = {
+            'alterados': [r['id'] for r in pdf_resultados if r.get('mudancas')],
+            'mudancas': {r['id']: r['mudancas'] for r in pdf_resultados if r.get('mudancas')},
+            'com_erros': [r['id'] for r in pdf_resultados if r.get('erros')],
+            'sem_alteracoes': [r['id'] for r in pdf_resultados
+                               if not r.get('mudancas') and not r.get('erros')],
+        }
+    try:
+        STATE.mkdir(parents=True, exist_ok=True)
+        ULTIMA_EXECUCAO.write_text(json.dumps(estado, ensure_ascii=False, indent=1),
+                                   encoding='utf-8')
+    except Exception as e:
+        log(f'aviso: não escrevi {ULTIMA_EXECUCAO}: {e}')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--seco', action='store_true', help='só relatório de validade/RT, sem recolher nem publicar')
+    ap.add_argument('--seco', action='store_true',
+                    help='só relatório de validade/catálogo/RT/workflows, sem recolher nem publicar')
     ap.add_argument('--sem-publicar', action='store_true', help='constrói e valida localmente, sem git push')
     ap.add_argument('--api', action='store_true',
-                    help='actualizar feeds API (TAA, AVEROMAR, TRIMBAL, Trevo, Terceira, Faial, Beja, TUViana); usar --so para filtrar')
+                    help='actualizar feeds API (TAA, AVEROMAR, TRIMBAL, TPAC, Trevo, Terceira, Faial, Beja, TUViana); usar --so para filtrar')
     ap.add_argument('--pdf-check', action='store_true',
-                    help='verificar fontes PDF/OCR (apenas aviso; nunca substitui/publica feeds PDF)')
+                    help='verificar fontes PDF/OCR/Drive (apenas aviso; nunca substitui/publica feeds PDF)')
     ap.add_argument('--tudo', action='store_true',
                     help='correr o padrão (Rede Expressos + Gipsyy), --api e --pdf-check')
+    ap.add_argument('--sem-workflows', action='store_true',
+                    help='não consultar o estado dos workflows no GitHub (gh)')
     ap.add_argument('--so', default='',
-                    help='ids separados por vírgula (rede-expressos, gipsyy, taa, averomar, trimbal-aba, trevo-evora, terceira, faial, beja, tuviana)')
+                    help='ids separados por vírgula (rede-expressos, gipsyy, taa, averomar, trimbal-aba, tpac, trevo-evora, terceira, faial, beja, tuviana; também ids de --pdf-check)')
     ap.add_argument('--dias', type=int, default=60, help='dias à frente a recolher (omissão 60)')
     args = ap.parse_args()
     STATE.mkdir(parents=True, exist_ok=True)
     CACHE.mkdir(parents=True, exist_ok=True)
+    inicio = datetime.datetime.now()
     log(f'=== início (dry={args.seco}) ===')
     if args.tudo:
         args.api = True
@@ -1149,29 +1642,24 @@ def main():
     if args.pdf_check:
         pdf_resultados = verificar_pdfs(hoje=hoje, atualizar_estado=not args.seco,
                                         somente=escolhidos or None)
-    rel, avisos = verificar_fontes(pdf_resultados=pdf_resultados)
-    feeds = []
+    usar_workflows = not args.sem_workflows and os.environ.get('BRUTEMAPS_GH', '1') != '0'
+    rel, avisos = verificar_fontes(pdf_resultados=pdf_resultados, workflows=usar_workflows,
+                                   hoje=hoje)
+    feeds, falhas = [], []
     if not args.seco and not so_pdf:
-        if not args.api or args.tudo:
-            if not escolhidos or 'rede-expressos' in escolhidos:
-                r = actualizar_rede_expressos(args, hoje)
-                if r:
-                    feeds.append(r)
-            if not escolhidos or 'gipsyy' in escolhidos:
-                r = actualizar_gipsyy(args, hoje)
-                if r:
-                    feeds.append(r)
-        if args.api:
-            ids_api = [i for i in FEEDS_API_ORDEM if not escolhidos or i in escolhidos]
-            for feed_id in ids_api:
-                r = actualizar_api_feed(feed_id, args, hoje)
-                if r:
-                    feeds.append(r)
+        feeds, falhas = correr_actualizacoes(args, hoje, escolhidos)
         if feeds and not args.sem_publicar:
-            publicar(feeds)
+            try:
+                publicar(feeds)
+            except Exception as e:
+                log(f'Publicação falhou ({e}); os feeds locais ficam construídos/validados')
+                falhas.append({'id': 'publicacao', 'erro': str(e)[:300]})
         elif feeds:
             log('Sem publicar (--sem-publicar): ' + ', '.join(f['id'] for f in feeds))
+    guardar_ultima_execucao(inicio, args, feeds, falhas, pdf_resultados, rel, avisos)
     resumo = ('OK: ' + ', '.join(f"{f['id']} {f['viagens']} viagens" for f in feeds)) if feeds else 'Sem alterações'
+    if falhas:
+        resumo += '; falhas: ' + ', '.join(f"{f['id']}" for f in falhas[:8])
     if pdf_resultados is not None:
         n_alt = sum(1 for r in pdf_resultados if r.get('mudancas'))
         n_err = sum(1 for r in pdf_resultados if r.get('erros'))

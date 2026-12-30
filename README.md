@@ -170,41 +170,115 @@ e `python3 test_build_packs_eu.py -v`.
 ## Tempo real (`rt.json`)
 Catálogo online de endpoints GTFS-RT abertos para a app (`rt.json`): por fonte `id, nome, pais, bbox [sul,oeste,norte,este], url, url_updates, url_alerts, licenca, modo`. A app guarda uma cópia em cache (6 h) e usa o asset de recurso; só endpoints públicos, sem chaves.
 
-## Actualização mensal de transportes (`atualizar_mensal.py`)
+## Actualização mensal de transportes (`atualizar_mensal.py` / `atualizar.sh`)
 
-Script local (complemento dos workflows diários/semanais do GitHub Actions) que recolhe,
-constrói, valida com o MobilityData GTFS Validator 9.0.1 e publica em `main` apenas os
-feeds cujo conteúdo lógico mudou. Qualquer feed com erros de validação ou cuja contagem de
-viagens caia mais de 50 % face ao zip publicado fica com a versão anterior.
+Script local (complemento dos workflows do GitHub Actions) que recolhe, constrói, valida
+com o MobilityData GTFS Validator 9.0.1 e publica em `main` apenas os feeds cujo conteúdo
+lógico mudou. **Uma fonte que falhe (rede, scrape, validação, colapso) fica registada e as
+outras continuam.** Qualquer feed com erros de validação, 0 viagens ou que caia mais de
+50 % face ao zip publicado (30 % na Rede Expressos) mantém a versão anterior e nunca é
+publicado; nada é publicado sem 0 erros.
+
+### Como correr
 
 ```sh
-python3 atualizar_mensal.py --seco             # só relatório de validade/RT (não altera ficheiros do repo)
-python3 atualizar_mensal.py                    # Rede Expressos + Gipsyy (por omissão), publica o que mudar
-python3 atualizar_mensal.py --api              # feeds API: TAA, AVEROMAR, TRIMBAL/ABA, Trevo, Terceira, Faial, Beja, TUViana
-python3 atualizar_mensal.py --api --sem-publicar --so faial   # constrói/valida localmente um feed, sem git push
-python3 atualizar_mensal.py --so rede-expressos # filtra os feeds (também aceita trimbal, trevo como atalhos)
-python3 atualizar_mensal.py --pdf-check        # verifica fontes PDF/OCR e avisa alterações/expiração
-python3 atualizar_mensal.py --dias 90          # alarga a janela de recolha Rede Expressos/Gipsyy
+./atualizar.sh                          # comando único recomendado: equivalente a --tudo, com flock
+python3 atualizar_mensal.py --tudo      # Rede Expressos + Gipsyy + API + pdf-check + publicar
+python3 atualizar_mensal.py --seco      # só relatório (validade/catálogo/RT/workflows), não altera o repo
+python3 atualizar_mensal.py             # Rede Expressos + Gipsyy (por omissão), publica o que mudar
+python3 atualizar_mensal.py --api       # feeds API: TAA, AVEROMAR, TRIMBAL/ABA, TPAC, Trevo, Terceira, Faial, Beja, TUViana
+python3 atualizar_mensal.py --api --sem-publicar --so tpac    # constrói/valida localmente um feed, sem git push
+python3 atualizar_mensal.py --pdf-check # verifica fontes PDF/OCR/Drive e avisa alterações/expiração
+python3 atualizar_mensal.py --so rede-expressos  # filtra (também aceita trimbal, trevo, tpac como atalhos)
+python3 atualizar_mensal.py --dias 90   # alarga a janela de recolha Rede Expressos/Gipsyy
+python3 atualizar_mensal.py --sem-workflows     # não consulta gh para o estado dos workflows
 ```
 
-- **`--api`:** corre em diretório temporário os scripts existentes de cada pasta
-  (`gtfs/taa`, `gtfs/averomar`, `gtfs/trimbal-aba`, `gtfs/trevo-evora`, `gtfs/terceira`,
-  `gtfs/faial`, `gtfs/beja`, `gtfs/tuviana`), mapeia `raw/`/`out/`/zip final de cada feed,
-  valida o zip gerado e só substitui o zip publicado se tiver 0 erros, viagens > 0 e sem
-  colapso > 50 %. Compara o conteúdo lógico (não timestamps do zip) para não fazer commits
-  quando os dados são iguais. Actualiza a tabela de validade em `gtfs/README.md` e os boards
-  das redes que tenham board (TAA, AVEROMAR, TRIMBAL, Trevo, Terceira, Faial, Beja, TUViana).
-- **`--pdf-check`:** consulta (sem OCR nem download pesado) as páginas/índices/manifestos e
-  cabeçalhos HTTP das fontes dos feeds PDF/OCR (AveiroBus, CIM Alto Minho, AzoresBus, Pico,
-  Graciosa, Flores, Santa Maria, SMAT Portalegre, Rodoviária do Alentejo e restantes,
-  Oeste/Tejo Rápidas), compara com `~/.local/state/brutemaps/pdf-check.json` e avisa no
-  relatório se os hashes/URLs/ETags mudaram ou se o zip expirou. **Nunca substitui nem
-  publica automaticamente feeds PDF/OCR** — mudanças nesses feeds exigem revisão humana.
-  Combinado com `--seco`, não actualiza o estado guardado.
-- **`--seco`:** gera o relatório mensal em `~/.local/state/brutemaps/relatorio-transportes-AAAA-MM.md`
-  sem alterar os feeds do repositório.
-- **`--sem-publicar`:** executa a recolha/build/validação localmente (incluindo `--api`) sem
-  `git pull`/commit/push.
+Estado e relatório ficam em `~/.local/state/brutemaps/`:
+`transportes-mensal.log` (com rotação a 10 MiB), `relatorio-transportes-AAAA-MM.md`,
+`ultima-execucao.json`, `pdf-check.json` e o lock `atualizar.lock`. Há notificação
+`notify-send` no fim (resumo com feeds actualizados, falhas, PDF alterados e feeds a
+expirar).
 
-Testes sem rede: `python3 -m py_compile atualizar_mensal.py test_atualizar_mensal.py` e
-`python3 -m unittest -v test_atualizar_mensal.py`.
+**Frequência recomendada:** local mensal (timer systemd `brutemaps-transportes-mensal.timer`,
+dia 1 às 03:00, `Persistent=true`, corre `atualizar_mensal.py --tudo` no clone estável
+`/home/bquelhas/projetos/brutemaps-data`); GitHub Actions diário/semanal para painéis,
+GTFS regionais, derivados e packs (ver tabela). Correr também pontualmente `./atualizar.sh`
+quando o autor quiser antecipar o relatório (`--seco` é leve e não mexe no repo).
+
+### Local (PC) vs GitHub Actions — quem actualiza o quê
+
+| Onde | O que actualiza | Comando/workflow | Cadência |
+|---|---|---|---|
+| **Local (timer)** | Rede Expressos, Gipsyy, feeds API estruturados (TAA, AVEROMAR, TRIMBAL/ABA, TPAC, Trevo, Terceira, Faial, Beja, TUViana), monitores `--pdf-check`, relatório de validade/workflows | `atualizar_mensal.py --tudo` / `atualizar.sh` | mensal (dia 1 03:00) |
+| **GitHub Actions** | Painéis de paragens | `boards.yml` | diário |
+| **GitHub Actions** | GTFS regionais GO Hub + feeds existentes (Flaviamobil, RMTejo II, SIT Coimbra, Tâmega e Sousa, CIRA, SMTUC, CIMRL, Mobilis, Pombus, Loulé, **Algarve TRENMO/Drive — VAMUS + 6 urbanos**, CIM TTM, Cávado 1/2, Guimabus, Barcelos, Famalicão) | `gtfs-gohub.yml` | diário |
+| **GitHub Actions** | UNIR (AMP) | `gtfs-unir.yml` | semanal (2.ª) |
+| **GitHub Actions** | Traçados OSM derivados (Metro Lisboa, Metro Porto, CP) | `gtfs-tracados-osm.yml` | semanal (2.ª) |
+| **GitHub Actions** | Carris derivado com traçados OSRM | `gtfs-carris.yml` | semanal (2.ª) |
+| **GitHub Actions** | Packs por cidade e por região da Europa | `packs.yml`, `packs-eu.yml` | semanal (2.ª/3.ª) |
+| **GitHub Actions** | Quadrículas, locais/R2, pré-construídos (Metrobus/Teleférico) | `cells.yml`, `places.yml`, `prebuilt.yml` | semanal / mensal |
+| **Manual (pessoa/IA)** | Feeds PDF/OCR/Drive com transcrição, `--pdf-check` só avisa; CIM Douro Rodonorte/Bragança concessionadas (myinfo atrás de Cloudflare), Oeste urbanas, Rocaldas, etc.; actualização do catálogo/boards/licenças | scripts determinísticos nas pastas (`gtfs/<id>/scripts/`) | quando a fonte muda |
+
+Decisão sobre scripts determinísticos já existentes: **TUMG** (PDFs `tumg.pt`), **CIM do
+Ave** (derivado do GTFS oficial 2026 com SHA fixo) e **Algarve TRENMO/Drive** ficam
+monitorizados no `--pdf-check`; TUMG/CIM Ave continuam a exigir revisão/ajuste do parser e
+janela (2027) quando a fonte mudar; Algarve já é actualizado diariamente no GitHub Actions
+(`gtfs-gohub.yml`). **Traçados OSM** e **Carris** já correm nos workflows semanais; o
+script local não os duplica.
+
+### `--api` (feeds API/estruturados)
+
+Corre em diretório temporário os scripts existentes de cada pasta (`gtfs/taa`,
+`gtfs/averomar`, `gtfs/trimbal-aba`, `gtfs/tpac`, `gtfs/trevo-evora`, `gtfs/terceira`,
+`gtfs/faial`, `gtfs/beja`, `gtfs/tuviana`), mapeia o zip final, valida e só substitui o
+zip publicado se tiver 0 erros, viagens > 0 e sem colapso > 50 %. Compara o conteúdo
+lógico (não timestamps do zip) para não fazer commits quando os dados são iguais. Actualiza
+a tabela de validade em `gtfs/README.md` e os boards das redes que tenham board (TAA,
+AVEROMAR, TRIMBAL, TPAC, Trevo, Terceira, Faial, Beja, TUViana).
+
+### `--pdf-check` (nunca publica feeds PDF)
+
+Consulta (sem OCR nem download pesado) páginas/índices/manifestos e cabeçalhos HTTP das
+fontes PDF/OCR/Drive, compara com `pdf-check.json` e avisa no relatório se hashes/URLs/
+ETags/Last-Modified mudaram ou se o zip expirou. **Nunca substitui nem publica
+automaticamente feeds PDF/OCR** — mudanças exigem validação/revisão humana. Inclui:
+AveiroBus, CIM Alto Minho, AzoresBus, Pico, Graciosa, Flores, Santa Maria, SMAT Portalegre,
+Rodoviária do Alentejo (+restantes), Oeste/Tejo Rápidas, Ribatejana Verde, Barraqueiro
+Oeste, Boa Viagem, TUMG, CIM Douro (Transdev SIM), Pinhel, Trancoso-SIM, Lezíria do Tejo
+(Scalabus/TUC/Azambuja–Rio Maior), Atlânticoline, Atlantic Ferries, Porto Santo Line,
+CIM do Ave/Minho Access Point, MUV Viseu, Covilhã, Lamego, Guarda, Régua, MobiCab,
+MobiViseuDãoLafões, Transdev BSE/Douro/Beira Baixa, Vendas Novas, Gouveia, Seia, São Jorge
+e as fontes TRENMO/Drive do Algarve (monitorização; o feed já é actualizado no GitHub).
+Combinado com `--seco`, não actualiza o estado guardado.
+
+### Relatório mensal
+
+- **Validade por fonte do catálogo (`gtfs-pt.json`)**: mapeia cada uma das 95 fontes ao
+  zip local (quando existe), lista grupos **expirados / <14 dias / 14–29 dias (<30) /
+  30–45 dias** e identifica as fontes externas/derivadas sem zip local (não verificáveis
+  por data local).
+- **Packs** a expirar (≤14 dias), **endpoints RT** (`rt.json`) e **estado dos workflows do
+  GitHub Actions** (via `gh api`, sem tokens no código; se `gh` não estiver autenticado o
+  relatório diz «indisponível» e continua).
+- **Fontes PDF/OCR** (`--pdf-check`): alterações, falhas de consulta e validade do zip.
+
+### Testes
+
+Sem rede: `python3 -m py_compile atualizar_mensal.py test_atualizar_mensal.py` e
+`python3 -m unittest -v test_atualizar_mensal.py`. Teste leve de fumo:
+`python3 atualizar_mensal.py --seco --sem-workflows` (usa `BRUTEMAPS_GH=0` se também quiser
+evitar `gh`; os testes usam `BRUTEMAPS_GH=0`).
+
+### Limitações do que ainda precisa de pessoa/IA
+
+- Feed PDF/OCR cuja fonte muda (novo PDF, novo layout, OCR): o `--pdf-check` avisa, mas a
+  transcrição/validação e publicação do feed continuam manuais.
+- CIM Douro Rodonorte/Bragança concessionadas (myinfo/Rodonorte atrás de Cloudflare) e
+  fontes sem URL estável/aberta (ex.: Oeste urbanas, Rocaldas) não entram no `--pdf-check`.
+- Vários scripts de construção usam janela fixa até `2027-12-31` e feriados/calendário
+  escolar de 2027; em 2028 é preciso rever/regerar e renovar feeds (o relatório de
+  expiração e o `--pdf-check` avisam antes).
+- A actualização de URLs de feeds externos no catálogo (`gtfs-pt.json`), boards,
+  licenças/contactos e pedidos de autorização continua a ser decisão humana.
+- `places.yml`/R2 e alguns workflows dependem de segredos do GitHub que não estão no PC.
