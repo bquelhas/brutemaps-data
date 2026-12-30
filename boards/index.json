@@ -640,6 +640,17 @@
    ]
   },
   {
+   "id": "cim-douro-restantes",
+   "name": "CIM Douro — Transdev SIM Armamar e Moimenta (18 rotas; recolha pessoal não oficial; AVT em falta; sem licença aberta declarada)",
+   "licence": "recolha pessoal (não oficial)",
+   "bbox": [
+    40.8726,
+    -7.7449,
+    41.1517,
+    -7.5494
+   ]
+  },
+  {
    "id": "braganca-concessionadas",
    "name": "Bragança — linhas concessionadas Rodonorte (C_3003–C_3030; recolha pessoal não oficial)",
    "licence": "recolha pessoal (não oficial)",
