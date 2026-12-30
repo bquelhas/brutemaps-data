@@ -95606,5 +95606,6989 @@
     "needChangeBus": false
    }
   ]
+ },
+ "lis_bgc:9262567:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00802",
+    "travelTime": "03h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:25",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00802",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 20m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:45",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00802",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:40",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00802",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:40",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00802",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:40",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9262602:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00804",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884624044567.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00804",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884624044567.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00804",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884624044567.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:40",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00804",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884624044567.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:40",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00804",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884624044567.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:40",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9262639:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00806",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00806",
+    "travelTime": "02h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00806",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 30m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:40",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00806",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:40",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:25",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00806",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:25",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:50",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00806",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:50",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:25",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9262659:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00808",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "06:15",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:45",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00808",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:10",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00808",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:10",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:55",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00808",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:55",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:20",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00808",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:20",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:55",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9262689:2027-01-08": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "19:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 30m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "23:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2027-01-09",
+     "time": "00:10",
+     "daysOffset": 1,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-09",
+     "time": "00:10",
+     "daysOffset": 1,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2027-01-09",
+     "time": "00:55",
+     "daysOffset": 1,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-09",
+     "time": "00:55",
+     "daysOffset": 1,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2027-01-09",
+     "time": "01:20",
+     "daysOffset": 1,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-09",
+     "time": "01:20",
+     "daysOffset": 1,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2027-01-09",
+     "time": "01:55",
+     "daysOffset": 1,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9267739:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10402",
+    "travelTime": "01h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:25",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10402",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10402",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10402",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "21:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:45",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10402",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "21:45",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "22:10",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10402",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "22:10",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "22:45",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9267771:2027-01-08": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "52",
+    "tripId": "10404",
+    "travelTime": "04h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "52",
+    "tripId": "10404",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "23:15",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "52",
+    "tripId": "10404",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "23:15",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "23:40",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "52",
+    "tripId": "10404",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "23:40",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2027-01-09",
+     "time": "00:15",
+     "daysOffset": 1,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9267797:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10406",
+    "travelTime": "01h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "08:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:25",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10406",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10406",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10406",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:45",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10406",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:45",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:10",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10406",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:10",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:45",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9267826:2027-01-08": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10408",
+    "travelTime": "04h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "18:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10408",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "18:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "19:15",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10408",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "19:15",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "19:40",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10408",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "19:40",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "20:15",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9267855:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10410",
+    "travelTime": "03h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:20",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10410",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "21:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "22:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10410",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "22:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:30",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10410",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:30",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:55",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10410",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:55",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:30",
+     "daysOffset": 1,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9269775:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "25",
+    "tripId": "15604",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:50",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15604",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:10",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15604",
+    "travelTime": "00h 40m",
+    "departureWaitTime": "00h 20m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:10",
+     "daysOffset": 0,
+     "nameStop": "Celorico da Beira"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15604",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:10",
+     "daysOffset": 0,
+     "nameStop": "Celorico da Beira"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:35",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15604",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:35",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:10",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15604",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:10",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:20",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15604",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:20",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15604",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "21:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:40",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9269854:2027-01-08": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "17:20",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "01h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "20:50",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9273314:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "02h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:05",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:05",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:50",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "00h 50m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:50",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:40",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9276315:2027-01-08": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "02h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Castelo Branco"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Castelo Branco"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Covilhã"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Covilhã"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "18:20",
+     "daysOffset": 0,
+     "nameStop": "Guarda"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "00h 25m",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Guarda"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "19:20",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "19:20",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "19:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "19:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "20:05",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "20:05",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "20:50",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "20:50",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "21:25",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9770844:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 30m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:10",
+     "daysOffset": 1,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "00:10",
+     "daysOffset": 1,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:55",
+     "daysOffset": 1,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "00:55",
+     "daysOffset": 1,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "01:20",
+     "daysOffset": 1,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-31",
+     "time": "01:20",
+     "daysOffset": 1,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "01:55",
+     "daysOffset": 1,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9771081:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "52",
+    "tripId": "10404",
+    "travelTime": "04h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "52",
+    "tripId": "10404",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:15",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "52",
+    "tripId": "10404",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:15",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:40",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "52",
+    "tripId": "10404",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:40",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:15",
+     "daysOffset": 1,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9771091:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10408",
+    "travelTime": "04h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10408",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:15",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10408",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:15",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:40",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10408",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:40",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:15",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9771236:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:20",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "01h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:50",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_bgc:9771984:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "02h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Castelo Branco"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Castelo Branco"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Covilhã"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Covilhã"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:20",
+     "daysOffset": 0,
+     "nameStop": "Guarda"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "00h 25m",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Guarda"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:20",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:20",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:05",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:05",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:50",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88702",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:50",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:25",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9262551:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00801",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:30",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00801",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00801",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:15",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00801",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:15",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:25",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00801",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "00h 35m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9262582:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00803",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884615854486.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00803",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884615854486.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00803",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884615854486.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00803",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884615854486.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:55",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00803",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 35m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884615854486.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00803",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884615854486.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9262618:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00805",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "06:00",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "06:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00805",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "06:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "07:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00805",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "07:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "07:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00805",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "07:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "08:55",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00805",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 35m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00805",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9262674:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00809",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:30",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00809",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:30",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00809",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:30",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:15",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00809",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:15",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:25",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00809",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "00h 35m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9262701:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "00811",
+    "travelTime": "02h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "16:25",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00811",
+    "travelTime": "03h 25m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "16:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "19:55",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9267718:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10401",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "08:00",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "08:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10401",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "08:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10401",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10401",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10401",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:15",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:15",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10401",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:15",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:45",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9267757:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10403",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "13:30",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "14:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10403",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "14:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10403",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "15:15",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10403",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "15:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "16:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10403",
+    "travelTime": "03h 20m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "20:20",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9267782:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10405",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10405",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10405",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10405",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10405",
+    "travelTime": "03h 15m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:15",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9267816:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "10407",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "17:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "10407",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:35",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "10407",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "10407",
+    "travelTime": "04h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "23:15",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9267835:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10409",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:45",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:20",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10409",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:20",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:45",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10409",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:45",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10409",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10409",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10409",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9269739:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "25",
+    "tripId": "15603",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:30",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15603",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:50",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15603",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:50",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15603",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:35",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15603",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:35",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Celorico da Beira"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15603",
+    "travelTime": "00h 40m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Celorico da Beira"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:40",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15603",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 20m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:10",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15603",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:15",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:35",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9269811:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "25",
+    "tripId": "15605",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "16:15",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "16:50",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15605",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "16:50",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "17:35",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15605",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:35",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15605",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "18:20",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15605",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "18:20",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Celorico da Beira"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15605",
+    "travelTime": "00h 40m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Celorico da Beira"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "19:25",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15605",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 20m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "19:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "20:55",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "25",
+    "tripId": "15605",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "21:00",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "23:20",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9269848:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "15801",
+    "travelTime": "01h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "17:20",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "15801",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "15801",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "21:50",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9273293:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "00h 50m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:50",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:50",
+     "daysOffset": 0,
+     "nameStop": "Mirandela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:35",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:35",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:10",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:10",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:55",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 20m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "21:15",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:15",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:15",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:45",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "bgc_lis:9276279:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "34",
+    "tripId": "88701",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "16:30",
+     "daysOffset": 0,
+     "nameStop": "Bragança"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "17:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88701",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:05",
+     "daysOffset": 0,
+     "nameStop": "Macedo de Cavaleiros"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "17:50",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88701",
+    "travelTime": "00h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:50",
+     "daysOffset": 0,
+     "nameStop": "Pocinho"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88701",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Nova de Foz Côa"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "18:35",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88701",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "18:35",
+     "daysOffset": 0,
+     "nameStop": "Trancoso"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "19:10",
+     "daysOffset": 0,
+     "nameStop": "Guarda"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88701",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "00h 20m",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Guarda"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "20:05",
+     "daysOffset": 0,
+     "nameStop": "Covilhã"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88701",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "20:05",
+     "daysOffset": 0,
+     "nameStop": "Covilhã"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "20:50",
+     "daysOffset": 0,
+     "nameStop": "Castelo Branco"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "34",
+    "tripId": "88701",
+    "travelTime": "02h 30m",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "34",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609661328306.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "21:00",
+     "daysOffset": 0,
+     "nameStop": "Castelo Branco"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "23:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9262564:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00802",
+    "travelTime": "03h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:25",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00802",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 20m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:45",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9262599:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00804",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884624044567.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00804",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884624044567.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:45",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:55",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9262636:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00806",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00806",
+    "travelTime": "02h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00806",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 30m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:40",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9262656:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00808",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "06:15",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:45",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00808",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:10",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9262686:2027-01-08": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "19:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 30m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "23:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2027-01-09",
+     "time": "00:10",
+     "daysOffset": 1,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9266683:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "23",
+    "tripId": "06902",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06902",
+    "travelTime": "00h 55m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:25",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06902",
+    "travelTime": "00h 40m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:10",
+     "daysOffset": 0,
+     "nameStop": "Santa Comba Dão"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06902",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:10",
+     "daysOffset": 0,
+     "nameStop": "Santa Comba Dão"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:25",
+     "daysOffset": 0,
+     "nameStop": "Tondela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06902",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:25",
+     "daysOffset": 0,
+     "nameStop": "Tondela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:50",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06902",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "00h 25m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:15",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:00",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06902",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "21:00",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:15",
+     "daysOffset": 0,
+     "nameStop": "Régua"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06902",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "21:15",
+     "daysOffset": 0,
+     "nameStop": "Régua"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9266791:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "23",
+    "tripId": "06904",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:50",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06904",
+    "travelTime": "00h 40m",
+    "departureWaitTime": "00h 25m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:15",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:55",
+     "daysOffset": 0,
+     "nameStop": "Santa Comba Dão"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06904",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:55",
+     "daysOffset": 0,
+     "nameStop": "Santa Comba Dão"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:10",
+     "daysOffset": 0,
+     "nameStop": "Tondela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06904",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:10",
+     "daysOffset": 0,
+     "nameStop": "Tondela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:35",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06904",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "00h 25m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:45",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06904",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:45",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Régua"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06904",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Régua"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9267736:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10402",
+    "travelTime": "01h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:25",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10402",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10402",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9267794:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10406",
+    "travelTime": "01h 25m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "08:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:25",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10406",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10406",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9267852:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10410",
+    "travelTime": "03h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:20",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10410",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "21:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "22:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9269853:2027-01-08": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "17:20",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-08",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2027-01-08",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9273312:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "02h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31402",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:30",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "15:05",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9770841:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "00810",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "00h 30m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:10",
+     "daysOffset": 1,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "lis_vrl:9771235:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:20",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "15802",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9262560:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00801",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "12:15",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:25",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00801",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "00h 35m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "14:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9262594:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00803",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884615854486.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:55",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00803",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 35m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884615854486.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00803",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cod_638778884615854486.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9262630:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00805",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "07:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "08:55",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00805",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 35m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:30",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00805",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:30",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:00",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9262683:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "50",
+    "tripId": "00809",
+    "travelTime": "01h 10m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:15",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:25",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "50",
+    "tripId": "00809",
+    "travelTime": "03h 30m",
+    "departureWaitTime": "00h 35m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:00",
+     "daysOffset": 0,
+     "nameStop": "Porto (Campanhã)"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "22:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9266660:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "23",
+    "tripId": "06901",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "07:15",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "07:45",
+     "daysOffset": 0,
+     "nameStop": "Régua"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06901",
+    "travelTime": "00h 55m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "07:45",
+     "daysOffset": 0,
+     "nameStop": "Régua"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "08:40",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06901",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "00h 20m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "09:25",
+     "daysOffset": 0,
+     "nameStop": "Tondela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06901",
+    "travelTime": "00h 50m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:25",
+     "daysOffset": 0,
+     "nameStop": "Tondela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "10:15",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06901",
+    "travelTime": "00h 55m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "10:15",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:10",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06901",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "00h 05m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:15",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "12:45",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9266765:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "23",
+    "tripId": "06903",
+    "travelTime": "00h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:00",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:30",
+     "daysOffset": 0,
+     "nameStop": "Régua"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06903",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:30",
+     "daysOffset": 0,
+     "nameStop": "Régua"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "16:45",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06903",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "16:45",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06903",
+    "travelTime": "00h 25m",
+    "departureWaitTime": "00h 30m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:25",
+     "daysOffset": 0,
+     "nameStop": "Tondela"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06903",
+    "travelTime": "00h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:25",
+     "daysOffset": 0,
+     "nameStop": "Tondela"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:40",
+     "daysOffset": 0,
+     "nameStop": "Santa Comba Dão"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06903",
+    "travelTime": "00h 40m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:40",
+     "daysOffset": 0,
+     "nameStop": "Santa Comba Dão"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "19:20",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "23",
+    "tripId": "06903",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "00h 10m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "21:50",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9267730:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10401",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "09:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "11:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10401",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "11:15",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "13:15",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10401",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "63",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609184193093.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:15",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:45",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9267766:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10403",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "15:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "16:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10403",
+    "travelTime": "03h 20m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "20:20",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9267790:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10405",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "18:45",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10405",
+    "travelTime": "03h 15m",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:15",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9267847:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "10409",
+    "travelTime": "01h 15m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "13:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "14:45",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10409",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 15m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "15:00",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "10409",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "17:00",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "18:30",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9269850:2027-01-03": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "55",
+    "tripId": "15801",
+    "travelTime": "02h",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "17:30",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "55",
+    "tripId": "15801",
+    "travelTime": "02h 20m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2027-01-03",
+     "time": "19:30",
+     "daysOffset": 0,
+     "nameStop": "Coimbra"
+    },
+    "arrival": {
+     "date": "2027-01-03",
+     "time": "21:50",
+     "daysOffset": 0,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
+ },
+ "vrl_lis:9273302:2026-12-30": {
+  "status": 200,
+  "outgoing": [
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "00h 35m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "19:35",
+     "daysOffset": 0,
+     "nameStop": "Vila Real"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:10",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "extras": [
+     "wifi",
+     "power_socket",
+     "bike_surfboard"
+    ],
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "00h 45m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "20:10",
+     "daysOffset": 0,
+     "nameStop": "Lamego"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "20:55",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "02h",
+    "departureWaitTime": "00h 20m",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "21:15",
+     "daysOffset": 0,
+     "nameStop": "Viseu"
+    },
+    "arrival": {
+     "date": "2026-12-30",
+     "time": "23:15",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "needChangeBus": false
+   },
+   {
+    "busNumber": "51",
+    "tripId": "31401",
+    "travelTime": "01h 30m",
+    "departureWaitTime": "",
+    "carrier": {
+     "id": "60",
+     "name": "Rede Expressos",
+     "image": "https://rnemedia.blob.core.windows.net/images/cr_638457609286547530.png"
+    },
+    "departure": {
+     "date": "2026-12-30",
+     "time": "23:15",
+     "daysOffset": 0,
+     "nameStop": "Fátima"
+    },
+    "arrival": {
+     "date": "2026-12-31",
+     "time": "00:45",
+     "daysOffset": 1,
+     "nameStop": "Lisboa (Sete Rios)"
+    },
+    "needChangeBus": false
+   }
+  ]
  }
 }

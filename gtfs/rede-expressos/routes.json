@@ -642,5 +642,61 @@
   "raw": "raw_lgs_por.json",
   "osrm": "osrm_lgs_por.json",
   "direction": "1"
+ },
+ {
+  "direction_key": "lis_bgc",
+  "from_id": "Rel3",
+  "to_id": "Rel11",
+  "route": "RE_LIS_BGC",
+  "short": "Lisboa–Bragança",
+  "long": "Lisboa (Sete Rios) – Bragança",
+  "headsign": "Bragança",
+  "frm": "Lisboa (Sete Rios)",
+  "to": "Bragança",
+  "raw": "raw_lis_bgc.json",
+  "osrm": "osrm_lis_bgc.json",
+  "direction": "0"
+ },
+ {
+  "direction_key": "bgc_lis",
+  "from_id": "Rel11",
+  "to_id": "Rel3",
+  "route": "RE_BGC_LIS",
+  "short": "Bragança–Lisboa",
+  "long": "Bragança – Lisboa (Sete Rios)",
+  "headsign": "Lisboa (Sete Rios)",
+  "frm": "Bragança",
+  "to": "Lisboa (Sete Rios)",
+  "raw": "raw_bgc_lis.json",
+  "osrm": "osrm_bgc_lis.json",
+  "direction": "1"
+ },
+ {
+  "direction_key": "lis_vrl",
+  "from_id": "Rel3",
+  "to_id": "Rel36",
+  "route": "RE_LIS_VRL",
+  "short": "Lisboa–Vila Real",
+  "long": "Lisboa (Sete Rios) – Vila Real",
+  "headsign": "Vila Real",
+  "frm": "Lisboa (Sete Rios)",
+  "to": "Vila Real",
+  "raw": "raw_lis_vrl.json",
+  "osrm": "osrm_lis_vrl.json",
+  "direction": "0"
+ },
+ {
+  "direction_key": "vrl_lis",
+  "from_id": "Rel36",
+  "to_id": "Rel3",
+  "route": "RE_VRL_LIS",
+  "short": "Vila Real–Lisboa",
+  "long": "Vila Real – Lisboa (Sete Rios)",
+  "headsign": "Lisboa (Sete Rios)",
+  "frm": "Vila Real",
+  "to": "Lisboa (Sete Rios)",
+  "raw": "raw_vrl_lis.json",
+  "osrm": "osrm_vrl_lis.json",
+  "direction": "1"
  }
 ]
