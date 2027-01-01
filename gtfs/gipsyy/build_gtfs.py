@@ -17,7 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 RAW = HERE / 'raw_gipsyy' / 'trips_lis_por_madrid.json.gz'
-START, END = '2026-12-29', '2027-03-31'
+START, END = '2027-01-01', '2027-03-31'
 AGENCY_ID = 'GIPSYY'
 AGENCY_NAME = 'Gipsyy'
 AGENCY_URL = 'https://gipsyy.com/pt'

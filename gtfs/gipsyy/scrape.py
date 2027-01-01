@@ -15,7 +15,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 RAW = HERE / 'raw_gipsyy' / 'trips_lis_por_madrid.json.gz'
-DEFAULT_START, DEFAULT_END = '2026-12-29', '2027-03-31'
+DEFAULT_START, DEFAULT_END = '2027-01-01', '2027-03-31'
 PAIRS = [(52592, 52641), (52641, 52592), (52591, 52641), (52641, 52591)]
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 
