@@ -1,61 +1,6 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "networks": [
-  {
-   "id": "cim-cavado-1",
-   "name": "CIM do Cávado",
-   "licence": "CC-BY 4.0 (Minho Access Point)",
-   "bbox": [
-    41.1752,
-    -8.8321,
-    41.7666,
-    -8.2933
-   ]
-  },
-  {
-   "id": "cim-cavado-2",
-   "name": "CIM do Cávado",
-   "licence": "CC-BY 4.0 (Minho Access Point)",
-   "bbox": [
-    41.5438,
-    -8.5853,
-    41.8519,
-    -8.1298
-   ]
-  },
-  {
-   "id": "guimabus",
-   "name": "Guimabus",
-   "licence": "CC-BY 4.0 (Minho Access Point)",
-   "bbox": [
-    41.3653,
-    -8.4275,
-    41.5394,
-    -8.2287
-   ]
-  },
-  {
-   "id": "barcelos",
-   "name": "Barcelos",
-   "licence": "CC-BY 4.0 (Minho Access Point)",
-   "bbox": [
-    41.4153,
-    -8.7561,
-    41.6537,
-    -8.5122
-   ]
-  },
-  {
-   "id": "famalicao",
-   "name": "V. N. de Famalicão",
-   "licence": "CC-BY 4.0 (Minho Access Point)",
-   "bbox": [
-    41.3004,
-    -8.6238,
-    41.4774,
-    -8.3242
-   ]
-  },
   {
    "id": "cim-ave",
    "name": "CIM do Ave / Ave Mobilidade",
@@ -733,7 +678,7 @@
    "licence": "recolha pessoal (não oficial)",
    "bbox": [
     40.6617,
-    -7.9312,
+    -7.909,
     41.2769,
     -7.0555
    ]
@@ -857,17 +802,6 @@
     -31.1259,
     39.6719,
     -28.2036
-   ]
-  },
-  {
-   "id": "atlantic-ferries",
-   "name": "Atlantic Ferries — Setúbal/Tróia (ferry e catamarã; horários públicos 2026)",
-   "licence": "recolha pessoal (não oficial)",
-   "bbox": [
-    38.4673,
-    -8.901,
-    38.5214,
-    -8.8631
    ]
   },
   {
